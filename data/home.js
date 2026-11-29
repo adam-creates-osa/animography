@@ -38,12 +38,12 @@ window.HOME = {
   // Extra greetings for people who have played before (only used when the number is above 0)
   welcomeBack: {
     en: [
-      { text: "Welcome back! You have {cards} cards in your collection. 🃏", link: "#/cards", label: "See my cards", needs: "cards" },
+      { text: "Welcome back! Cards in your collection: {cards} 🃏", link: "#/cards", label: "See my cards", needs: "cards" },
       { text: "Welcome back! You have {points} ⭐ points. Ready for more?", link: "#/games", label: "Play a game", needs: "points" },
       { text: "Look at you, {badges} badges already! 🏅", link: "#/badges", label: "My Badges", needs: "badges" }
     ],
     es: [
-      { text: "¡Qué bueno verte otra vez! Tienes {cards} cartas en tu colección. 🃏", link: "#/cards", label: "Ver mis cartas", needs: "cards" },
+      { text: "¡Qué bueno verte otra vez! Cartas en tu colección: {cards} 🃏", link: "#/cards", label: "Ver mis cartas", needs: "cards" },
       { text: "¡Bienvenido otra vez! Tienes {points} ⭐ puntos. ¿Listo para más?", link: "#/games", label: "Jugar", needs: "points" },
       { text: "¡Mírate, ya tienes {badges} insignias! 🏅", link: "#/badges", label: "Mis Insignias", needs: "badges" }
     ]

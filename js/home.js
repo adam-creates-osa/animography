@@ -106,11 +106,78 @@ function renderHomeCredits() {
   return parts.length ? el("p", { class: "home-credits" }, "📷 " + parts.join(" · ")) : "";
 }
 
+// ----- Continue your adventure (only for players who have started) -----
+function renderAdventure() {
+  const d = Store.load();
+  const st = collectionStats(d);
+  const exCount = typeof Exclusive !== "undefined" ? Exclusive.list().filter(c => Exclusive.count(c.id) > 0).length : 0;
+  const started = st.owned > 0 || (d.totalEarned || 0) > 0 || st.favorites > 0 || st.hopeRead > 0 || exCount > 0;
+  if (!started) return "";
+  const groups = Object.keys(st.groupCount);
+  const setsDone = groups.filter(g => st.groupDone[g]).length;
+  const badges = Object.keys(d.badges || {}).length;
+  const bar = (icon, label, have, total, href) => {
+    const pct = total ? Math.round(have / total * 100) : 0;
+    return el("a", { href, class: "adv-row" },
+      el("span", { class: "adv-label" }, el("span", { "aria-hidden": "true" }, icon + " "), label),
+      el("span", { class: "adv-bar", role: "progressbar", "aria-valuemin": "0", "aria-valuemax": String(total), "aria-valuenow": String(have), "aria-label": `${label}: ${have} / ${total}` },
+        el("span", { class: "adv-fill", style: `width:${Math.max(pct, have ? 3 : 0)}%` })),
+      el("span", { class: "adv-num" }, `${have}/${total}`));
+  };
+  // Next goal: the set that's closest to finished
+  let goal = null;
+  const open = groups.filter(g => !st.groupDone[g] && st.groupCount[g].have > 0)
+    .sort((a, b) => (st.groupCount[a].total - st.groupCount[a].have) - (st.groupCount[b].total - st.groupCount[b].have));
+  if (open.length) {
+    const g = open[0], left = st.groupCount[g].total - st.groupCount[g].have;
+    goal = el("a", { href: "#/sets", class: "adv-goal" }, "🎯 " + fill(t(left === 1 ? "advGoal1" : "advGoal"), { n: left, group: String((left === 1 ? t("groups") : t("groupsPlural"))[g] || g).toLowerCase() }));
+  } else if (st.owned === 0) goal = el("a", { href: "#/games", class: "adv-goal" }, "🎯 " + t("advGoalStart"));
+  const a = typeof Account !== "undefined" ? Account.get() : null;
+  return el("section", { class: "adventure", "aria-labelledby": "adv-title" },
+    el("h2", { id: "adv-title" }, "🧭 " + (a ? fill(t("advTitleName"), { name: a.name }) : t("advTitle"))),
+    bar("🃏", t("advCards"), st.owned, window.ANIMALS.length, "#/cards"),
+    bar("🏅", t("advBadges"), Math.min(badges, window.BADGES.length), window.BADGES.length, "#/badges"),
+    bar("🏆", t("advSets"), setsDone, groups.length, "#/sets"),
+    bar("🌱", t("advHope"), st.hopeRead, (window.HOPE_STORIES || []).length, "#/hope"),
+    el("div", { class: "adv-extra" },
+      el("a", { href: "#/games" }, "⭐ " + fill(t("advPoints"), { n: d.points || 0 })),
+      exCount ? el("a", { href: "#/exclusive" }, "✨ " + fill(t("advEx"), { n: exCount })) : ""),
+    goal || "");
+}
+
+// ----- Did you know? (a fun fact from a random animal, not today's Animal of the Day) -----
+let factAnimalId = null;
+function renderDidYouKnow() {
+  const today = animalOfTheDay();
+  const pool = window.ANIMALS.filter(a => a.funFact && a.funFact[currentLang] && a.id !== today.id);
+  if (!pool.length) return "";
+  let a = pool.find(x => x.id === factAnimalId);
+  if (!a) { a = pool[Math.floor(Math.random() * pool.length)]; factAnimalId = a.id; }
+  const another = el("button", { type: "button", class: "greet-next", "aria-label": t("dykNext"), title: t("dykNext") }, "🔄");
+  another.addEventListener("click", () => {
+    let next; do { next = pool[Math.floor(Math.random() * pool.length)]; } while (pool.length > 1 && next.id === factAnimalId);
+    factAnimalId = next.id;
+    document.querySelector(".dyk").replaceWith(renderDidYouKnow());
+    document.querySelector(".dyk .greet-next").focus();
+  });
+  return el("section", { class: "dyk", "aria-labelledby": "dyk-title", "aria-live": "polite" },
+    photoOrEmoji(a, { width: 200, allowPhoto: true, cls: `dyk-art art-${a.group}` }),
+    el("div", { class: "dyk-body" },
+      el("h2", { id: "dyk-title" }, "💡 " + t("dykTitle")),
+      el("strong", { class: "dyk-name" }, `${a.emoji} ${a.name[currentLang]}`),
+      el("p", {}, a.funFact[currentLang]),
+      el("div", { class: "dyk-actions" },
+        el("a", { href: `#/animal/${a.id}`, class: "dyk-link" }, fill(t("meetAnimal"), { name: a.name[currentLang] })),
+        another)));
+}
+
 function renderHome() {
   if (typeof updateProfilePill === "function") updateProfilePill();
   document.getElementById("home-greeting").replaceChildren(greetingHidden() ? "" : renderGreeting());
   document.getElementById("home-aotd").replaceChildren(renderAnimalOfDay());
   document.getElementById("home-buttons").replaceChildren(...renderHomeButtons());
+  document.getElementById("home-more").replaceChildren(...[renderAdventure(), renderDidYouKnow()].filter(Boolean));
+  document.getElementById("home-more").classList.toggle("two", !!document.querySelector("#home-more .adventure"));
   const credits = document.getElementById("home-credits");
   credits.replaceChildren(renderHomeCredits());
 }
