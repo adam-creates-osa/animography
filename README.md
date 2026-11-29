@@ -165,6 +165,13 @@ Limits: 10 open offers per player, 300 requests a minute and 100 new profiles an
 
 **Setup (once):** Vercel → your project → Storage → Create Database → Upstash (Redis) → Free plan → connect it to the project → Redeploy.
 
+## 7d. For parents & teachers (#/grownups)
+
+A page for grown-ups: what Animography is, safety, what it saves, profiles and secret codes, classroom ideas,
+sources, accessibility, every photo credit (made automatically from the animal data) and contact.
+The words are in `data/grownups.js` — keep the "What does Animography save?" part true if the site ever changes.
+Players can delete their own profile (My Explorer Profile → Delete my profile).
+
 ## 8. Good to know
 - **Saving:** favorites, points, scores and cards are saved in each visitor's browser (no accounts). They don't move between devices, and someone tech-savvy could edit their points.
 - **Card protection:** cards are built by the website (not image files), have a "© Animography" watermark, block right-click saving, and are hidden when printing. Because the repository is public, a determined person could still find how the cards are made. Truly hidden rare cards would need accounts and a server (a future "nice to have").

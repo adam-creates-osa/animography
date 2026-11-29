@@ -1603,3 +1603,27 @@ main {
 /* the swimmers' water: clips anything that swims past the edges */
 .waves > .scene-water { position: absolute; inset: 0; overflow: hidden; z-index: 1; }
 .scene-water > div { position: absolute; pointer-events: none; }
+
+/* ===== For parents & teachers (js/grownups.js) ===== */
+#screen-grownups { max-width: 760px; margin: 0 auto; text-align: left; }
+#screen-grownups .screen-title, #screen-grownups .screen-intro { text-align: center; }
+.gu-toc { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 14px 0 18px; }
+.gu-toc .chip { text-decoration: none; }
+.gu-section { background: var(--white); color: var(--ink); border-radius: var(--radius); padding: 16px 20px; margin: 14px 0; box-shadow: 0 4px 0 rgba(10,77,51,0.15); scroll-margin-top: 90px; }
+.gu-section:focus { outline: none; }
+.gu-section:focus-visible { outline: 3px solid var(--ink); }
+.gu-section h3 { font-family: "Fredoka", sans-serif; font-size: 1.25rem; margin: 0 0 8px; }
+.gu-section p { margin: 8px 0; line-height: 1.55; }
+.gu-section ul { margin: 8px 0; padding-left: 1.3em; line-height: 1.55; }
+.gu-section li { margin: 6px 0; }
+.gu-section a { color: var(--green-dark); font-weight: 700; }
+.gu-credits summary { cursor: pointer; font-weight: 800; color: var(--blue); padding: 6px 0; }
+.gu-credits ul { font-size: 0.85rem; max-height: 60vh; overflow-y: auto; padding-right: 8px; }
+.gu-credits li { margin: 3px 0; }
+.gu-note { opacity: 0.75; font-style: italic; }
+.grownups-link { margin: 14px 0 0; text-align: center; }
+.grownups-link a { font-weight: 800; color: var(--green-dark); text-decoration: underline; text-underline-offset: 3px; }
+/* delete profile */
+.prof-danger { margin-top: 26px; text-align: left; background: rgba(255,255,255,0.6); border-radius: 14px; padding: 10px 14px; }
+.prof-danger summary { cursor: pointer; font-weight: 700; color: #c92a2a; }
+.prof-delete.danger { background: #c92a2a; color: #fff; }

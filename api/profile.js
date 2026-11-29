@@ -10,6 +10,7 @@
 //   { action: "ex-list" | "ex-save" | "ex-delete" | "ex-copies", code, ... } -> exclusive cards (only the site owner)
 //   { action: "trade-create" | "trade-view" | "trade-accept" | "trade-cancel" | "trade-board" | "trade-mine", code, ... }
 //   { action: "inbox-ack", code, ids } -> this device got the cards from trades
+//   { action: "delete", code } -> delete the profile and everything in it
 // No emails, no real names, no passwords: just an explorer name + a secret code.
 //
 // The site owner is recognised by their SECRET CODE (not their explorer name, because names can repeat).
@@ -123,7 +124,7 @@ function send(res, status, body) {
 }
 
 
-const PROFILE_ACTIONS = new Set(["load", "save", "inbox-ack"]);
+const PROFILE_ACTIONS = new Set(["load", "save", "inbox-ack", "delete"]);
 const NORMAL_ID = /^[a-z0-9-]{2,60}$/;
 const EX_ID = /^ex:[a-f0-9]{12}$/;
 const MAX_OPEN_OFFERS = 10;   // open trade offers per player
@@ -420,6 +421,16 @@ module.exports = async function handler(req, res) {
         const del = items.filter(x => { try { return ids.includes(JSON.parse(x).id); } catch (e) { return true; } });
         if (del.length) await redis(del.map(x => ["LREM", "inbox:" + hash, 0, x]));
         return send(res, 200, { ok: true });
+      }
+
+      // Delete this profile and everything in it (open trade offers are removed too)
+      if (action === "delete") {
+        const [codes] = await redis([["SMEMBERS", "myoffers:" + hash]]);
+        const cmds = [];
+        for (const c of codes || []) cmds.push(["DEL", "offer:" + c], ["LREM", "board", 0, c]);
+        cmds.push(["DEL", key], ["DEL", "exc:" + hash], ["DEL", "inbox:" + hash], ["DEL", "myoffers:" + hash]);
+        await redis(cmds);
+        return send(res, 200, { deleted: true });
       }
 
       if (action.startsWith("ex-")) return exclusiveAction(action, body, P, res);

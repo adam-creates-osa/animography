@@ -231,6 +231,22 @@ const Account = {
     return true;
   },
 
+  // Delete the profile online, then start fresh on this device
+  async deleteProfile() {
+    const a = this.get();
+    if (!a) return { ok: false, data: {} };
+    const res = await this.call({ action: "delete", code: a.code });
+    if (!res.ok && !(res.status === 404 && res.data.error === "no-profile")) return res;
+    clearTimeout(this.timer);
+    this.set(null);
+    if (typeof Exclusive !== "undefined") Exclusive.clear();
+    this.replaceLocal({ mascot: Store.load().mascot });
+    try { localStorage.removeItem(BACKUP_KEY); } catch (e) { /* ignore */ }
+    this.setStatus("idle");
+    refreshAfterSync();
+    return { ok: true, data: {} };
+  },
+
   setStatus(s) {
     this.status = s;
     updateProfilePill();
@@ -347,12 +363,24 @@ function renderProfile() {
     } else {
       parts.push(el("p", {}, button("🚪 " + t("profLogout"), () => { v.confirmLogout = true; renderProfile(); }, "action-btn")));
     }
+    // Delete my profile (two taps, so it can't happen by accident)
+    const del = button("🗑️ " + t("profDelete"), async e => {
+      const btn = e.currentTarget;
+      if (!btn.dataset.sure) { btn.dataset.sure = "1"; btn.textContent = "⚠️ " + t("profDeleteSure"); btn.classList.add("danger"); return; }
+      btn.disabled = true;
+      const res = await Account.deleteProfile();
+      if (res.ok) { v.deleted = true; v.confirmLogout = false; v.showCode = false; v.error = ""; renderProfile(); }
+      else { btn.disabled = false; v.error = errorText(res.data, res.status); renderProfile(); }
+    }, "action-btn prof-delete");
+    parts.push(el("details", { class: "prof-danger" }, el("summary", {}, t("profDeleteTitle")),
+      el("p", { class: "note" }, t("profDeleteText")), del));
     if (v.error) parts.push(el("p", { class: "prof-error", role: "alert" }, v.error));
     box.replaceChildren(...parts);
     return;
   }
 
   // ----- not logged in -----
+  if (v.deleted) { parts.push(el("p", { class: "prof-card", role: "status" }, "✅ " + t("profDeleted"))); v.deleted = false; }
   parts.push(el("p", { class: "screen-intro" }, t("profIntro")));
 
   // create a profile
@@ -396,7 +424,7 @@ function renderProfile() {
     button(v.confirmLogin ? t("profLoginAnyway") : "🔑 " + t("profLogin"), doLogin, "big-btn small", v.busy)));
 
   if (v.error) parts.push(el("p", { class: "prof-error", role: "alert" }, v.error));
-  parts.push(el("p", { class: "note" }, "🔒 " + t("profPrivacy")));
+  parts.push(el("p", { class: "note" }, "🔒 " + t("profPrivacy"), " ", el("a", { href: "#/grownups" }, t("guMore"))));
   box.replaceChildren(...parts);
 }
 
