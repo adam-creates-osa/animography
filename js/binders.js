@@ -2,6 +2,7 @@
 // Cards stay in your collection; a binder only remembers which cards go where.
 // A card can appear in binders as many times as you own copies of it (counting all binders together).
 // Everything is saved in this browser (Store), so the order stays after closing the site.
+// A card is "jaguar" (normal) or "ex:<id>" (an exclusive card, see js/exclusive.js).
 
 let binderPickFilter = "all";   // group filter in the "Add cards" panel
 let binderDeleteAsk = null;     // binder id waiting for "Are you sure?"
@@ -24,7 +25,19 @@ const Binders = {
   remove(id) { this.saveAll(this.all().filter(b => b.id !== id)); },
   // How many copies of a card are already placed in all binders
   used(animalId) { return this.all().reduce((n, b) => n + b.cards.filter(c => c === animalId).length, 0); },
-  owned(animalId) { return Store.load().cards[animalId] || 0; },
+  owned(animalId) { return ownedCount(animalId); },
+  // After trading a card away, a binder might show more copies than you still own: take the extra ones out
+  prune() {
+    const list = this.all();
+    const left = {};
+    let changed = false;
+    const next = list.map(b => ({ ...b, cards: b.cards.filter(key => {
+      if (!(key in left)) left[key] = ownedCount(key);
+      if (left[key] > 0) { left[key]--; return true; }
+      changed = true; return false;
+    }) }));
+    if (changed) this.saveAll(next);
+  },
   available(animalId) { return this.owned(animalId) - this.used(animalId); },
   // Put a card into a binder at a position (end if no position). Returns false if no copies are left.
   insert(id, animalId, index) {
@@ -79,11 +92,15 @@ function renderBinders() {
     location.hash = `#/binder/${b.id}`;
   });
 
-  const owned = Object.values(Store.load().cards).filter(n => n > 0).length;
+  Binders.prune();
+  const owned = Object.values(Store.load().cards).filter(n => n > 0).length + Exclusive.list().filter(c => Exclusive.count(c.id) > 0).length;
   const grid = el("div", { class: "binder-shelf" });
-  for (const b of list) {
-    const cover = b.cards.length ? miniArt(window.ANIMALS.find(a => a.id === b.cards[0]) || window.ANIMALS[0])
-                                 : el("div", { class: "mini-art empty-cover" }, "📒");
+  for (const b of Binders.all()) {
+    const first = b.cards[0];
+    const exFirst = first && isExKey(first) && Exclusive.def(first.slice(3));
+    const cover = !first ? el("div", { class: "mini-art empty-cover" }, "📒")
+      : exFirst ? el("div", { class: "mini-art ex-cover" }, el("img", { src: exPhotoSrc(exFirst), alt: "", loading: "lazy" }))
+      : miniArt(window.ANIMALS.find(a => a.id === first) || window.ANIMALS[0]);
     grid.append(el("a", { href: `#/binder/${b.id}`, class: "binder-tile" },
       cover,
       el("strong", { class: "binder-tile-name" }, b.name),
@@ -96,16 +113,16 @@ function renderBinders() {
     cardTabs("binders"),
     el("p", { class: "note" }, t("bindersIntro")),
     owned ? form : el("p", { class: "note" }, t("bindersNoCards"), " ", el("a", { href: "#/cards", class: "learn-link" }, t("openBoxLink"))),
-    list.length ? grid : el("p", { class: "empty-binders" }, t("bindersEmpty"))
+    Binders.all().length ? grid : el("p", { class: "empty-binders" }, t("bindersEmpty"))
   );
 }
 
 // ----- One binder -----
 function renderBinder(id) {
   const box = document.getElementById("binders");
+  Binders.prune();
   const b = Binders.get(id);
   if (!b) { box.replaceChildren(el("a", { href: "#/binders", class: "back" }, t("backBinders")), el("p", {}, t("binderMissing"))); return; }
-  const find = aid => window.ANIMALS.find(a => a.id === aid);
 
   // Title, rename and delete
   const title = el("h2", { class: "screen-title binder-title" }, "📒 " + b.name);
@@ -131,7 +148,7 @@ function renderBinder(id) {
   // The binder's cards, in order
   const grid = el("div", { class: "binder-grid", "aria-label": b.name });
   b.cards.forEach((aid, i) => {
-    const a = find(aid); if (!a) return;
+    const cardNode = renderAnyCard(aid); if (!cardNode) return;
     const left = el("button", { type: "button", class: "bc-btn", "aria-label": t("binderMoveLeft") }, "◀");
     const right = el("button", { type: "button", class: "bc-btn", "aria-label": t("binderMoveRight") }, "▶");
     const del = el("button", { type: "button", class: "bc-btn bc-del", "aria-label": t("binderRemove") }, "✕");
@@ -140,7 +157,7 @@ function renderBinder(id) {
     right.addEventListener("click", () => { Binders.move(id, i, i + 1); renderBinder(id); });
     del.addEventListener("click", () => { Binders.removeAt(id, i); renderBinder(id); });
     const item = el("div", { class: "binder-item", "data-index": String(i) },
-      el("div", { class: "binder-card" }, renderCard(a)),
+      el("div", { class: "binder-card" }, cardNode),
       el("div", { class: "bc-controls" }, left, el("span", { class: "bc-pos" }, String(i + 1)), right, del));
     makeDraggable(item.querySelector(".binder-card"), item, { kind: "move", from: i, binderId: id });
     grid.append(item);
@@ -150,16 +167,19 @@ function renderBinder(id) {
   // "Add cards" panel: your collection, with how many copies are still free
   const save = Store.load();
   const ownedAnimals = window.ANIMALS.filter(a => (save.cards[a.id] || 0) > 0);
+  // Exclusive cards you own go first, then your normal cards
+  const exKeys = Exclusive.list().filter(c => Exclusive.count(c.id) > 0).map(c => "ex:" + c.id);
+  const keys = [...exKeys, ...ownedAnimals.map(a => a.id)].filter(k => binderPickFilter === "all" || anyCardGroup(k) === binderPickFilter);
   const pick = el("div", { class: "binder-pick" });
-  ownedAnimals.filter(a => binderPickFilter === "all" || a.group === binderPickFilter).forEach(a => {
-    const free = Binders.available(a.id);
-    const add = el("button", { type: "button", class: "pick-add", "aria-label": fill(t("binderAddCard"), { name: a.name[currentLang] }) }, "＋");
+  keys.forEach(key => {
+    const free = Binders.available(key);
+    const add = el("button", { type: "button", class: "pick-add", "aria-label": fill(t("binderAddCard"), { name: anyCardName(key) }) }, "＋");
     add.disabled = free <= 0;
-    add.addEventListener("click", () => { Binders.insert(id, a.id); renderBinder(id); });
+    add.addEventListener("click", () => { Binders.insert(id, key); renderBinder(id); });
     const item = el("div", { class: "pick-item" + (free <= 0 ? " used-up" : "") },
-      el("div", { class: "binder-card" }, renderCard(a)),
-      el("div", { class: "pick-row" }, el("span", { class: "pick-free" }, fill(t("binderFree"), { n: free, total: save.cards[a.id] })), add));
-    if (free > 0) makeDraggable(item.querySelector(".binder-card"), item, { kind: "add", animalId: a.id, binderId: id });
+      el("div", { class: "binder-card" }, renderAnyCard(key)),
+      el("div", { class: "pick-row" }, el("span", { class: "pick-free" }, fill(t("binderFree"), { n: free, total: ownedCount(key) })), add));
+    if (free > 0) makeDraggable(item.querySelector(".binder-card"), item, { kind: "add", animalId: key, binderId: id });
     pick.append(item);
   });
 
@@ -170,7 +190,7 @@ function renderBinder(id) {
     grid,
     el("h3", { class: "collection-title" }, "➕ " + t("binderAddTitle")),
     groupChips(binderPickFilter, g => { binderPickFilter = g; renderBinder(id); }, a => (save.cards[a.id] || 0) > 0),
-    ownedAnimals.length ? pick : el("p", { class: "note" }, t("bindersNoCards"))
+    ownedAnimals.length || exKeys.length ? pick : el("p", { class: "note" }, t("bindersNoCards"))
   );
 }
 

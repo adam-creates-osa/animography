@@ -1525,3 +1525,44 @@ main {
   .ex-side { order: 0; }
   .ex-preview { width: 170px; }
 }
+
+/* ===== Trading with other explorers (js/trading.js) ===== */
+.player-trade { max-width: 760px; margin: 0 auto 18px; }
+.trade-modes { justify-content: center; }
+.trade-panel h4 { margin: 14px 0 6px; font-family: "Fredoka", sans-serif; font-size: 1.05rem; }
+.trade-panel h4:first-child { margin-top: 0; }
+.trade-card { width: 120px; flex: none; }
+.trade-card .card { font-size: 0.9em; }
+.trade-card-missing { aspect-ratio: 5 / 7; display: grid; place-items: center; font-size: 2.4rem; background: #f1f3f5; border-radius: 14px; border: 3px dashed #ced4da; }
+.trade-pick-row { display: flex; gap: 14px; align-items: center; margin: 6px 0; }
+.trade-pick-row .note { margin: 2px 0 8px; }
+.trade-go { margin-top: 14px; }
+.trade-go:disabled { opacity: 0.5; cursor: not-allowed; }
+.trade-code { font-size: clamp(1.3rem, 6vw, 2rem); }
+.offer-view { margin-top: 14px; border-top: 2px dashed #dee2e6; padding-top: 12px; }
+.offer-sides { display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap; margin: 8px 0; }
+.offer-side { display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; max-width: 160px; }
+.offer-arrow { font-size: 2rem; font-weight: 800; color: var(--blue); }
+.board-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; margin-top: 10px; }
+.board-tile { display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; background: #f8f9fa; border: 2px solid transparent; border-radius: 14px; padding: 10px; cursor: pointer; font: inherit; color: var(--ink); }
+.board-tile:hover, .board-tile:focus-visible { border-color: var(--blue); }
+.board-mine { background: #fff9db; }
+.board-want { font-size: 0.85rem; } .board-from { font-size: 0.78rem; opacity: 0.8; }
+.mine-row { display: flex; gap: 14px; align-items: flex-start; padding: 10px 0; border-bottom: 1px solid #e9ecef; }
+.mine-info { display: flex; flex-direction: column; gap: 4px; }
+.lento-trade-title { margin-top: 26px; }
+/* card picker */
+.trade-picker { width: min(520px, 94vw); text-align: left; }
+.picker-list { display: flex; flex-direction: column; gap: 4px; max-height: min(60vh, 520px); overflow-y: auto; margin-top: 10px; }
+.picker-item { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 0; border-radius: 12px; background: #f8f9fa; cursor: pointer; font: inherit; color: var(--ink); text-align: left; }
+.picker-item:hover, .picker-item:focus-visible { background: #e7f5ff; }
+.picker-ex { background: linear-gradient(90deg, #fff9db, #f8f9fa); }
+.picker-emoji { font-size: 1.3rem; } .picker-name { flex: 1; font-weight: 700; } .picker-count { font-size: 0.85rem; opacity: 0.8; }
+/* exclusive extras */
+.ex-zero { opacity: 0.55; }
+.ex-copies-row { display: flex; gap: 8px; align-items: center; justify-content: center; flex-wrap: wrap; margin: 10px 0; }
+.ex-copies-input { width: 90px; }
+.ex-cover { overflow: hidden; } .ex-cover img { width: 100%; height: 100%; object-fit: cover; }
+.popup-trade { margin-top: 10px; background: var(--green); }
+.ex-trade-link { margin-bottom: 10px; }
+@media (max-width: 520px) { .trade-card { width: 100px; } .mine-row .trade-card { width: 80px; } }

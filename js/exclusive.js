@@ -3,47 +3,100 @@
 // Only the site owner (recognised by the server from their secret code, see api/profile.js)
 // sees the "Make exclusive cards" button, and the cards they make go into their own pocket.
 
-const EX_CACHE_KEY = "animography.exclusive";   // a copy on this device, so the pocket works offline
+const EX_CACHE_KEY = "animography.exclusive";   // exclusive card details this device knows (works offline)
+const EX_COUNT_KEY = "animography.excounts";    // how many copies of each exclusive card you own
 const EX_PHOTO_MAX = 720;                       // uploaded photos are shrunk to this many pixels (longest side)
 
 const Exclusive = {
+  seen: {},   // details of exclusive cards seen in trades (not owned), only while the page is open
   isOwner() { const a = Account.get(); return !!(a && a.admin); },
+  defs() { try { return JSON.parse(localStorage.getItem(EX_CACHE_KEY)) || []; } catch (e) { return []; } },
+  counts() { try { return JSON.parse(localStorage.getItem(EX_COUNT_KEY)) || {}; } catch (e) { return {}; } },
+  count(id) { return Account.loggedIn() ? (this.counts()[id] || 0) : 0; },
+  def(id) { return this.defs().find(c => c.id === id) || this.seen[id] || null; },
+  learn(defs) { (defs || []).forEach(d => { this.seen[d.id] = d; }); },
+  // What goes in the pocket: cards you own (and, for the owner, every card they made, even with 0 copies)
   list() {
-    if (!this.isOwner()) return [];
-    try { return JSON.parse(localStorage.getItem(EX_CACHE_KEY)) || []; } catch (e) { return []; }
+    if (!Account.loggedIn()) return [];
+    const counts = this.counts();
+    return this.defs().filter(c => counts[c.id] > 0 || (this.isOwner() && !c.retired));
   },
-  keep(cards) { try { localStorage.setItem(EX_CACHE_KEY, JSON.stringify(cards)); } catch (e) { /* too big for this device: still saved online */ } },
-  clear() { try { localStorage.removeItem(EX_CACHE_KEY); } catch (e) { /* ignore */ } },
+  setFromServer(ex, defs) {
+    try {
+      localStorage.setItem(EX_COUNT_KEY, JSON.stringify(ex || {}));
+      // keep what the server sent, plus details we already had for cards we still own
+      const keep = this.defs().filter(d => (ex || {})[d.id] > 0 && !(defs || []).some(n => n.id === d.id));
+      localStorage.setItem(EX_CACHE_KEY, JSON.stringify([...(defs || []), ...keep]));
+    } catch (e) { /* too big for this device: still saved online */ }
+    this.learn(defs);
+    updateCounters();
+  },
+  clear() { try { localStorage.removeItem(EX_CACHE_KEY); localStorage.removeItem(EX_COUNT_KEY); } catch (e) { /* ignore */ } },
 
   async refresh() {
     if (!this.isOwner()) return;
     const res = await Account.call({ action: "ex-list", code: Account.get().code });
-    if (res.ok) { this.keep(res.data.cards); if (location.hash === "#/exclusive") renderExclusive(); }
-  },
-  async save(card) {
-    const res = await Account.call({ action: "ex-save", code: Account.get().code, card });
     if (res.ok) {
-      const list = this.list().filter(c => c.id !== res.data.card.id);
-      list.push(res.data.card);
-      this.keep(list);
+      const others = this.defs().filter(d => !res.data.cards.some(c => c.id === d.id));
+      this.setFromServer(res.data.ex, [...res.data.cards, ...others]);
+      if (location.hash === "#/exclusive") renderExclusive();
     }
+  },
+  async save(card, copies) {
+    const res = await Account.call({ action: "ex-save", code: Account.get().code, card, copies });
+    if (res.ok) this.setFromServer(res.data.ex, [...this.defs().filter(c => c.id !== res.data.card.id), res.data.card]);
+    return res;
+  },
+  async setCopies(id, copies) {
+    const res = await Account.call({ action: "ex-copies", code: Account.get().code, id, copies });
+    if (res.ok) this.setFromServer(res.data.ex, this.defs());
     return res;
   },
   async remove(id) {
     const res = await Account.call({ action: "ex-delete", code: Account.get().code, id });
-    if (res.ok || res.status === 404) this.keep(this.list().filter(c => c.id !== id));
+    if (res.ok) this.setFromServer(res.data.ex, this.defs().filter(c => c.id !== id || (res.data.ex || {})[id] > 0));
     return res;
   },
   // called when logging in/out or when the server says who the owner is
   ownerChanged() {
-    if (this.isOwner()) this.refresh(); else this.clear();
+    if (this.isOwner()) this.refresh();
     const r = location.hash.replace(/^#\/?/, "");
     if (["cards", "binders", "trade", "sets", "exclusive"].includes(r)) showScreen();
   }
 };
 
+// ----- Any card, normal ("jaguar") or exclusive ("ex:<id>"), used by binders and trading -----
+function isExKey(key) { return String(key).startsWith("ex:"); }
+function ownedCount(key) { return isExKey(key) ? Exclusive.count(key.slice(3)) : (Store.load().cards[key] || 0); }
+function renderAnyCard(key) {
+  if (isExKey(key)) { const d = Exclusive.def(key.slice(3)); return d ? renderExclusiveCard(d) : null; }
+  const a = window.ANIMALS.find(x => x.id === key); return a ? renderCard(a) : null;
+}
+function anyCardName(key) {
+  if (isExKey(key)) {
+    const d = Exclusive.def(key.slice(3)); if (!d) return t("exWord");
+    const a = exAnimal(d);
+    return (d.title || (a ? a.name[currentLang] : "")) + " (" + t("exWord") + ")";
+  }
+  const a = window.ANIMALS.find(x => x.id === key); return a ? a.name[currentLang] : key;
+}
+function anyCardGroup(key) {
+  if (isExKey(key)) { const d = Exclusive.def(key.slice(3)); const a = d && exAnimal(d); return a ? a.group : ""; }
+  const a = window.ANIMALS.find(x => x.id === key); return a ? a.group : "";
+}
+function anyCardEmoji(key) {
+  if (isExKey(key)) { const d = Exclusive.def(key.slice(3)); const a = d && exAnimal(d); return "✨" + (a ? a.emoji : ""); }
+  const a = window.ANIMALS.find(x => x.id === key); return a ? a.emoji : "🃏";
+}
+
 function exAnimal(card) { return window.ANIMALS.find(a => a.id === card.animalId); }
-function exPhotoSrc(card) { return card.photo.type === "upload" ? card.photo.data : card.photo.url; }
+// Uploaded photos have their own address (api/exphoto.js), so they load only when the card is on screen.
+// A photo that was just picked (not saved yet) shows straight from this device.
+function exPhotoSrc(card) {
+  const p = card.photo;
+  if (p.type !== "upload") return p.url;
+  return p.data || (p.pid ? "/api/exphoto?id=" + p.pid : "");
+}
 
 // ----- The exclusive card itself (like a normal card, plus a sparkly frame and an EXCLUSIVE ribbon) -----
 function renderExclusiveCard(card) {
@@ -84,6 +137,7 @@ function exMakerButton() {
 function renderExclusive() {
   const box = document.getElementById("cards");
   const cards = Exclusive.list().slice().sort((x, y) => (x.number || 0) - (y.number || 0));
+  const counts = Exclusive.counts();
   box.replaceChildren(
     el("a", { href: "#/", class: "back" }, t("back")),
     el("h2", { class: "screen-title" }, "🃏 " + t("myCards")),
@@ -92,13 +146,16 @@ function renderExclusive() {
   if (!cards.length) {
     box.append(el("div", { class: "ex-empty" },
       el("p", { class: "ex-empty-icon", "aria-hidden": "true" }, "✨🃏✨"),
-      el("p", {}, Exclusive.isOwner() ? t("exEmptyOwner") : t("exEmpty"))));
+      el("p", {}, Exclusive.isOwner() ? t("exEmptyOwner") : Account.loggedIn() ? t("exEmpty") : t("exEmptyLogin")),
+      Account.loggedIn() ? "" : el("a", { href: "#/profile", class: "big-btn small" }, "👤 " + t("profileLogin"))));
     return;
   }
   const grid = el("div", { class: "collection" });
   cards.forEach(c => {
-    const slot = el("button", { type: "button", class: "slot owned" }, renderExclusiveCard(c));
+    const n = counts[c.id] || 0;
+    const slot = el("button", { type: "button", class: "slot owned" + (n ? "" : " ex-zero") }, renderExclusiveCard(c));
     slot.addEventListener("click", () => openExPopup(c));
+    if (n !== 1) slot.append(el("span", { class: "dupes" }, "×" + n));
     grid.append(slot);
   });
   box.append(grid);
@@ -117,7 +174,27 @@ function openExPopup(card) {
     link.addEventListener("click", () => dlg.close());
     parts.push(link);
   }
-  if (Exclusive.isOwner()) {
+  const n = Exclusive.count(card.id);
+  if (n > 0) {
+    parts.push(el("p", { class: "popup-copies" }, fill(t("copies"), { n })));
+    const trade = el("a", { href: "#/trade", class: "big-btn small popup-link ex-trade-link" }, "🤝 " + t("tradeThisCard"));
+    trade.addEventListener("click", () => { tradeView.mode = "make"; tradeView.give = "ex:" + card.id; dlg.close(); });
+    parts.push(trade);
+  }
+  if (Exclusive.isOwner() && !card.retired) {
+    // How many copies the owner has
+    const copies = el("input", { type: "number", min: "0", max: "999", value: String(n), class: "ex-input ex-copies-input", id: "ex-copies-pop" });
+    const setBtn = el("button", { type: "button", class: "action-btn" }, "💾 " + t("exCopiesSave"));
+    const msg = el("span", { class: "ex-copies-msg", role: "status" });
+    setBtn.addEventListener("click", async () => {
+      const v = Math.max(0, Math.min(999, Math.floor(Number(copies.value) || 0)));
+      setBtn.disabled = true;
+      const res = await Exclusive.setCopies(card.id, v);
+      setBtn.disabled = false;
+      if (res.ok) { renderExclusive(); openExPopup(card); document.querySelector(".ex-copies-msg").textContent = "✅"; }
+      else msg.textContent = errorText(res.data, res.status);
+    });
+    parts.push(el("div", { class: "ex-copies-row" }, el("label", { for: "ex-copies-pop" }, t("exCopiesLabel")), copies, setBtn, msg));
     const edit = el("button", { type: "button", class: "action-btn ex-pop-btn" }, "✏️ " + t("exEdit"));
     edit.addEventListener("click", () => { dlg.close(); openExMaker(card); });
     const del = el("button", { type: "button", class: "action-btn ex-pop-btn" }, "🗑️ " + t("exDelete"));
@@ -125,7 +202,7 @@ function openExPopup(card) {
       if (!del.dataset.sure) { del.dataset.sure = "1"; del.textContent = "⚠️ " + t("exDeleteSure"); return; }
       del.disabled = true;
       const res = await Exclusive.remove(card.id);
-      if (res.ok || res.status === 404) { dlg.close(); renderExclusive(); }
+      if (res.ok || res.status === 404) { dlg.close(); renderExclusive(); if (res.ok && card.traded) Toast.show("✨", t("exRetired"), ""); }
       else { del.disabled = false; del.textContent = errorText(res.data, res.status); }
     });
     parts.push(el("div", { class: "prof-row ex-pop-row" }, edit, del));
@@ -173,8 +250,8 @@ function openExMaker(existing) {
   const L = currentLang;
   const draft = existing
     ? { id: existing.id, animalId: existing.animalId, rarity: existing.rarity, title: existing.title, note: existing.note,
-        photoType: existing.photo.type, data: existing.photo.data || "", url: existing.photo.url || "", credit: existing.photo.credit || "", number: existing.number }
-    : { animalId: "", rarity: "secretRare", title: "", note: "", photoType: "upload", data: "", url: "", credit: "" };
+        photoType: existing.photo.type, data: "", pid: existing.photo.pid || "", url: existing.photo.url || "", credit: existing.photo.credit || "", number: existing.number }
+    : { animalId: "", rarity: "secretRare", title: "", note: "", photoType: "upload", data: "", pid: "", url: "", credit: "" };
   let error = "", busy = false;
 
   const close = el("button", { type: "button", class: "popup-close", "aria-label": t("close") }, "✕");
@@ -237,22 +314,26 @@ function openExMaker(existing) {
   const note = el("input", { type: "text", id: "ex-note", class: "ex-input", maxlength: "140", placeholder: t("exNotePh"), value: draft.note });
   note.addEventListener("input", () => { draft.note = note.value; update(); });
 
+  const copiesIn = el("input", { type: "number", id: "ex-copies", class: "ex-input ex-copies-input", min: "0", max: "999",
+    value: String(existing ? Exclusive.count(existing.id) : 1) });
+
   const preview = el("div", { class: "ex-preview" });
   const status = el("p", { class: "ex-status", role: "status" });
   const errBox = el("p", { class: "prof-error", role: "alert", hidden: "" });
   const saveBtn = el("button", { type: "button", class: "big-btn small ex-save" }, existing ? "💾 " + t("exSaveChanges") : "✨ " + t("exCreate"));
 
   function cardFromDraft() {
-    const photo = draft.photoType === "upload" ? { type: "upload", data: draft.data } : { type: "link", url: draft.url };
+    const photo = draft.photoType !== "upload" ? { type: "link", url: draft.url }
+      : draft.data ? { type: "upload", data: draft.data } : { type: "upload", pid: draft.pid };   // a new photo, or keep the saved one
     photo.credit = draft.credit.trim();
-    return { id: draft.id, number: draft.number || Math.max(0, ...Exclusive.list().map(c => c.number || 0)) + 1, animalId: draft.animalId, rarity: draft.rarity,
+    return { id: draft.id, number: draft.number || Math.max(0, ...Exclusive.defs().map(c => c.number || 0)) + 1, animalId: draft.animalId, rarity: draft.rarity,
       title: draft.title.trim(), note: draft.note.trim(), photo };
   }
   // What's missing? (returns a message, or "" when the card is ready)
   function problem() {
     const a = window.ANIMALS.find(x => x.id === draft.animalId);
     if (!a) return t("exNeedAnimal");
-    const src = draft.photoType === "upload" ? draft.data : draft.url;
+    const src = draft.photoType === "upload" ? (draft.data || draft.pid) : draft.url;
     if (!src) return t("exNeedPhoto");
     if (draft.photoType === "link" && !/^https:\/\/\S+$/.test(draft.url)) return t("exNeedHttps");
     if (samePhotoAsNormal(a, src)) return t("exSamePhoto");
@@ -264,14 +345,14 @@ function openExMaker(existing) {
     errBox.textContent = shown; errBox.hidden = !shown;
     status.textContent = status.textContent.startsWith("⏳") ? status.textContent : (p && draft.animalId ? "👉 " + p : "");
     saveBtn.disabled = busy || !!p;
-    preview.replaceChildren(draft.animalId && (draft.data || draft.url)
+    preview.replaceChildren(draft.animalId && (draft.photoType === "upload" ? (draft.data || draft.pid) : draft.url)
       ? renderExclusiveCard(cardFromDraft())
       : el("div", { class: "ex-preview-empty" }, "✨", el("span", {}, t("exPreviewHint"))));
   }
   saveBtn.addEventListener("click", async () => {
     if (problem()) return;
     busy = true; error = ""; saveBtn.textContent = "⏳ " + t("exSaving"); update();
-    const res = await Exclusive.save(cardFromDraft());
+    const res = await Exclusive.save(cardFromDraft(), Math.max(0, Math.min(999, Math.floor(Number(copiesIn.value) || 0))));
     busy = false;
     if (res.ok) {
       dlg.close();
@@ -297,7 +378,9 @@ function openExMaker(existing) {
         el("label", { for: "ex-credit", class: "ex-small" }, t("exCreditLabel")), credit,
         el("span", { class: "ex-label" }, "3. " + t("exStepRarity")), rarityBox,
         el("label", { for: "ex-title", class: "ex-label" }, "4. " + t("exStepTitle")), title,
-        el("label", { for: "ex-note", class: "ex-small" }, t("exNoteLabel")), note),
+        el("label", { for: "ex-note", class: "ex-small" }, t("exNoteLabel")), note,
+        el("label", { for: "ex-copies", class: "ex-label" }, "5. " + t("exCopiesLabel")), copiesIn,
+        el("p", { class: "ex-small note" }, t("exCopiesNote"))),
       el("div", { class: "ex-side" }, preview, status, errBox, saveBtn)));
   setType(draft.photoType);
   if (!dlg.open) dlg.showModal();

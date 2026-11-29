@@ -153,6 +153,15 @@ Typing that code on another phone or computer loads their progress. No emails, r
 The server recognises the owner by that code (not by explorer name, because names can repeat). The owner gets a "Make exclusive cards"
 button in My Cards; the cards (and their photos) are stored in the database and appear in the owner's "Exclusive cards" pocket.
 Every other player has the pocket too, but it stays empty.
+Up to 500 exclusive cards. Card details are kept in one database record; each uploaded photo is its own record, sent by `api/exphoto.js` (only when the card is on screen, and cached for a year).
+
+**Trading between players (`js/trading.js`):** logged-in players can trade any card, including exclusive cards.
+An offer gives 1 copy of a card and asks for a specific card, "let them choose", or nothing (a gift). It can be private
+(share the code TRADE-XXXXXX) or posted on the public trading board. The server does the swap: the offered card waits
+safely with the offer, and only one player can ever accept it. Normal cards arrive through an "inbox" that the server keeps
+until the player's device has saved them. Exclusive card copies are counted by the server, so nobody can fake them.
+If the owner deletes an exclusive card that other players have, it is only "retired": they keep their copies.
+Limits: 10 open offers per player, 300 requests a minute and 100 new profiles an hour per internet address (schools share one).
 
 **Setup (once):** Vercel → your project → Storage → Create Database → Upstash (Redis) → Free plan → connect it to the project → Redeploy.
 

@@ -232,7 +232,12 @@ function openCardPopup(animal, count) {
     photoContactNote(animal.photo, true),
     count > 1 ? el("p", { class: "popup-copies" }, fill(t("copies"), { n: count })) : "",
     talk,
-    link
+    link,
+    (() => {   // trade this card with another explorer (js/trading.js)
+      const tr = el("a", { href: "#/trade", class: "big-btn small popup-link popup-trade" }, "🤝 " + t("tradeThisCard"));
+      tr.addEventListener("click", () => { tradeView.mode = "make"; tradeView.made = null; tradeView.give = animal.id; dlg.close(); });
+      return tr;
+    })()
   );
   if (!dlg.open) dlg.showModal();
   talk.focus();

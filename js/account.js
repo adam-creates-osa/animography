@@ -57,40 +57,118 @@ const Account = {
     this.timer = setTimeout(() => this.push(), SYNC_DELAY);
   },
 
+  // Only one upload at a time (two at once would trip over each other and look like another device)
+  pushing: null, pushAgain: false,
   async push(force) {
+    if (this.pushing) { this.pushAgain = true; return this.pushing; }
+    this.pushing = this.pushOnce(force);
+    try { return await this.pushing; }
+    finally {
+      this.pushing = null;
+      if (this.pushAgain) { this.pushAgain = false; if (this.get() && this.get().dirty) this.push(); }
+    }
+  },
+  async pushOnce(force) {
     clearTimeout(this.timer);
     const a = this.get();
     if (!a || (!a.dirty && !force)) return;
     this.setStatus("syncing");
     const res = await this.call({ action: "save", code: a.code, save: Store.load(), baseUpdatedAt: a.syncedAt, force: !!force });
-    if (res.ok) { this.set({ ...this.get(), syncedAt: res.data.updatedAt, dirty: false }); this.setStatus("synced"); }
+    if (res.ok) { this.set({ ...this.get(), syncedAt: res.data.updatedAt, dirty: false }); this.setStatus("synced"); this.ackInbox(); }
     else if (res.status === 409) { this.conflict = res.data; this.setStatus("conflict"); }
     else if (res.status === 404 && res.data.error === "no-profile") { this.setStatus("lost"); }
     else this.setStatus("offline");
+    return res;
+  },
+
+  // ----- cards from trades ("inbox") -----
+  // The server keeps them until this device has added them AND saved them online, so a card can't get lost.
+  pendingAck: [],
+  applyInbox(items) {
+    if (!items || !items.length) return;
+    const d = Store.load();
+    const done = new Set(d.inboxDone || []);
+    const fresh = items.filter(it => !done.has(it.id));
+    for (const it of fresh) {
+      for (const [id, n] of Object.entries(it.cards || {})) d.cards[id] = (d.cards[id] || 0) + n;
+      done.add(it.id);
+      if (it.note) tradeNoticeToast(it.note);
+    }
+    this.pendingAck = [...new Set([...this.pendingAck, ...items.map(it => it.id)])];
+    if (fresh.length) {
+      d.inboxDone = [...done].slice(-200);
+      Store.save(d);              // marks the progress as changed…
+      updateCounters();
+      this.push();                // …and saves it online right away (then the server can forget the inbox)
+    } else if (!this.get().dirty) this.ackInbox();
+  },
+  async ackInbox() {
+    const a = this.get();
+    if (!a || !this.pendingAck.length) return;
+    const ids = this.pendingAck;
+    const res = await this.call({ action: "inbox-ack", code: a.code, ids });
+    if (res.ok) this.pendingAck = this.pendingAck.filter(id => !ids.includes(id));
+  },
+  // The extra things the server sends back: exclusive cards you own, and cards from trades
+  extras(data) {
+    if (typeof Exclusive !== "undefined" && data.ex) Exclusive.setFromServer(data.ex, data.exDefs || []);
+    if (this.status !== "conflict") this.applyInbox(data.inbox);
+  },
+
+  // Trading needs this device to be up to date first (so the server knows which cards you really have)
+  async tradeCall(body) {
+    const a = this.get();
+    if (!a) return { ok: false, status: 401, data: { error: "login" } };
+    for (let i = 0; i < 3 && (this.pushing || this.get().dirty); i++) { if (this.pushing) await this.pushing; if (this.get().dirty) await this.push(); }
+    if (this.status === "conflict") return { ok: false, status: 409, data: { error: "conflict" } };
+    if (this.get().dirty) return { ok: false, status: 0, data: { error: "offline" } };
+    let res = await this.call({ ...body, code: a.code, baseUpdatedAt: this.get().syncedAt });
+    if (res.status === 409 && res.data.error === "changed-elsewhere") {   // another device saved first: catch up, try once more
+      await this.pull();
+      if (this.status === "conflict" || this.get().dirty) return res;
+      res = await this.call({ ...body, code: a.code, baseUpdatedAt: this.get().syncedAt });
+    }
+    if (res.ok && res.data.save) {
+      this.replaceLocal(res.data.save);
+      this.set({ ...this.get(), syncedAt: res.data.updatedAt, dirty: false });
+      this.extras(res.data);
+      if (typeof Binders !== "undefined") Binders.prune();   // a card you traded away leaves your binders
+      updateCounters();
+    } else if (res.ok) this.extras(res.data);
+    return res;
   },
 
   // ----- when the page opens, or you come back to the tab: get changes from other devices -----
   async pull() {
+    if (this.pushing) await this.pushing;     // finish uploading first
     const a = this.get();
     if (!a) return;
     const res = await this.call({ action: "load", code: a.code });
-    if (!res.ok) { this.setStatus(res.status === 404 && res.data.error === "no-profile" ? "lost" : "offline"); return; }
+    if (!res.ok) {
+      const lost = res.status === 404 && res.data.error === "no-profile";
+      if (lost && a.admin) { this.set({ ...this.get(), admin: false }); if (typeof Exclusive !== "undefined") Exclusive.ownerChanged(); }
+      this.setStatus(lost ? "lost" : "offline");
+      return;
+    }
     if (!!res.data.admin !== !!a.admin) {               // the site owner gets the card maker
       this.set({ ...this.get(), admin: !!res.data.admin });
       if (typeof Exclusive !== "undefined") Exclusive.ownerChanged();
     }
     if (res.data.updatedAt === a.syncedAt) {          // nothing new online
       if (a.dirty) this.push(); else this.setStatus("synced");
+      this.extras(res.data);
       return;
     }
     if (!a.dirty) {                                    // new progress from another device, and nothing new here: take it
       this.replaceLocal(res.data.save);
       this.set({ ...this.get(), name: res.data.name, syncedAt: res.data.updatedAt, dirty: false });
       this.setStatus("synced");
+      this.extras(res.data);
       refreshAfterSync();
     } else {                                           // both changed: ask which one to keep
       this.conflict = res.data;
       this.setStatus("conflict");
+      if (typeof Exclusive !== "undefined" && res.data.ex) Exclusive.setFromServer(res.data.ex, res.data.exDefs || []);
     }
   },
 
@@ -110,6 +188,7 @@ const Account = {
       this.set({ ...this.get(), syncedAt: other.updatedAt, dirty: true });
       await this.push(true);
     }
+    this.pull();   // now it's safe to add any cards from trades
   },
 
   async create(name) {
@@ -127,6 +206,7 @@ const Account = {
     this.replaceLocal(data.save);
     this.set({ code: cleanCode(code), name: data.name, syncedAt: data.updatedAt, dirty: false, admin: !!data.admin });
     profileView.typed = ""; profileView.error = "";
+    this.extras(data);
     if (typeof Exclusive !== "undefined") Exclusive.ownerChanged();
     this.setStatus("synced");
     refreshAfterSync();

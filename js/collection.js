@@ -199,6 +199,8 @@ function renderTrade() {
     el("a", { href: "#/", class: "back" }, t("back")),
     el("h2", { class: "screen-title" }, "🤝 " + t("tradeTitle")),
     cardTabs("trade"),
+    renderPlayerTrading(),                       // trading with other explorers (js/trading.js)
+    el("h3", { class: "collection-title lento-trade-title" }, "🦥 " + t("trLentoTitle")),
     el("div", { class: "lento-says" },
       slothFace("lento-face"),
       el("p", { class: "lento-bubble" }, fill(t("tradeLento"), { n: total }))),

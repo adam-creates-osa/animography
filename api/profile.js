@@ -7,7 +7,9 @@
 //   { action: "create", name, save }                 -> makes a new profile and a secret code
 //   { action: "load",   code }                       -> gives back that profile's progress
 //   { action: "save",   code, save, baseUpdatedAt }  -> stores new progress
-//   { action: "ex-list" | "ex-save" | "ex-delete", code, ... } -> exclusive cards (only the site owner)
+//   { action: "ex-list" | "ex-save" | "ex-delete" | "ex-copies", code, ... } -> exclusive cards (only the site owner)
+//   { action: "trade-create" | "trade-view" | "trade-accept" | "trade-cancel" | "trade-board" | "trade-mine", code, ... }
+//   { action: "inbox-ack", code, ids } -> this device got the cards from trades
 // No emails, no real names, no passwords: just an explorer name + a secret code.
 //
 // The site owner is recognised by their SECRET CODE (not their explorer name, because names can repeat).
@@ -21,10 +23,10 @@ const TOKEN = process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TO
 
 const ADMIN_HASH = process.env.ADMIN_CODE ? hashCode(cleanCode(process.env.ADMIN_CODE)) : "";
 const MAX_SAVE_BYTES = 150 * 1024;
-const MAX_EX_CARDS = 60;             // how many exclusive cards the owner can make
+const MAX_EX_CARDS = 500;            // how many exclusive cards the owner can make
 const MAX_PHOTO_BYTES = 260 * 1024;  // biggest uploaded photo (the site shrinks photos before sending)   // biggest progress file we accept (150 KB)
-const LIMIT_PER_MINUTE = 30;         // requests per minute from one internet address
-const BAD_CODE_LIMIT = 15;           // wrong codes allowed per hour from one address
+const LIMIT_PER_MINUTE = 300;        // requests per minute from one internet address (a whole school can share one)
+const BAD_CODE_LIMIT = 60;           // wrong codes allowed per hour from one address (kids mistype!)
 
 // Words for secret codes: easy to read and spell, nothing that looks alike
 const CODE_WORDS = ("TOUCAN MANGO RIVER JAGUAR COCONUT VOLCANO OCELOT TAPIR SLOTH QUETZAL MACAW IGUANA GECKO TURTLE " +
@@ -80,6 +82,7 @@ function cleanCard(c) {
   let photo;
   if (p.type === "upload" && typeof p.data === "string" && /^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(p.data)
       && Buffer.byteLength(p.data) <= MAX_PHOTO_BYTES) photo = { type: "upload", data: p.data };
+  else if (p.type === "upload" && /^[a-f0-9]{16,40}$/.test(String(p.pid || ""))) photo = { type: "upload", pid: p.pid };  // keep the photo it already has
   else if (p.type === "link" && typeof p.url === "string" && /^https:\/\/[^\s"'<>]+$/.test(p.url) && p.url.length <= 600) photo = { type: "link", url: p.url };
   else return null;
   photo.credit = str(p.credit, 80);
@@ -98,6 +101,12 @@ async function redis(commands) {
   return out.map(x => { if (x.error) throw new Error(x.error); return x.result; });
 }
 
+// All exclusive cards (details only, no photos)
+async function loadExCards() {
+  const [raw] = await redis([["GET", "excards:all"]]);
+  return raw ? JSON.parse(raw) : [];
+}
+
 function ipOf(req) {
   return String(req.headers["x-forwarded-for"] || "").split(",")[0].trim() || "unknown";
 }
@@ -111,6 +120,241 @@ function send(res, status, body) {
   res.setHeader("Content-Type", "application/json");
   res.setHeader("Cache-Control", "no-store");
   res.end(JSON.stringify(body));
+}
+
+
+const PROFILE_ACTIONS = new Set(["load", "save", "inbox-ack"]);
+const NORMAL_ID = /^[a-z0-9-]{2,60}$/;
+const EX_ID = /^ex:[a-f0-9]{12}$/;
+const MAX_OPEN_OFFERS = 10;   // open trade offers per player
+const BOARD_SIZE = 200;       // offers kept on the public board
+const TRADE_LETTERS = "ABCDEFGHJKMNPQRSTUVWXYZ23456789";
+
+// Exclusive cards a player owns: { "<card id>": copies }  (kept by the server, so nobody can fake them)
+async function getEx(hash) {
+  const [flat] = await redis([["HGETALL", "exc:" + hash]]);
+  const out = {};
+  for (let i = 0; i + 1 < (flat || []).length; i += 2) if (Number(flat[i + 1]) > 0) out[flat[i]] = Number(flat[i + 1]);
+  return out;
+}
+// Cards waiting to be added to a player's collection (from trades), until their device confirms it got them
+async function getInbox(hash) {
+  const [items] = await redis([["LRANGE", "inbox:" + hash, 0, -1]]);
+  return (items || []).map(x => { try { return JSON.parse(x); } catch (e) { return null; } }).filter(Boolean);
+}
+function inboxPush(hash, item) {
+  return ["RPUSH", "inbox:" + hash, JSON.stringify({ id: crypto.randomBytes(6).toString("hex"), at: Date.now(), ...item })];
+}
+// Exclusive card details: all of them (ids = null) or only some
+async function defsFor(ids) {
+  const all = await loadExCards();
+  return ids ? all.filter(c => ids.includes(c.id)) : all.filter(c => !c.retired);
+}
+function cardIdOk(id) { return typeof id === "string" && (NORMAL_ID.test(id) || EX_ID.test(id)); }
+
+// Take one copy of a card from a player. Returns null if OK, or an error name.
+// Normal cards: from their saved progress (their device must be up to date: baseUpdatedAt).
+// Exclusive cards: from the server's count.
+async function takeCard(P, id, base) {
+  if (id.startsWith("ex:")) {
+    const exId = id.slice(3);
+    const [left] = await redis([["HINCRBY", "exc:" + P.hash, exId, -1]]);
+    if (left < 0) { await redis([["HINCRBY", "exc:" + P.hash, exId, 1]]); return "no-card"; }
+    if (left === 0) await redis([["HDEL", "exc:" + P.hash, exId]]);
+    return null;
+  }
+  if (Number(base) !== P.rec.updatedAt) return "changed-elsewhere";
+  const cards = (P.rec.save && P.rec.save.cards) || {};
+  if (!(cards[id] > 0)) return "no-card";
+  cards[id] -= 1;
+  const updatedAt = Math.max(Date.now(), P.rec.updatedAt + 1);
+  const takes = [...(P.rec.takes || []), { id, at: updatedAt }].slice(-50);
+  P.rec = { ...P.rec, save: { ...P.rec.save, cards }, updatedAt, takes };
+  await redis([["SET", P.key, JSON.stringify(P.rec)]]);
+  return null;
+}
+// Give one copy: exclusive cards right away, normal cards through the inbox
+function giveCommands(hash, id, note) {
+  if (id.startsWith("ex:")) return [["HINCRBY", "exc:" + hash, id.slice(3), 1], inboxPush(hash, { note })];
+  return [inboxPush(hash, { cards: { [id]: 1 }, note })];
+}
+// What the browser needs after a trade action
+async function after(P, extra) {
+  const [ex, inbox] = await Promise.all([getEx(P.hash), getInbox(P.hash)]);
+  return { ...extra, save: P.rec.save, updatedAt: P.rec.updatedAt, ex, inbox, exDefs: await defsFor(P.admin ? null : Object.keys(ex)) };
+}
+// An offer as other players see it (never shows who made it, other than their explorer name)
+async function offerView(o, P) {
+  const exIds = [o.give, o.want && o.want.id].filter(x => x && x.startsWith("ex:")).map(x => x.slice(3));
+  return { code: o.code, fromName: o.fromName, give: o.give, want: o.want, public: o.public, created: o.created,
+    mine: !!P && o.from === P.hash, exDefs: exIds.length ? await defsFor(exIds) : [] };
+}
+
+// ===== Trading between players =====
+async function tradeAction(action, body, P, res) {
+  if (action === "trade-create") {
+    const give = String(body.give || "");
+    const w = body.want || {};
+    if (!cardIdOk(give)) return send(res, 400, { error: "bad-card" });
+    let want;
+    if (w.type === "card" && typeof w.id === "string" && NORMAL_ID.test(w.id)) want = { type: "card", id: w.id };
+    else if (w.type === "any") want = { type: "any" };
+    else if (w.type === "gift") want = { type: "gift" };
+    else return send(res, 400, { error: "bad-want" });
+    const [open] = await redis([["SCARD", "myoffers:" + P.hash]]);
+    if (open >= MAX_OPEN_OFFERS) return send(res, 400, { error: "too-many-offers" });
+    if (give.startsWith("ex:") && !(await defsFor([give.slice(3)])).length) return send(res, 400, { error: "bad-card" });
+    const err = await takeCard(P, give, body.baseUpdatedAt);     // the card waits safely with the offer
+    if (err) return send(res, err === "changed-elsewhere" ? 409 : 400, { error: err });
+    let tcode = "";
+    for (let tries = 0; tries < 8 && !tcode; tries++) {
+      const c = Array.from({ length: 6 }, () => TRADE_LETTERS[crypto.randomInt(TRADE_LETTERS.length)]).join("");
+      const offer = { code: c, from: P.hash, fromName: P.name, give, want, public: !!body.public, created: Date.now() };
+      const [ok] = await redis([["SET", "offer:" + c, JSON.stringify(offer), "NX"]]);
+      if (ok === "OK") tcode = c;
+    }
+    if (!tcode) { await redis(giveCommands(P.hash, give, { type: "returned", card: give })); return send(res, 500, { error: "try-again" }); }
+    const cmds = [["SADD", "myoffers:" + P.hash, tcode]];
+    if (body.public) cmds.push(["LPUSH", "board", tcode], ["LTRIM", "board", 0, BOARD_SIZE - 1]);
+    await redis(cmds);
+    if (give.startsWith("ex:")) await markTraded(give.slice(3));
+    return send(res, 200, await after(P, { tradeCode: tcode }));
+  }
+
+  if (action === "trade-view") {
+    const c = cleanTradeCode(body.tradeCode);
+    const [raw] = await redis([["GET", "offer:" + c]]);
+    if (!raw) return send(res, 404, { error: "no-offer" });
+    return send(res, 200, { offer: await offerView(JSON.parse(raw), P) });
+  }
+
+  if (action === "trade-board") {
+    const [codes] = await redis([["LRANGE", "board", 0, 59]]);
+    if (!codes || !codes.length) return send(res, 200, { offers: [] });
+    const raws = await redis(codes.map(c => ["GET", "offer:" + c]));
+    const offers = [];
+    for (const r of raws) if (r) offers.push(await offerView(JSON.parse(r), P));
+    return send(res, 200, { offers });
+  }
+
+  if (action === "trade-mine") {
+    const [codes] = await redis([["SMEMBERS", "myoffers:" + P.hash]]);
+    if (!codes || !codes.length) return send(res, 200, { offers: [] });
+    const raws = await redis(codes.map(c => ["GET", "offer:" + c]));
+    const offers = [];
+    for (const r of raws) if (r) offers.push(await offerView(JSON.parse(r), P));
+    return send(res, 200, { offers: offers.sort((a, b) => b.created - a.created) });
+  }
+
+  if (action === "trade-cancel") {
+    const c = cleanTradeCode(body.tradeCode);
+    const [raw] = await redis([["GET", "offer:" + c]]);
+    if (!raw) return send(res, 404, { error: "no-offer" });
+    const o = JSON.parse(raw);
+    if (o.from !== P.hash) return send(res, 403, { error: "not-yours" });
+    const [gone] = await redis([["DEL", "offer:" + c]]);
+    if (!gone) return send(res, 404, { error: "no-offer" });
+    await redis([["SREM", "myoffers:" + P.hash, c], ["LREM", "board", 0, c], ...giveCommands(P.hash, o.give, { type: "returned", card: o.give })]);
+    return send(res, 200, await after(P, { cancelled: c }));
+  }
+
+  if (action === "trade-accept") {
+    const c = cleanTradeCode(body.tradeCode);
+    const [raw] = await redis([["GET", "offer:" + c]]);
+    if (!raw) return send(res, 404, { error: "no-offer" });
+    const o = JSON.parse(raw);
+    if (o.from === P.hash) return send(res, 400, { error: "own-offer" });
+    let back = null;                                     // what this player gives back
+    if (o.want.type === "card") back = o.want.id;
+    else if (o.want.type === "any") { back = String(body.giveBack || ""); if (!cardIdOk(back)) return send(res, 400, { error: "bad-card" }); }
+    // Check they have it before anything changes
+    if (back && back.startsWith("ex:")) {
+      const ex = await getEx(P.hash);
+      if (!(ex[back.slice(3)] > 0)) return send(res, 400, { error: "no-card" });
+    } else if (back) {
+      if (Number(body.baseUpdatedAt) !== P.rec.updatedAt) return send(res, 409, { error: "changed-elsewhere" });
+      if (!(((P.rec.save || {}).cards || {})[back] > 0)) return send(res, 400, { error: "no-card" });
+    }
+    // Claim the offer: only one player can ever get it
+    const [claimed] = await redis([["DEL", "offer:" + c]]);
+    if (!claimed) return send(res, 404, { error: "no-offer" });
+    if (back) {
+      const err = await takeCard(P, back, body.baseUpdatedAt);
+      if (err) { await redis([["SET", "offer:" + c, raw]]); return send(res, err === "changed-elsewhere" ? 409 : 400, { error: err }); }
+    }
+    await redis([
+      ["SREM", "myoffers:" + o.from, c], ["LREM", "board", 0, c],
+      ...giveCommands(P.hash, o.give, { type: "got", card: o.give, from: o.fromName, gave: back }),
+      ...(back ? giveCommands(o.from, back, { type: "accepted", card: back, by: P.name, gave: o.give })
+               : [inboxPush(o.from, { note: { type: "accepted", card: null, by: P.name, gave: o.give } })])
+    ]);
+    if (back && back.startsWith("ex:")) await markTraded(back.slice(3));
+    return send(res, 200, await after(P, { got: o.give, gave: back, from: o.fromName }));
+  }
+  return send(res, 400, { error: "bad-action" });
+}
+function cleanTradeCode(c) { return String(c || "").toUpperCase().replace(/^TRADE/, "").replace(/[^A-Z0-9]/g, "").slice(0, 6); }
+// Once an exclusive card has left the owner's hands, deleting it only "retires" it, so other players keep theirs
+async function markTraded(exId) {
+  const cards = await loadExCards();
+  const c = cards.find(x => x.id === exId);
+  if (c && !c.traded) { c.traded = true; await redis([["SET", "excards:all", JSON.stringify(cards)]]); }
+}
+
+// ===== Exclusive cards: only the site owner =====
+async function exclusiveAction(action, body, P, res) {
+  if (!P.admin) return send(res, 403, { error: "not-owner" });
+  const cards = await loadExCards();
+  if (action === "ex-list") return send(res, 200, { cards: cards.filter(c => !c.retired), ex: await getEx(P.hash) });
+  if (action === "ex-copies") {   // how many copies the owner has of one card
+    const id = String(body.id || ""), n = Math.floor(Number(body.copies));
+    if (!cards.some(c => c.id === id && !c.retired) || !(n >= 0 && n <= 999)) return send(res, 400, { error: "bad-card" });
+    await redis([n ? ["HSET", "exc:" + P.hash, id, n] : ["HDEL", "exc:" + P.hash, id]]);
+    return send(res, 200, { ex: await getEx(P.hash) });
+  }
+  if (action === "ex-save") {
+    const card = cleanCard(body.card);
+    if (!card) return send(res, 400, { error: "bad-card" });
+    const old = cards.find(c => c.id === String(body.card.id || "") && !c.retired);
+    if (!old && cards.filter(c => !c.retired).length >= MAX_EX_CARDS) return send(res, 400, { error: "too-many" });
+    const commands = [];
+    if (card.photo.type === "upload" && card.photo.data) {          // a new photo: store it on its own
+      const pid = crypto.randomBytes(12).toString("hex");
+      commands.push(["SET", "exphoto:" + pid, card.photo.data]);
+      card.photo = { type: "upload", pid, credit: card.photo.credit };
+    } else if (card.photo.type === "upload") {                       // keeping the old photo: it must really be this card's
+      if (!old || old.photo.pid !== card.photo.pid) return send(res, 400, { error: "bad-card" });
+    }
+    // Other players may own this card, so an old photo is only deleted if the card never left the owner
+    if (old && old.photo.pid && old.photo.pid !== card.photo.pid && !old.traded) commands.push(["DEL", "exphoto:" + old.photo.pid]);
+    let full;
+    if (old) full = { ...card, id: old.id, number: old.number, made: old.made, traded: old.traded };
+    else {
+      const [number] = await redis([["INCR", "excards:counter"]]);   // numbers never repeat, even after deleting
+      full = { ...card, id: crypto.randomBytes(6).toString("hex"), number, made: Date.now() };
+    }
+    const next = old ? cards.map(c => c.id === old.id ? full : c) : [...cards, full];
+    commands.push(["SET", "excards:all", JSON.stringify(next)]);
+    const copies = Math.floor(Number(body.copies));
+    if (copies >= 0 && copies <= 999) commands.push(copies ? ["HSET", "exc:" + P.hash, full.id, copies] : ["HDEL", "exc:" + P.hash, full.id]);
+    await redis(commands);
+    return send(res, 200, { card: full, ex: await getEx(P.hash) });
+  }
+  if (action === "ex-delete") {
+    const old = cards.find(c => c.id === String(body.id || "") && !c.retired);
+    if (!old) return send(res, 404, { error: "no-card" });
+    const commands = [["HDEL", "exc:" + P.hash, old.id]];
+    if (old.traded) {
+      // Other players have copies: keep the card for them, but take it out of the maker
+      commands.push(["SET", "excards:all", JSON.stringify(cards.map(c => c === old ? { ...c, retired: true } : c))]);
+    } else {
+      commands.push(["SET", "excards:all", JSON.stringify(cards.filter(c => c !== old))]);
+      if (old.photo.pid) commands.push(["DEL", "exphoto:" + old.photo.pid]);
+    }
+    await redis(commands);
+    return send(res, 200, { ok: true, ex: await getEx(P.hash) });
+  }
+  return send(res, 400, { error: "bad-action" });
 }
 
 module.exports = async function handler(req, res) {
@@ -135,7 +379,8 @@ module.exports = async function handler(req, res) {
 
     if (action === "create") {
       if (!nameIsAllowed(body.name)) return send(res, 400, { error: "bad-name" });
-      if (await tooMany(`new:${ip}:${Math.floor(Date.now() / 3600000)}`, 10, 7200)) return send(res, 429, { error: "slow-down" });
+      // new profiles per hour from one internet address (a whole class might sign up at once)
+      if (await tooMany(`new:${ip}:${Math.floor(Date.now() / 3600000)}`, 100, 7200)) return send(res, 429, { error: "slow-down" });
       for (let tries = 0; tries < 5; tries++) {
         const code = newCode();
         const updatedAt = Date.now();
@@ -146,67 +391,52 @@ module.exports = async function handler(req, res) {
       return send(res, 500, { error: "try-again" });
     }
 
-    if (action === "load" || action === "save" || action.startsWith("ex-")) {
+    if (PROFILE_ACTIONS.has(action) || action.startsWith("ex-") || action.startsWith("trade-")) {
       const code = cleanCode(body.code);
       const badKey = `bad:${ip}:${Math.floor(Date.now() / 3600000)}`;
       const [badCount] = await redis([["GET", badKey]]);
       if (Number(badCount) >= BAD_CODE_LIMIT) return send(res, 429, { error: "slow-down" });
 
-      const key = "profile:" + hashCode(code);
+      const hash = hashCode(code);
+      const key = "profile:" + hash;
       const [raw] = await redis([["GET", key]]);
       if (!raw) {
         await redis([["INCR", badKey], ["EXPIRE", badKey, 7200]]);
         return send(res, 404, { error: "no-profile" });
       }
       const rec = JSON.parse(raw);
+      const admin = isAdmin(code);
+      const P = { hash, key, rec, admin, name: rec.name };
 
-      if (action === "load") return send(res, 200, { name: rec.name, save: rec.save, updatedAt: rec.updatedAt, admin: isAdmin(code) });
-
-      // ----- exclusive cards (owner only) -----
-      if (action.startsWith("ex-")) {
-        if (!isAdmin(code)) return send(res, 403, { error: "not-owner" });
-        const [idxRaw] = await redis([["GET", "excards:index"]]);
-        const index = idxRaw ? JSON.parse(idxRaw) : [];
-        if (action === "ex-list") {
-          if (!index.length) return send(res, 200, { cards: [] });
-          const raws = await redis(index.map(id => ["GET", "excard:" + id]));
-          return send(res, 200, { cards: raws.filter(Boolean).map(r => JSON.parse(r)) });
-        }
-        if (action === "ex-save") {
-          const card = cleanCard(body.card);
-          if (!card) return send(res, 400, { error: "bad-card" });
-          let id = /^[a-z0-9]{6,20}$/.test(String(body.card.id || "")) && index.includes(body.card.id) ? body.card.id : null;
-          let number, made = Date.now();
-          if (id) {                                   // editing: keep the card's number
-            const [oldRaw] = await redis([["GET", "excard:" + id]]);
-            const old = oldRaw ? JSON.parse(oldRaw) : {};
-            number = old.number; made = old.made || made;
-          } else {                                    // new card: next number (numbers never repeat, even after deleting)
-            if (index.length >= MAX_EX_CARDS) return send(res, 400, { error: "too-many" });
-            id = crypto.randomBytes(6).toString("hex");
-            index.push(id);
-            [number] = await redis([["INCR", "excards:counter"]]);
-          }
-          const full = { ...card, id, number, made };
-          await redis([["SET", "excard:" + id, JSON.stringify(full)], ["SET", "excards:index", JSON.stringify(index)]]);
-          return send(res, 200, { card: full });
-        }
-        if (action === "ex-delete") {
-          const id = String(body.id || "");
-          if (!index.includes(id)) return send(res, 404, { error: "no-card" });
-          await redis([["DEL", "excard:" + id], ["SET", "excards:index", JSON.stringify(index.filter(x => x !== id))]]);
-          return send(res, 200, { ok: true });
-        }
-        return send(res, 400, { error: "bad-action" });
+      if (action === "load") {
+        const [ex, inbox] = await Promise.all([getEx(hash), getInbox(hash)]);
+        return send(res, 200, { name: rec.name, save: rec.save, updatedAt: rec.updatedAt, admin, ex, inbox,
+          exDefs: await defsFor(admin ? null : Object.keys(ex)) });
       }
+
+      if (action === "inbox-ack") {
+        const ids = Array.isArray(body.ids) ? body.ids.map(String).slice(0, 100) : [];
+        const items = await redis([["LRANGE", "inbox:" + hash, 0, -1]]).then(r => r[0] || []);
+        const del = items.filter(x => { try { return ids.includes(JSON.parse(x).id); } catch (e) { return true; } });
+        if (del.length) await redis(del.map(x => ["LREM", "inbox:" + hash, 0, x]));
+        return send(res, 200, { ok: true });
+      }
+
+      if (action.startsWith("ex-")) return exclusiveAction(action, body, P, res);
+      if (action.startsWith("trade-")) return tradeAction(action, body, P, res);
 
       // save: if the profile changed on another device since this device last synced, don't overwrite it
       if (!body.force && Number(body.baseUpdatedAt) !== rec.updatedAt) {
         return send(res, 409, { error: "changed-elsewhere", name: rec.name, save: rec.save, updatedAt: rec.updatedAt });
       }
       if (!saveText) return send(res, 400, { error: "bad-save" });
+      const save = body.save;
+      // A device that was offline might still have cards that were put into a trade since then: take them out again
+      for (const tk of rec.takes || []) {
+        if (tk.at > Number(body.baseUpdatedAt || 0) && save.cards && save.cards[tk.id] > 0) save.cards[tk.id] -= 1;
+      }
       const updatedAt = Math.max(Date.now(), rec.updatedAt + 1);
-      await redis([["SET", key, JSON.stringify({ ...rec, save: body.save, updatedAt })]]);
+      await redis([["SET", key, JSON.stringify({ ...rec, save, updatedAt })]]);
       return send(res, 200, { updatedAt });
     }
 
@@ -216,7 +446,8 @@ module.exports = async function handler(req, res) {
   }
 };
 
-// shared with the test script
+// shared with api/exphoto.js and the test script
+module.exports.redis = redis;
 module.exports.nameIsAllowed = nameIsAllowed;
 module.exports.NAME_ADJ = NAME_ADJ;
 module.exports.NAME_ANIMAL = NAME_ANIMAL;
