@@ -71,9 +71,10 @@ const SCENE_WEED = `<svg viewBox="0 0 60 50" xmlns="http://www.w3.org/2000/svg" 
   const box = document.querySelector(".waves");
   if (!box) return;
   const part = (cls, html) => { const d = document.createElement("div"); d.className = cls; d.innerHTML = html; return d; };
-  box.append(
-    part("scene-palm", SCENE_PALM),
-    part("scene-banana", SCENE_BANANA),
+  // Everything that swims stays inside the water (so it never makes the page wider on phones)
+  const water = document.createElement("div");
+  water.className = "scene-water";
+  water.append(
     part("scene-swim scene-turtle", SCENE_TURTLE),
     part("scene-swim scene-fish fish-1", SCENE_FISH("#ffa94d", "#f76707")),
     part("scene-swim scene-fish fish-2", SCENE_FISH("#ffd43b", "#fab005")),
@@ -82,6 +83,7 @@ const SCENE_WEED = `<svg viewBox="0 0 60 50" xmlns="http://www.w3.org/2000/svg" 
     part("scene-weed weed-3", SCENE_WEED),
     part("scene-bubble b1", ""), part("scene-bubble b2", ""), part("scene-bubble b3", "")
   );
+  box.append(part("scene-palm", SCENE_PALM), part("scene-banana", SCENE_BANANA), water);
 })();
 
 // ===== Jungle on both sides of the page (only on wide screens, see css) =====

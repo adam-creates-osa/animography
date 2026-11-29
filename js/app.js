@@ -236,7 +236,7 @@ function renderAnimal(id) {
     })(),
     !a.photo && a.photoWanted ? el("p", { class: "photo-credit photo-wanted-note" }, t("photoWantedHelp")) : "",
     a.photo ? el("p", { class: "photo-credit" },
-      el("a", { href: photoPage(a.photo), target: "_blank", rel: "noopener" }, photoCredit(a.photo))) : "",
+      photoPage(a.photo) ? el("a", { href: photoPage(a.photo), target: "_blank", rel: "noopener" }, photoCredit(a.photo)) : photoCredit(a.photo)) : "",
     photoContactNote(a.photo),
 
     el("h2", { class: "animal-name" }, a.name[L]),
@@ -326,6 +326,8 @@ window.addEventListener("hashchange", () => {
   if (location.hash !== "#/memory") memoryGame = null; // leaving Memory Match ends the game
   if (location.hash !== "#/mapdrop") mapGame = null;
   ReadAloud.stop(); // stop reading when you go to another page
+  // close any open pop-up (card, card maker, card picker) so it doesn't cover the new page
+  document.querySelectorAll("dialog[open]").forEach(d => d.close());
   showScreen();
   window.scrollTo(0, 0);
 });

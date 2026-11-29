@@ -119,7 +119,7 @@ const Account = {
   async tradeCall(body) {
     const a = this.get();
     if (!a) return { ok: false, status: 401, data: { error: "login" } };
-    for (let i = 0; i < 3 && (this.pushing || this.get().dirty); i++) { if (this.pushing) await this.pushing; if (this.get().dirty) await this.push(); }
+    await this.flush();
     if (this.status === "conflict") return { ok: false, status: 409, data: { error: "conflict" } };
     if (this.get().dirty) return { ok: false, status: 0, data: { error: "offline" } };
     let res = await this.call({ ...body, code: a.code, baseUpdatedAt: this.get().syncedAt });
@@ -212,9 +212,16 @@ const Account = {
     refreshAfterSync();
   },
 
+  // Wait until everything on this device is saved online (or it's clear it can't be right now)
+  async flush() {
+    for (let i = 0; i < 4 && this.get() && (this.pushing || this.get().dirty); i++) {
+      if (this.pushing) await this.pushing;
+      if (this.get() && this.get().dirty) { const r = await this.push(); if (r && !r.ok) break; }
+    }
+  },
+
   async logout() {
-    const a = this.get();
-    if (a && a.dirty) await this.push();
+    await this.flush();
     if (this.get() && this.get().dirty) return false;   // couldn't upload: don't erase anything
     this.set(null);
     if (typeof Exclusive !== "undefined") Exclusive.clear();     // exclusive cards leave with their owner

@@ -1600,3 +1600,6 @@ main {
 .dyk-link { font-weight: 800; color: var(--green-dark); text-decoration: underline; text-underline-offset: 3px; }
 .dyk-link:hover { color: var(--blue); }
 .dyk-actions { justify-content: space-between; }
+/* the swimmers' water: clips anything that swims past the edges */
+.waves > .scene-water { position: absolute; inset: 0; overflow: hidden; z-index: 1; }
+.scene-water > div { position: absolute; pointer-events: none; }

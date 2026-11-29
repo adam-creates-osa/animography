@@ -18,10 +18,14 @@ function cardNumber(animal) {
 // Photo link at a chosen width (robot photos from iNaturalist, or a Wikimedia Commons file)
 function photoUrl(photo, width) {
   if (photo.url) return width > 600 ? (photo.large || photo.url) : photo.url;
+  if (!photo.file) return "";
   return `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(photo.file.replace(/ /g, "_"))}?width=${width}`;
 }
+// The web page the photo comes from ("" if we don't know it)
 function photoPage(photo) {
-  return photo.page || `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(photo.file.replace(/ /g, "_"))}`;
+  if (photo.page) return photo.page;
+  if (photo.file) return `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(photo.file.replace(/ /g, "_"))}`;
+  return "";
 }
 // "Photo: Ana Pérez · CC BY · iNaturalist"
 function photoCredit(photo) {

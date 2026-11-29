@@ -86,7 +86,7 @@ window.REGIONS = [
     "lon": -84.45,
     "name": {
       "en": "Northern Plains",
-      "es": "Llanuras_del_Norte"
+      "es": "Llanuras del Norte"
     },
     "desc": {
       "en": "Flat, rainy lowlands near Nicaragua: Caño Negro's wetlands, Sarapiquí's rivers and Maquenque, home of the great green macaw.",
@@ -116,7 +116,7 @@ window.REGIONS = [
     "lon": null,
     "name": {
       "en": "Cocos Island",
-      "es": "Isla_del_Coco"
+      "es": "Isla del Coco"
     },
     "desc": {
       "en": "A rainy, faraway island in the Pacific, more than 500 km from the mainland, with birds that live nowhere else and famous shark-filled waters.",
@@ -130,8 +130,8 @@ window.ANIMAL_REGIONS = {
   "bairds-tapir": ["south-pacific","talamanca","north-pacific","central-mountains"],
   "great-green-macaw": ["northern-plains","caribbean"],
   "scarlet-macaw": ["central-pacific","south-pacific"],
-  "leatherback-turtle": ["north-pacific","caribbean",""],
-  "hawksbill-turtle": ["south-pacific","caribbean",""],
+  "leatherback-turtle": ["north-pacific","caribbean"],
+  "hawksbill-turtle": ["south-pacific","caribbean"],
   "spider-monkey": ["north-pacific","south-pacific","caribbean","northern-plains"],
   "squirrel-monkey": ["central-pacific","south-pacific"],
   "golden-toad": ["central-mountains"],
