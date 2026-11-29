@@ -1441,7 +1441,7 @@ window.ANIMALS = [
     "photo": {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/157098031/medium.jpg",
       "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/157098031/large.jpg",
-      "author": "Carrie Seltzer",
+      "author": " Jeff Bartlett",
       "license": "CC BY",
       "page": "https://www.inaturalist.org/photos/157098031",
       "source": "iNaturalist",
