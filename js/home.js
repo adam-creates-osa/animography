@@ -53,6 +53,17 @@ function greetingChoices() {
   const back = (H.welcomeBack[L] || []).filter(g => nums[g.needs] > 0).map(g => ({ ...g, text: fill(g.text, nums) }));
   return [...back, ...(H.greetings[L] || H.greetings.en)];
 }
+// Closing the greeting (✕) hides it until tomorrow
+const GREET_HIDE_KEY = "animography.greetHidden";
+function todayKey() { const d = new Date(); return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`; }
+function greetingHidden() { try { return localStorage.getItem(GREET_HIDE_KEY) === todayKey(); } catch (e) { return false; } }
+function hideGreeting() {
+  try { localStorage.setItem(GREET_HIDE_KEY, todayKey()); } catch (e) { /* ignore */ }
+  document.getElementById("home-greeting").replaceChildren();
+  const title = document.querySelector("#screen-home .title");
+  if (title) { title.setAttribute("tabindex", "-1"); title.focus(); } // keep keyboard users in a sensible place
+}
+
 function renderGreeting() {
   const list = greetingChoices();
   if (homeGreetingIndex === null) {
@@ -66,7 +77,10 @@ function renderGreeting() {
     document.querySelector(".greet").replaceWith(renderGreeting());
     document.querySelector(".greet .greet-next").focus();
   });
+  const close = el("button", { type: "button", class: "greet-close", "aria-label": t("greetClose"), title: t("greetClose") }, "✕");
+  close.addEventListener("click", hideGreeting);
   return el("div", { class: "greet" + (g.link ? "" : " no-link"), role: "status" },
+    close,
     el("p", {}, el("strong", {}, "Lento: "), g.text),
     el("div", { class: "greet-actions" },
       g.link ? el("a", { href: g.link, class: "greet-link" }, g.label + " →") : "",
@@ -93,7 +107,7 @@ function renderHomeCredits() {
 }
 
 function renderHome() {
-  document.getElementById("home-greeting").replaceChildren(renderGreeting());
+  document.getElementById("home-greeting").replaceChildren(greetingHidden() ? "" : renderGreeting());
   document.getElementById("home-aotd").replaceChildren(renderAnimalOfDay());
   document.getElementById("home-buttons").replaceChildren(...renderHomeButtons());
   const credits = document.getElementById("home-credits");

@@ -1425,3 +1425,13 @@ main {
 .jg-branch-l1 { top: max(26%, 262px); }
 .jg-toucan { top: calc(max(26%, 262px) - 86px); }
 .jg-morpho { top: max(42%, 335px); }
+/* the ✕ on Lento's greeting */
+.greet { padding-right: 40px; }
+.greet-close {
+  position: absolute; top: 6px; right: 6px; width: 32px; height: 32px; border: 0; border-radius: 50%;
+  background: transparent; color: var(--ink); font-size: 1rem; font-weight: 800; cursor: pointer;
+}
+.greet-close:hover { background: #e6f7ee; }
+.greet-close:focus-visible { outline: 3px solid var(--ink); outline-offset: 1px; }
+.greet.no-link .greet-close { position: absolute; }
+@media (min-width: 1100px) { .greet { max-width: 330px; } .greet-actions { flex-wrap: nowrap; } }
