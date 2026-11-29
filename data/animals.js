@@ -2743,11 +2743,11 @@ window.ANIMALS = [
     },
     "wiki": "Zalophus_wollebaeki",
     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/574842170/medium.jpg",
-      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/574842170/large.jpg",
-      "author": "Raúl A. Ruiz M.",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/115182693/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/115182693/large.jpg",
+      "author": "ajott",
       "license": "CC BY",
-      "page": "https://www.inaturalist.org/photos/574842170",
+      "page": "https://www.inaturalist.org/photos/115182693",
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
