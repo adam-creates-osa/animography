@@ -1271,3 +1271,65 @@ main {
 .greet.no-link { display: flex; gap: 10px; align-items: center; }
 .greet.no-link p { margin: 0; }
 .tools-grid { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+
+/* ===== The sea scene at the bottom (js/scenery.js) ===== */
+.waves {
+  position: relative; z-index: 0; height: 130px; overflow: visible;
+  animation: waves-roll 14s linear infinite;
+}
+@keyframes waves-roll { from { background-position: 0 0, 0 30px; } to { background-position: 120px 0, 0 30px; } }
+.waves > div { position: absolute; pointer-events: none; }
+.waves svg { display: block; width: 100%; height: 100%; }
+
+/* little sandy beaches in the corners for the trees to stand on */
+.waves::before, .waves::after {
+  content: ""; position: absolute; bottom: 0; width: 230px; height: 70px; background: #f6d79b;
+  border-radius: 0 120px 0 0; box-shadow: inset 0 6px 0 #fbe6bb;
+}
+.waves::before { left: 0; }
+.waves::after { right: 0; border-radius: 120px 0 0 0; }
+
+.scene-palm   { left: -6px;  bottom: 50px; width: 200px; height: 236px; transform-origin: 30% 100%; animation: sway 7s ease-in-out infinite; }
+.scene-banana { right: -4px; bottom: 50px; width: 190px; height: 208px; transform-origin: 70% 100%; animation: sway 8s ease-in-out infinite reverse; }
+@keyframes sway { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-2deg); } }
+
+/* swimmers go from the left edge to the right edge */
+.scene-swim { left: 0; z-index: 1; animation: swim 38s linear infinite; }
+.scene-turtle { bottom: 30px; width: 74px; height: 42px; }
+.scene-fish { width: 34px; height: 20px; }
+.fish-1 { bottom: 62px; animation-duration: 22s; animation-delay: -6s; }
+.fish-2 { bottom: 18px; animation-duration: 27s; animation-delay: -15s; animation-name: swim-back; }
+.fish-2 svg { transform: scaleX(-1); }
+@keyframes swim { from { transform: translateX(-120px); } to { transform: translateX(calc(100vw + 40px)); } }
+@keyframes swim-back { from { transform: translateX(calc(100vw + 40px)); } to { transform: translateX(-120px); } }
+.scene-turtle svg { animation: bob 3s ease-in-out infinite; }
+@keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+
+.scene-weed { bottom: 0; width: 60px; height: 50px; }
+.weed-1 { left: 30%; } .weed-2 { left: 58%; height: 40px; } .weed-3 { left: 80%; width: 50px; }
+
+.scene-bubble { width: 10px; height: 10px; border: 2px solid rgba(255,255,255,0.7); border-radius: 50%; bottom: 10px; animation: bubble 6s ease-in infinite; opacity: 0; }
+.b1 { left: 34%; } .b2 { left: 62%; animation-delay: -2s; width: 7px; height: 7px; } .b3 { left: 47%; animation-delay: -4s; }
+@keyframes bubble { 0% { transform: translateY(0); opacity: 0; } 15% { opacity: 1; } 80% { opacity: 0.8; } 100% { transform: translateY(-80px); opacity: 0; } }
+
+/* phone: smaller trees so they don't crowd the page */
+@media (max-width: 639px) {
+  .waves { height: 110px; }
+  .waves::before, .waves::after { width: 120px; height: 50px; }
+  .scene-palm { width: 120px; height: 142px; bottom: 36px; }
+  .scene-banana { width: 112px; height: 122px; bottom: 36px; }
+  .weed-1 { left: 36%; } .weed-3 { display: none; }
+}
+
+/* people who turn on "reduce motion" get a still picture */
+@media (prefers-reduced-motion: reduce) {
+  .waves, .scene-palm, .scene-banana, .scene-turtle svg, .scene-bubble { animation: none; }
+  .scene-swim { animation: none; }
+  .scene-turtle { transform: translateX(42vw); }
+  .fish-1 { transform: translateX(25vw); } .fish-2 { transform: translateX(65vw); }
+}
+.waves::before, .waves::after { z-index: 2; }
+.scene-palm, .scene-banana { z-index: 3; }
+.scene-banana svg { transform: scaleX(-1); }
+.scene-banana { right: 0; }
+@media (max-width: 639px) { #screen-home { padding-bottom: 70px; } }
