@@ -107,6 +107,7 @@ function renderHomeCredits() {
 }
 
 function renderHome() {
+  if (typeof updateProfilePill === "function") updateProfilePill();
   document.getElementById("home-greeting").replaceChildren(greetingHidden() ? "" : renderGreeting());
   document.getElementById("home-aotd").replaceChildren(renderAnimalOfDay());
   document.getElementById("home-buttons").replaceChildren(...renderHomeButtons());

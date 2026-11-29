@@ -1,0 +1,328 @@
+// ===== Explorer profiles: log in from any device with an explorer name + secret code =====
+// Progress is still saved on this device first (like before). When you're logged in,
+// it's also copied to your online profile (api/profile.js) so another device can load it.
+// No emails, no real names, no passwords.
+
+const ACCOUNT_KEY = "animography.account";   // { code, name, syncedAt, dirty }
+const BACKUP_KEY = "animography.save.backup"; // this device's old progress, kept just in case
+const API = "/api/profile";
+const SYNC_DELAY = 15000;                     // wait 15 s after a change, so many quick changes = 1 upload
+
+// Must match NAME_ADJ / NAME_ANIMAL in api/profile.js
+const NAME_ADJ = ["Brave", "Clever", "Happy", "Swift", "Curious", "Mighty", "Gentle", "Sneaky", "Sunny", "Lucky",
+  "Wild", "Bold", "Quiet", "Speedy", "Sparkly", "Jolly", "Cosmic", "Fuzzy", "Daring", "Wise"];
+const NAME_ANIMAL = ["Toucan", "Jaguar", "Sloth", "Frog", "Macaw", "Tapir", "Ocelot", "Turtle", "Dolphin", "Quetzal",
+  "Iguana", "Coati", "Kinkajou", "Hummingbird", "Manatee", "Puma", "Gecko", "Armadillo", "Butterfly", "Whale"];
+
+const Account = {
+  get() { try { return JSON.parse(localStorage.getItem(ACCOUNT_KEY)) || null; } catch (e) { return null; } },
+  set(a) { try { a ? localStorage.setItem(ACCOUNT_KEY, JSON.stringify(a)) : localStorage.removeItem(ACCOUNT_KEY); } catch (e) { /* ignore */ } },
+  loggedIn() { return !!(this.get() && this.get().code); },
+
+  status: "idle",      // idle | syncing | synced | offline | conflict
+  conflict: null,      // the other device's profile, when there's a clash
+  timer: null,
+
+  async call(body) {
+    if (location.protocol === "file:") return { ok: false, status: 404, data: { error: "no-server" } }; // opened as a file: no server here
+    let r;
+    try {
+      r = await fetch(API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+    } catch (e) { return { ok: false, status: 0, data: { error: "offline" } }; }
+    let data = {};
+    try { data = await r.json(); } catch (e) { data = { error: r.status === 404 ? "no-server" : "server" }; }
+    // a 404 page from a site without the server part (e.g. opened from a file) isn't JSON
+    if (r.status === 404 && !data.error) data.error = "no-server";
+    return { ok: r.ok, status: r.status, data };
+  },
+
+  // ----- writing this device's progress (without marking it as a change to upload) -----
+  replaceLocal(save) {
+    try { localStorage.setItem(SAVE_KEY, JSON.stringify({ ...DEFAULT_SAVE, ...(save || {}) })); } catch (e) { /* ignore */ }
+  },
+  backupLocal() {
+    try { const cur = localStorage.getItem(SAVE_KEY); if (cur) localStorage.setItem(BACKUP_KEY, cur); } catch (e) { /* ignore */ }
+  },
+  localHasProgress() {
+    const d = Store.load();
+    return (d.totalEarned || 0) > 0 || Object.keys(d.cards || {}).length > 0 || (d.favorites || []).length > 0 || (d.binders || []).length > 0;
+  },
+
+  // ----- called by Store.save every time progress changes -----
+  changed() {
+    const a = this.get();
+    if (!a) return;
+    if (!a.dirty) this.set({ ...a, dirty: true });
+    clearTimeout(this.timer);
+    this.timer = setTimeout(() => this.push(), SYNC_DELAY);
+  },
+
+  async push(force) {
+    clearTimeout(this.timer);
+    const a = this.get();
+    if (!a || (!a.dirty && !force)) return;
+    this.setStatus("syncing");
+    const res = await this.call({ action: "save", code: a.code, save: Store.load(), baseUpdatedAt: a.syncedAt, force: !!force });
+    if (res.ok) { this.set({ ...this.get(), syncedAt: res.data.updatedAt, dirty: false }); this.setStatus("synced"); }
+    else if (res.status === 409) { this.conflict = res.data; this.setStatus("conflict"); }
+    else if (res.status === 404 && res.data.error === "no-profile") { this.setStatus("lost"); }
+    else this.setStatus("offline");
+  },
+
+  // ----- when the page opens, or you come back to the tab: get changes from other devices -----
+  async pull() {
+    const a = this.get();
+    if (!a) return;
+    const res = await this.call({ action: "load", code: a.code });
+    if (!res.ok) { this.setStatus(res.status === 404 && res.data.error === "no-profile" ? "lost" : "offline"); return; }
+    if (res.data.updatedAt === a.syncedAt) {          // nothing new online
+      if (a.dirty) this.push(); else this.setStatus("synced");
+      return;
+    }
+    if (!a.dirty) {                                    // new progress from another device, and nothing new here: take it
+      this.replaceLocal(res.data.save);
+      this.set({ ...a, name: res.data.name, syncedAt: res.data.updatedAt, dirty: false });
+      this.setStatus("synced");
+      refreshAfterSync();
+    } else {                                           // both changed: ask which one to keep
+      this.conflict = res.data;
+      this.setStatus("conflict");
+    }
+  },
+
+  // keep: "here" (this device wins) or "there" (the other device wins)
+  async resolve(keep) {
+    const other = this.conflict;
+    if (!other) return;
+    this.conflict = null;
+    if (keep === "there") {
+      this.backupLocal();
+      this.replaceLocal(other.save);
+      this.set({ ...this.get(), syncedAt: other.updatedAt, dirty: false });
+      this.setStatus("synced");
+      refreshAfterSync();
+    } else {
+      try { localStorage.setItem(BACKUP_KEY, JSON.stringify(other.save || {})); } catch (e) { /* ignore */ }
+      this.set({ ...this.get(), syncedAt: other.updatedAt, dirty: true });
+      await this.push(true);
+    }
+  },
+
+  async create(name) {
+    const res = await this.call({ action: "create", name, save: Store.load() });
+    if (!res.ok) return res;
+    this.set({ code: res.data.code, name: res.data.name, syncedAt: res.data.updatedAt, dirty: false, fresh: true });
+    this.setStatus("synced");
+    return res;
+  },
+
+  // Step 1: check the code. Step 2 (applyLogin): use that profile on this device.
+  async check(code) { return this.call({ action: "load", code }); },
+  applyLogin(code, data) {
+    this.backupLocal();
+    this.replaceLocal(data.save);
+    this.set({ code: cleanCode(code), name: data.name, syncedAt: data.updatedAt, dirty: false });
+    profileView.typed = ""; profileView.error = "";
+    this.setStatus("synced");
+    refreshAfterSync();
+  },
+
+  async logout() {
+    const a = this.get();
+    if (a && a.dirty) await this.push();
+    if (this.get() && this.get().dirty) return false;   // couldn't upload: don't erase anything
+    this.set(null);
+    this.replaceLocal({ mascot: Store.load().mascot }); // a fresh start for the next explorer (Lento doesn't re-introduce himself)
+    this.setStatus("idle");
+    refreshAfterSync();
+    return true;
+  },
+
+  setStatus(s) {
+    this.status = s;
+    updateProfilePill();
+    if (location.hash === "#/profile") renderProfile();
+  }
+};
+
+function cleanCode(code) {
+  return String(code || "").toUpperCase().replace(/[^A-Z0-9]+/g, "-").replace(/^-|-$/g, "");
+}
+function randomExplorerName() {
+  const r = a => a[Math.floor(Math.random() * a.length)];
+  return r(NAME_ADJ) + r(NAME_ANIMAL) + (Math.floor(Math.random() * 90) + 10);
+}
+
+// Every save also tells Account that something changed
+(function hookStore() {
+  const original = Store.save.bind(Store);
+  Store.save = function (data) { original(data); Account.changed(); };
+})();
+
+function refreshAfterSync() {
+  updateCounters();
+  showScreen();
+}
+
+// Upload right away when the page is being closed or hidden, and check for news when you come back
+document.addEventListener("visibilitychange", () => {
+  if (!Account.loggedIn()) return;
+  if (document.visibilityState === "hidden") Account.push();
+  else Account.pull();
+});
+
+// ----- the 👤 link on the front page -----
+function updateProfilePill() {
+  const a = Account.get();
+  document.querySelectorAll(".profile-link-text").forEach(n => { n.textContent = a ? a.name : t("profileLogin"); });
+  document.querySelectorAll(".profile-link").forEach(n => n.classList.toggle("conflict", Account.status === "conflict"));
+}
+
+// ===== The profile page (#/profile) =====
+let profileView = { name: null, typed: "", error: "", busy: false, showCode: false, confirmLogout: false, confirmLogin: null };
+
+function errorText(data, status) {
+  const e = (data && data.error) || "";
+  if (e === "no-profile") return t("profErrNoProfile");
+  if (e === "slow-down") return t("profErrSlow");
+  if (e === "offline" || status === 0) return t("profErrOffline");
+  if (e === "no-server" || e === "not-set-up") return t("profErrNoServer");
+  if (e === "too-big") return t("profErrTooBig");
+  return t("profErrServer");
+}
+
+function renderProfile() {
+  const box = document.getElementById("screen-profile");
+  const a = Account.get();
+  const v = profileView;
+  const parts = [el("a", { href: "#/", class: "back" }, t("back")), el("h2", { class: "screen-title" }, "👤 " + t("profileTitle"))];
+
+  if (a) {
+    // ----- logged in -----
+    if (a.fresh) {
+      parts.push(el("div", { class: "prof-card prof-newcode" },
+        el("h3", {}, "🎉 " + fill(t("profWelcome"), { name: a.name })),
+        el("p", {}, t("profWriteDown")),
+        el("p", { class: "prof-code", "aria-label": t("profYourCode") }, a.code),
+        el("div", { class: "prof-row" },
+          copyButton(a.code),
+          button("✅ " + t("profWroteIt"), () => { Account.set({ ...Account.get(), fresh: false }); renderProfile(); }, "big-btn small"))));
+      box.replaceChildren(...parts);
+      return;
+    }
+    const statusMsg = {
+      syncing: "⏳ " + t("profSyncing"), synced: "✅ " + t("profSynced"), offline: "📴 " + t("profOffline"),
+      conflict: "⚠️ " + t("profConflictShort"), lost: "❓ " + t("profLost"), idle: "✅ " + t("profSynced")
+    }[Account.status] || "";
+    parts.push(el("div", { class: "prof-card" },
+      el("p", { class: "prof-hello" }, "🧭 ", el("strong", {}, a.name)),
+      el("p", { class: "prof-status", role: "status" }, statusMsg),
+      el("p", {}, t("profCodeLabel"), " ",
+        v.showCode ? el("strong", { class: "prof-code-inline" }, a.code) : el("span", {}, "••••-••••-••••-••"), " ",
+        button(v.showCode ? t("profHide") : t("profShow"), () => { v.showCode = !v.showCode; renderProfile(); }, "action-btn"),
+        v.showCode ? copyButton(a.code) : ""),
+      el("p", { class: "note" }, t("profCodeNote"))));
+
+    if (Account.status === "conflict" && Account.conflict) {
+      const here = Store.load(), there = Account.conflict.save || {};
+      const summary = d => fill(t("profSummary"), { cards: Object.values(d.cards || {}).filter(n => n > 0).length, points: d.points || 0, earned: d.totalEarned || 0 });
+      parts.push(el("div", { class: "prof-card prof-conflict" },
+        el("h3", {}, "⚠️ " + t("profConflictTitle")),
+        el("p", {}, t("profConflictText")),
+        el("div", { class: "prof-choices" },
+          el("div", {}, el("strong", {}, "👉 " + t("profThisDevice")), el("p", {}, summary(here)),
+            button(t("profKeepThis"), () => Account.resolve("here"), "big-btn small")),
+          el("div", {}, el("strong", {}, "🌐 " + t("profOtherDevice")), el("p", {}, summary(there)),
+            button(t("profKeepOther"), () => Account.resolve("there"), "big-btn small")))));
+    }
+    if (Account.status === "offline" || Account.status === "lost") {
+      parts.push(el("p", {}, button("🔄 " + t("profTryAgain"), () => Account.pull(), "action-btn")));
+    }
+
+    if (v.confirmLogout) {
+      parts.push(el("div", { class: "prof-card" },
+        el("p", {}, t("profLogoutSure")),
+        el("div", { class: "prof-row" },
+          button(t("profLogoutYes"), async () => {
+            v.busy = true; renderProfile();
+            const ok = await Account.logout();
+            v.busy = false; v.confirmLogout = false; v.showCode = false;
+            v.error = ok ? "" : t("profLogoutFail");
+            renderProfile();
+          }, "big-btn small", v.busy),
+          button(t("profCancel"), () => { v.confirmLogout = false; renderProfile(); }, "action-btn"))));
+    } else {
+      parts.push(el("p", {}, button("🚪 " + t("profLogout"), () => { v.confirmLogout = true; renderProfile(); }, "action-btn")));
+    }
+    if (v.error) parts.push(el("p", { class: "prof-error", role: "alert" }, v.error));
+    box.replaceChildren(...parts);
+    return;
+  }
+
+  // ----- not logged in -----
+  parts.push(el("p", { class: "screen-intro" }, t("profIntro")));
+
+  // create a profile
+  if (!v.name) v.name = randomExplorerName();
+  parts.push(el("div", { class: "prof-card" },
+    el("h3", {}, "✨ " + t("profNewTitle")),
+    el("p", {}, t("profNewText")),
+    el("p", { class: "prof-name" }, "🧭 ", el("strong", {}, v.name), " ",
+      button("🔄 " + t("profOtherName"), () => { v.name = randomExplorerName(); renderProfile(); }, "action-btn")),
+    el("p", { class: "note" }, t("profNameNote")),
+    button("✨ " + t("profCreate"), async () => {
+      v.busy = true; v.error = ""; renderProfile();
+      const res = await Account.create(v.name);
+      v.busy = false;
+      if (!res.ok) v.error = errorText(res.data, res.status);
+      renderProfile();
+    }, "big-btn small", v.busy)));
+
+  // log in with a code
+  const input = el("input", { type: "text", id: "prof-code-input", class: "prof-input", autocomplete: "off", autocapitalize: "characters", spellcheck: "false", placeholder: "TOUCAN-MANGO-RIVER-42" });
+  const doLogin = async () => {
+    // already checked, and the player said "log in anyway"
+    if (v.confirmLogin) { const c = v.confirmLogin; v.confirmLogin = null; Account.applyLogin(c.code, c.data); return; }
+    const code = cleanCode(input.value);
+    if (code.split("-").length !== 4) { v.error = t("profErrFormat"); renderProfile(); return; }
+    v.busy = true; v.error = ""; renderProfile();
+    const res = await Account.check(code);
+    v.busy = false;
+    if (!res.ok) { v.error = errorText(res.data, res.status); v.typed = code; renderProfile(); return; }
+    if (Account.localHasProgress()) { v.confirmLogin = { code, data: res.data }; v.typed = code; renderProfile(); return; }
+    Account.applyLogin(code, res.data);
+  };
+  input.addEventListener("keydown", e => { if (e.key === "Enter") doLogin(); });
+  if (v.typed) input.value = v.typed;
+  input.addEventListener("input", () => { v.typed = input.value; if (v.confirmLogin) { v.confirmLogin = null; renderProfile(); document.getElementById("prof-code-input").focus(); } });
+  parts.push(el("div", { class: "prof-card" },
+    el("h3", {}, "🔑 " + t("profLoginTitle")),
+    el("label", { for: "prof-code-input" }, t("profLoginText")),
+    input,
+    v.confirmLogin ? el("p", { class: "prof-warn" }, "⚠️ " + t("profReplaceWarn")) : "",
+    button(v.confirmLogin ? t("profLoginAnyway") : "🔑 " + t("profLogin"), doLogin, "big-btn small", v.busy)));
+
+  if (v.error) parts.push(el("p", { class: "prof-error", role: "alert" }, v.error));
+  parts.push(el("p", { class: "note" }, "🔒 " + t("profPrivacy")));
+  box.replaceChildren(...parts);
+}
+
+function button(label, onClick, cls, disabled) {
+  const b = el("button", { type: "button", class: cls || "" }, label);
+  if (disabled) b.disabled = true;
+  b.addEventListener("click", onClick);
+  return b;
+}
+function copyButton(code) {
+  return button("📋 " + t("profCopy"), async e => {
+    const btn = e.currentTarget;
+    try { await navigator.clipboard.writeText(code); btn.textContent = "✅ " + t("profCopied"); }
+    catch (err) { btn.textContent = code; }
+  }, "action-btn");
+}
+
+// Start (after the rest of the site has loaded): if logged in, check for progress from other devices
+document.addEventListener("DOMContentLoaded", () => {
+  updateProfilePill();
+  if (Account.loggedIn()) Account.pull();
+});

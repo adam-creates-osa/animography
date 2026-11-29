@@ -138,6 +138,19 @@ In 🃏 My Cards, tap a card → **💬 Talk to me**. The animal chats back in E
 
 ---
 
+## 7c. Explorer profiles (log in from any device)
+
+Players can make a profile with an explorer name (like WiseFrog92) and get a secret code (like CLAM-TREASURE-BANJO-35).
+Typing that code on another phone or computer loads their progress. No emails, real names or passwords.
+
+- `api/profile.js` is the small server ("middleman") that runs on Vercel. It talks to a free Upstash database.
+- The database key is **never** in the code: Vercel stores it as `KV_REST_API_URL` and `KV_REST_API_TOKEN`.
+- The database only keeps a scrambled (hashed) copy of each secret code.
+- `js/account.js` is the profile page and the syncing. Explorer names come from the word lists in both files (keep them the same).
+- Free plan: 500,000 database actions a month. Each save uses about 3, and the site waits 15 seconds after a change before saving.
+
+**Setup (once):** Vercel → your project → Storage → Create Database → Upstash (Redis) → Free plan → connect it to the project → Redeploy.
+
 ## 8. Good to know
 - **Saving:** favorites, points, scores and cards are saved in each visitor's browser (no accounts). They don't move between devices, and someone tech-savvy could edit their points.
 - **Card protection:** cards are built by the website (not image files), have a "© Animography" watermark, block right-click saving, and are hidden when printing. Because the repository is public, a determined person could still find how the cards are made. Truly hidden rare cards would need accounts and a server (a future "nice to have").
