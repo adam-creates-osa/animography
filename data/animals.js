@@ -1439,11 +1439,11 @@ window.ANIMALS = [
     },
     "wiki": "Puma_concolor",
     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/747830974/medium.jpg",
-      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/747830974/large.jpg",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/157098031/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/157098031/large.jpg",
       "author": "Carrie Seltzer",
       "license": "CC BY",
-      "page": "https://www.inaturalist.org/photos/747830974",
+      "page": "https://www.inaturalist.org/photos/157098031",
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
