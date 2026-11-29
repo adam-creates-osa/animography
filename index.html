@@ -34,9 +34,12 @@
   <main>
     <!-- HOME: bold green front with three buttons -->
     <section id="screen-home" class="screen">
+      <!-- Lento's greeting, Animal of the Day and picture buttons are filled in by js/home.js -->
+      <div id="home-greeting"></div>
       <h1 class="title">Animography</h1>
       <p class="tagline" data-i18n="tagline"></p>
-      <nav class="big-buttons">
+      <div id="home-aotd"></div>
+      <nav class="big-buttons pic-buttons" id="home-buttons">
         <a href="#/animals" class="big-btn" data-i18n="animals"></a>
         <a href="#/geography" class="big-btn" data-i18n="geography"></a>
         <a href="#/games" class="big-btn" data-i18n="gamesBtn"></a>
@@ -47,8 +50,8 @@
         <a href="#/sightings">👀 <span data-i18n="sightingsTitle"></span></a>
         <a href="#/badges">🏅 <span data-i18n="badgesTitle"></span></a>
         <a href="#/binders">📒 <span data-i18n="myBinders"></span></a>
-        <a href="#/compare">⚖️ <span data-i18n="compareTitle"></span></a>
       </nav>
+      <div id="home-credits"></div>
     </section>
 
     <!-- ANIMALS: search screen -->
@@ -141,6 +144,7 @@
   <script src="data/sizes.js"></script>
   <script src="data/hope.js"></script>
   <script src="data/chat.js"></script>
+  <script src="data/home.js"></script>
   <script src="js/i18n.js"></script>
   <script src="js/storage.js"></script>
   <script src="js/trivia.js"></script>
@@ -155,6 +159,7 @@
   <script src="js/animal-chat.js"></script>
   <script src="js/geography.js"></script>
   <script src="js/mascot.js"></script>
+  <script src="js/home.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>

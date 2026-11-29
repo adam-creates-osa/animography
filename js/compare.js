@@ -153,7 +153,7 @@ function renderCompare(idA, idB) {
     return el("a", { href: `#/compare/${x}/${y}`, class: "chip" }, `${ax.emoji} ${ax.name[currentLang]} vs ${ay.emoji} ${ay.name[currentLang]}`);
   }));
   box.replaceChildren(
-    el("a", { href: "#/", class: "back" }, t("back")),
+    el("a", { href: "#/games", class: "back" }, t("backGames")),
     el("h2", { class: "screen-title" }, "⚖️ " + t("compareTitle")),
     el("p", { class: "note" }, t("compareIntro")),
     el("div", { class: "cmp-pickers" },

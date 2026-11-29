@@ -20,7 +20,11 @@ function renderGames() {
       tile("#/memory", "🧠", t("memoryTitle"), t("gameMemoryDesc"),
         d.memory?.played ? fill(t("memoryPlayed"), { n: d.memory.played }) : ""),
       tile("#/mapdrop", "🗺️", t("mapDropTitle"), t("gameMapDesc"),
-        d.mapDrop?.played ? fill(t("memoryPlayed"), { n: d.mapDrop.played }) : ""))
+        d.mapDrop?.played ? fill(t("memoryPlayed"), { n: d.mapDrop.played }) : "")),
+    // Tools: interactive, but not games (no points)
+    el("h3", { class: "games-sub" }, "🛠️ " + t("toolsTitle")),
+    el("div", { class: "game-grid tools-grid" },
+      tile("#/compare", "⚖️", t("compareTitle"), t("gameCompareDesc")))
   );
 }
 
