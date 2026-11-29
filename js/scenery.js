@@ -237,3 +237,55 @@ const JG_PARROT = `<svg viewBox="0 0 60 30" xmlns="http://www.w3.org/2000/svg" f
   sky.append(part("jg-parrot p1", JG_PARROT), part("jg-parrot p2", JG_PARROT));
   document.body.prepend(left, right, sky);
 })();
+
+// ===== Jungle canopy: leaves along the top of the page, with vines hanging down =====
+// It sits behind the top bar and the page (so nothing is covered or blocked) and scrolls away with the page.
+const CANOPY_TILE = `<svg xmlns="http://www.w3.org/2000/svg" width="240" height="72" viewBox="0 0 240 72">
+<path d="M0 0H240V14Q228 26 210 16Q194 28 176 15Q158 27 140 15Q122 28 104 15Q86 26 68 15Q50 27 32 15Q16 25 0 14Z" fill="#1f7a3a"/>
+<g fill="#2f9e44"><ellipse cx="14" cy="28" rx="7" ry="17" transform="rotate(18 14 28)"/><ellipse cx="62" cy="30" rx="8" ry="19" transform="rotate(-14 62 30)"/>
+<ellipse cx="118" cy="27" rx="7" ry="16" transform="rotate(10 118 27)"/><ellipse cx="170" cy="31" rx="8" ry="20" transform="rotate(-20 170 31)"/><ellipse cx="222" cy="27" rx="7" ry="16" transform="rotate(15 222 27)"/></g>
+<g fill="#40c057"><ellipse cx="38" cy="24" rx="6" ry="13" transform="rotate(-25 38 24)"/><ellipse cx="90" cy="25" rx="6" ry="14" transform="rotate(22 90 25)"/>
+<ellipse cx="146" cy="23" rx="6" ry="12" transform="rotate(-18 146 23)"/><ellipse cx="196" cy="25" rx="6" ry="14" transform="rotate(25 196 25)"/></g>
+<g fill="#51cf66"><ellipse cx="26" cy="40" rx="5" ry="10" transform="rotate(-8 26 40)"/><ellipse cx="132" cy="41" rx="5" ry="11" transform="rotate(12 132 41)"/><ellipse cx="208" cy="42" rx="5" ry="10" transform="rotate(-10 208 42)"/></g>
+<g stroke="#1d6b33" stroke-width="1.4" opacity="0.55" fill="none"><path d="M14 13V44M62 13V48M118 13V42M170 13V50M222 13V42"/></g>
+</svg>`;
+
+// A vine of a given length (pixels), with leaves along it and a little bunch at the end
+function canopyVine(len) {
+  let d = "M15 0", leaves = "";
+  for (let y = 0, i = 0; y < len; y += 30, i++) {
+    const x = i % 2 ? 21 : 9;
+    d += ` Q${x} ${y + 15} 15 ${Math.min(y + 30, len)}`;
+    if (y > 8 && y < len - 10) {
+      const side = i % 2 ? 1 : -1;
+      leaves += `<ellipse cx="${15 + side * 7}" cy="${y + 12}" rx="7" ry="4" fill="${i % 3 ? "#40c057" : "#2f9e44"}" transform="rotate(${side * 30} ${15 + side * 7} ${y + 12})"/>`;
+    }
+  }
+  const end = `<ellipse cx="9" cy="${len}" rx="6" ry="10" fill="#37b24d" transform="rotate(25 9 ${len})"/><ellipse cx="21" cy="${len + 2}" rx="6" ry="10" fill="#2f9e44" transform="rotate(-25 21 ${len + 2})"/>`;
+  return `<svg viewBox="0 0 30 ${len + 14}" xmlns="http://www.w3.org/2000/svg" focusable="false"><path d="${d}" stroke="#2b8a3e" stroke-width="3" fill="none" stroke-linecap="round"/>${leaves}${end}</svg>`;
+}
+
+(function buildCanopy() {
+  const box = document.createElement("div");
+  box.className = "canopy"; box.setAttribute("aria-hidden", "true");
+  const strip = document.createElement("div");
+  strip.className = "canopy-strip";
+  strip.style.backgroundImage = `url("data:image/svg+xml,${encodeURIComponent(CANOPY_TILE)}")`;
+  box.append(strip);
+  // where the vines hang (from the left edge, in % of the screen) and how long they are; "big" ones only on wider screens
+  const vines = [
+    { x: 11, len: 150, big: true }, { x: 20, len: 85, big: true }, { x: 33, len: 40 }, { x: 47, len: 28, big: true },
+    { x: 62, len: 50 }, { x: 76, len: 95, big: true }, { x: 88, len: 135 }, { x: 97, len: 190, big: true }
+  ];
+  vines.forEach((v, i) => {
+    const d = document.createElement("div");
+    d.className = "canopy-vine" + (v.big ? " vine-big" : "");
+    d.style.left = v.x + "%";
+    d.style.height = (v.len + 14) + "px";
+    d.style.animationDuration = (5 + (i % 3) * 1.5) + "s";
+    d.style.animationDelay = (-i * 0.9) + "s";
+    d.innerHTML = canopyVine(v.len);
+    box.append(d);
+  });
+  document.body.prepend(box);
+})();
