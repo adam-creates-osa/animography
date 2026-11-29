@@ -1333,3 +1333,95 @@ main {
 .scene-banana svg { transform: scaleX(-1); }
 .scene-banana { right: 0; }
 @media (max-width: 639px) { #screen-home { padding-bottom: 70px; } }
+
+/* ===== Jungle on the sides (js/scenery.js): only on wide screens where there's empty space ===== */
+.jungle, .jungle-sky { display: none; }
+.jungle { position: fixed; top: 130px; bottom: 0; width: 210px; z-index: 0; pointer-events: none; }
+.jungle-left { left: 0; }
+.jungle-right { right: 0; transform: scaleX(-1); }          /* the right side is a mirror of the left layout… */
+.jungle-right > div:not(.jg-trunk):not(.jg-vine):not(.jg-branch):not(.jg-leaves) > svg { transform: scaleX(-1); } /* …but the animals face the right way */
+.jungle > div { position: absolute; }
+.jungle svg { display: block; width: 100%; height: 100%; overflow: visible; }
+
+.jg-trunk {
+  left: 8px; top: -20px; bottom: 0; width: 34px; border-radius: 14px 14px 0 0;
+  background: repeating-linear-gradient(170deg, #7a5230 0 14px, #6b4728 14px 18px), #7a5230;
+  box-shadow: inset -6px 0 0 rgba(0,0,0,0.12);
+}
+.jg-vine { width: 40px; height: 360px; top: -10px; }
+.jg-vine-1 { left: 150px; } .jg-vine-2 { left: 160px; height: 300px; }
+.jg-branch { left: 30px; width: 170px; height: 38px; }
+.jg-leaves { width: 150px; height: 84px; left: 34px; }
+
+/* left side */
+.jg-branch-l1 { top: 24%; }
+.jg-toucan { top: calc(24% - 86px); left: 70px; width: 96px; height: 88px; }
+.jg-leaves-l1 { top: calc(52% - 30px); }
+.jg-frog { top: calc(52% - 40px); left: 52px; width: 100px; height: 58px; }
+.jg-morpho { top: 40%; left: 120px; width: 46px; height: 34px; animation: flutter 9s ease-in-out infinite; }
+.jg-leaves-l2 { top: 74%; left: 30px; }
+
+/* right side (positions are mirrored, so "left" here means "from the right edge") */
+.jg-branch-r1 { top: 16%; }
+.jg-macaw { top: calc(16% - 66px); left: 92px; width: 62px; height: 118px; }
+.jg-branch-r2 { top: 44%; }
+.jg-monkey { top: calc(44% + 14px); left: 66px; width: 84px; height: 142px; transform-origin: 40% 0; animation: swing 5s ease-in-out infinite; }
+.jg-heliconia { top: 68%; left: 120px; width: 52px; height: 124px; }
+.jg-hummer { top: calc(68% + 4px); left: 64px; width: 56px; height: 40px; animation: hover 2.4s ease-in-out infinite; }
+.jg-leaves-r1 { top: 82%; left: 30px; }
+
+/* the sky: two parrots fly across now and then (behind the page content) */
+.jungle-sky { position: fixed; top: 70px; left: 0; right: 0; height: 80px; z-index: 0; pointer-events: none; overflow: hidden; }
+.jg-parrot { position: absolute; width: 46px; height: 24px; left: 0; animation: fly 48s linear infinite; }
+.jg-parrot.p1 { top: 14px; } .jg-parrot.p2 { top: 34px; animation-delay: -1.2s; }
+
+@keyframes flutter {
+  0%, 100% { transform: translate(0, 0) rotate(-8deg); }
+  25% { transform: translate(-30px, -40px) rotate(6deg); }
+  50% { transform: translate(-10px, -80px) rotate(-4deg); }
+  75% { transform: translate(20px, -30px) rotate(8deg); }
+}
+.jg-wl, .jg-wr { animation: wings 0.5s ease-in-out infinite alternate; }
+.jg-wl { transform-origin: 30px 22px; } .jg-wr { transform-origin: 30px 22px; }
+@keyframes wings { from { transform: scaleX(1); } to { transform: scaleX(0.35); } }
+@keyframes swing { 0%, 100% { transform: rotate(5deg); } 50% { transform: rotate(-5deg); } }
+@keyframes hover { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(-4px, -6px); } }
+.jg-wing { transform-origin: 34px 22px; animation: buzz 0.08s linear infinite alternate; }
+@keyframes buzz { from { transform: rotate(0deg); } to { transform: rotate(-40deg); } }
+.jg-flap { transform-origin: 30px 16px; animation: flap 0.45s ease-in-out infinite alternate; }
+@keyframes flap { from { transform: scaleY(1); } to { transform: scaleY(-0.6); } }
+@keyframes fly {
+  0% { transform: translateX(-80px); } 60% { transform: translateX(calc(100vw + 80px)); } 100% { transform: translateX(calc(100vw + 80px)); }
+}
+
+/* computer screens with room at the sides */
+@media (min-width: 1280px) {
+  .jungle, .jungle-sky { display: block; }
+}
+/* very wide screens: a bit bigger */
+@media (min-width: 1600px) {
+  .jungle { width: 260px; }
+  .jungle > div:not(.jg-trunk) { scale: 1.15; transform-origin: 0 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .jg-morpho, .jg-monkey, .jg-hummer, .jg-wl, .jg-wr, .jg-wing, .jg-flap { animation: none; }
+  .jungle-sky { display: none !important; }
+}
+.jg-leaves-l2 { top: 66%; }
+.jg-heliconia { top: 57%; }
+.jg-hummer { top: calc(57% + 4px); }
+.jg-leaves-r1 { top: 74%; }
+/* keep the animals apart on shorter screens (each one has a minimum distance from the top) */
+.jg-branch-l1 { top: max(26%, 230px); }
+.jg-toucan { top: calc(max(26%, 230px) - 86px); }
+.jg-morpho { top: max(42%, 300px); }
+.jg-leaves-l1 { top: calc(max(56%, 400px) - 30px); }
+.jg-frog { top: calc(max(56%, 400px) - 40px); }
+.jg-leaves-l2 { top: max(72%, 490px); }
+.jg-heliconia { top: max(64%, 450px); }
+.jg-hummer { top: calc(max(64%, 450px) + 4px); }
+.jg-leaves-r1 { top: max(80%, 570px); }
+.jg-branch-l1 { top: max(26%, 262px); }
+.jg-toucan { top: calc(max(26%, 262px) - 86px); }
+.jg-morpho { top: max(42%, 335px); }
