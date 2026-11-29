@@ -295,6 +295,7 @@ function showScreen() {
   else if (route === "binders") { id = "screen-binders"; renderBinders(); }
   else if (route === "trade") { id = "screen-cards"; renderTrade(); }
   else if (route === "sets") { id = "screen-cards"; renderSets(); }
+  else if (route === "exclusive") { id = "screen-cards"; renderExclusive(); }
   else if (route === "badges") { id = "screen-badges"; renderBadges(); }
   else if (route === "games") { id = "screen-games"; renderGames(); }
   else if (route === "memory") { id = "screen-games"; renderMemory(); }

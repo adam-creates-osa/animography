@@ -149,6 +149,11 @@ Typing that code on another phone or computer loads their progress. No emails, r
 - `js/account.js` is the profile page and the syncing. Explorer names come from the word lists in both files (keep them the same).
 - Free plan: 500,000 database actions a month. Each save uses about 3, and the site waits 15 seconds after a change before saving.
 
+**Exclusive cards (site owner only):** in Vercel → Settings → Environment Variables, add `ADMIN_CODE` with the owner's secret code, then redeploy.
+The server recognises the owner by that code (not by explorer name, because names can repeat). The owner gets a "Make exclusive cards"
+button in My Cards; the cards (and their photos) are stored in the database and appear in the owner's "Exclusive cards" pocket.
+Every other player has the pocket too, but it stays empty.
+
 **Setup (once):** Vercel → your project → Storage → Create Database → Upstash (Redis) → Free plan → connect it to the project → Redeploy.
 
 ## 8. Good to know

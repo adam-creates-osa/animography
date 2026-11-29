@@ -7,7 +7,11 @@
 //   { action: "create", name, save }                 -> makes a new profile and a secret code
 //   { action: "load",   code }                       -> gives back that profile's progress
 //   { action: "save",   code, save, baseUpdatedAt }  -> stores new progress
+//   { action: "ex-list" | "ex-save" | "ex-delete", code, ... } -> exclusive cards (only the site owner)
 // No emails, no real names, no passwords: just an explorer name + a secret code.
+//
+// The site owner is recognised by their SECRET CODE (not their explorer name, because names can repeat).
+// Put your code in Vercel > Settings > Environment Variables as ADMIN_CODE. Never put it in this file!
 // The database only keeps a scrambled (hashed) version of each code, never the code itself.
 
 const crypto = require("crypto");
@@ -15,7 +19,10 @@ const crypto = require("crypto");
 const URL_ = process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL;
 const TOKEN = process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN;
 
-const MAX_SAVE_BYTES = 150 * 1024;   // biggest progress file we accept (150 KB)
+const ADMIN_HASH = process.env.ADMIN_CODE ? hashCode(cleanCode(process.env.ADMIN_CODE)) : "";
+const MAX_SAVE_BYTES = 150 * 1024;
+const MAX_EX_CARDS = 60;             // how many exclusive cards the owner can make
+const MAX_PHOTO_BYTES = 260 * 1024;  // biggest uploaded photo (the site shrinks photos before sending)   // biggest progress file we accept (150 KB)
 const LIMIT_PER_MINUTE = 30;         // requests per minute from one internet address
 const BAD_CODE_LIMIT = 15;           // wrong codes allowed per hour from one address
 
@@ -55,6 +62,29 @@ function cleanCode(code) {
   return String(code || "").toUpperCase().replace(/[^A-Z0-9]+/g, "-").replace(/^-|-$/g, "");
 }
 function hashCode(code) { return crypto.createHash("sha256").update("animography:" + code).digest("hex"); }
+
+function isAdmin(code) {
+  if (!ADMIN_HASH) return false;
+  const a = Buffer.from(hashCode(code)), b = Buffer.from(ADMIN_HASH);
+  return a.length === b.length && crypto.timingSafeEqual(a, b);
+}
+
+const RARITY_NAMES = ["common", "rare", "special", "secretRare"];
+const str = (v, max) => typeof v === "string" ? v.trim().slice(0, max) : "";
+// Check an exclusive card before saving it. Returns the clean card, or null if something's wrong.
+function cleanCard(c) {
+  if (!c || typeof c !== "object") return null;
+  const animalId = str(c.animalId, 80);
+  if (!/^[a-z0-9-]+$/.test(animalId) || !RARITY_NAMES.includes(c.rarity)) return null;
+  const p = c.photo || {};
+  let photo;
+  if (p.type === "upload" && typeof p.data === "string" && /^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(p.data)
+      && Buffer.byteLength(p.data) <= MAX_PHOTO_BYTES) photo = { type: "upload", data: p.data };
+  else if (p.type === "link" && typeof p.url === "string" && /^https:\/\/[^\s"'<>]+$/.test(p.url) && p.url.length <= 600) photo = { type: "link", url: p.url };
+  else return null;
+  photo.credit = str(p.credit, 80);
+  return { animalId, rarity: c.rarity, title: str(c.title, 40), note: str(c.note, 140), photo };
+}
 
 // Talk to the Upstash database through its web (REST) address
 async function redis(commands) {
@@ -98,6 +128,7 @@ module.exports = async function handler(req, res) {
     if (await tooMany(`rl:${ip}:${Math.floor(Date.now() / 60000)}`, LIMIT_PER_MINUTE, 120)) return send(res, 429, { error: "slow-down" });
 
     const { action } = body;
+    if (typeof action !== "string") return send(res, 400, { error: "bad-action" });
     const saveText = body.save === undefined ? null : JSON.stringify(body.save);
     if (saveText && Buffer.byteLength(saveText) > MAX_SAVE_BYTES) return send(res, 413, { error: "too-big" });
     if (saveText && (typeof body.save !== "object" || Array.isArray(body.save) || body.save === null)) return send(res, 400, { error: "bad-save" });
@@ -115,7 +146,7 @@ module.exports = async function handler(req, res) {
       return send(res, 500, { error: "try-again" });
     }
 
-    if (action === "load" || action === "save") {
+    if (action === "load" || action === "save" || action.startsWith("ex-")) {
       const code = cleanCode(body.code);
       const badKey = `bad:${ip}:${Math.floor(Date.now() / 3600000)}`;
       const [badCount] = await redis([["GET", badKey]]);
@@ -129,7 +160,45 @@ module.exports = async function handler(req, res) {
       }
       const rec = JSON.parse(raw);
 
-      if (action === "load") return send(res, 200, { name: rec.name, save: rec.save, updatedAt: rec.updatedAt });
+      if (action === "load") return send(res, 200, { name: rec.name, save: rec.save, updatedAt: rec.updatedAt, admin: isAdmin(code) });
+
+      // ----- exclusive cards (owner only) -----
+      if (action.startsWith("ex-")) {
+        if (!isAdmin(code)) return send(res, 403, { error: "not-owner" });
+        const [idxRaw] = await redis([["GET", "excards:index"]]);
+        const index = idxRaw ? JSON.parse(idxRaw) : [];
+        if (action === "ex-list") {
+          if (!index.length) return send(res, 200, { cards: [] });
+          const raws = await redis(index.map(id => ["GET", "excard:" + id]));
+          return send(res, 200, { cards: raws.filter(Boolean).map(r => JSON.parse(r)) });
+        }
+        if (action === "ex-save") {
+          const card = cleanCard(body.card);
+          if (!card) return send(res, 400, { error: "bad-card" });
+          let id = /^[a-z0-9]{6,20}$/.test(String(body.card.id || "")) && index.includes(body.card.id) ? body.card.id : null;
+          let number, made = Date.now();
+          if (id) {                                   // editing: keep the card's number
+            const [oldRaw] = await redis([["GET", "excard:" + id]]);
+            const old = oldRaw ? JSON.parse(oldRaw) : {};
+            number = old.number; made = old.made || made;
+          } else {                                    // new card: next number (numbers never repeat, even after deleting)
+            if (index.length >= MAX_EX_CARDS) return send(res, 400, { error: "too-many" });
+            id = crypto.randomBytes(6).toString("hex");
+            index.push(id);
+            [number] = await redis([["INCR", "excards:counter"]]);
+          }
+          const full = { ...card, id, number, made };
+          await redis([["SET", "excard:" + id, JSON.stringify(full)], ["SET", "excards:index", JSON.stringify(index)]]);
+          return send(res, 200, { card: full });
+        }
+        if (action === "ex-delete") {
+          const id = String(body.id || "");
+          if (!index.includes(id)) return send(res, 404, { error: "no-card" });
+          await redis([["DEL", "excard:" + id], ["SET", "excards:index", JSON.stringify(index.filter(x => x !== id))]]);
+          return send(res, 200, { ok: true });
+        }
+        return send(res, 400, { error: "bad-action" });
+      }
 
       // save: if the profile changed on another device since this device last synced, don't overwrite it
       if (!body.force && Number(body.baseUpdatedAt) !== rec.updatedAt) {

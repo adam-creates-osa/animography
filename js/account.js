@@ -75,13 +75,17 @@ const Account = {
     if (!a) return;
     const res = await this.call({ action: "load", code: a.code });
     if (!res.ok) { this.setStatus(res.status === 404 && res.data.error === "no-profile" ? "lost" : "offline"); return; }
+    if (!!res.data.admin !== !!a.admin) {               // the site owner gets the card maker
+      this.set({ ...this.get(), admin: !!res.data.admin });
+      if (typeof Exclusive !== "undefined") Exclusive.ownerChanged();
+    }
     if (res.data.updatedAt === a.syncedAt) {          // nothing new online
       if (a.dirty) this.push(); else this.setStatus("synced");
       return;
     }
     if (!a.dirty) {                                    // new progress from another device, and nothing new here: take it
       this.replaceLocal(res.data.save);
-      this.set({ ...a, name: res.data.name, syncedAt: res.data.updatedAt, dirty: false });
+      this.set({ ...this.get(), name: res.data.name, syncedAt: res.data.updatedAt, dirty: false });
       this.setStatus("synced");
       refreshAfterSync();
     } else {                                           // both changed: ask which one to keep
@@ -121,8 +125,9 @@ const Account = {
   applyLogin(code, data) {
     this.backupLocal();
     this.replaceLocal(data.save);
-    this.set({ code: cleanCode(code), name: data.name, syncedAt: data.updatedAt, dirty: false });
+    this.set({ code: cleanCode(code), name: data.name, syncedAt: data.updatedAt, dirty: false, admin: !!data.admin });
     profileView.typed = ""; profileView.error = "";
+    if (typeof Exclusive !== "undefined") Exclusive.ownerChanged();
     this.setStatus("synced");
     refreshAfterSync();
   },
@@ -132,6 +137,7 @@ const Account = {
     if (a && a.dirty) await this.push();
     if (this.get() && this.get().dirty) return false;   // couldn't upload: don't erase anything
     this.set(null);
+    if (typeof Exclusive !== "undefined") Exclusive.clear();     // exclusive cards leave with their owner
     this.replaceLocal({ mascot: Store.load().mascot }); // a fresh start for the next explorer (Lento doesn't re-introduce himself)
     this.setStatus("idle");
     refreshAfterSync();
