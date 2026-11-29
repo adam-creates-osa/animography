@@ -434,6 +434,8 @@ const INAT = (id, ext = "jpg") => ({ url: `https://inaturalist-open-data.s3.amaz
   large: `https://inaturalist-open-data.s3.amazonaws.com/photos/${id}/large.${ext}`, author: "iNaturalist user", source: "iNaturalist",
   page: `https://www.inaturalist.org/photos/${id}` });
 window.PHOTO_UPDATES = {
+  // Google Images thumbnail (small, and Google can change or remove these links). Original page unknown.
+  "guanacaste-hummingbird": { url: "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYPNWTdtSJWIwsDFx6Kz6XGMMHnRe6_4pKMzQeTOaf6MNrja0akZ39ksMNkRw", author: "Unknown (found on Google Images)", source: "", page: "" },
   "harris-rice-water-rat": { url: "https://www.mammaldiversity.org/mil-images/6595.webp", author: "Mammal Images Library", source: "Mammal Diversity Database", page: "https://www.mammaldiversity.org/" },
   "talamancan-shrew": { ...INAT(342828742, "jpeg") },
   "rodriguez-harvest-mouse": { url: "https://8costarica.weebly.com/uploads/4/8/9/0/48900699/95997_orig.jpg", author: "8costarica.weebly.com", source: "", page: "https://8costarica.weebly.com/" },
