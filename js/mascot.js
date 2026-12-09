@@ -219,20 +219,38 @@ const Mascot = (() => {
 
     // a) personal codes earned in trivia
     const mine = m.codes.find(c => clean(c.code) === code);
-    let reward = null;
     if (mine) {
       if (mine.used) return msg(T().codeUsed);
-      mine.used = true; reward = mine.reward;
-    } else {
-      // b) developer codes (stored as scrambled "hashes", see tools/code-maker.html)
-      const hash = sha256(CODE_SALT + code);
-      const dev = (window.SECRET_CODES || []).find(c => c.hash === hash);
-      if (!dev) return msg(T().codeWrong);
-      if (m.redeemed.includes(hash)) return msg(T().codeUsed);
-      if (dev.expires && new Date() > new Date(dev.expires + "T23:59:59")) return msg(T().codeExpired);
-      m.redeemed.push(hash); reward = dev.reward;
+      mine.used = true;
+      return finish(d, grant(d, mine.reward), result, msg);
     }
-    const got = grant(d, reward);
+    // b) developer codes (stored as scrambled "hashes", see tools/code-maker.html)
+    const hash = sha256(CODE_SALT + code);
+    const dev = (window.SECRET_CODES || []).find(c => c.hash === hash);
+    if (!dev) return msg(T().codeWrong);
+    if (dev.expires && new Date() > new Date(dev.expires + "T23:59:59")) return msg(T().codeExpired);
+
+    // Logged in: the server checks the code is used only once per account (on any device)
+    if (typeof Account !== "undefined" && Account.loggedIn()) {
+      const got = grant(d, dev.reward);              // pick the reward first (it's only saved if the server says OK)
+      msg("⏳ " + T().codeChecking);
+      Account.call({ action: "code-redeem", code: Account.get().code, hash, card: got.animal ? got.animal.id : "" }).then(res => {
+        if (!res.ok) return msg(res.data.error === "code-used" ? T().codeUsedAccount : res.status === 0 ? T().codeOffline : errorText(res.data, res.status));
+        if (!m.redeemed.includes(hash)) m.redeemed.push(hash);
+        finish(d, got, result, msg);
+      });
+      return;
+    }
+    // Not logged in: once on this device. Cards from codes are remembered, so if a profile is made later,
+    // the server knows they came from a secret code.
+    if (m.redeemed.includes(hash)) return msg(T().codeUsed);
+    m.redeemed.push(hash);
+    const got = grant(d, dev.reward);
+    if (got.animal) m.codeCards = [...(m.codeCards || []), { hash, card: got.animal.id }].slice(-200);
+    finish(d, got, result, msg);
+  }
+
+  function finish(d, got, result, msg) {
     Store.save(d);
     updateCounters();
     if (got.points) msg(say("gotPoints", { n: got.points }), el("div", { class: "mascot-prize" }, `+${got.points} ⭐`));

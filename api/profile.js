@@ -11,6 +11,11 @@
 //   { action: "trade-create" | "trade-view" | "trade-accept" | "trade-cancel" | "trade-board" | "trade-mine", code, ... }
 //   { action: "inbox-ack", code, ids } -> this device got the cards from trades
 //   { action: "delete", code } -> delete the profile and everything in it
+//   { action: "code-redeem", code, hash, card, device } -> use a secret code (once per account)
+//
+// Secret code cards: a card that came from a secret code can only be traded to an account that was NOT made
+// on the same device, or back to the account that used the code. Devices that were ever logged into the
+// site owner's account (ADMIN_CODE) don't have these limits.
 // No emails, no real names, no passwords: just an explorer name + a secret code.
 //
 // The site owner is recognised by their SECRET CODE (not their explorer name, because names can repeat).
@@ -124,7 +129,50 @@ function send(res, status, body) {
 }
 
 
-const PROFILE_ACTIONS = new Set(["load", "save", "inbox-ack", "delete"]);
+// ===== Secret code cards =====
+const DEVICE_ID = /^[a-f0-9]{16,40}$/;
+function deviceOf(body) { const d = String(body.device || ""); return DEVICE_ID.test(d) ? d : ""; }
+async function isOwnerDevice(dev) {
+  if (!dev) return false;
+  const [n] = await redis([["SISMEMBER", "ownerdevices", dev]]);
+  return Number(n) === 1;
+}
+// Copies of a card that came from secret codes: [{ dev, owner }, ...]
+async function getTags(hash, cardId) {
+  const [raw] = await redis([["HGET", "tags:" + hash, cardId]]);
+  try { return raw ? JSON.parse(raw) : []; } catch (e) { return []; }
+}
+function setTagsCommand(hash, cardId, list) {
+  return list.length ? ["HSET", "tags:" + hash, cardId, JSON.stringify(list)] : ["HDEL", "tags:" + hash, cardId];
+}
+// Which copy leaves when a player gives away 1 card: a normal copy if they have one, otherwise a secret code copy
+async function tagForGiving(hash, cardId, ownedBefore) {
+  const all = await getTags(hash, cardId);
+  const tags = all.slice(0, Math.max(0, ownedBefore));    // copies used up elsewhere (e.g. Lento trades) don't count
+  let tag = null;
+  if (ownedBefore - tags.length < 1) tag = tags.pop() || null;   // no normal copy left: a secret code copy goes
+  if (tags.length !== all.length) await redis([setTagsCommand(hash, cardId, tags)]);
+  return tag;
+}
+// Can a secret code card go to this account?
+async function tagAllows(tag, toHash, toDev) {
+  if (!tag) return true;
+  if (toHash === tag.owner) return true;                 // back to the account that used the code
+  if (!tag.dev || !toDev || toDev !== tag.dev) return true;  // an account made on a different device
+  return isOwnerDevice(tag.dev);                         // the owner's devices have no limits
+}
+async function addTag(hash, cardId, tag) {
+  if (!tag) return;
+  const tags = await getTags(hash, cardId);
+  tags.push(tag);
+  await redis([setTagsCommand(hash, cardId, tags)]);
+}
+async function profileDev(hash) {
+  const [raw] = await redis([["GET", "profile:" + hash]]);
+  try { return raw ? (JSON.parse(raw).dev || "") : ""; } catch (e) { return ""; }
+}
+
+const PROFILE_ACTIONS = new Set(["load", "save", "inbox-ack", "delete", "code-redeem"]);
 const NORMAL_ID = /^[a-z0-9-]{2,60}$/;
 const EX_ID = /^ex:[a-f0-9]{12}$/;
 const MAX_OPEN_OFFERS = 10;   // open trade offers per player
@@ -188,7 +236,7 @@ async function after(P, extra) {
 async function offerView(o, P) {
   const exIds = [o.give, o.want && o.want.id].filter(x => x && x.startsWith("ex:")).map(x => x.slice(3));
   return { code: o.code, fromName: o.fromName, give: o.give, want: o.want, public: o.public, created: o.created,
-    mine: !!P && o.from === P.hash, exDefs: exIds.length ? await defsFor(exIds) : [] };
+    mine: !!P && o.from === P.hash, fromCode: !!o.tag, exDefs: exIds.length ? await defsFor(exIds) : [] };
 }
 
 // ===== Trading between players =====
@@ -205,16 +253,18 @@ async function tradeAction(action, body, P, res) {
     const [open] = await redis([["SCARD", "myoffers:" + P.hash]]);
     if (open >= MAX_OPEN_OFFERS) return send(res, 400, { error: "too-many-offers" });
     if (give.startsWith("ex:") && !(await defsFor([give.slice(3)])).length) return send(res, 400, { error: "bad-card" });
+    const ownedBefore = give.startsWith("ex:") ? 0 : Number((((P.rec.save || {}).cards || {})[give]) || 0);
     const err = await takeCard(P, give, body.baseUpdatedAt);     // the card waits safely with the offer
     if (err) return send(res, err === "changed-elsewhere" ? 409 : 400, { error: err });
+    const tag = give.startsWith("ex:") ? null : await tagForGiving(P.hash, give, ownedBefore);   // a secret code copy?
     let tcode = "";
     for (let tries = 0; tries < 8 && !tcode; tries++) {
       const c = Array.from({ length: 6 }, () => TRADE_LETTERS[crypto.randomInt(TRADE_LETTERS.length)]).join("");
-      const offer = { code: c, from: P.hash, fromName: P.name, give, want, public: !!body.public, created: Date.now() };
+      const offer = { code: c, from: P.hash, fromName: P.name, give, want, public: !!body.public, created: Date.now(), tag };
       const [ok] = await redis([["SET", "offer:" + c, JSON.stringify(offer), "NX"]]);
       if (ok === "OK") tcode = c;
     }
-    if (!tcode) { await redis(giveCommands(P.hash, give, { type: "returned", card: give })); return send(res, 500, { error: "try-again" }); }
+    if (!tcode) { await addTag(P.hash, give, tag); await redis(giveCommands(P.hash, give, { type: "returned", card: give })); return send(res, 500, { error: "try-again" }); }
     const cmds = [["SADD", "myoffers:" + P.hash, tcode]];
     if (body.public) cmds.push(["LPUSH", "board", tcode], ["LTRIM", "board", 0, BOARD_SIZE - 1]);
     await redis(cmds);
@@ -255,6 +305,7 @@ async function tradeAction(action, body, P, res) {
     if (o.from !== P.hash) return send(res, 403, { error: "not-yours" });
     const [gone] = await redis([["DEL", "offer:" + c]]);
     if (!gone) return send(res, 404, { error: "no-offer" });
+    await addTag(P.hash, o.give, o.tag || null);
     await redis([["SREM", "myoffers:" + P.hash, c], ["LREM", "board", 0, c], ...giveCommands(P.hash, o.give, { type: "returned", card: o.give })]);
     return send(res, 200, await after(P, { cancelled: c }));
   }
@@ -276,13 +327,27 @@ async function tradeAction(action, body, P, res) {
       if (Number(body.baseUpdatedAt) !== P.rec.updatedAt) return send(res, 409, { error: "changed-elsewhere" });
       if (!(((P.rec.save || {}).cards || {})[back] > 0)) return send(res, 400, { error: "no-card" });
     }
+    // Secret code cards can't go to another account made on the same device
+    if (!(await tagAllows(o.tag, P.hash, P.rec.dev))) return send(res, 403, { error: "code-card" });
+    let backTag = null, backOwned = 0;
+    if (back && !back.startsWith("ex:")) {
+      backOwned = Number(((P.rec.save || {}).cards || {})[back] || 0);
+      const tags = (await getTags(P.hash, back)).slice(0, backOwned);
+      if (backOwned - tags.length < 1 && tags.length) {            // only secret code copies left: check the other player
+        if (!(await tagAllows(tags[tags.length - 1], o.from, await profileDev(o.from)))) return send(res, 403, { error: "code-card-back" });
+      }
+    }
     // Claim the offer: only one player can ever get it
     const [claimed] = await redis([["DEL", "offer:" + c]]);
     if (!claimed) return send(res, 404, { error: "no-offer" });
     if (back) {
       const err = await takeCard(P, back, body.baseUpdatedAt);
       if (err) { await redis([["SET", "offer:" + c, raw]]); return send(res, err === "changed-elsewhere" ? 409 : 400, { error: err }); }
+      if (!back.startsWith("ex:")) backTag = await tagForGiving(P.hash, back, backOwned);
     }
+    // a secret code copy keeps its "where it came from" note when it changes hands
+    if (o.tag) await addTag(P.hash, o.give, o.tag);
+    if (backTag) await addTag(o.from, back, backTag);
     await redis([
       ["SREM", "myoffers:" + o.from, c], ["LREM", "board", 0, c],
       ...giveCommands(P.hash, o.give, { type: "got", card: o.give, from: o.fromName, gave: back }),
@@ -385,9 +450,25 @@ module.exports = async function handler(req, res) {
       for (let tries = 0; tries < 5; tries++) {
         const code = newCode();
         const updatedAt = Date.now();
-        const record = JSON.stringify({ name: body.name, save: body.save || {}, updatedAt, created: updatedAt });
+        const dev = deviceOf(body);
+        const record = JSON.stringify({ name: body.name, save: body.save || {}, updatedAt, created: updatedAt, dev });
         const [ok] = await redis([["SET", "profile:" + hashCode(code), record, "NX"]]);
-        if (ok === "OK") return send(res, 200, { code, name: body.name, updatedAt });
+        if (ok === "OK") {
+          // codes used (and cards they gave) on this device before the profile existed now belong to the profile
+          const h = hashCode(code);
+          const m = (body.save && body.save.mascot) || {};
+          const used = (Array.isArray(m.redeemed) ? m.redeemed : []).filter(x => /^[a-f0-9]{64}$/.test(x)).slice(0, 200);
+          const cmds = used.map(x => ["SADD", "codes:" + h, x]);
+          if (!(await isOwnerDevice(dev))) {
+            const byCard = {};
+            for (const cc of (Array.isArray(m.codeCards) ? m.codeCards : []).slice(0, 200)) {
+              if (cc && NORMAL_ID.test(String(cc.card || ""))) (byCard[cc.card] = byCard[cc.card] || []).push({ dev, owner: h });
+            }
+            for (const [cid, list] of Object.entries(byCard)) cmds.push(setTagsCommand(h, cid, list));
+          }
+          if (cmds.length) await redis(cmds);
+          return send(res, 200, { code, name: body.name, updatedAt });
+        }
       }
       return send(res, 500, { error: "try-again" });
     }
@@ -410,6 +491,7 @@ module.exports = async function handler(req, res) {
       const P = { hash, key, rec, admin, name: rec.name };
 
       if (action === "load") {
+        if (admin && deviceOf(body)) await redis([["SADD", "ownerdevices", deviceOf(body)]]);   // this device was logged into the owner's account
         const [ex, inbox] = await Promise.all([getEx(hash), getInbox(hash)]);
         return send(res, 200, { name: rec.name, save: rec.save, updatedAt: rec.updatedAt, admin, ex, inbox,
           exDefs: await defsFor(admin ? null : Object.keys(ex)) });
@@ -423,12 +505,25 @@ module.exports = async function handler(req, res) {
         return send(res, 200, { ok: true });
       }
 
+      // Use a secret code: once per account (devices that were logged into the owner's account have no limit)
+      if (action === "code-redeem") {
+        const h2 = String(body.hash || "");
+        if (!/^[a-f0-9]{64}$/.test(h2)) return send(res, 400, { error: "bad-code" });
+        const dev = deviceOf(body);
+        const ownerDev = await isOwnerDevice(dev);
+        const [added] = await redis([["SADD", "codes:" + hash, h2]]);
+        if (!added && !ownerDev) return send(res, 409, { error: "code-used" });
+        const card = String(body.card || "");
+        if (card && NORMAL_ID.test(card) && !ownerDev) await addTag(hash, card, { dev, owner: hash });
+        return send(res, 200, { ok: true });
+      }
+
       // Delete this profile and everything in it (open trade offers are removed too)
       if (action === "delete") {
         const [codes] = await redis([["SMEMBERS", "myoffers:" + hash]]);
         const cmds = [];
         for (const c of codes || []) cmds.push(["DEL", "offer:" + c], ["LREM", "board", 0, c]);
-        cmds.push(["DEL", key], ["DEL", "exc:" + hash], ["DEL", "inbox:" + hash], ["DEL", "myoffers:" + hash]);
+        cmds.push(["DEL", key], ["DEL", "exc:" + hash], ["DEL", "inbox:" + hash], ["DEL", "myoffers:" + hash], ["DEL", "tags:" + hash], ["DEL", "codes:" + hash]);
         await redis(cmds);
         return send(res, 200, { deleted: true });
       }

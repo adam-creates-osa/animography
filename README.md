@@ -172,7 +172,18 @@ sources, accessibility, every photo credit (made automatically from the animal d
 The words are in `data/grownups.js` — keep the "What does Animography save?" part true if the site ever changes.
 Players can delete their own profile (My Explorer Profile → Delete my profile).
 
+## 7e. Secret codes and accounts
+
+- Logged in: each secret code works **once per account**, on any device (the server remembers it).
+  Not logged in: once on that device.
+- Each account remembers which device it was made on (a random id saved in the browser, not linked to the person).
+- A card that came from a secret code can only be traded to an account that was **not made on the same device**,
+  or back to the account that used the code. Normal copies of the same animal trade freely.
+- Devices that were ever logged into the owner's account (ADMIN_CODE) have no limits: codes can be reused there,
+  and their cards trade freely.
+- Logging out gives the next explorer a fresh start (only "already met Lento" stays).
+
 ## 8. Good to know
 - **Saving:** favorites, points, scores and cards are saved in each visitor's browser (no accounts). They don't move between devices, and someone tech-savvy could edit their points.
-- **Card protection:** cards are built by the website (not image files), have a "© Animography" watermark, block right-click saving, and are hidden when printing. Because the repository is public, a determined person could still find how the cards are made. Truly hidden rare cards would need accounts and a server 
+- **Card protection:** cards are built by the website (not image files), have a "© Animography" watermark, block right-click saving, and are hidden when printing. Because the repository is public, a determined person could still find how the cards are made. Truly hidden rare cards would need accounts and a server (a future "nice to have").
 - **Copyright:** © Animography for the card designs and game. Animal photos belong to their photographers (credited on each animal page, licenses on Wikimedia Commons).

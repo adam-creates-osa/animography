@@ -19,6 +19,7 @@ function tradeNoticeToast(n) {
 function tradeErrorText(res) {
   const e = res.data && res.data.error;
   const map = { "no-offer": "trErrNoOffer", "own-offer": "trErrOwn", "no-card": "trErrNoCard", "too-many-offers": "trErrTooMany",
+                "code-card": "trErrCodeCard", "code-card-back": "trErrCodeCardBack",
                 conflict: "trErrConflict", "changed-elsewhere": "trErrConflict", login: "trLoginFirst" };
   return map[e] ? t(map[e]) : errorText(res.data, res.status);
 }
@@ -196,6 +197,7 @@ function drawOffer(o) {
       el("div", { class: "offer-side" },
         o.want.type === "card" ? smallCard(o.want.id) : el("div", { class: "trade-card trade-card-missing" }, o.want.type === "gift" ? "🎁" : "🎲"),
         el("strong", {}, wantText(o.want)))));
+  if (o.fromCode) box.append(el("p", { class: "note" }, "🔑 " + t("trFromCode")));
   if (o.mine) { box.append(el("p", { class: "note" }, t("trErrOwn"))); return box; }
 
   let back = null, canAccept = true, hint = "";

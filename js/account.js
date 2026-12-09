@@ -14,6 +14,21 @@ const NAME_ADJ = ["Brave", "Clever", "Happy", "Swift", "Curious", "Mighty", "Gen
 const NAME_ANIMAL = ["Toucan", "Jaguar", "Sloth", "Frog", "Macaw", "Tapir", "Ocelot", "Turtle", "Dolphin", "Quetzal",
   "Iguana", "Coati", "Kinkajou", "Hummingbird", "Manatee", "Puma", "Gecko", "Armadillo", "Butterfly", "Whale"];
 
+// A random id for this browser, so the server knows which accounts were made on the same device
+// (used for the secret code card rules). It isn't linked to the person in any way.
+const DEVICE_KEY = "animography.device";
+function deviceId() {
+  try {
+    let id = localStorage.getItem(DEVICE_KEY);
+    if (!/^[a-f0-9]{24}$/.test(id || "")) {
+      const b = new Uint8Array(12); crypto.getRandomValues(b);
+      id = [...b].map(x => x.toString(16).padStart(2, "0")).join("");
+      localStorage.setItem(DEVICE_KEY, id);
+    }
+    return id;
+  } catch (e) { return ""; }
+}
+
 const Account = {
   get() { try { return JSON.parse(localStorage.getItem(ACCOUNT_KEY)) || null; } catch (e) { return null; } },
   set(a) { try { a ? localStorage.setItem(ACCOUNT_KEY, JSON.stringify(a)) : localStorage.removeItem(ACCOUNT_KEY); } catch (e) { /* ignore */ } },
@@ -27,7 +42,7 @@ const Account = {
     if (location.protocol === "file:") return { ok: false, status: 404, data: { error: "no-server" } }; // opened as a file: no server here
     let r;
     try {
-      r = await fetch(API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+      r = await fetch(API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...body, device: deviceId() }) });
     } catch (e) { return { ok: false, status: 0, data: { error: "offline" } }; }
     let data = {};
     try { data = await r.json(); } catch (e) { data = { error: r.status === 404 ? "no-server" : "server" }; }
@@ -225,7 +240,7 @@ const Account = {
     if (this.get() && this.get().dirty) return false;   // couldn't upload: don't erase anything
     this.set(null);
     if (typeof Exclusive !== "undefined") Exclusive.clear();     // exclusive cards leave with their owner
-    this.replaceLocal({ mascot: Store.load().mascot }); // a fresh start for the next explorer (Lento doesn't re-introduce himself)
+    this.replaceLocal({ mascot: { introDone: !!(Store.load().mascot || {}).introDone } });   // the next explorer starts fresh (only "already met Lento" stays) // a fresh start for the next explorer (Lento doesn't re-introduce himself)
     this.setStatus("idle");
     refreshAfterSync();
     return true;
@@ -240,7 +255,7 @@ const Account = {
     clearTimeout(this.timer);
     this.set(null);
     if (typeof Exclusive !== "undefined") Exclusive.clear();
-    this.replaceLocal({ mascot: Store.load().mascot });
+    this.replaceLocal({ mascot: { introDone: !!(Store.load().mascot || {}).introDone } });   // the next explorer starts fresh (only "already met Lento" stays)
     try { localStorage.removeItem(BACKUP_KEY); } catch (e) { /* ignore */ }
     this.setStatus("idle");
     refreshAfterSync();
