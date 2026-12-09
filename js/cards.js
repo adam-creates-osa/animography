@@ -29,7 +29,8 @@ function photoPage(photo) {
 }
 // "Photo: Ana Pérez · CC BY · iNaturalist"
 function photoCredit(photo) {
-  return fill(t("photoBy"), { a: photo.author }) + [photo.license, photo.source].filter(Boolean).map(x => " · " + x).join("");
+  // no photographer's name? say "unknown photographer" in the right language
+  return fill(t("photoBy"), { a: photo.author || t("photoUnknownAuthor") }) + [photo.license, photo.source].filter(Boolean).map(x => " · " + x).join("");
 }
 // "If you have a problem with this image, please feel free to contact us." (photos you added yourself)
 function photoContactNote(photo, short = false) {
