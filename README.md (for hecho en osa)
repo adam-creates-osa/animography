@@ -1,0 +1,20 @@
+# [Animography] · Team [none] · [Zero to hero]
+1
+Imagine that you are walking in the forest and you see a Great Green Macaw, and you want to feed it, but you wonder, "Huh, i haven't seen this a lot, maybe i need to learn about it before i feed it"
+so you go to Animography, which has 300 animals, including the Great Green Macaw, and you find out it's habitat, food and that it is Critically Endangered, and how to help it.
+
+## What we solve
+[Animography] solves [blindly attempting to help endangered animals] for [tourists]. For example: [you are at the beach, and you see a nice turtle, you want to feed it, you feed it some jellyfish because you heard that some turtles like jellyfish, well guess what? This one doesn't and it is Critically Endangered. Now, i know this doesn't look bad, but if we don't start properly helping the endangered animals, they could all meet god permananently]
+
+## How we built it
+Claude, PRD.md TRD.md and some other rules, for some reason, nothing that i can think of.
+
+## How it works inside
+Information over whatever animal you search up → no rules → information over how the animal lives and survives. i don't know what you mean about this question, do you mean the link? Because if you do, it's animography.vercel.app
+
+## What we learned and next steps
+My Father nothing changed, everything, nothing, adding the animals and geography of all of central america
+
+## Try it
+Live link: animography.vercel.app
+How to run it on your computer:(this is just the MVP) open the link above, press animals, click search animal, and type in whatever animal you wanna search up, and when you search it, look under the search option and you'll see the animal and maybe some other ones there, you click it, and it shows you an entire section of info over the animal!
