@@ -108,10 +108,20 @@ const Mascot = (() => {
     bubble.replaceChildren(...content);
     menu();
     panel.hidden = false;
+    placePanel();
     btn.setAttribute("aria-expanded", "true");
     btn.classList.remove("wiggle");
   }
   function hide() { if (!panel) return; panel.hidden = true; btn.setAttribute("aria-expanded", "false"); }
+  // put the menu just below Lento (he moves when the top bar gets slimmer)
+  function placePanel() {
+    if (!panel || panel.hidden) return;
+    const r = btn.getBoundingClientRect();
+    panel.style.top = Math.max(8, Math.round(r.bottom + 6)) + "px";
+    panel.style.left = Math.max(8, Math.round(r.left - 12)) + "px";
+  }
+  window.addEventListener("scroll", () => placePanel(), { passive: true });
+  window.addEventListener("resize", () => placePanel());
   function toggle() { panel.hidden ? showTip() : hide(); }
   function wiggle() { btn.classList.remove("wiggle"); void btn.offsetWidth; btn.classList.add("wiggle"); }
 

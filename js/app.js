@@ -311,11 +311,16 @@ function showScreen() {
   else if (route.startsWith("binder/")) { id = "screen-binders"; renderBinder(decodeURIComponent(route.slice(7))); }
   else if (route === "favorites") { id = "screen-favorites"; renderFavorites(); }
   else if (route === "profile") { id = "screen-profile"; renderProfile(); }
-  else if (route === "grownups") { id = "screen-grownups"; renderGrownups(); }
+  else if (route === "grownups" || route.startsWith("grownups/")) {
+    id = "screen-grownups"; renderGrownups();
+    const part = route.split("/")[1];
+    if (part) setTimeout(() => { const s = document.getElementById("gu-" + part); if (s) { s.scrollIntoView({ block: "start" }); s.focus({ preventScroll: true }); } }, 0);
+  }
   else if (route === "geography") { id = "screen-geography"; renderGeography(); }
   else if (route.startsWith("geography/")) { id = "screen-geography"; renderRegion(decodeURIComponent(route.slice(10))); }
 
   if (id === "screen-home") renderHome(); // js/home.js
+  if (typeof updateCookieBanner === "function") updateCookieBanner();   // js/cookies.js (follows the language)
   document.querySelectorAll(".screen").forEach(s => { s.hidden = s.id !== id; });
   Mascot.onRoute(route);
 }

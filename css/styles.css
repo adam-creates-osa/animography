@@ -1658,3 +1658,39 @@ main {
 @media (max-width: 520px) { .mascot-panel { top: 126px; } }
 .ex-id-row { display: flex; gap: 6px; align-items: center; justify-content: center; flex-wrap: wrap; margin: 4px 0 10px; font-size: 0.85rem; }
 .ex-id { font-family: ui-monospace, Menlo, Consolas, monospace; background: #f1f3f5; padding: 3px 8px; border-radius: 8px; user-select: all; }
+
+/* ===== Sticky top bar (js/cookies.js adds "scrolled" to <body> after a little scrolling) ===== */
+.topbar { position: sticky; top: 0; z-index: 50; transition: background-color 0.2s, box-shadow 0.2s, padding 0.2s; }
+html { scroll-padding-top: 84px; }            /* jumping to a section doesn't hide it under the bar */
+body.scrolled .topbar {
+  background: rgba(176, 228, 207, 0.94); box-shadow: 0 3px 12px rgba(10, 77, 51, 0.18);
+  padding-top: 8px; padding-bottom: 8px; align-items: center;
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+}
+body.scrolled .brand { flex-direction: row; align-items: center; gap: 4px; }
+body.scrolled .mascot { margin: -6px 0 -10px 0; }
+body.scrolled .mascot-btn { width: 40px; height: 44px; animation: none; }
+body.scrolled .topbar .top-links, body.scrolled .topbar .lang-switch { margin-top: 0; }
+.gu-section { scroll-margin-top: 84px; }
+@media (prefers-reduced-motion: reduce) { .topbar { transition: none; } }
+
+/* ===== Cookie notice ===== */
+.cookie-banner {
+  position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%); z-index: 1500;
+  width: min(720px, calc(100vw - 24px)); box-sizing: border-box;
+  display: flex; gap: 14px; align-items: center; flex-wrap: wrap;
+  background: var(--white); color: var(--ink); border-radius: 18px; padding: 12px 16px;
+  box-shadow: 0 8px 28px rgba(10, 77, 51, 0.3); border: 2px solid #b2f2bb;
+}
+.cookie-banner p { margin: 0; flex: 1 1 320px; font-size: 0.92rem; line-height: 1.4; }
+.cookie-icon { font-size: 1.3rem; }
+.cookie-actions { display: flex; gap: 12px; align-items: center; margin-left: auto; }
+.cookie-more { font-weight: 800; color: var(--green-dark); }
+.cookie-ok { white-space: nowrap; }
+@media (max-width: 520px) { .cookie-banner { bottom: 8px; padding: 10px 12px; } .cookie-actions { width: 100%; justify-content: space-between; } }
+@media (max-width: 520px) {
+  .cookie-banner { gap: 8px; }
+  .cookie-banner p { font-size: 0.8rem; flex-basis: 100%; }
+  .cookie-icon { font-size: 1rem; }
+  .cookie-ok { padding: 8px 14px; font-size: 0.9rem; }
+}
