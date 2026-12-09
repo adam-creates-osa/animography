@@ -169,6 +169,7 @@ function openExPopup(card) {
   const close = el("button", { type: "button", class: "popup-close", "aria-label": t("close") }, "✕");
   close.addEventListener("click", () => dlg.close());
   const parts = [close, el("div", { class: "popup-card" }, renderExclusiveCard(card))];
+  if (Exclusive.count(card.id) > 0 || Exclusive.isOwner()) parts.push(card3dButton("ex:" + card.id));   // js/card3d.js
   if (a) {
     const link = el("a", { href: `#/animal/${a.id}`, class: "big-btn small popup-link" }, fill(t("meetAnimal"), { name: a.name[currentLang] }));
     link.addEventListener("click", () => dlg.close());
@@ -338,7 +339,11 @@ function openExMaker(existing) {
     const src = draft.photoType === "upload" ? (draft.data || draft.pid) : draft.url;
     if (!src) return t("exNeedPhoto");
     if (draft.photoType === "link" && !/^https:\/\/\S+$/.test(draft.url)) return t("exNeedHttps");
-    if (samePhotoAsNormal(a, src)) return t("exSamePhoto");
+    // The normal card's photo is OK, but then the card needs its own special name (not just the animal's name)
+    if (samePhotoAsNormal(a, src)) {
+      const title = draft.title.trim().toLowerCase();
+      if (!title || ["en", "es"].some(L => a.name[L].trim().toLowerCase() === title)) return t("exSamePhoto");
+    }
     return "";
   }
   function update() {

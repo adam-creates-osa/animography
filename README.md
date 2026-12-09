@@ -195,6 +195,12 @@ Players can delete their own profile (My Explorer Profile → Delete my profile)
   (which it needs to work), so the notice just explains this once, with "Learn more" → parents page.
 - Sticky top bar: always at the top; after scrolling it gets a background and gets slimmer (Lento shrinks).
 
+## 7g. Cards in 3-D
+
+Tap any card you own (normal or exclusive) → "🧊 See it in 3-D" (`js/card3d.js`). Drag to turn it, Flip to see the back,
+Spin, ⟲ ⟳, arrow keys, and ◀ ▶ to go through all your cards. Special, secret rare and exclusive cards get a rainbow shine.
+Exclusive cards may reuse the animal's normal photo only if they have their own special name.
+
 ## 8. Good to know
 - **Saving:** favorites, points, scores and cards are saved in each visitor's browser (no accounts). They don't move between devices, and someone tech-savvy could edit their points.
 - **Card protection:** cards are built by the website (not image files), have a "© Animography" watermark, block right-click saving, and are hidden when printing. Because the repository is public, a determined person could still find how the cards are made. Truly hidden rare cards would need accounts and a server (a future "nice to have").

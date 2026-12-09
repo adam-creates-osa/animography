@@ -237,6 +237,7 @@ function openCardPopup(animal, count) {
     photoContactNote(animal.photo, true),
     count > 1 ? el("p", { class: "popup-copies" }, fill(t("copies"), { n: count })) : "",
     talk,
+    count > 0 ? card3dButton(animal.id) : "",   // js/card3d.js
     link,
     (() => {   // trade this card with another explorer (js/trading.js)
       const tr = el("a", { href: "#/trade", class: "big-btn small popup-link popup-trade" }, "🤝 " + t("tradeThisCard"));

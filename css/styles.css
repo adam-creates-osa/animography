@@ -1694,3 +1694,47 @@ body.scrolled .topbar .top-links, body.scrolled .topbar .lang-switch { margin-to
   .cookie-icon { font-size: 1rem; }
   .cookie-ok { padding: 8px 14px; font-size: 0.9rem; }
 }
+
+/* ===== Cards in 3-D (js/card3d.js) ===== */
+.card-3d { width: min(560px, 96vw); text-align: center; }
+.c3d-title { font-family: "Fredoka", sans-serif; margin: 0 0 6px; }
+.c3d-row { display: flex; align-items: center; justify-content: center; gap: 8px; }
+.c3d-stage { width: min(280px, 64vw); aspect-ratio: 5 / 7; perspective: 1100px; cursor: grab; touch-action: none; margin: 16px auto; border-radius: 18px; }
+.c3d-stage.grabbing { cursor: grabbing; }
+.c3d-stage:focus-visible { outline: 4px solid var(--blue); outline-offset: 10px; }
+.c3d-card { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; --shine: 50%; --tilt: 50%; }
+.c3d-card.c3d-smooth { transition: transform 0.45s ease; }
+.c3d-face, .c3d-edge { position: absolute; inset: 0; border-radius: 16px; }
+.c3d-face { backface-visibility: hidden; -webkit-backface-visibility: hidden; overflow: hidden; }
+.c3d-front { transform: translateZ(3px); }
+.c3d-back { transform: rotateY(180deg) translateZ(3px); }
+.c3d-edge { background: #d7e3dc; }                 /* the card's thickness */
+.c3d-face .card { height: 100%; pointer-events: none; user-select: none; }
+.c3d-face .card img { -webkit-user-drag: none; }
+/* light shining on the card as it turns */
+.c3d-glare { position: absolute; inset: 0; pointer-events: none; border-radius: 16px;
+  background: linear-gradient(115deg, transparent 30%, rgba(255,255,255,0.45) 48%, transparent 62%);
+  background-size: 250% 250%; background-position: var(--shine) var(--tilt); mix-blend-mode: soft-light; }
+/* special, secret rare and exclusive cards get a rainbow shine */
+.c3d-holo .c3d-front .c3d-glare {
+  background: linear-gradient(115deg, transparent 20%, rgba(255,0,128,0.28) 35%, rgba(255,214,0,0.3) 45%, rgba(0,220,255,0.3) 55%, rgba(140,0,255,0.25) 65%, transparent 80%),
+              linear-gradient(115deg, transparent 35%, rgba(255,255,255,0.5) 50%, transparent 65%);
+  background-size: 300% 300%, 250% 250%; mix-blend-mode: color-dodge; opacity: 0.75; }
+.c3d-ex .c3d-edge { background: #fcc419; }
+.c3d-nav { flex: none; width: 44px; height: 44px; border-radius: 50%; border: 0; background: var(--white); color: var(--ink); font-size: 1.1rem; cursor: pointer; box-shadow: 0 3px 0 rgba(10,77,51,0.2); }
+.c3d-nav:disabled { opacity: 0.35; cursor: default; }
+.c3d-nav:focus-visible { outline: 3px solid var(--blue); }
+.c3d-name { font-weight: 800; margin: 0 0 8px; }
+.c3d-controls { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+.c3d-help { margin-top: 10px; }
+.popup-3d { margin-top: 10px; background: var(--blue); }
+/* the back of a card */
+.card-back { height: 100%; box-sizing: border-box; border-radius: 16px; padding: 8px; background: var(--edge, var(--green)); }
+.card-back-inner { height: 100%; border-radius: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; color: #fff;
+  background: radial-gradient(circle at 50% 40%, #1aa35a 0%, #0a5c36 75%),
+              repeating-linear-gradient(45deg, rgba(255,255,255,0.06) 0 10px, transparent 10px 20px); }
+.card-back-logo { width: 46%; border-radius: 18%; box-shadow: 0 6px 16px rgba(0,0,0,0.3); }
+.card-back-inner strong { font-family: "Fredoka", sans-serif; font-size: 1.5rem; letter-spacing: 0.02em; }
+.card-back-inner span { font-size: 0.85rem; opacity: 0.9; }
+@media (max-width: 420px) { .c3d-nav { width: 36px; height: 36px; } .c3d-stage { width: 58vw; } }
+@media (prefers-reduced-motion: reduce) { .c3d-card.c3d-smooth { transition: none; } }
