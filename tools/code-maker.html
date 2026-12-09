@@ -21,6 +21,7 @@
 <main>
   <h1>🦥 Secret code maker</h1>
   <p class="hint">For the developer. Make a code here, then paste the line into <b>data/secret-codes.js</b>. The code itself is never saved in the website's files, only a scrambled version of it.</p>
+  <p class="hint">Exclusive card prizes: players must be logged in to use the code, and each account can use it once. Each use gives 1 copy of the card.</p>
 
   <label for="code">Secret code (letters and numbers; spaces and dashes are ignored)</label>
   <input id="code" placeholder="e.g. JAGUAR2027" autocomplete="off">
@@ -34,11 +35,12 @@
         <option value="randomSpecial">A random Special card</option>
         <option value="randomSecret">A random Secret Rare card</option>
         <option value="card">A specific card</option>
+        <option value="exclusive">An exclusive card</option>
       </select>
     </div>
     <div>
-      <label for="value">How many points / which animal</label>
-      <input id="value" placeholder="100  or  jaguar">
+      <label for="value">How many points / which animal / exclusive card ID</label>
+      <input id="value" placeholder="100  or  jaguar  or  6e81738ea941">
     </div>
   </div>
 
@@ -72,6 +74,12 @@
     } else if (type === "randomRare") reward = { randomCard: "rare" };
     else if (type === "randomSpecial") reward = { randomCard: "special" };
     else if (type === "randomSecret") reward = { randomCard: "secretRare" };
+    else if (type === "exclusive") {
+      // the ID shows when you tap the card in your Exclusive cards pocket (12 letters and numbers)
+      const id = value.toLowerCase().replace(/^ex[:-]?/, "");
+      if (!/^[a-f0-9]{12}$/.test(id)) { alertBox("Paste the exclusive card ID. Tap the card in your Exclusive cards pocket to see it (like 6e81738ea941)."); return; }
+      reward = { exclusive: id };
+    }
     else {
       if (!value) { alertBox("Type the animal id, like jaguar or blue-morpho (it's the end of the animal page address)."); return; }
       reward = { card: value.toLowerCase() };

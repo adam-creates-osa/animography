@@ -230,6 +230,22 @@ const Mascot = (() => {
     if (!dev) return msg(T().codeWrong);
     if (dev.expires && new Date() > new Date(dev.expires + "T23:59:59")) return msg(T().codeExpired);
 
+    // An exclusive card prize: the server gives it, so you need to be logged in
+    if (dev.reward && dev.reward.exclusive) {
+      if (typeof Account === "undefined" || !Account.loggedIn()) return msg(T().codeNeedsLogin);
+      msg("⏳ " + T().codeChecking);
+      Account.call({ action: "code-redeem", code: Account.get().code, hash, exclusive: dev.reward.exclusive }).then(res => {
+        if (!res.ok) return msg(res.data.error === "code-used" ? T().codeUsedAccount : res.data.error === "no-ex-card" ? T().codeNoExCard
+          : res.status === 0 ? T().codeOffline : errorText(res.data, res.status));
+        if (!m.redeemed.includes(hash)) m.redeemed.push(hash);
+        Store.save(d);
+        Exclusive.setFromServer(res.data.ex, res.data.exDefs || []);
+        msg(T().gotExCard, el("div", { class: "mascot-card" }, renderExclusiveCard(res.data.card)));
+        wiggle();
+      });
+      return;
+    }
+
     // Logged in: the server checks the code is used only once per account (on any device)
     if (typeof Account !== "undefined" && Account.loggedIn()) {
       const got = grant(d, dev.reward);              // pick the reward first (it's only saved if the server says OK)

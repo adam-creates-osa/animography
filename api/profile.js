@@ -11,7 +11,8 @@
 //   { action: "trade-create" | "trade-view" | "trade-accept" | "trade-cancel" | "trade-board" | "trade-mine", code, ... }
 //   { action: "inbox-ack", code, ids } -> this device got the cards from trades
 //   { action: "delete", code } -> delete the profile and everything in it
-//   { action: "code-redeem", code, hash, card, device } -> use a secret code (once per account)
+//   { action: "code-redeem", code, hash, card | exclusive, device } -> use a secret code (once per account);
+//     "exclusive" gives 1 copy of an exclusive card (its id is shown to the owner when they tap the card)
 //
 // Secret code cards: a card that came from a secret code can only be traded to an account that was NOT made
 // on the same device, or back to the account that used the code. Devices that were ever logged into the
@@ -93,6 +94,25 @@ function cleanCard(c) {
   else return null;
   photo.credit = str(p.credit, 80);
   return { animalId, rarity: c.rarity, title: str(c.title, 40), note: str(c.note, 140), photo };
+}
+
+// Two exclusive cards are "the same" if they have the same name AND the same photo.
+function exNameKey(c) { return c.title ? "t:" + c.title.trim().toLowerCase().replace(/\s+/g, " ") : "a:" + c.animalId; }
+function photoSum(data) { return crypto.createHash("sha256").update(data).digest("hex"); }
+// the website name ignores capital letters; the rest of the address doesn't (Photo.jpg and photo.jpg can be different files)
+function linkKey(u) {
+  const m = /^https?:\/\/([^/?#]+)([^#]*)/i.exec(String(u || "").trim());
+  return m ? m[1].toLowerCase() + m[2] : String(u || "").trim();
+}
+async function samePhoto(newPhoto, old) {
+  const p = old.photo || {};
+  if (newPhoto.type === "link") return p.type === "link" && linkKey(p.url) === linkKey(newPhoto.url);
+  if (p.type !== "upload") return false;
+  if (newPhoto.pid && newPhoto.pid === p.pid) return true;
+  if (!newPhoto.sum) return false;
+  let sum = p.sum;
+  if (!sum && p.pid) { const [data] = await redis([["GET", "exphoto:" + p.pid]]); sum = data ? photoSum(data) : ""; }  // cards made before this check existed
+  return !!sum && sum === newPhoto.sum;
 }
 
 // Talk to the Upstash database through its web (REST) address
@@ -253,10 +273,10 @@ async function tradeAction(action, body, P, res) {
     const [open] = await redis([["SCARD", "myoffers:" + P.hash]]);
     if (open >= MAX_OPEN_OFFERS) return send(res, 400, { error: "too-many-offers" });
     if (give.startsWith("ex:") && !(await defsFor([give.slice(3)])).length) return send(res, 400, { error: "bad-card" });
-    const ownedBefore = give.startsWith("ex:") ? 0 : Number((((P.rec.save || {}).cards || {})[give]) || 0);
+    const ownedBefore = give.startsWith("ex:") ? Number((await getEx(P.hash))[give.slice(3)] || 0) : Number((((P.rec.save || {}).cards || {})[give]) || 0);
     const err = await takeCard(P, give, body.baseUpdatedAt);     // the card waits safely with the offer
     if (err) return send(res, err === "changed-elsewhere" ? 409 : 400, { error: err });
-    const tag = give.startsWith("ex:") ? null : await tagForGiving(P.hash, give, ownedBefore);   // a secret code copy?
+    const tag = await tagForGiving(P.hash, give, ownedBefore);    // a secret code copy?
     let tcode = "";
     for (let tries = 0; tries < 8 && !tcode; tries++) {
       const c = Array.from({ length: 6 }, () => TRADE_LETTERS[crypto.randomInt(TRADE_LETTERS.length)]).join("");
@@ -330,8 +350,8 @@ async function tradeAction(action, body, P, res) {
     // Secret code cards can't go to another account made on the same device
     if (!(await tagAllows(o.tag, P.hash, P.rec.dev))) return send(res, 403, { error: "code-card" });
     let backTag = null, backOwned = 0;
-    if (back && !back.startsWith("ex:")) {
-      backOwned = Number(((P.rec.save || {}).cards || {})[back] || 0);
+    if (back) {
+      backOwned = back.startsWith("ex:") ? Number((await getEx(P.hash))[back.slice(3)] || 0) : Number(((P.rec.save || {}).cards || {})[back] || 0);
       const tags = (await getTags(P.hash, back)).slice(0, backOwned);
       if (backOwned - tags.length < 1 && tags.length) {            // only secret code copies left: check the other player
         if (!(await tagAllows(tags[tags.length - 1], o.from, await profileDev(o.from)))) return send(res, 403, { error: "code-card-back" });
@@ -343,7 +363,7 @@ async function tradeAction(action, body, P, res) {
     if (back) {
       const err = await takeCard(P, back, body.baseUpdatedAt);
       if (err) { await redis([["SET", "offer:" + c, raw]]); return send(res, err === "changed-elsewhere" ? 409 : 400, { error: err }); }
-      if (!back.startsWith("ex:")) backTag = await tagForGiving(P.hash, back, backOwned);
+      backTag = await tagForGiving(P.hash, back, backOwned);
     }
     // a secret code copy keeps its "where it came from" note when it changes hands
     if (o.tag) await addTag(P.hash, o.give, o.tag);
@@ -383,17 +403,24 @@ async function exclusiveAction(action, body, P, res) {
     if (!card) return send(res, 400, { error: "bad-card" });
     const old = cards.find(c => c.id === String(body.card.id || "") && !c.retired);
     if (!old && cards.filter(c => !c.retired).length >= MAX_EX_CARDS) return send(res, 400, { error: "too-many" });
+    // No two exclusive cards with the same name and the same photo (deleted cards that players still have count too)
+    if (card.photo.type === "upload" && card.photo.data) card.photo.sum = photoSum(card.photo.data);
+    for (const other of cards) {
+      if (old && other.id === old.id) continue;
+      if (exNameKey(other) === exNameKey(card) && await samePhoto(card.photo, other)) return send(res, 409, { error: "duplicate", number: other.number });
+    }
     const commands = [];
     if (card.photo.type === "upload" && card.photo.data) {          // a new photo: store it on its own
       const pid = crypto.randomBytes(12).toString("hex");
       commands.push(["SET", "exphoto:" + pid, card.photo.data]);
-      card.photo = { type: "upload", pid, credit: card.photo.credit };
+      card.photo = { type: "upload", pid, credit: card.photo.credit, sum: card.photo.sum };
     } else if (card.photo.type === "upload") {                       // keeping the old photo: it must really be this card's
       if (!old || old.photo.pid !== card.photo.pid) return send(res, 400, { error: "bad-card" });
     }
     // Other players may own this card, so an old photo is only deleted if the card never left the owner
     if (old && old.photo.pid && old.photo.pid !== card.photo.pid && !old.traded) commands.push(["DEL", "exphoto:" + old.photo.pid]);
     let full;
+    if (old && card.photo.type === "upload" && card.photo.pid === old.photo.pid && old.photo.sum) card.photo.sum = old.photo.sum;
     if (old) full = { ...card, id: old.id, number: old.number, made: old.made, traded: old.traded };
     else {
       const [number] = await redis([["INCR", "excards:counter"]]);   // numbers never repeat, even after deleting
@@ -513,6 +540,16 @@ module.exports = async function handler(req, res) {
         const ownerDev = await isOwnerDevice(dev);
         const [added] = await redis([["SADD", "codes:" + hash, h2]]);
         if (!added && !ownerDev) return send(res, 409, { error: "code-used" });
+        const exId = String(body.exclusive || "");
+        if (exId) {                                       // an exclusive card prize
+          const def = (await loadExCards()).find(c => c.id === exId && !c.retired);
+          if (!def) { if (added) await redis([["SREM", "codes:" + hash, h2]]); return send(res, 404, { error: "no-ex-card" }); }
+          await redis([["HINCRBY", "exc:" + hash, exId, 1]]);
+          if (!ownerDev) await addTag(hash, "ex:" + exId, { dev, owner: hash });
+          if (!def.traded) await markTraded(exId);        // it has left the owner's hands now
+          const ex = await getEx(hash);
+          return send(res, 200, { ok: true, ex, exDefs: await defsFor(admin ? null : Object.keys(ex)), card: def });
+        }
         const card = String(body.card || "");
         if (card && NORMAL_ID.test(card) && !ownerDev) await addTag(hash, card, { dev, owner: hash });
         return send(res, 200, { ok: true });

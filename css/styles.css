@@ -1656,3 +1656,5 @@ main {
   .mascot-panel { top: 146px; }
 }
 @media (max-width: 520px) { .mascot-panel { top: 126px; } }
+.ex-id-row { display: flex; gap: 6px; align-items: center; justify-content: center; flex-wrap: wrap; margin: 4px 0 10px; font-size: 0.85rem; }
+.ex-id { font-family: ui-monospace, Menlo, Consolas, monospace; background: #f1f3f5; padding: 3px 8px; border-radius: 8px; user-select: all; }

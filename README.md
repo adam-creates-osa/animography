@@ -182,6 +182,11 @@ Players can delete their own profile (My Explorer Profile → Delete my profile)
 - Devices that were ever logged into the owner's account (ADMIN_CODE) have no limits: codes can be reused there,
   and their cards trade freely.
 - Logging out gives the next explorer a fresh start (only "already met Lento" stays).
+- **Exclusive cards as code prizes:** tap an exclusive card in your pocket to see its ID, then in
+  `tools/code-maker.html` choose "An exclusive card" and paste the ID. Players must be logged in; each account
+  can use the code once and gets 1 copy. Copies from codes follow the same trading rule as other code cards.
+- No two exclusive cards can have the same name AND the same photo (the server checks, including deleted cards
+  that players still own).
 
 ## 8. Good to know
 - **Saving:** favorites, points, scores and cards are saved in each visitor's browser (no accounts). They don't move between devices, and someone tech-savvy could edit their points.

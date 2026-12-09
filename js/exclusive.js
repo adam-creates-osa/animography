@@ -195,6 +195,8 @@ function openExPopup(card) {
       else msg.textContent = errorText(res.data, res.status);
     });
     parts.push(el("div", { class: "ex-copies-row" }, el("label", { for: "ex-copies-pop" }, t("exCopiesLabel")), copies, setBtn, msg));
+    // The card's id, to give it as a secret code prize (tools/code-maker.html → "An exclusive card")
+    parts.push(el("div", { class: "ex-id-row" }, el("span", {}, "🔑 " + t("exIdLabel") + " "), el("code", { class: "ex-id" }, card.id), copyButton(card.id)));
     const edit = el("button", { type: "button", class: "action-btn ex-pop-btn" }, "✏️ " + t("exEdit"));
     edit.addEventListener("click", () => { dlg.close(); openExMaker(card); });
     const del = el("button", { type: "button", class: "action-btn ex-pop-btn" }, "🗑️ " + t("exDelete"));
@@ -361,7 +363,8 @@ function openExMaker(existing) {
       return;
     }
     saveBtn.textContent = existing ? "💾 " + t("exSaveChanges") : "✨ " + t("exCreate");
-    error = res.data.error === "not-owner" ? t("exNotOwner") : res.data.error === "too-many" ? t("exTooMany")
+    error = res.data.error === "duplicate" ? fill(t("exDuplicate"), { n: "EX-" + String(res.data.number || 0).padStart(3, "0") })
+      : res.data.error === "not-owner" ? t("exNotOwner") : res.data.error === "too-many" ? t("exTooMany")
       : res.data.error === "bad-card" ? t("exBadCard") : errorText(res.data, res.status);
     update();
   });
