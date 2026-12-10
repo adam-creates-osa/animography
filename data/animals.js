@@ -2583,11 +2583,11 @@ window.ANIMALS = [
     },
     "wiki": "Megaptera_novaeangliae",
     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351464314/medium.jpeg",
-      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/351464314/large.jpeg",
-      "author": "cactusauria",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/129157491/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/129157491/large.jpeg",
+      "author": "natomik",
       "license": "CC BY",
-      "page": "https://www.inaturalist.org/photos/351464314",
+      "page": "https://www.inaturalist.org/photos/129157491",
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
