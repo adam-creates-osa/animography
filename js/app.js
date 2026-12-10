@@ -246,8 +246,8 @@ function renderAnimal(id) {
       // 🔊 reads the page out loud: name, status and every info card except the links
       ReadAloud.makeButton(() => [box.querySelector(".animal-name"), box.querySelector(".scientific"),
         box.querySelector(".status-row .status"), box.querySelector(".status-note"),
-        ...[...box.querySelectorAll(".info-card")].filter(n => !n.querySelector(".links"))])),
-    sightingBox(a),
+        ...[...box.querySelectorAll(".info-card")].filter(n => !n.querySelector(".links"))]),
+      sightingBox(a)),   // 👀 I saw it! (js/extras.js)
 
     el("div", { class: "status-row" },
       statusBadge(a.status),

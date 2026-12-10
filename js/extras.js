@@ -99,6 +99,7 @@ function sightingBox(a) {
   const wrap = el("div", { class: "sighting-box" });
   const draw = (editing) => {
     const seen = Sightings.get(a.id);
+    wrap.classList.toggle("editing", !!editing);   // the date form gets its own line
     if (!editing) {
       const btn = el("button", { type: "button", class: "action-btn" + (seen ? " seen" : "") },
         seen ? "✅ " + fill(t("seenOn"), { date: niceDate(seen) }) : "👀 " + t("iSawIt"));
