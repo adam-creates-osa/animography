@@ -241,13 +241,6 @@ function renderAnimal(id) {
 
     el("h2", { class: "animal-name" }, a.name[L]),
     el("p", { class: "scientific" }, a.scientific, " · ", t("groups")[a.group]),
-    el("div", { class: "animal-actions" },
-      heartButton(a),
-      // 🔊 reads the page out loud: name, status and every info card except the links
-      ReadAloud.makeButton(() => [box.querySelector(".animal-name"), box.querySelector(".scientific"),
-        box.querySelector(".status-row .status"), box.querySelector(".status-note"),
-        ...[...box.querySelectorAll(".info-card")].filter(n => !n.querySelector(".links"))]),
-      sightingBox(a)),   // 👀 I saw it! (js/extras.js)
 
     el("div", { class: "status-row" },
       statusBadge(a.status),
@@ -256,6 +249,13 @@ function renderAnimal(id) {
     a.statusNote ? el("p", { class: "status-note" }, a.statusNote[L])
       : a.status === "NE" ? el("p", { class: "status-note" }, t("neNote")) : "",
     el("p", { class: "checked" }, fill(t("statusChecked"), { date: a.checked })),
+    el("div", { class: "animal-actions" },
+      heartButton(a),
+      // 🔊 reads the page out loud: name, status and every info card except the links
+      ReadAloud.makeButton(() => [box.querySelector(".animal-name"), box.querySelector(".scientific"),
+        box.querySelector(".status-row .status"), box.querySelector(".status-note"),
+        ...[...box.querySelectorAll(".info-card")].filter(n => !n.querySelector(".links"))]),
+      sightingBox(a)),   // 👀 I saw it! (js/extras.js)
 
     section(t("about"), el("p", {}, a.summary[L])),
     sizeSection(a),

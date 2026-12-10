@@ -120,7 +120,8 @@ const Mascot = (() => {
     if (!panel || panel.hidden) return;
     const r = btn.getBoundingClientRect();
     panel.style.top = Math.max(8, Math.round(r.bottom + 6)) + "px";
-    panel.style.left = Math.max(8, Math.round(r.left - 12)) + "px";
+    const room = window.innerWidth - panel.offsetWidth - 8;   // never past the right edge on small phones
+    panel.style.left = Math.max(8, Math.min(room, Math.round(r.left - 12))) + "px";
   }
   window.addEventListener("scroll", () => placePanel(), { passive: true });
   window.addEventListener("resize", () => placePanel());

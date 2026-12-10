@@ -1104,7 +1104,7 @@ main {
 .map-game .map-wrap { width: 100%; max-width: 600px; margin: 0 auto; }
 
 /* ===== Animal page actions: favorite, read aloud, I saw it ===== */
-.animal-actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 4px 0 8px; }
+.animal-actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 10px 0 16px; }
 .animal-actions .heart-btn { margin: 0; }
 .action-btn {
   font: 700 1rem "Nunito", sans-serif; color: var(--ink); background: var(--white); border: 0;
