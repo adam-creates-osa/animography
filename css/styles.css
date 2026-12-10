@@ -1873,3 +1873,12 @@ body.scrolled .topbar .top-links, body.scrolled .topbar .lang-switch { margin-to
   .pill { padding: 5px 6px; }
   .top-links { gap: 3px; margin-right: 3px; }
 }
+/* ===== Button size: change these numbers to make the fun buttons bigger or smaller ===== */
+.big-btn.small, .play-btn, .next-btn, .open-btn {
+  font-size: 1rem;      /* text size (was 1.1rem to 1.2rem) */
+  padding: 10px 20px;   /* space inside: top/bottom, then left/right */
+}
+.play-btn, .next-btn, .open-btn {
+  max-width: 320px;     /* how wide the long buttons can get */
+  margin-left: auto; margin-right: auto; display: block;
+}
