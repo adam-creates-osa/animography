@@ -265,6 +265,7 @@ function renderBadges() {
         el("p", { class: "iq-label" }, t("wildIQ")),
         el("p", { class: "iq-big" }, String(iq.score)),
         el("p", {}, `${iq.rank.icon} ${iq.rank[currentLang] || iq.rank.en}`))),
+    Mascot.iqDetails(),   // how the Wild IQ is earned (js/mascot.js)
     el("p", { class: "badge-count" }, fill(t("badgesCount"), { n, total: window.BADGES.length })),
     el("div", { class: "progress" }, el("div", { class: "progress-bar", style: `width:${Math.max(2, Math.round(n / window.BADGES.length * 100))}%` })),
     shelf

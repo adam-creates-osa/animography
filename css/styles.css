@@ -1738,3 +1738,138 @@ body.scrolled .topbar .top-links, body.scrolled .topbar .lang-switch { margin-to
 .card-back-inner span { font-size: 0.85rem; opacity: 0.9; }
 @media (max-width: 420px) { .c3d-nav { width: 36px; height: 36px; } .c3d-stage { width: 58vw; } }
 @media (prefers-reduced-motion: reduce) { .c3d-card.c3d-smooth { transition: none; } }
+
+/* ===== Format updates (Dec 2026) ===== */
+:root { --title-blue: #0b5394; }               /* deep ocean blue for page titles */
+.title, .screen-title { color: var(--title-blue); }
+/* Back buttons always sit on the left */
+.back { display: table; margin-left: 0; margin-right: auto; }
+/* front page: the Geography button shows the regions map */
+.pic-map { position: absolute; inset: 0; display: block; background: #a5d8ff; }
+.pic-map svg { width: 100%; height: 100%; display: block; }
+.pic-btn:hover .pic-map svg { transform: scale(1.05); transition: transform 0.3s; }
+#home-aotd { margin-top: 22px; }
+/* the explorer profile in the top bar */
+.profile-pill.conflict { outline: 3px solid #f59f00; }
+/* link to the parents page under Lento's box */
+.mascot-grownups { display: block; margin-top: 10px; padding-top: 8px; border-top: 1px dashed #c3e6cb; font-size: 0.85rem; font-weight: 800; color: var(--green-dark); text-align: center; }
+/* Wild IQ details on the Badges page */
+.iq-details { max-width: 520px; margin: 0 auto 18px; background: var(--white); border-radius: var(--radius); padding: 14px 18px; text-align: left; box-shadow: 0 4px 0 rgba(10,77,51,0.15); }
+.iq-details .iq-parts { list-style: none; padding: 0; margin: 10px 0; }
+.iq-details .iq-parts li { display: flex; justify-content: space-between; padding: 5px 0; border-bottom: 1px solid #e9ecef; }
+
+/* ===== Fun buttons: the main action buttons in every section =====
+   Rounded "candy" buttons with a 3-D edge and a shine that sweeps across.
+   Colors come from 4 variables, so a button can change color easily. */
+.big-btn.small, .play-btn, .next-btn, .open-btn {
+  --b1: #4fb0ff; --b2: #1677d2; --b3: #1262b3; --edge: #0b4a88; --txt: #fff;
+  position: relative; overflow: hidden; border: 0; cursor: pointer;
+  color: var(--txt); background: linear-gradient(180deg, var(--b1) 0%, var(--b2) 55%, var(--b3) 100%);
+  border-radius: 999px; letter-spacing: 0.01em; text-shadow: 0 1px 0 rgba(0,0,0,0.18);
+  box-shadow: 0 6px 0 var(--edge), 0 10px 18px rgba(13, 79, 143, 0.22), inset 0 2px 0 rgba(255,255,255,0.35);
+  transition: transform 0.12s, box-shadow 0.12s, filter 0.2s;
+}
+.big-btn.small::after, .play-btn::after, .next-btn::after, .open-btn::after {   /* the shine */
+  content: ""; position: absolute; top: 0; bottom: 0; left: -60%; width: 40%; pointer-events: none;
+  background: linear-gradient(100deg, transparent, rgba(255,255,255,0.45), transparent);
+  transform: skewX(-20deg); animation: btn-shine 4s ease-in-out infinite;
+}
+@keyframes btn-shine { 0%, 70% { left: -60%; } 100% { left: 130%; } }
+.big-btn.small:hover, .play-btn:hover, .next-btn:hover, .open-btn:hover { transform: translateY(-2px); filter: brightness(1.06); background: linear-gradient(180deg, var(--b1) 0%, var(--b2) 55%, var(--b3) 100%); }
+.big-btn.small:active, .play-btn:active, .next-btn:active, .open-btn:active { transform: translateY(4px); box-shadow: 0 2px 0 var(--edge), inset 0 2px 0 rgba(255,255,255,0.3); }
+.big-btn.small:disabled, .play-btn:disabled, .open-btn:disabled {
+  --b1: #b8c9c2; --b2: #93aaa1; --b3: #7f978e; --edge: #5f7d74; cursor: not-allowed; filter: none; transform: none; }
+.big-btn.small:disabled::after, .play-btn:disabled::after, .open-btn:disabled::after { display: none; }
+/* color variants */
+.open-btn { --b1: #ffe58a; --b2: #fcc419; --b3: #f59f00; --edge: #b86e00; --txt: #4a2f00; text-shadow: 0 1px 0 rgba(255,255,255,0.5); }
+.popup-trade, .hope-cta { --b1: #5fd47e; --b2: #2f9e44; --b3: #26833a; --edge: #1b6a2e; }
+.popup-3d { --b1: #9b8cff; --b2: #6f5bd8; --b3: #5a47bf; --edge: #3f3091; }
+.big-btn.small.popup-trade, .big-btn.small.popup-3d { background: linear-gradient(180deg, var(--b1) 0%, var(--b2) 55%, var(--b3) 100%); }
+@media (prefers-reduced-motion: reduce) { .big-btn.small::after, .play-btn::after, .next-btn::after, .open-btn::after { animation: none; display: none; } }
+
+/* ===== The jungle gift box (blind box) ===== */
+.gift-wrap { position: relative; width: 170px; height: 175px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; }
+.gift-wrap.ready { cursor: pointer; }
+.gift-wrap.ready .blind-box { animation: gift-bob 2.6s ease-in-out infinite; }
+.gift-wrap:not(.ready) { filter: saturate(0.55); }
+@keyframes gift-bob { 0%, 100% { transform: translateY(0) rotate(-1deg); } 50% { transform: translateY(-8px) rotate(1.5deg); } }
+.gift-wrap .blind-box {
+  position: relative; width: 132px; height: 112px; border-radius: 16px; margin-bottom: 14px;
+  background: linear-gradient(160deg, #22c4a0 0%, #12a150 45%, #0a7a46 100%);
+  box-shadow: 0 8px 0 #075c34, inset 0 -10px 18px rgba(0,0,0,0.12), inset 0 6px 0 rgba(255,255,255,0.18);
+  display: flex; align-items: center; justify-content: center;
+}
+.gift-wrap .blind-box::before {   /* gold ribbon down the middle */
+  content: ""; position: absolute; left: 50%; top: 0; bottom: 0; width: 22px; transform: translateX(-50%);
+  background: linear-gradient(90deg, #f59f00, #ffe066 45%, #fcc419 60%, #f59f00); box-shadow: 0 0 0 2px rgba(255,255,255,0.15);
+}
+.box-leaves {   /* little leaf pattern on the paper */
+  position: absolute; inset: 0; border-radius: 16px; opacity: 0.22; pointer-events: none;
+  background-image: radial-gradient(ellipse 7px 4px at 20% 30%, #fff 98%, transparent), radial-gradient(ellipse 7px 4px at 75% 70%, #fff 98%, transparent),
+                    radial-gradient(ellipse 6px 3px at 30% 78%, #fff 98%, transparent), radial-gradient(ellipse 6px 3px at 82% 25%, #fff 98%, transparent);
+}
+.gift-wrap .box-lid {
+  position: absolute; top: -18px; left: -10px; right: -10px; height: 32px; border-radius: 12px; z-index: 2;
+  background: linear-gradient(180deg, #34d27a 0%, #14a557 100%); box-shadow: 0 4px 0 #087a40, inset 0 3px 0 rgba(255,255,255,0.3);
+}
+.gift-wrap .box-lid::before { content: ""; position: absolute; left: 50%; top: 0; bottom: 0; width: 22px; transform: translateX(-50%); background: linear-gradient(90deg, #f59f00, #ffe066 45%, #fcc419 60%, #f59f00); }
+.bow { position: absolute; top: -26px; width: 34px; height: 26px; border: 7px solid #fcc419; border-radius: 50% 50% 10% 50%; background: rgba(255,224,102,0.35); }
+.bow-l { left: 50%; transform: translateX(-100%) rotate(-18deg); transform-origin: 100% 100%; }
+.bow-r { left: 50%; transform: rotate(18deg) scaleX(-1); transform-origin: 0 100%; }
+.bow-knot { position: absolute; top: -10px; left: 50%; width: 18px; height: 16px; transform: translateX(-50%); border-radius: 6px; background: radial-gradient(circle at 35% 35%, #ffe066, #f59f00); }
+.gift-wrap .box-q { position: relative; z-index: 1; font: 700 3rem "Fredoka", sans-serif; color: #fff; text-shadow: 0 3px 0 #075c34, 0 0 14px rgba(255,255,255,0.6); }
+.gift-wrap.ready .box-q { animation: q-glow 1.8s ease-in-out infinite; }
+@keyframes q-glow { 50% { text-shadow: 0 3px 0 #075c34, 0 0 22px rgba(255,236,153,0.95); } }
+.gift-shadow { width: 110px; height: 12px; border-radius: 50%; background: rgba(10,77,51,0.22); }
+.gift-spark { position: absolute; font-size: 1.2rem; color: #ffd43b; opacity: 0; pointer-events: none; }
+.gift-wrap.ready .gift-spark { animation: twinkle 2.4s ease-in-out infinite; }
+.gift-spark.s1 { top: 18px; left: 6px; } .gift-spark.s2 { top: 2px; right: 14px; animation-delay: -0.8s !important; font-size: 1rem; } .gift-spark.s3 { top: 70px; right: 0; animation-delay: -1.6s !important; }
+@keyframes twinkle { 0%, 100% { opacity: 0; transform: scale(0.5) rotate(0); } 50% { opacity: 1; transform: scale(1.15) rotate(20deg); } }
+/* opening: shake, lid pops off, light rays */
+.gift-wrap .blind-box.shaking { animation: shake 0.25s ease-in-out 4; }
+.gift-wrap .blind-box.shaking .box-lid { animation: lid-pop 1.1s ease-in forwards; }
+@keyframes lid-pop { 70% { transform: translateY(0); } 100% { transform: translateY(-60px) rotate(-25deg); opacity: 0; } }
+.gift-wrap.opening::before {
+  content: ""; position: absolute; left: 50%; top: 45%; width: 260px; height: 260px; transform: translate(-50%, -50%) scale(0.2); border-radius: 50%; z-index: -1;
+  background: repeating-conic-gradient(rgba(255, 224, 102, 0.75) 0deg 10deg, transparent 10deg 24deg);
+  animation: rays 1.2s ease-out forwards;
+}
+@keyframes rays { 60% { opacity: 1; } 100% { transform: translate(-50%, -50%) scale(1) rotate(60deg); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .gift-wrap.ready .blind-box, .gift-wrap.ready .box-q, .gift-wrap.ready .gift-spark { animation: none; }
+  .gift-wrap.ready .gift-spark { opacity: 1; }
+  .gift-wrap.opening::before { display: none; }
+}
+/* narrow phones: a little smaller, so the profile button fits in the top bar too */
+@media (max-width: 440px) {
+  .topbar { padding-left: 8px; padding-right: 8px; gap: 4px; }
+  .top-links { gap: 4px; margin-right: 4px; }
+  .pill { padding: 5px 7px; font-size: 0.82rem; }
+  .lang-switch button { padding: 5px 8px; font-size: 0.85rem; }
+}
+@media (max-width: 360px) {
+  .pill { padding: 4px 5px; font-size: 0.78rem; }
+  .top-links { gap: 3px; }
+}
+/* the top bar never makes the page wider: the button row can shrink (and slide sideways on very small phones) */
+.topbar { min-width: 0; }
+.top-links { min-width: 0; flex: 0 1 auto; overflow-x: auto; scrollbar-width: none; padding: 2px 0; }
+.top-links::-webkit-scrollbar { display: none; }
+.top-links .pill { flex: none; white-space: nowrap; }
+.profile-link-text { display: inline-block; max-width: 8.5em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; vertical-align: bottom; }
+.lang-switch { flex: none; }
+@media (max-width: 440px) {
+  .pill-star { display: none; }
+  .lang-switch button { padding: 4px 6px; }
+  .topbar { gap: 2px; }
+}
+/* slim (scrolled) bar on tablets: just the 🌿 next to Lento, to leave room for the buttons */
+@media (max-width: 900px) {
+  body.scrolled .logo-text { display: none; }
+  body.scrolled .logo-icon { display: inline; }
+}
+@media (max-width: 520px) { .profile-pill .profile-link-text { display: none; } }
+@media (max-width: 440px) {
+  .pill { padding: 5px 6px; }
+  .top-links { gap: 3px; margin-right: 3px; }
+}

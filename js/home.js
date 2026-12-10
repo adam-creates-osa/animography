@@ -91,8 +91,12 @@ function renderGreeting() {
 function renderHomeButtons() {
   return window.HOME.buttons.map(b => {
     const a = window.ANIMALS.find(x => x.id === b.photo);
-    const img = a && a.photo ? el("img", { src: photoUrl(a.photo, 500), alt: "", loading: "lazy", draggable: "false" }) : "";
-    if (img) img.addEventListener("error", () => img.remove());
+    let img = "";
+    if (b.map) img = el("span", { class: "pic-map" }, miniRegionMap());          // js/geography.js
+    else if (a && a.photo) {
+      img = el("img", { src: photoUrl(a.photo, 500), alt: "", loading: "lazy", draggable: "false" });
+      img.addEventListener("error", () => img.remove());
+    }
     return el("a", { href: b.href, class: "pic-btn" + (b.hope ? " pic-hope" : "") },
       img,
       el("span", { class: "pic-icon", "aria-hidden": "true" }, b.icon),
@@ -101,8 +105,11 @@ function renderHomeButtons() {
 }
 // Photo credits for the button pictures (needed for the photo licenses)
 function renderHomeCredits() {
-  const parts = window.HOME.buttons.map(b => window.ANIMALS.find(x => x.id === b.photo)).filter(a => a && a.photo)
-    .map(a => `${a.name[currentLang]}: ${photoCredit(a.photo)}`);
+  const parts = window.HOME.buttons.map(b => {
+    if (b.map) return t("homeMapCredit");
+    const a = window.ANIMALS.find(x => x.id === b.photo);
+    return a && a.photo ? `${a.name[currentLang]}: ${photoCredit(a.photo)}` : "";
+  }).filter(Boolean);
   return parts.length ? el("p", { class: "home-credits" }, "📷 " + parts.join(" · ")) : "";
 }
 

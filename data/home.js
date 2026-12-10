@@ -1,10 +1,11 @@
 // Front page settings: the photo on each big button, and what Lento says when you arrive.
 // You can change any of these. Animal ids come from data/animals.js.
 window.HOME = {
-  // The animal photo behind each big button (if the animal has no photo, the button shows its icon on color)
+  // The animal photo behind each big button (if the animal has no photo, the button shows its icon on color).
+  // "map: true" shows the Costa Rica regions map (the same one as on the Geography page) instead of a photo.
   buttons: [
     { href: "#/animals",   icon: "🐸", text: "animals",   desc: "homeAnimalsDesc", photo: "red-eyed-tree-frog" },
-    { href: "#/geography", icon: "🗺️", text: "geography", desc: "homeGeoDesc",     photo: "resplendent-quetzal" },
+    { href: "#/geography", icon: "🗺️", text: "geography", desc: "homeGeoDesc",     map: true },   // shows the regions map from the Geography page
     { href: "#/games",     icon: "🎮", text: "gamesBtn",  desc: "homeGamesDesc",   photo: "keel-billed-toucan" },
     { href: "#/hope",      icon: "🌱", text: "hopeBtn",   desc: "homeHopeDesc",    photo: "green-sea-turtle", hope: true }
   ],

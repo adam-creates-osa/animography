@@ -24,7 +24,8 @@ function renderGames() {
     // Tools: interactive, but not games (no points)
     el("h3", { class: "games-sub" }, "🛠️ " + t("toolsTitle")),
     el("div", { class: "game-grid tools-grid" },
-      tile("#/compare", "⚖️", t("compareTitle"), t("gameCompareDesc")))
+      tile("#/compare", "⚖️", t("compareTitle"), t("gameCompareDesc")),
+      tile("#/sightings", "👀", t("sightingsTitle"), t("gameSightingsDesc")))
   );
 }
 

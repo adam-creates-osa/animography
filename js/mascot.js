@@ -95,7 +95,7 @@ const Mascot = (() => {
 
   function menu() {
     actions.replaceChildren();
-    for (const [key, fn] of [["tipBtn", showTip], ["goBtn", showGo], ["codeBtn", showCode], ["rewardsBtn", showRewards], ["iqBtn", showIQ]]) {
+    for (const [key, fn] of [["tipBtn", showTip], ["goBtn", showGo], ["codeBtn", showCode], ["rewardsBtn", showRewards]]) {
       const b = el("button", { type: "button", class: "chip" }, T()[key]);
       b.addEventListener("click", fn);
       actions.append(b);
@@ -104,7 +104,9 @@ const Mascot = (() => {
 
   function show(...content) {
     build();
-    panel.replaceChildren(header(), bubble, actions);
+    const grownups = el("a", { href: "#/grownups", class: "mascot-grownups" }, "👪 " + t("guTitle"));
+    grownups.addEventListener("click", hide);
+    panel.replaceChildren(header(), bubble, actions, grownups);
     bubble.replaceChildren(...content);
     menu();
     panel.hidden = false;
@@ -324,14 +326,13 @@ const Mascot = (() => {
 
   const rankName = r => r[currentLang] || r.en;
 
-  function showIQ() {
+  // How the Wild IQ is earned (shown on the Badges page, under the Wild IQ box)
+  function iqDetails() {
     const d = state(), q = computeIQ(d), c = CFG.iq;
     const pct = Math.round(((q.score - c.base) / (c.max - c.base)) * 100);
     const list = el("ul", { class: "iq-parts" },
       Object.entries(q.parts).map(([k, v]) => el("li", {}, el("span", {}, T().iqParts[k]), el("strong", {}, "+" + Math.round(v)))));
-    show(
-      el("p", { class: "iq-title" }, T().iqTitle),
-      el("div", { class: "iq-score" }, String(q.score)),
+    return el("div", { class: "iq-details" },
       el("p", { class: "iq-rank" }, fill(T().iqRank, { icon: q.rank.icon, rank: rankName(q.rank) })),
       el("div", { class: "progress iq-bar", role: "img", "aria-label": `${q.score} / ${c.max}` },
         el("div", { class: "progress-bar", style: `width:${Math.max(2, pct)}%` })),
@@ -340,8 +341,7 @@ const Mascot = (() => {
         : T().iqTop),
       list,
       el("p", { class: "mascot-small" }, T().iqHow),
-      el("p", { class: "mascot-small iq-fun" }, T().iqFun)
-    );
+      el("p", { class: "mascot-small iq-fun" }, T().iqFun));
   }
 
   // After any reward: if the rank went up, Lento celebrates (returns the message or null)
@@ -380,7 +380,7 @@ const Mascot = (() => {
     }
   }
 
-  return { onRoute, onRoundEnd, start, hide, computeIQ: () => computeIQ(state()) };
+  return { onRoute, onRoundEnd, start, hide, computeIQ: () => computeIQ(state()), iqDetails };
 })();
 
 // ---------- SHA-256 (turns a code into a scrambled "hash" so codes aren't readable in the files) ----------

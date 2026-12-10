@@ -74,6 +74,20 @@ function renderMap(game = false) {
   return s;
 }
 
+// A small picture of the regions map (no labels, nothing to tap): used on the front page's Geography button
+function miniRegionMap() {
+  const s = svg("svg", { viewBox: "40 20 540 470", class: "cr-map mini-map", preserveAspectRatio: "xMidYMid slice", "aria-hidden": "true", focusable: "false" });
+  s.append(
+    svg("rect", { x: 0, y: 0, width: 600, height: 600, class: "map-sea" }),
+    svg("polygon", { points: OUTLINE.map(([la, lo]) => project(la, lo).join(",")).join(" "), class: "map-land" }));
+  for (const r of window.REGIONS) {
+    if (r.lat == null) continue;
+    const [x, y] = project(r.lat, r.lon);
+    s.append(svg("circle", { cx: x, cy: y, r: 30, fill: r.color }), svg("text", { x, y: y + 11, "text-anchor": "middle", class: "marker-emoji" }, r.emoji));
+  }
+  return s;
+}
+
 function renderGeography() {
   const box = document.getElementById("geography");
   box.replaceChildren();

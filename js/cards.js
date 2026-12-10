@@ -131,7 +131,7 @@ function renderCardsScreen() {
 
   // Blind box area
   const openBtn = el("button", { type: "button", class: "big-btn open-btn" },
-    fill(t("openBox"), { c: R.blindBoxCost }));
+    el("span", { "aria-hidden": "true" }, "🎁 "), fill(t("openBox"), { c: R.blindBoxCost }));
   openBtn.disabled = !canOpen;
   openBtn.addEventListener("click", () => startOpening(openBtn));
 
@@ -140,8 +140,18 @@ function renderCardsScreen() {
     el("h2", { class: "screen-title" }, "🃏 " + t("myCards")),
     cardTabs("cards"),
     el("div", { class: "shop" },
-      el("div", { class: "blind-box", id: "blind-box", "aria-hidden": "true" },
-        el("span", { class: "box-lid" }), el("span", { class: "box-q" }, "?")),
+      // the jungle gift box (tap it, or the button, to open it)
+      (() => {
+        const gift = el("div", { class: "gift-wrap" + (canOpen ? " ready" : ""), "aria-hidden": "true" },
+          el("span", { class: "gift-spark s1" }, "✨"), el("span", { class: "gift-spark s2" }, "✦"), el("span", { class: "gift-spark s3" }, "✨"),
+          el("div", { class: "blind-box", id: "blind-box" },
+            el("span", { class: "box-lid" }, el("span", { class: "bow bow-l" }), el("span", { class: "bow bow-r" }), el("span", { class: "bow-knot" })),
+            el("span", { class: "box-leaves" }),
+            el("span", { class: "box-q" }, "?")),
+          el("span", { class: "gift-shadow" }));
+        if (canOpen) gift.addEventListener("click", () => { if (!openBtn.disabled) startOpening(openBtn); });
+        return gift;
+      })(),
       el("div", { class: "shop-info" },
         el("p", { class: "shop-points" }, "⭐ " + save.points + " " + t("yourPoints")),
         openBtn,
@@ -191,6 +201,7 @@ function startOpening(btn) {
   btn.disabled = true;
   const boxEl = document.getElementById("blind-box");
   boxEl.classList.add("shaking");
+  boxEl.closest(".gift-wrap").classList.add("opening");   // light rays + the lid pops off
   // Little suspense, then show the card
   setTimeout(() => {
     reveal = { animal, duplicate: result.duplicate };

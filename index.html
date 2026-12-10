@@ -25,6 +25,7 @@
       <div id="mascot" class="mascot"></div>
     </div>
     <nav class="top-links">
+      <a href="#/profile" class="pill profile-pill profile-link" id="profile-pill"><span aria-hidden="true">👤</span> <span class="profile-link-text hide-small"></span><span class="visually-hidden" data-i18n="profileTitle"></span></a>
       <a href="#/favorites" class="pill" id="fav-pill"><span aria-hidden="true">❤️</span> <span id="fav-count">0</span><span class="visually-hidden" data-i18n="favorites"></span></a>
       <a href="#/cards" class="pill" id="cards-pill"><span aria-hidden="true">🃏</span> <span id="cards-count">0</span><span class="visually-hidden" data-i18n="cardsLabel"></span></a>
       <a href="#/badges" class="pill" id="badges-pill"><span aria-hidden="true">🏅</span> <span id="badges-count">0</span><span class="visually-hidden" data-i18n="badgesTitle"></span></a>
@@ -39,17 +40,17 @@
   <main>
     <!-- HOME: bold green front with three buttons -->
     <section id="screen-home" class="screen">
-      <!-- Lento's greeting, Animal of the Day and picture buttons are filled in by js/home.js -->
+      <!-- Lento's greeting, picture buttons and Animal of the Day are filled in by js/home.js -->
       <div id="home-greeting"></div>
       <h1 class="title">Animography</h1>
       <p class="tagline" data-i18n="tagline"></p>
-      <div id="home-aotd"></div>
       <nav class="big-buttons pic-buttons" id="home-buttons">
         <a href="#/animals" class="big-btn" data-i18n="animals"></a>
         <a href="#/geography" class="big-btn" data-i18n="geography"></a>
         <a href="#/games" class="big-btn" data-i18n="gamesBtn"></a>
         <a href="#/hope" class="big-btn hope-btn" data-i18n="hopeBtn"></a>
       </nav>
+      <div id="home-aotd"></div>
       <!-- Continue your adventure + Did you know? (js/home.js) -->
       <div id="home-more"></div>
       <nav class="home-links">
@@ -57,7 +58,6 @@
         <a href="#/sightings">👀 <span data-i18n="sightingsTitle"></span></a>
         <a href="#/badges">🏅 <span data-i18n="badgesTitle"></span></a>
         <a href="#/binders">📒 <span data-i18n="myBinders"></span></a>
-        <a href="#/profile" class="profile-link">👤 <span class="profile-link-text"></span></a>
       </nav>
       <p class="grownups-link"><a href="#/grownups">👪 <span data-i18n="guTitle"></span></a></p>
       <div id="home-credits"></div>
@@ -73,6 +73,7 @@
     <section id="screen-animals" class="screen" hidden>
       <a href="#/" class="back" data-i18n="back"></a>
       <h2 class="screen-title" data-i18n="pickAnimal"></h2>
+      <p class="screen-intro" data-i18n="animalsIntro"></p>
       <label class="search">
         <span class="visually-hidden" data-i18n="searchLabel"></span>
         <input type="search" id="animal-search" data-i18n-placeholder="searchPlaceholder" autocomplete="off">
