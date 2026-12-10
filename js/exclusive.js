@@ -168,8 +168,9 @@ function openExPopup(card) {
   const a = exAnimal(card);
   const close = el("button", { type: "button", class: "popup-close", "aria-label": t("close") }, "✕");
   close.addEventListener("click", () => dlg.close());
-  const parts = [close, el("div", { class: "popup-card" }, renderExclusiveCard(card))];
-  if (Exclusive.count(card.id) > 0 || Exclusive.isOwner()) parts.push(card3dButton("ex:" + card.id));   // js/card3d.js
+  const in3d = Exclusive.count(card.id) > 0 || Exclusive.isOwner();
+  dlg.classList.toggle("has-3d", in3d);
+  const parts = [close, in3d ? Card3D.viewer("ex:" + card.id) : el("div", { class: "popup-card" }, renderExclusiveCard(card))];   // js/card3d.js
   if (a) {
     const link = el("a", { href: `#/animal/${a.id}`, class: "big-btn small popup-link" }, fill(t("meetAnimal"), { name: a.name[currentLang] }));
     link.addEventListener("click", () => dlg.close());
@@ -212,7 +213,7 @@ function openExPopup(card) {
   }
   dlg.replaceChildren(...parts);
   if (!dlg.open) dlg.showModal();
-  close.focus();
+  (dlg.querySelector(".c3d-stage") || close).focus({ preventScroll: true });
 }
 
 // ===== The card maker =====

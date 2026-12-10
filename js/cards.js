@@ -235,6 +235,7 @@ function showReveal() {
 function openCardPopup(animal, count) {
   const dlg = document.getElementById("card-popup");
   dlg.classList.remove("chatting");
+  dlg.classList.toggle("has-3d", count > 0);
   const close = el("button", { type: "button", class: "popup-close", "aria-label": t("close") }, "✕");
   close.addEventListener("click", () => dlg.close());
   const talk = el("button", { type: "button", class: "big-btn small popup-talk" }, t("talkBtn"));
@@ -244,11 +245,10 @@ function openCardPopup(animal, count) {
   link.addEventListener("click", () => dlg.close());
   dlg.replaceChildren(
     close,
-    el("div", { class: "popup-card" }, renderCard(animal)),
+    count > 0 ? Card3D.viewer(animal.id) : el("div", { class: "popup-card" }, renderCard(animal)),   // js/card3d.js
     photoContactNote(animal.photo, true),
     count > 1 ? el("p", { class: "popup-copies" }, fill(t("copies"), { n: count })) : "",
     talk,
-    count > 0 ? card3dButton(animal.id) : "",   // js/card3d.js
     link,
     (() => {   // trade this card with another explorer (js/trading.js)
       const tr = el("a", { href: "#/trade", class: "big-btn small popup-link popup-trade" }, "🤝 " + t("tradeThisCard"));
@@ -257,7 +257,7 @@ function openCardPopup(animal, count) {
     })()
   );
   if (!dlg.open) dlg.showModal();
-  talk.focus();
+  (dlg.querySelector(".c3d-stage") || talk).focus({ preventScroll: true });
 }
 
 // ----- Chat with the animal (same pop-up, chat view) -----
@@ -266,6 +266,8 @@ function openAnimalChat(animal, count) {
   const close = el("button", { type: "button", class: "popup-close", "aria-label": t("close") }, "✕");
   close.addEventListener("click", () => dlg.close());
   dlg.classList.add("chatting");
+  dlg.classList.remove("has-3d");
+  Card3D.setSpin(false);
   dlg.replaceChildren(close, AnimalChat.renderChat(animal, { onBack: () => openCardPopup(animal, count) }));
 }
 

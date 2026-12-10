@@ -1873,6 +1873,7 @@ body.scrolled .topbar .top-links, body.scrolled .topbar .lang-switch { margin-to
   .pill { padding: 5px 6px; }
   .top-links { gap: 3px; margin-right: 3px; }
 }
+
 /* ===== Button size: change these numbers to make the fun buttons bigger or smaller ===== */
 .big-btn.small, .play-btn, .next-btn, .open-btn {
   font-size: 1rem;      /* text size (was 1.1rem to 1.2rem) */
@@ -1882,3 +1883,11 @@ body.scrolled .topbar .top-links, body.scrolled .topbar .lang-switch { margin-to
   max-width: 320px;     /* how wide the long buttons can get */
   margin-left: auto; margin-right: auto; display: block;
 }
+
+/* ===== 3-D card inside the card pop-up ===== */
+.card-popup.has-3d { width: min(420px, 96vw); padding-left: 12px; padding-right: 12px; }
+.card-popup.has-3d .c3d-stage { width: min(260px, 62vw); margin: 6px auto 12px; }
+.card-popup.has-3d .c3d-viewer { margin-top: 18px; }
+.card-popup.has-3d .c3d-help { margin: 8px 0 12px; }
+.card-popup.has-3d .big-btn.small, .card-popup.has-3d .popup-link { margin-left: auto; margin-right: auto; max-width: 320px; }
+.card-popup.has-3d .popup-link + .popup-copies { margin-top: 10px; }
