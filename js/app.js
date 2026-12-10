@@ -254,10 +254,11 @@ function renderAnimal(id) {
       // 🔊 reads the page out loud: name, status and every info card except the links
       ReadAloud.makeButton(() => [box.querySelector(".animal-name"), box.querySelector(".scientific"),
         box.querySelector(".status-row .status"), box.querySelector(".status-note"),
-        ...[...box.querySelectorAll(".info-card")].filter(n => !n.querySelector(".links"))]),
+        ...[...box.querySelectorAll(".info-card")].filter(n => !n.querySelector(".links") && !n.classList.contains("sound-card"))]),
       sightingBox(a)),   // 👀 I saw it! (js/extras.js)
 
     section(t("about"), el("p", {}, a.summary[L])),
+    AnimalSound.section(a),   // 🎧 js/sounds.js + data/sounds.js
     sizeSection(a),
     section(t("where"), el("p", {}, a.where[L]), regionLinks(a)),
     section(extinct ? t("threatsExtinct") : t("threats"), el("p", {}, a.threats[L])),

@@ -1189,10 +1189,6 @@ main {
 .big-buttons .big-btn { display: flex; align-items: center; justify-content: center; text-align: center; }
 .hope-art { background: linear-gradient(135deg, #d3f9d8, #a5d8ff); }
 
-/* Hope Stories: center the page title */
-#screen-hope .screen-title { text-align: center; }
-#screen-hope .note, #screen-hope .badge-count { text-align: center; }
-
 /* ===== Front page (js/home.js) ===== */
 #screen-home .title { margin-top: 2vh; }
 #screen-home .tagline { margin-bottom: 20px; }
@@ -1899,3 +1895,22 @@ body.scrolled .topbar .top-links, body.scrolled .topbar .lang-switch { margin-to
 /* "I saw it!" sits on the same line as Favorites and Read aloud; its date form gets its own line */
 .animal-actions .sighting-box { margin: 0; }
 .animal-actions .sighting-box.editing { flex-basis: 100%; margin-top: 6px; }
+
+/* Hope Stories: center the page title */
+#screen-hope .screen-title { text-align: center; }
+
+/* ===== 🎧 Animal sounds (js/sounds.js) ===== */
+.sound-card { border: 3px solid #b9e4f5; background: linear-gradient(160deg, #ffffff, #eaf8ff); }
+.sound-card.playing { border-color: var(--title-blue); }
+.sound-note { margin: 0 0 10px; }
+.sound-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.sound-row .sound-play { margin: 0; flex: 0 0 auto; min-width: 9.5em; }
+.sound-progress { flex: 1 1 160px; display: flex; align-items: center; gap: 8px; min-width: 0; }
+.sound-track { flex: 1; height: 12px; border-radius: 999px; background: #d4ecf7; overflow: hidden; cursor: pointer; }
+.sound-bar { display: block; height: 100%; width: 0; border-radius: 999px; background: linear-gradient(90deg, #1e88e5, #0b5394); transition: width 0.25s linear; }
+.sound-time { font-size: 0.85rem; font-variant-numeric: tabular-nums; opacity: 0.8; min-width: 6.5em; text-align: right; }
+.sound-error { margin: 10px 0 0; font-size: 0.9rem; }
+.sound-credit { margin-top: 10px; }
+.sound-card.playing h3::after { content: " 🔊"; animation: sound-pulse 1s ease-in-out infinite; display: inline-block; }
+@keyframes sound-pulse { 50% { transform: scale(1.25); } }
+@media (prefers-reduced-motion: reduce) { .sound-card.playing h3::after { animation: none; } .sound-bar { transition: none; } }

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Animography · Sound check</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #e6f7f1; color: #0d3b2e; margin: 0; padding: 20px; }
+  main { max-width: 900px; margin: 0 auto; }
+  h1 { color: #0b5394; margin-bottom: 4px; }
+  .intro { margin-top: 0; }
+  .row { background: #fff; border-radius: 14px; padding: 12px 14px; margin: 10px 0; display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; align-items: center; border: 3px solid transparent; }
+  .row.bad { border-color: #d93025; background: #fff3f2; }
+  .row.good { border-color: #2e9d57; }
+  .name { font-weight: 700; }
+  .name small { font-weight: 400; opacity: 0.7; }
+  .meta { grid-column: 1 / -1; font-size: 0.8rem; opacity: 0.85; }
+  .meta a { color: inherit; }
+  .note { grid-column: 1 / -1; font-size: 0.85rem; font-style: italic; }
+  audio { width: 100%; grid-column: 1 / -1; }
+  .marks { display: flex; gap: 6px; }
+  .marks button { border: 2px solid #0d3b2e22; background: #f4f4f4; border-radius: 999px; padding: 6px 12px; font-size: 0.95rem; cursor: pointer; }
+  .marks button.on.ok { background: #2e9d57; color: #fff; }
+  .marks button.on.no { background: #d93025; color: #fff; }
+  .err { grid-column: 1 / -1; color: #d93025; font-weight: 600; font-size: 0.85rem; }
+  #summary { position: sticky; bottom: 0; background: #0b5394; color: #fff; border-radius: 14px; padding: 12px 14px; margin-top: 16px; }
+  #summary textarea { width: 100%; box-sizing: border-box; min-height: 60px; margin-top: 6px; font-family: monospace; }
+  .filters { margin: 10px 0; display: flex; gap: 8px; flex-wrap: wrap; }
+  .filters button { border: none; border-radius: 999px; padding: 6px 12px; background: #fff; cursor: pointer; }
+  .filters button.on { background: #0b5394; color: #fff; }
+</style>
+</head>
+<body>
+<main>
+  <h1>🎧 Sound check</h1>
+  <p class="intro">Listen to each animal's sound and tap <b>👍 Good</b> or <b>👎 Problem</b>.
+    Your marks are saved in this browser only. When you're done, copy the list at the bottom and send it to Claude.
+    A red "can't load" message means the website that keeps the sound didn't send it.</p>
+  <div class="filters" id="filters"></div>
+  <div id="list"></div>
+  <div id="summary"></div>
+</main>
+<script src="../data/animals.js"></script>
+<script src="../data/sounds.js"></script>
+<script>
+  const KEY = "animography.soundcheck";
+  let marks = {};
+  try { marks = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(marks)); } catch (e) {} };
+  const animals = (window.ANIMALS || []);
+  const nameOf = id => (animals.find(a => a.id === id) || { name: { en: id } }).name.en;
+  const groupOf = id => (animals.find(a => a.id === id) || {}).group || "";
+  const sounds = Object.entries(window.ANIMAL_SOUNDS || {});
+  const list = document.getElementById("list");
+  const groups = ["all", "mammal", "bird", "amphibian", "insect", "reptile", "unchecked", "problems"];
+  let filter = "all";
+
+  function mk(tag, attrs, ...kids) {
+    const n = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs || {})) n.setAttribute(k, v);
+    for (const k of kids) n.append(k);
+    return n;
+  }
+
+  function draw() {
+    list.replaceChildren();
+    for (const [id, s] of sounds) {
+      const m = marks[id];
+      if (filter === "unchecked" && m) continue;
+      if (filter === "problems" && m !== "no") continue;
+      if (!["all", "unchecked", "problems"].includes(filter) && groupOf(id) !== filter) continue;
+      const row = mk("div", { class: "row" + (m === "ok" ? " good" : m === "no" ? " bad" : "") });
+      const ok = mk("button", { class: "ok" + (m === "ok" ? " on" : "") }, "👍 Good");
+      const no = mk("button", { class: "no" + (m === "no" ? " on" : "") }, "👎 Problem");
+      ok.onclick = () => { marks[id] = m === "ok" ? undefined : "ok"; save(); draw(); summary(); };
+      no.onclick = () => { marks[id] = m === "no" ? undefined : "no"; save(); draw(); summary(); };
+      const audio = mk("audio", { controls: "", preload: "none", src: s.url });
+      const err = mk("div", { class: "err", hidden: "" }, "⚠️ Can't load this sound from " + s.site + ".");
+      audio.addEventListener("error", () => { err.hidden = false; });
+      audio.addEventListener("play", () => document.querySelectorAll("audio").forEach(a => { if (a !== audio) a.pause(); }));
+      row.append(
+        mk("div", { class: "name" }, nameOf(id) + " ", mk("small", {}, "(" + id + ")")),
+        mk("div", { class: "marks" }, ok, no),
+        s.note ? mk("div", { class: "note" }, s.note.en) : "",
+        audio, err,
+        mk("div", { class: "meta" }, (s.where ? s.where.en + " · " : "") + s.by + " · " + s.license + " · ",
+          mk("a", { href: s.page, target: "_blank", rel: "noopener" }, "open on " + s.site + " ↗")));
+      list.append(row);
+    }
+  }
+
+  function summary() {
+    const bad = sounds.filter(([id]) => marks[id] === "no").map(([id]) => id);
+    const good = sounds.filter(([id]) => marks[id] === "ok").length;
+    const box = document.getElementById("summary");
+    box.replaceChildren(
+      mk("div", {}, `👍 ${good} good · 👎 ${bad.length} problems · ${sounds.length - good - bad.length} not checked yet (of ${sounds.length})`),
+      mk("textarea", { readonly: "" }, bad.length ? "Sound problems: " + bad.join(", ") : "No problems marked yet."));
+  }
+
+  const f = document.getElementById("filters");
+  for (const g of groups) {
+    const b = mk("button", { class: g === filter ? "on" : "" }, g);
+    b.onclick = () => { filter = g; f.querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); draw(); };
+    f.append(b);
+  }
+  draw(); summary();
+</script>
+</body>
+</html>
