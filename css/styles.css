@@ -1189,6 +1189,10 @@ main {
 .big-buttons .big-btn { display: flex; align-items: center; justify-content: center; text-align: center; }
 .hope-art { background: linear-gradient(135deg, #d3f9d8, #a5d8ff); }
 
+/* Hope Stories: center the page title */
+#screen-hope .screen-title { text-align: center; }
+#screen-hope .note, #screen-hope .badge-count { text-align: center; }
+
 /* ===== Front page (js/home.js) ===== */
 #screen-home .title { margin-top: 2vh; }
 #screen-home .tagline { margin-bottom: 20px; }
