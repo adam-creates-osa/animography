@@ -128,7 +128,9 @@ function renderBinder(id) {
   const title = el("h2", { class: "screen-title binder-title" }, "📒 " + b.name);
   const renameBtn = el("button", { type: "button", class: "chip" }, "✏️ " + t("binderRename"));
   const deleteBtn = el("button", { type: "button", class: "chip chip-danger" }, "🗑️ " + t("binderDelete"));
-  const tools = el("div", { class: "binder-tools" }, renameBtn, deleteBtn);
+  const printBtn = el("button", { type: "button", class: "chip" }, "🖨️ " + t("binderPrint"));
+  printBtn.addEventListener("click", () => { buildBinderSheet(b); window.print(); });
+  const tools = el("div", { class: "binder-tools" }, renameBtn, b.cards.length ? printBtn : "", deleteBtn);
   renameBtn.addEventListener("click", () => {
     const input = el("input", { type: "text", class: "binder-name-input", maxlength: "40", value: b.name, "aria-label": t("binderNameLabel") });
     const form = el("form", { class: "binder-new" }, input, el("button", { type: "submit", class: "big-btn small" }, t("binderSave")));
@@ -183,6 +185,7 @@ function renderBinder(id) {
     pick.append(item);
   });
 
+  buildBinderSheet(b);   // ready for the printer (also works with Ctrl+P / the browser's Print)
   box.replaceChildren(
     el("a", { href: "#/binders", class: "back" }, t("backBinders")),
     title, tools, confirmBox,
@@ -282,3 +285,31 @@ function makeDraggable(handle, item, info) {
   // After a long press starts a drag, keep following the finger even when it leaves the card
   handle.addEventListener("pointerdown", e => { if (e.pointerType !== "mouse") try { handle.setPointerCapture(e.pointerId); } catch (_) {} });
 }
+
+// ----- Print cards: 9 per page (3 × 3), or save them as a PDF from the print window -----
+// Used by a binder (#/binder/<id>) and by My Cards (#/cards).
+// The sheet is hidden on screen; when printing, only it goes to the printer (see "Binder printing" in css/styles.css).
+const CARDS_PER_PAGE = 9;
+function removeCardSheet() { const old = document.getElementById("binder-print"); if (old) old.remove(); }
+window.addEventListener("hashchange", () => { if (!/^#\/(binder\/|cards$)/.test(location.hash)) removeCardSheet(); });
+
+function buildCardSheet(title, keys) {
+  removeCardSheet();
+  const cards = keys.map(k => renderAnyCard(k)).filter(Boolean);
+  if (!cards.length) return;
+  const pages = Math.ceil(cards.length / CARDS_PER_PAGE);
+  const sheet = el("div", { id: "binder-print", "aria-hidden": "true" });
+  for (let p = 0; p < pages; p++) {
+    const grid = el("div", { class: "bp-grid" });
+    cards.slice(p * CARDS_PER_PAGE, (p + 1) * CARDS_PER_PAGE).forEach(c => grid.append(el("div", { class: "bp-cell" }, c)));
+    sheet.append(el("section", { class: "bp-page" },
+      el("div", { class: "bp-head" },
+        el("strong", {}, title),
+        el("span", {}, fill(t("binderPrintPage"), { n: p + 1, total: pages }) + " · Animography")),
+      grid));
+  }
+  // load the photos now, so they are ready when the print window opens
+  sheet.querySelectorAll("img").forEach(img => { img.loading = "eager"; });
+  document.body.append(sheet);
+}
+function buildBinderSheet(b) { buildCardSheet("📒 " + b.name, b.cards); }

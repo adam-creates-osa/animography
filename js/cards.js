@@ -163,8 +163,14 @@ function renderCardsScreen() {
       )
     ),
     el("div", { id: "reveal" }),
-    el("h3", { class: "collection-title" },
-      fill(t("collectionCount"), { n: owned.length, total: window.ANIMALS.length }))
+    el("div", { class: "collection-head" },
+      el("h3", { class: "collection-title" },
+        fill(t("collectionCount"), { n: owned.length, total: window.ANIMALS.length })),
+      owned.length ? (() => {
+        const b = el("button", { type: "button", class: "chip" }, "🖨️ " + t("printCollection"));
+        b.addEventListener("click", () => { buildCollectionSheet(save); window.print(); });
+        return b;
+      })() : "")
   );
 
   if (reveal) showReveal();
@@ -190,6 +196,15 @@ function renderCardsScreen() {
     }
   });
   box.append(grid);
+  buildCollectionSheet(save);   // ready for the printer (js/binders.js)
+}
+
+// Print My Collection: the cards you own (in the group picked above), exclusive cards first
+function buildCollectionSheet(save) {
+  const ex = cardsFilter === "all" && typeof Exclusive !== "undefined"
+    ? Exclusive.list().filter(c => Exclusive.count(c.id) > 0).map(c => "ex:" + c.id) : [];
+  const keys = [...ex, ...window.ANIMALS.filter(a => (save.cards[a.id] || 0) > 0 && (cardsFilter === "all" || a.group === cardsFilter)).map(a => a.id)];
+  buildCardSheet("🃏 " + t("myCards"), keys);
 }
 
 function startOpening(btn) {

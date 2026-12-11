@@ -1967,3 +1967,26 @@ body.scrolled .topbar .top-links, body.scrolled .topbar .lang-switch { margin-to
   .pt-foot { font-size: 8.5pt; margin-top: 10px; }
   @page { margin: 14mm; }
 }
+
+/* ===== Binder printing (js/binders.js): 9 cards per Letter/A4 page ===== */
+#binder-print { display: none; }
+@media print {
+  body:has(#binder-print) > *:not(#binder-print) { display: none !important; }
+  body:has(#binder-print) { background: #fff !important; }
+  #binder-print { display: block; color: #000; font-family: "Nunito", system-ui, sans-serif; }
+  .bp-page { break-after: page; page-break-after: always; }
+  .bp-page:last-child { break-after: auto; page-break-after: auto; }
+  .bp-head { display: flex; justify-content: space-between; align-items: baseline; font-size: 11pt; line-height: 1.4; padding-top: 0.06in; margin: 0 0 0.08in; }
+  .bp-head strong { font-family: "Fredoka", sans-serif; font-size: 14pt; }
+  .bp-grid { display: grid; grid-template-columns: repeat(3, 2.28in); grid-auto-rows: 3.19in; gap: 0.12in; justify-content: center; }
+  .bp-cell { width: 2.28in; height: 3.19in; break-inside: avoid; }
+  #binder-print .bp-cell .card { display: flex !important; }   /* cards may be printed here (the rule above "No printing cards" still applies elsewhere) */
+  .bp-cell .card { width: 100%; height: 100%; aspect-ratio: auto; box-shadow: none; animation: none;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .bp-cell .card * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .bp-cell .card::after { display: none; }
+  .bp-cell .card-art .art-emoji { font-size: 3.5rem; }
+  @page { margin: 0.35in; }
+}
+.collection-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; }
+.collection-head .collection-title { margin: 8px 0 12px; }
