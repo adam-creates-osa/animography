@@ -1990,3 +1990,26 @@ body.scrolled .topbar .top-links, body.scrolled .topbar .lang-switch { margin-to
 }
 .collection-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; }
 .collection-head .collection-title { margin: 8px 0 12px; }
+
+/* ----- Print card backs: the menu (screen) and the back pages (print) ----- */
+.collection-print { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-start; }
+.backs-menu { flex-basis: 100%; }
+.binder-tools .backs-menu, .collection-print .backs-menu { flex-basis: auto; }
+.backs-menu > summary { list-style: none; cursor: pointer; display: inline-block; }
+.backs-menu > summary::-webkit-details-marker { display: none; }
+.backs-options { display: grid; gap: 10px; margin-top: 8px; padding: 12px; background: var(--white); border-radius: 14px; max-width: 520px; text-align: left; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+.backs-option .note { margin: 6px 0 0; font-size: 0.85rem; }
+@media print {
+  .bp-cell.bp-back { position: relative; }
+  .bp-back .card-back { position: absolute; inset: -0.06in; border-radius: 0; padding: calc(0.06in + 8px); height: auto;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .bp-back .card-back * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .bp-cut .bp-back::after { content: ""; position: absolute; inset: 0; border: 1px dashed rgba(255,255,255,0.9); border-radius: 16px; pointer-events: none; }
+  .bp-backs .bp-head { position: relative; z-index: 1; }
+}
+.binder-tools { flex-wrap: wrap; }
+.binder-tools .backs-menu[open], .collection-print .backs-menu[open] { flex-basis: 100%; }
+.backs-menu[open] .backs-options { margin-left: auto; margin-right: auto; }
+.collection-print .backs-menu[open] { text-align: left; }
+.collection-print .backs-menu[open] .backs-options { margin-left: 0; }
+.backs-option .chip { background: var(--seafoam, #e6f7f1); }

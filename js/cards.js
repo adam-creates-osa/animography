@@ -169,7 +169,8 @@ function renderCardsScreen() {
       owned.length ? (() => {
         const b = el("button", { type: "button", class: "chip" }, "🖨️ " + t("printCollection"));
         b.addEventListener("click", () => { buildCollectionSheet(save); window.print(); });
-        return b;
+        return el("div", { class: "collection-print" }, b,
+          backsMenu("🃏 " + t("myCards"), collectionKeys(save), () => buildCollectionSheet(save)));
       })() : "")
   );
 
@@ -200,12 +201,12 @@ function renderCardsScreen() {
 }
 
 // Print My Collection: the cards you own (in the group picked above), exclusive cards first
-function buildCollectionSheet(save) {
+function collectionKeys(save) {
   const ex = cardsFilter === "all" && typeof Exclusive !== "undefined"
     ? Exclusive.list().filter(c => Exclusive.count(c.id) > 0).map(c => "ex:" + c.id) : [];
-  const keys = [...ex, ...window.ANIMALS.filter(a => (save.cards[a.id] || 0) > 0 && (cardsFilter === "all" || a.group === cardsFilter)).map(a => a.id)];
-  buildCardSheet("🃏 " + t("myCards"), keys);
+  return [...ex, ...window.ANIMALS.filter(a => (save.cards[a.id] || 0) > 0 && (cardsFilter === "all" || a.group === cardsFilter)).map(a => a.id)];
 }
+function buildCollectionSheet(save) { buildCardSheet("🃏 " + t("myCards"), collectionKeys(save)); }
 
 function startOpening(btn) {
   const R = window.GAME_RULES;

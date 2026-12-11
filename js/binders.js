@@ -130,7 +130,8 @@ function renderBinder(id) {
   const deleteBtn = el("button", { type: "button", class: "chip chip-danger" }, "🗑️ " + t("binderDelete"));
   const printBtn = el("button", { type: "button", class: "chip" }, "🖨️ " + t("binderPrint"));
   printBtn.addEventListener("click", () => { buildBinderSheet(b); window.print(); });
-  const tools = el("div", { class: "binder-tools" }, renameBtn, b.cards.length ? printBtn : "", deleteBtn);
+  const tools = el("div", { class: "binder-tools" }, renameBtn, b.cards.length ? printBtn : "", deleteBtn,
+    b.cards.length ? backsMenu("📒 " + b.name, b.cards, () => buildBinderSheet(b)) : "");
   renameBtn.addEventListener("click", () => {
     const input = el("input", { type: "text", class: "binder-name-input", maxlength: "40", value: b.name, "aria-label": t("binderNameLabel") });
     const form = el("form", { class: "binder-new" }, input, el("button", { type: "submit", class: "big-btn small" }, t("binderSave")));
@@ -313,3 +314,55 @@ function buildCardSheet(title, keys) {
   document.body.append(sheet);
 }
 function buildBinderSheet(b) { buildCardSheet("📒 " + b.name, b.cards); }
+
+// ----- Card backs (the sloth on jungle green, framed in the card's rarity color) -----
+// mode "duplex": each row is mirrored, so the backs land behind their fronts when printing on both sides
+//               (flip on the long edge). mode "cut": same order as the fronts, with cut lines, to cut and glue.
+// Each back is a bit bigger than the card (bleed), so a small printer shift or a crooked cut shows no white edge.
+function cardKeyRarity(key) {
+  if (isExKey(key)) return (Exclusive.def(key.slice(3)) || {}).rarity || "common";
+  const a = window.ANIMALS.find(x => x.id === key);
+  return a ? rarityOf(a) : "common";
+}
+function buildBacksSheet(title, keys, mode) {
+  removeCardSheet();
+  keys = keys.filter(k => isExKey(k) ? Exclusive.def(k.slice(3)) : window.ANIMALS.some(a => a.id === k));
+  if (!keys.length) return;
+  const pages = Math.ceil(keys.length / CARDS_PER_PAGE);
+  const sheet = el("div", { id: "binder-print", class: "bp-backs bp-" + mode, "aria-hidden": "true" });
+  for (let p = 0; p < pages; p++) {
+    const slots = keys.slice(p * CARDS_PER_PAGE, (p + 1) * CARDS_PER_PAGE);
+    while (slots.length % 3) slots.push(null);            // fill the last row so mirroring keeps columns
+    const cells = [];
+    for (let r = 0; r < slots.length; r += 3) {
+      const row = slots.slice(r, r + 3);
+      cells.push(...(mode === "duplex" ? row.reverse() : row));
+    }
+    const grid = el("div", { class: "bp-grid" }, ...cells.map(k =>
+      k ? el("div", { class: "bp-cell bp-back" }, cardBack(cardKeyRarity(k))) : el("div", { class: "bp-cell bp-empty" })));
+    sheet.append(el("section", { class: "bp-page" },
+      el("div", { class: "bp-head" },
+        el("strong", {}, title + " · " + t("backsWord")),
+        el("span", {}, fill(t("binderPrintPage"), { n: p + 1, total: pages }) + " · Animography")),
+      grid));
+  }
+  document.body.append(sheet);
+}
+// Print the backs, then put the fronts back in place for the next print
+function printBacks(title, keys, mode, rebuildFronts) {
+  buildBacksSheet(title, keys, mode);
+  window.addEventListener("afterprint", () => rebuildFronts(), { once: true });
+  window.print();
+}
+// The "Print card backs" menu (used on a binder and on My Cards)
+function backsMenu(title, keys, rebuildFronts) {
+  const two = el("button", { type: "button", class: "chip" }, "🔁 " + t("backsDuplex"));
+  const cut = el("button", { type: "button", class: "chip" }, "✂️ " + t("backsCut"));
+  two.addEventListener("click", () => printBacks(title, keys, "duplex", rebuildFronts));
+  cut.addEventListener("click", () => printBacks(title, keys, "cut", rebuildFronts));
+  return el("details", { class: "backs-menu" },
+    el("summary", { class: "chip" }, "🖨️ " + t("backsPrint")),
+    el("div", { class: "backs-options" },
+      el("div", { class: "backs-option" }, two, el("p", { class: "note" }, t("backsDuplexHow"))),
+      el("div", { class: "backs-option" }, cut, el("p", { class: "note" }, t("backsCutHow")))));
+}
