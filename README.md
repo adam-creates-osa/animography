@@ -10,7 +10,7 @@ That can reduce the harm that crowds of tourists can cause, for example by teach
 
 ## How we built it
 - I built it with Claude, an AI assistant, working in small steps: I described what I wanted, Claude wrote a first draft, and I tested it, checked the facts and decided what to change.
-- We used only free tools: plain HTML, CSS and JavaScript (no special frameworks), GitHub to store the code, GitHub Desktop to publish changes, Vercel to put it online
+- I used only free tools: plain HTML, CSS and JavaScript (no special frameworks), GitHub to store the code, GitHub Desktop to publish changes, Vercel to put it online
 - The animal information comes from trusted sources. Each animal's endangered status comes from the IUCN Red List, and the photos and sounds come from iNaturalist, Wikimedia, GBIF and xeno-canto, always with credit to the people who made them.
 - Sometimes the data collected by Claude was misleading or inaccurate to the specific context of Costa Rica, which I reviewed and rectified by doing research and talking to people.
 
