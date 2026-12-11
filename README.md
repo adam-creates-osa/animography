@@ -1,5 +1,5 @@
 # [Animography] · Team [13] · [Zero to hero]
-Animography is a free website in English and Spanish where kids and families explore 300 animals of Costa Rica in a friendly way, learn which ones are endangered and how to protect them, and have fun with games, collectible cards and trip planning.
+Animography is a free website in English and Spanish where kids and families explore 300 animals of Costa Rica in a friendly way, learn which ones are endangered and how to protect them, and have fun with games, collectible cards and trip planning. It's a fun, free app that teaches kids, families and visitors, so everyone can enjoy nature without harming it.
 
 ## What we solve
 Many people who live in or visit Costa Rica don't know much about its habitats or the dangers facing the animals they see.
