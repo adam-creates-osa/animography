@@ -57,6 +57,7 @@ function applyLang(lang) {
   document.querySelectorAll(".lang-switch button").forEach(btn => {
     btn.setAttribute("aria-pressed", String(btn.dataset.lang === lang));
   });
+  if (typeof updateProfilePill === "function") updateProfilePill();   // "Log in" / "Iniciar sesión" (js/account.js)
 }
 
 document.querySelectorAll(".lang-switch button").forEach(btn => {
@@ -302,6 +303,8 @@ function showScreen() {
   else if (route === "memory") { id = "screen-games"; renderMemory(); }
   else if (route === "mapdrop") { id = "screen-games"; renderMapDrop(); }
   else if (route === "sightings") { id = "screen-sightings"; renderSightings(); }
+  else if (route === "trips") { id = "screen-trips"; renderTrips(); }   // js/trips.js
+  else if (route.startsWith("trips/")) { id = "screen-trips"; renderTrip(decodeURIComponent(route.slice(6))); }
   else if (route === "hope") { id = "screen-hope"; renderHope(); }
   else if (route.startsWith("hope/")) { id = "screen-hope"; renderHopeStory(decodeURIComponent(route.slice(5))); }
   else if (route === "compare" || route.startsWith("compare/")) {

@@ -1914,3 +1914,56 @@ body.scrolled .topbar .top-links, body.scrolled .topbar .lang-switch { margin-to
 .sound-card.playing h3::after { content: " 🔊"; animation: sound-pulse 1s ease-in-out infinite; display: inline-block; }
 @keyframes sound-pulse { 50% { transform: scale(1.25); } }
 @media (prefers-reduced-motion: reduce) { .sound-card.playing h3::after { animation: none; } .sound-bar { transition: none; } }
+
+/* ===== 🎒 Trip planner (js/trips.js) ===== */
+.trip-sub { font-family: "Fredoka", sans-serif; color: var(--title-blue); margin: 18px 0 8px; }
+.trip-grid { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+.trip-tile {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; text-align: center;
+  min-height: 110px; padding: 12px 8px; border-radius: var(--radius); text-decoration: none; color: var(--ink);
+  background: var(--white); border: 3px solid var(--rc); box-shadow: 0 4px 0 var(--rc);
+  transition: transform 0.15s ease;
+}
+.trip-tile:hover, .trip-tile:focus-visible { transform: translateY(-3px); }
+.trip-tile-emoji { font-size: 2.4rem; line-height: 1; }
+.trip-tile strong { font-size: 1rem; }
+.trip-hero { margin: 18px 0 10px; }
+.trip-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
+.trip-links-label { font-weight: 700; font-size: 0.9rem; }
+.trip-actions { display: flex; justify-content: center; margin: 10px 0 14px; }
+.trip-card h3 { margin-top: 0; }
+.trip-h4 { margin: 14px 0 8px; font-size: 1rem; }
+.trip-more { display: block; margin: 12px auto 0; }
+.trip-list { margin: 0; padding-left: 0; list-style: none; display: grid; gap: 8px; text-align: left; }
+.trip-list li { line-height: 1.45; padding-left: 1.6em; position: relative; }
+.trip-list.safe li::before { content: "⚠️"; position: absolute; left: 0; }
+.trip-list.kind li::before { content: "💚"; position: absolute; left: 0; }
+.trip-notes .trip-list li::before { content: "📌"; position: absolute; left: 0; }
+.trip-list.bring li { padding-left: 0; display: flex; gap: 10px; align-items: flex-start; }
+.trip-list.bring input { width: 22px; height: 22px; flex: 0 0 auto; margin: 0; accent-color: var(--title-blue); }
+.trip-list.bring input:checked + label { text-decoration: line-through; opacity: 0.6; }
+.trip-safe { border-left: 6px solid #f4a300; }
+.trip-kind { border-left: 6px solid #2e9d57; }
+.trip-disclaimer { text-align: center; font-size: 0.9rem; }
+#trip-print { display: none; }
+
+/* Printing a trip: only the checklist sheet goes to the printer */
+@media print {
+  body:has(#trip-print) > *:not(#trip-print) { display: none !important; }
+  body:has(#trip-print) { background: #fff !important; }
+  #trip-print { display: block; color: #000; font: 10.5pt/1.35 system-ui, sans-serif; }
+  #trip-print h1 { font-size: 17pt; margin: 0; }
+  #trip-print h2 { font-size: 12pt; margin: 12px 0 4px; border-bottom: 1.5px solid #000; padding-bottom: 2px; break-after: avoid; }
+  #trip-print h3 { font-size: 10.5pt; margin: 8px 0 3px; }
+  .pt-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+  .pt-site { font-size: 8.5pt; margin: 0; }
+  .pt-fields { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 10px 0 4px; }
+  .pt-list, .pt-animals, .pt-plain { margin: 0; padding: 0; list-style: none; }
+  .pt-list li, .pt-animals li { padding-left: 1.5em; text-indent: -1.5em; margin: 2px 0; break-inside: avoid; }
+  .pt-list li::before, .pt-animals li::before { content: "☐"; display: inline-block; width: 1.5em; text-indent: 0; font-size: 11pt; }
+  .pt-plain li { margin: 2px 0; }
+  .pt-animals { columns: 3; column-gap: 14px; font-size: 9.5pt; }
+  .pt-lines span { display: block; height: 26px; border-bottom: 1px solid #999; }
+  .pt-foot { font-size: 8.5pt; margin-top: 10px; }
+  @page { margin: 14mm; }
+}

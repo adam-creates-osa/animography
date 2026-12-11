@@ -25,7 +25,8 @@ function renderGames() {
     el("h3", { class: "games-sub" }, "🛠️ " + t("toolsTitle")),
     el("div", { class: "game-grid tools-grid" },
       tile("#/compare", "⚖️", t("compareTitle"), t("gameCompareDesc")),
-      tile("#/sightings", "👀", t("sightingsTitle"), t("gameSightingsDesc")))
+      tile("#/sightings", "👀", t("sightingsTitle"), t("gameSightingsDesc")),
+      tile("#/trips", "🎒", t("tripsTitle"), t("gameTripsDesc")))
   );
 }
 
