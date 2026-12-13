@@ -1122,6 +1122,18 @@ main {
 .home-links { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 18px auto 0; max-width: 720px; }
 .home-links a { color: var(--ink); background: rgba(255,255,255,0.6); text-decoration: none; font-weight: 700; padding: 8px 14px; border-radius: 999px; }
 .home-links a:hover { background: var(--white); }
+/* All players (only the site owner sees it) */
+.owner-players { max-width: 720px; margin: 16px auto 0; background: rgba(255,255,255,0.75); border-radius: 16px; padding: 10px 14px; }
+.owner-players summary { cursor: pointer; font-weight: 800; color: var(--ink); }
+.owner-players .owner-only { font-weight: 600; font-size: 0.85rem; opacity: 0.7; }
+.owner-note { margin: 8px 0; font-size: 0.95rem; }
+.owner-table-wrap { max-height: 360px; overflow: auto; border-radius: 10px; background: var(--white); }
+.owner-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+.owner-table th, .owner-table td { padding: 6px 8px; text-align: left; border-bottom: 1px solid #e3efe9; white-space: nowrap; }
+.owner-table th { position: sticky; top: 0; background: #dcf3ea; }
+.owner-table tr.you td { font-weight: 800; }
+.owner-refresh { margin-top: 8px; font: inherit; font-weight: 700; padding: 6px 14px; border-radius: 999px; border: 0; background: #dcf3ea; cursor: pointer; }
+@media print { #home-owner { display: none !important; } }
 .sight-item { display: flex; flex-direction: column; gap: 4px; }
 .sight-date { font-size: 0.8rem; font-weight: 700; padding-left: 8px; }
 .science-box { margin-top: 18px; }

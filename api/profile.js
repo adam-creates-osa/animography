@@ -11,6 +11,7 @@
 //   { action: "trade-create" | "trade-view" | "trade-accept" | "trade-cancel" | "trade-board" | "trade-mine", code, ... }
 //   { action: "inbox-ack", code, ids } -> this device got the cards from trades
 //   { action: "delete", code } -> delete the profile and everything in it
+//   { action: "players-list", code } -> every explorer who has an account (only the site owner)
 //   { action: "code-redeem", code, hash, card | exclusive, device } -> use a secret code (once per account);
 //     "exclusive" gives 1 copy of an exclusive card (its id is shown to the owner when they tap the card)
 //
@@ -192,7 +193,7 @@ async function profileDev(hash) {
   try { return raw ? (JSON.parse(raw).dev || "") : ""; } catch (e) { return ""; }
 }
 
-const PROFILE_ACTIONS = new Set(["load", "save", "inbox-ack", "delete", "code-redeem"]);
+const PROFILE_ACTIONS = new Set(["load", "save", "inbox-ack", "delete", "code-redeem", "players-list"]);
 const NORMAL_ID = /^[a-z0-9-]{2,60}$/;
 const EX_ID = /^ex:[a-f0-9]{12}$/;
 const MAX_OPEN_OFFERS = 10;   // open trade offers per player
@@ -387,6 +388,43 @@ async function markTraded(exId) {
   if (c && !c.traded) { c.traded = true; await redis([["SET", "excards:all", JSON.stringify(cards)]]); }
 }
 
+// ===== All players: only the site owner =====
+// Gives back explorer names and a few progress numbers. Never secret codes or anything that could open an account.
+const MAX_PLAYERS_LISTED = 5000;
+async function listPlayers(ownerHash) {
+  const keys = [];
+  let cursor = "0", rounds = 0;
+  do {
+    const [r] = await redis([["SCAN", cursor, "MATCH", "profile:*", "COUNT", 500]]);
+    cursor = String(r[0]);
+    keys.push(...r[1]);
+    rounds++;
+  } while (cursor !== "0" && rounds < 200 && keys.length < MAX_PLAYERS_LISTED);
+  const unique = [...new Set(keys)].slice(0, MAX_PLAYERS_LISTED);
+  const players = [];
+  for (let i = 0; i < unique.length; i += 100) {
+    const part = unique.slice(i, i + 100);
+    const [raws] = await redis([["MGET", ...part]]);
+    (raws || []).forEach((raw, j) => {
+      if (!raw) return;
+      try {
+        const r = JSON.parse(raw), s = r.save || {};
+        const cards = Object.values(s.cards || {}).reduce((n, c) => n + (Number(c) > 0 ? Number(c) : 0), 0);
+        players.push({
+          name: String(r.name || "?"),
+          created: Number(r.created) || 0,
+          lastPlayed: Number(r.updatedAt) || 0,
+          points: Number(s.totalEarned) || Number(s.points) || 0,
+          cards,
+          you: part[j] === "profile:" + ownerHash
+        });
+      } catch (e) { /* skip a broken record */ }
+    });
+  }
+  players.sort((a, b) => b.lastPlayed - a.lastPlayed);
+  return players;
+}
+
 // ===== Exclusive cards: only the site owner =====
 async function exclusiveAction(action, body, P, res) {
   if (!P.admin) return send(res, 403, { error: "not-owner" });
@@ -522,6 +560,11 @@ module.exports = async function handler(req, res) {
         const [ex, inbox] = await Promise.all([getEx(hash), getInbox(hash)]);
         return send(res, 200, { name: rec.name, save: rec.save, updatedAt: rec.updatedAt, admin, ex, inbox,
           exDefs: await defsFor(admin ? null : Object.keys(ex)) });
+      }
+
+      if (action === "players-list") {
+        if (!admin) return send(res, 403, { error: "not-owner" });
+        return send(res, 200, { players: await listPlayers(hash) });
       }
 
       if (action === "inbox-ack") {

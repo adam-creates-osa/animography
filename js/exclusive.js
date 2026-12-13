@@ -60,6 +60,7 @@ const Exclusive = {
   // called when logging in/out or when the server says who the owner is
   ownerChanged() {
     if (this.isOwner()) this.refresh();
+    if (typeof renderOwnerPlayers === "function") renderOwnerPlayers();
     const r = location.hash.replace(/^#\/?/, "");
     if (["cards", "binders", "trade", "sets", "exclusive"].includes(r)) showScreen();
   }
