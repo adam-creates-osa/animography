@@ -325,7 +325,7 @@ window.ANIMAL_REGIONS = {
   "el-empalme-worm-salamander": ["central-mountains","talamanca"],
   "glass-frog": ["north-pacific","central-pacific","south-pacific","northern-plains","caribbean","central-mountains"],
   "red-eyed-tree-frog": ["central-pacific","south-pacific","caribbean","northern-plains"],
-  "strawberry-poison-frog": ["caribbean","south-pacific"],
+  "strawberry-poison-frog": ["caribbean","northern-plains","south-pacific"],
   "reventazon-shadowdamsel": ["caribbean"],
   "chiriquita-shadowdamsel": ["south-pacific","northern-plains","caribbean"],
   "black-backed-shadowdamsel": ["south-pacific","caribbean"],
