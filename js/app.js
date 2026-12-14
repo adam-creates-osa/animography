@@ -315,6 +315,7 @@ function showScreen() {
   else if (route.startsWith("binder/")) { id = "screen-binders"; renderBinder(decodeURIComponent(route.slice(7))); }
   else if (route === "favorites") { id = "screen-favorites"; renderFavorites(); }
   else if (route === "profile") { id = "screen-profile"; renderProfile(); }
+  else if (route === "admin") { id = "screen-admin"; renderAdmin(); }   // js/admin.js (owner only)
   else if (route === "grownups" || route.startsWith("grownups/")) {
     id = "screen-grownups"; renderGrownups();
     const part = route.split("/")[1];

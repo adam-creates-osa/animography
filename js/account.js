@@ -106,6 +106,8 @@ const Account = {
     const fresh = items.filter(it => !done.has(it.id));
     for (const it of fresh) {
       for (const [id, n] of Object.entries(it.cards || {})) d.cards[id] = (d.cards[id] || 0) + n;
+      const pts = Math.floor(Number(it.points) || 0);       // points from a gift by the site's creator
+      if (pts > 0 && pts <= 100000) d.points = (d.points || 0) + pts;
       done.add(it.id);
       if (it.note) tradeNoticeToast(it.note);
     }

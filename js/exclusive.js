@@ -61,6 +61,7 @@ const Exclusive = {
   ownerChanged() {
     if (this.isOwner()) this.refresh();
     if (typeof renderOwnerPlayers === "function") renderOwnerPlayers();
+    if (location.hash === "#/admin" && typeof renderAdmin === "function") { AdminView.players = null; renderAdmin(); }
     const r = location.hash.replace(/^#\/?/, "");
     if (["cards", "binders", "trade", "sets", "exclusive"].includes(r)) showScreen();
   }

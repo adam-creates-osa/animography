@@ -12,6 +12,8 @@
 //   { action: "inbox-ack", code, ids } -> this device got the cards from trades
 //   { action: "delete", code } -> delete the profile and everything in it
 //   { action: "players-list", code } -> every explorer who has an account (only the site owner)
+//   { action: "admin-give", code, to, points, card, copies, message } -> a gift from the site owner
+//        to one player (to = their id from players-list) or to everyone (to = "all")
 //   { action: "code-redeem", code, hash, card | exclusive, device } -> use a secret code (once per account);
 //     "exclusive" gives 1 copy of an exclusive card (its id is shown to the owner when they tap the card)
 //
@@ -193,7 +195,7 @@ async function profileDev(hash) {
   try { return raw ? (JSON.parse(raw).dev || "") : ""; } catch (e) { return ""; }
 }
 
-const PROFILE_ACTIONS = new Set(["load", "save", "inbox-ack", "delete", "code-redeem", "players-list"]);
+const PROFILE_ACTIONS = new Set(["load", "save", "inbox-ack", "delete", "code-redeem", "players-list", "admin-give"]);
 const NORMAL_ID = /^[a-z0-9-]{2,60}$/;
 const EX_ID = /^ex:[a-f0-9]{12}$/;
 const MAX_OPEN_OFFERS = 10;   // open trade offers per player
@@ -414,6 +416,7 @@ async function listPlayers(ownerHash) {
           name: String(r.name || "?"),
           created: Number(r.created) || 0,
           lastPlayed: Number(r.updatedAt) || 0,
+          id: part[j].slice(8),
           points: Number(s.totalEarned) || Number(s.points) || 0,
           cards,
           you: part[j] === "profile:" + ownerHash
@@ -423,6 +426,48 @@ async function listPlayers(ownerHash) {
   }
   players.sort((a, b) => b.lastPlayed - a.lastPlayed);
   return players;
+}
+
+// ===== Gifts from the site owner =====
+// Points and normal cards go through the player's inbox (their device adds them next time it opens the site).
+// Exclusive cards are added on the server right away, like in trades.
+const MAX_GIFT_POINTS = 100000, MAX_GIFT_COPIES = 20;
+async function adminGive(body, P) {
+  const points = Math.floor(Number(body.points) || 0);
+  const copies = Math.floor(Number(body.copies) || 1);
+  const card = String(body.card || "");
+  const message = String(body.message || "").replace(/\s+/g, " ").trim().slice(0, 140);
+  if (points < 0 || points > MAX_GIFT_POINTS) return { status: 400, error: "bad-points" };
+  if (card && (!cardIdOk(card) || copies < 1 || copies > MAX_GIFT_COPIES)) return { status: 400, error: "bad-card" };
+  if (!points && !card) return { status: 400, error: "empty-gift" };
+  let exDef = null;
+  if (card.startsWith("ex:")) {
+    exDef = (await loadExCards()).find(c => c.id === card.slice(3) && !c.retired);
+    if (!exDef) return { status: 404, error: "no-ex-card" };
+  }
+  // Who gets it
+  let targets;
+  const to = String(body.to || "");
+  if (to === "all") targets = (await listPlayers(P.hash)).filter(p => !p.you).map(p => p.id);
+  else if (/^[a-f0-9]{64}$/.test(to) && to !== P.hash) {
+    const [raw] = await redis([["GET", "profile:" + to]]);
+    if (!raw) return { status: 404, error: "no-player" };
+    targets = [to];
+  } else return { status: 400, error: "bad-player" };
+  const note = { type: "gift", from: P.name, card: card || null, copies: card ? copies : 0, points, message };
+  for (let i = 0; i < targets.length; i += 50) {
+    const commands = [];
+    for (const h of targets.slice(i, i + 50)) {
+      if (exDef) commands.push(["HINCRBY", "exc:" + h, exDef.id, copies]);
+      const item = { note };
+      if (points) item.points = points;
+      if (card && !exDef) item.cards = { [card]: copies };
+      commands.push(inboxPush(h, item));
+    }
+    if (commands.length) await redis(commands);
+  }
+  if (exDef && targets.length && !exDef.traded) await markTraded(exDef.id);   // it has left the owner's hands now
+  return { status: 200, sent: targets.length };
 }
 
 // ===== Exclusive cards: only the site owner =====
@@ -565,6 +610,12 @@ module.exports = async function handler(req, res) {
       if (action === "players-list") {
         if (!admin) return send(res, 403, { error: "not-owner" });
         return send(res, 200, { players: await listPlayers(hash) });
+      }
+
+      if (action === "admin-give") {
+        if (!admin) return send(res, 403, { error: "not-owner" });
+        const r = await adminGive(body, P);
+        return send(res, r.status, r.error ? { error: r.error } : { ok: true, sent: r.sent });
       }
 
       if (action === "inbox-ack") {

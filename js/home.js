@@ -178,36 +178,15 @@ function renderDidYouKnow() {
         another)));
 }
 
-// ===== All players: only for the site owner =====
-// The list comes from the server, which only answers the owner's secret code (api/profile.js "players-list").
+// ===== Creator dashboard button: only for the site owner =====
+// (The dashboard itself is js/admin.js. The server checks the owner's secret code for everything on it.)
 function renderOwnerPlayers() {
   const box = document.getElementById("home-owner");
   if (!box) return;
   const a = typeof Account !== "undefined" ? Account.get() : null;
   if (!a || !a.admin) { box.replaceChildren(); return; }
-  const list = el("div", { class: "owner-players-list" });
-  const details = el("details", { class: "owner-players" },
-    el("summary", {}, "👥 ", t("ownerPlayers"), " ", el("span", { class: "owner-only" }, t("ownerOnly"))),
-    list);
-  const date = ms => ms > 1577836800000 ? new Date(ms).toLocaleDateString(currentLang === "es" ? "es-CR" : "en-US", { day: "numeric", month: "short", year: "numeric" }) : "–";
-  async function load() {
-    list.replaceChildren(el("p", { class: "owner-note" }, t("ownerLoading")));
-    const res = await Account.call({ action: "players-list", code: Account.get().code });
-    if (!res.ok) { list.replaceChildren(el("p", { class: "owner-note" }, t("ownerLoadFailed"))); return; }
-    const players = res.data.players || [];
-    const table = el("table", { class: "owner-table" },
-      el("thead", {}, el("tr", {}, ...["ownerName", "ownerJoined", "ownerLastPlayed", "ownerPoints", "ownerCards"].map(k => el("th", { scope: "col" }, t(k))))),
-      el("tbody", {}, ...players.map(p => el("tr", p.you ? { class: "you" } : {},
-        el("td", {}, p.name, p.you ? " ⭐" : ""), el("td", {}, date(p.created)), el("td", {}, date(p.lastPlayed)),
-        el("td", {}, String(p.points)), el("td", {}, String(p.cards))))));
-    const refresh = el("button", { type: "button", class: "owner-refresh" }, "🔄 " + t("ownerRefresh"));
-    refresh.addEventListener("click", load);
-    list.replaceChildren(
-      el("p", { class: "owner-note" }, fill(t("ownerCount"), { n: players.length })),
-      el("div", { class: "owner-table-wrap" }, table), refresh);
-  }
-  details.addEventListener("toggle", () => { if (details.open) load(); });
-  box.replaceChildren(details);
+  box.replaceChildren(el("a", { href: "#/admin", class: "owner-dash-link" }, "🛠️ " + t("adTitle"), " ",
+    el("span", { class: "owner-only" }, t("ownerOnly"))));
 }
 
 function renderHome() {

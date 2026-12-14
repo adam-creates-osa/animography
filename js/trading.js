@@ -14,6 +14,12 @@ function tradeNoticeToast(n) {
   else if (n.type === "accepted" && n.card) Toast.show("🤝", fill(t("trNoteAccepted"), { by: n.by, card: name(n.card), gave: name(n.gave) }), "");
   else if (n.type === "accepted") Toast.show("🎁", fill(t("trNoteGift"), { by: n.by, gave: name(n.gave) }), "");
   else if (n.type === "returned") Toast.show("↩️", fill(t("trNoteReturned"), { card: name(n.card) }), "");
+  else if (n.type === "gift") {   // from the creator dashboard (js/admin.js)
+    const parts = [];
+    if (n.card) parts.push((n.copies > 1 ? n.copies + " × " : "") + name(n.card));
+    if (n.points) parts.push(fill(t("giftPoints"), { n: n.points }));
+    Toast.show("🎁", fill(t("giftGot"), { from: n.from, what: parts.join(" + ") }), n.message ? "“" + n.message + "”" : "");
+  }
 }
 
 function tradeErrorText(res) {

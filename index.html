@@ -60,7 +60,7 @@
         <a href="#/binders">📒 <span data-i18n="myBinders"></span></a>
         <a href="#/trips">🎒 <span data-i18n="myTrips"></span></a>
       </nav>
-      <!-- Only the site owner sees this (the server checks the owner's secret code): js/home.js -->
+      <!-- Only the site owner sees this button to the creator dashboard: js/home.js -->
       <div id="home-owner"></div>
       <p class="grownups-link"><a href="#/grownups">👪 <span data-i18n="guTitle"></span></a></p>
       <div id="home-credits"></div>
@@ -71,6 +71,8 @@
 
     <!-- PROFILE: log in from any device (js/account.js) -->
     <section id="screen-profile" class="screen" hidden></section>
+    <!-- Creator dashboard: only the site owner (js/admin.js) -->
+    <section id="screen-admin" class="screen" hidden></section>
 
     <!-- ANIMALS: search screen -->
     <section id="screen-animals" class="screen" hidden>
@@ -199,6 +201,7 @@
   <script src="js/cookies.js"></script>
   <script src="js/sounds.js"></script>
   <script src="js/trips.js"></script>
+  <script src="js/admin.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>
