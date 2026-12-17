@@ -1,0 +1,440 @@
+{
+"massive-starlet-coral": {
+"regions": [
+"caribbean"
+],
+"size": {
+"type": "colony",
+"len": [
+30,
+200
+],
+"approx": true
+}
+},
+"blade-fire-coral": {
+"regions": [
+"caribbean"
+],
+"size": {
+"type": "colony",
+"len": [
+20,
+100
+],
+"approx": true
+}
+},
+"symmetrical-brain-coral": {
+"regions": [
+"caribbean"
+],
+"size": {
+"type": "colony",
+"len": [
+30,
+180
+],
+"approx": true
+}
+},
+"knobby-brain-coral": {
+"regions": [
+"caribbean"
+],
+"size": {
+"type": "colony",
+"len": [
+20,
+120
+],
+"approx": true
+}
+},
+"giant-pavona-coral": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "colony",
+"len": [
+50,
+300
+],
+"approx": true
+}
+},
+"thin-leaf-lettuce-coral": {
+"regions": [
+"caribbean"
+],
+"size": {
+"type": "colony",
+"len": [
+30,
+200
+],
+"approx": true
+}
+},
+"mountainous-star-coral": {
+"regions": [
+"caribbean"
+],
+"size": {
+"type": "colony",
+"len": [
+50,
+1000
+],
+"approx": true
+}
+},
+"boulder-brain-coral": {
+"regions": [
+"caribbean"
+],
+"size": {
+"type": "colony",
+"len": [
+50,
+200
+],
+"approx": true
+}
+},
+"chiriqui-pavona-coral": {
+"regions": [
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "colony",
+"len": [
+5,
+30
+],
+"approx": true
+}
+},
+"lettuce-coral": {
+"regions": [
+"caribbean"
+],
+"size": {
+"type": "colony",
+"len": [
+10,
+100
+],
+"approx": true
+}
+},
+"elliptical-star-coral": {
+"regions": [
+"caribbean"
+],
+"size": {
+"type": "colony",
+"len": [
+10,
+50
+],
+"approx": true
+}
+},
+"porkchop-coral": {
+"regions": [
+"cocos",
+"south-pacific"
+],
+"size": {
+"type": "colony",
+"len": [
+20,
+100
+],
+"approx": true
+}
+},
+"longtail-stingray": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific"
+],
+"size": {
+"type": "disc",
+"len": [
+80,
+160
+]
+}
+},
+"pacific-eagle-ray": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "disc",
+"len": [
+100,
+250
+],
+"approx": true
+}
+},
+"caribbean-whiptail-stingray": {
+"regions": [
+"caribbean"
+],
+"size": {
+"type": "disc",
+"len": [
+40,
+100
+],
+"approx": true
+}
+},
+"golden-cownose-ray": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific"
+],
+"size": {
+"type": "disc",
+"len": [
+50,
+100
+],
+"approx": true
+}
+},
+"nurse-shark": {
+"regions": [
+"caribbean",
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+200,
+300
+]
+}
+},
+"gorgona-guitarfish": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+60,
+90
+],
+"approx": true
+}
+},
+"silvertip-shark": {
+"regions": [
+"cocos",
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+200,
+300
+]
+}
+},
+"longnose-stingray": {
+"regions": [
+"caribbean"
+],
+"size": {
+"type": "disc",
+"len": [
+50,
+200
+],
+"approx": true
+}
+},
+"ocellated-eagle-ray": {
+"regions": [
+"central-pacific",
+"south-pacific"
+],
+"size": {
+"type": "disc",
+"len": [
+100,
+300
+],
+"approx": true
+}
+},
+"blacktip-shark": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+150,
+250
+]
+}
+},
+"giant-electric-ray": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+50,
+76
+],
+"approx": true
+}
+},
+"longsnout-butterfly-ray": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific"
+],
+"size": {
+"type": "disc",
+"len": [
+40,
+80
+],
+"approx": true
+}
+},
+"bentfin-devil-ray": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "disc",
+"len": [
+150,
+180
+]
+}
+},
+"southern-banded-guitarfish": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+40,
+80
+],
+"approx": true
+}
+},
+"speckled-guitarfish": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+50,
+80
+],
+"approx": true
+}
+},
+"starry-round-ray": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+30,
+45
+],
+"approx": true
+}
+},
+"sicklefin-devil-ray": {
+"regions": [
+"cocos",
+"south-pacific",
+"central-pacific"
+],
+"size": {
+"type": "disc",
+"len": [
+250,
+370
+]
+}
+},
+"cimar-round-ray": {
+"regions": [
+"north-pacific",
+"central-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+25,
+40
+],
+"approx": true
+}
+},
+"whitesnout-guitarfish": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+50,
+70
+],
+"approx": true
+}
+}
+}

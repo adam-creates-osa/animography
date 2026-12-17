@@ -22542,5 +22542,1307 @@ window.ANIMALS = [
       "es": "A veces come anguilas de pantano y otros animales largos y resbalosos."
     },
     "wiki": "Micrurus_alleni"
+  },
+  {
+    "id": "massive-starlet-coral",
+    "group": "sea",
+    "emoji": "🪸",
+    "scientific": "Siderastrea siderea",
+    "status": "CR",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Massive Starlet Coral",
+      "es": "Coral estrella masivo"
+    },
+    "summary": {
+      "en": "A round, boulder-shaped coral covered in tiny star-shaped cups. Each cup is home to one little coral animal, called a polyp.",
+      "es": "Un coral redondo, como una roca, cubierto de copitas en forma de estrella. Cada copita es el hogar de un animalito de coral, llamado pólipo."
+    },
+    "where": {
+      "en": "Caribbean reefs, especially Cahuita National Park and Gandoca-Manzanillo.",
+      "es": "Arrecifes del Caribe, sobre todo el Parque Nacional Cahuita y Gandoca-Manzanillo."
+    },
+    "threats": {
+      "en": "Hotter ocean water makes corals lose their colorful algae and turn white ('bleaching'), and a new coral disease has killed many in the Caribbean.",
+      "es": "El agua más caliente hace que los corales pierdan sus algas de colores y se pongan blancos ('blanqueamiento'), y una nueva enfermedad ha matado a muchos en el Caribe."
+    },
+    "help": {
+      "en": [
+        "Never touch, stand on or take corals when snorkeling.",
+        "Use reef-safe sunscreen or a long-sleeve shirt.",
+        "Keep mud and trash out of rivers: it all ends up on the reef."
+      ],
+      "es": [
+        "Nunca toques, te pares ni te lleves corales al bucear.",
+        "Usa bloqueador amigable con los arrecifes o una camisa de manga larga.",
+        "Evita que el barro y la basura lleguen a los ríos: todo termina en el arrecife."
+      ]
+    },
+    "funFact": {
+      "en": "Corals are animals, not plants or rocks! Each colony is made of thousands of tiny animals living together.",
+      "es": "¡Los corales son animales, no plantas ni rocas! Cada colonia está formada por miles de animalitos que viven juntos."
+    },
+    "wiki": "Siderastrea_siderea"
+  },
+  {
+    "id": "blade-fire-coral",
+    "group": "sea",
+    "emoji": "🪸",
+    "scientific": "Millepora complanata",
+    "status": "CR",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Blade Fire Coral",
+      "es": "Coral de fuego laminar"
+    },
+    "summary": {
+      "en": "A yellowish 'coral' made of flat blades. Careful: it stings like fire if you touch it! It's actually a cousin of jellyfish.",
+      "es": "Un 'coral' amarillento formado por láminas planas. ¡Cuidado: arde como fuego si lo tocas! En realidad es primo de las medusas."
+    },
+    "where": {
+      "en": "Shallow Caribbean reefs with waves, like Cahuita.",
+      "es": "Arrecifes poco profundos del Caribe con oleaje, como Cahuita."
+    },
+    "threats": {
+      "en": "Bleaching from hot water, pollution and damage from boats and people.",
+      "es": "El blanqueamiento por agua caliente, la contaminación y el daño de botes y personas."
+    },
+    "help": {
+      "en": [
+        "Look but don't touch: it stings and it's fragile.",
+        "Never anchor boats on reefs.",
+        "Choose tour operators that protect the reef."
+      ],
+      "es": [
+        "Mira pero no toques: arde y es frágil.",
+        "Nunca anclen botes sobre los arrecifes.",
+        "Escoge operadores turísticos que protejan el arrecife."
+      ]
+    },
+    "funFact": {
+      "en": "It isn't a true coral: it's a hydrozoan, more closely related to jellyfish and Portuguese man o' war.",
+      "es": "No es un coral verdadero: es un hidrozoo, más emparentado con las medusas y la fragata portuguesa."
+    },
+    "wiki": "Millepora_complanata"
+  },
+  {
+    "id": "symmetrical-brain-coral",
+    "group": "sea",
+    "emoji": "🪸",
+    "scientific": "Pseudodiploria strigosa",
+    "status": "CR",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Symmetrical Brain Coral",
+      "es": "Coral cerebro simétrico"
+    },
+    "summary": {
+      "en": "A round coral covered in winding grooves that make it look just like a giant brain.",
+      "es": "Un coral redondo cubierto de surcos ondulados que lo hacen ver igualito a un cerebro gigante."
+    },
+    "where": {
+      "en": "Caribbean reefs, like Cahuita and Gandoca-Manzanillo.",
+      "es": "Arrecifes del Caribe, como Cahuita y Gandoca-Manzanillo."
+    },
+    "threats": {
+      "en": "A fast-spreading coral disease, plus bleaching from hot water, has made it critically endangered.",
+      "es": "Una enfermedad de corales que se propaga rápido, más el blanqueamiento por agua caliente, lo han puesto en peligro crítico."
+    },
+    "help": {
+      "en": [
+        "Never touch corals: even a touch can spread disease.",
+        "Use reef-safe sunscreen.",
+        "Support Cahuita National Park."
+      ],
+      "es": [
+        "Nunca toques los corales: hasta un roce puede regar enfermedades.",
+        "Usa bloqueador amigable con los arrecifes.",
+        "Apoya el Parque Nacional Cahuita."
+      ]
+    },
+    "funFact": {
+      "en": "A brain coral as big as a car can be hundreds of years old.",
+      "es": "Un coral cerebro del tamaño de un carro puede tener cientos de años."
+    },
+    "wiki": "Pseudodiploria_strigosa"
+  },
+  {
+    "id": "knobby-brain-coral",
+    "group": "sea",
+    "emoji": "🪸",
+    "scientific": "Pseudodiploria clivosa",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Knobby Brain Coral",
+      "es": "Coral cerebro nudoso"
+    },
+    "summary": {
+      "en": "A lumpy brain coral that grows in bumpy mounds and crusts in shallow water.",
+      "es": "Un coral cerebro lleno de bultos que crece en montículos y costras en aguas poco profundas."
+    },
+    "where": {
+      "en": "Shallow Caribbean reefs, like Cahuita.",
+      "es": "Arrecifes poco profundos del Caribe, como Cahuita."
+    },
+    "threats": {
+      "en": "Hot water, coral disease and mud from rivers.",
+      "es": "El agua caliente, las enfermedades de corales y el barro de los ríos."
+    },
+    "help": {
+      "en": [
+        "Snorkel without touching or standing on the reef.",
+        "Plant trees along rivers to stop mud reaching the sea.",
+        "Pick up trash on beaches."
+      ],
+      "es": [
+        "Bucea sin tocar ni pararte en el arrecife.",
+        "Siembra árboles a la orilla de los ríos para que el barro no llegue al mar.",
+        "Recoge la basura de las playas."
+      ]
+    },
+    "funFact": {
+      "en": "At night, corals stretch out tiny tentacles to catch plankton drifting by.",
+      "es": "De noche, los corales sacan tentaculitos para atrapar el plancton que pasa flotando."
+    },
+    "wiki": "Pseudodiploria_clivosa"
+  },
+  {
+    "id": "giant-pavona-coral",
+    "group": "sea",
+    "emoji": "🪸",
+    "scientific": "Pavona gigantea",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Giant Pavona Coral",
+      "es": "Coral gigante"
+    },
+    "summary": {
+      "en": "A big, sturdy coral of the Pacific that grows in massive mounds and helps build reefs.",
+      "es": "Un coral grande y resistente del Pacífico que crece en montículos enormes y ayuda a construir arrecifes."
+    },
+    "where": {
+      "en": "Pacific reefs, like Isla del Coco, Isla del Caño, Golfo Dulce and Guanacaste.",
+      "es": "Arrecifes del Pacífico, como la Isla del Coco, Isla del Caño, el golfo Dulce y Guanacaste."
+    },
+    "threats": {
+      "en": "Strong El Niño years heat the water and cause bleaching.",
+      "es": "Los años de El Niño fuertes calientan el agua y causan blanqueamiento."
+    },
+    "help": {
+      "en": [
+        "Never touch corals when diving.",
+        "Support marine protected areas.",
+        "Use reef-safe sunscreen."
+      ],
+      "es": [
+        "Nunca toques los corales al bucear.",
+        "Apoya las áreas marinas protegidas.",
+        "Usa bloqueador amigable con los arrecifes."
+      ]
+    },
+    "funFact": {
+      "en": "Pacific corals in Costa Rica live in some of the most changeable waters on Earth, so they're tough survivors.",
+      "es": "Los corales del Pacífico de Costa Rica viven en unas de las aguas más cambiantes del planeta, así que son sobrevivientes muy fuertes."
+    },
+    "wiki": "Pavona_gigantea"
+  },
+  {
+    "id": "thin-leaf-lettuce-coral",
+    "group": "sea",
+    "emoji": "🪸",
+    "scientific": "Agaricia tenuifolia",
+    "status": "CR",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Thin Leaf Lettuce Coral",
+      "es": "Coral lechuga delgado"
+    },
+    "summary": {
+      "en": "A coral made of thin, wavy plates that stand up like the leaves of a lettuce.",
+      "es": "Un coral formado por placas delgadas y onduladas que se paran como las hojas de una lechuga."
+    },
+    "where": {
+      "en": "Caribbean reefs, like Cahuita and Manzanillo.",
+      "es": "Arrecifes del Caribe, como Cahuita y Manzanillo."
+    },
+    "threats": {
+      "en": "Bleaching from hot water and coral diseases.",
+      "es": "El blanqueamiento por agua caliente y las enfermedades de corales."
+    },
+    "help": {
+      "en": [
+        "Keep fins away from the reef when snorkeling.",
+        "Never take coral pieces as souvenirs.",
+        "Use reef-safe sunscreen."
+      ],
+      "es": [
+        "Mantén las aletas lejos del arrecife al bucear.",
+        "Nunca te lleves pedazos de coral de recuerdo.",
+        "Usa bloqueador amigable con los arrecifes."
+      ]
+    },
+    "funFact": {
+      "en": "Its thin plates break easily, so one careless kick can destroy years of growth.",
+      "es": "Sus placas delgadas se quiebran fácil, así que una patada descuidada puede destruir años de crecimiento."
+    },
+    "wiki": "Agaricia_tenuifolia"
+  },
+  {
+    "id": "mountainous-star-coral",
+    "group": "sea",
+    "emoji": "🪸",
+    "scientific": "Orbicella faveolata",
+    "status": "EN",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Mountainous Star Coral",
+      "es": "Coral estrella montañoso"
+    },
+    "summary": {
+      "en": "One of the great reef-builders of the Caribbean. It grows in huge mounds and columns covered with little star-shaped polyps.",
+      "es": "Uno de los grandes constructores de arrecifes del Caribe. Crece en enormes montículos y columnas cubiertos de pólipos como estrellitas."
+    },
+    "where": {
+      "en": "Caribbean reefs, like Cahuita and Gandoca-Manzanillo.",
+      "es": "Arrecifes del Caribe, como Cahuita y Gandoca-Manzanillo."
+    },
+    "threats": {
+      "en": "Bleaching, coral diseases and pollution have made it disappear from many reefs.",
+      "es": "El blanqueamiento, las enfermedades y la contaminación lo han hecho desaparecer de muchos arrecifes."
+    },
+    "help": {
+      "en": [
+        "Support coral restoration projects.",
+        "Never touch corals.",
+        "Keep rivers clean: they flow to the reef."
+      ],
+      "es": [
+        "Apoya los proyectos de restauración de corales.",
+        "Nunca toques los corales.",
+        "Mantén los ríos limpios: desembocan en el arrecife."
+      ]
+    },
+    "funFact": {
+      "en": "Some colonies are as big as a small house and many centuries old.",
+      "es": "Algunas colonias son tan grandes como una casita y tienen muchos siglos de edad."
+    },
+    "wiki": "Orbicella_faveolata"
+  },
+  {
+    "id": "boulder-brain-coral",
+    "group": "sea",
+    "emoji": "🪸",
+    "scientific": "Colpophyllia natans",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Boulder Brain Coral",
+      "es": "Coral cerebro grande"
+    },
+    "summary": {
+      "en": "A huge brain coral with wide, deep valleys. Fish love to hide around it.",
+      "es": "Un coral cerebro enorme con valles anchos y profundos. A los peces les encanta esconderse a su alrededor."
+    },
+    "where": {
+      "en": "Caribbean reefs, like Cahuita.",
+      "es": "Arrecifes del Caribe, como Cahuita."
+    },
+    "threats": {
+      "en": "Coral diseases and hot water.",
+      "es": "Las enfermedades de corales y el agua caliente."
+    },
+    "help": {
+      "en": [
+        "Never touch corals.",
+        "Support Cahuita National Park.",
+        "Learn about coral bleaching and share it."
+      ],
+      "es": [
+        "Nunca toques los corales.",
+        "Apoya el Parque Nacional Cahuita.",
+        "Aprende sobre el blanqueamiento de corales y compártelo."
+      ]
+    },
+    "funFact": {
+      "en": "It can grow more than 2 meters across, one of the biggest brain corals in the world.",
+      "es": "Puede medir más de 2 metros de ancho: uno de los corales cerebro más grandes del mundo."
+    },
+    "wiki": "Colpophyllia_natans"
+  },
+  {
+    "id": "chiriqui-pavona-coral",
+    "group": "sea",
+    "emoji": "🪸",
+    "scientific": "Pavona chiriquiensis",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Chiriquí Pavona Coral",
+      "es": "Coral de Chiriquí"
+    },
+    "summary": {
+      "en": "A small, rare Pacific coral first described from the Gulf of Chiriquí, Panama.",
+      "es": "Un coral pequeño y raro del Pacífico, descrito primero en el golfo de Chiriquí, Panamá."
+    },
+    "where": {
+      "en": "Pacific reefs, like Isla del Caño, Golfo Dulce and Isla del Coco.",
+      "es": "Arrecifes del Pacífico, como Isla del Caño, el golfo Dulce y la Isla del Coco."
+    },
+    "threats": {
+      "en": "Bleaching in hot El Niño years and reef damage.",
+      "es": "El blanqueamiento en años calientes de El Niño y el daño a los arrecifes."
+    },
+    "help": {
+      "en": [
+        "Support marine protected areas.",
+        "Never touch corals.",
+        "Use reef-safe sunscreen."
+      ],
+      "es": [
+        "Apoya las áreas marinas protegidas.",
+        "Nunca toques los corales.",
+        "Usa bloqueador amigable con los arrecifes."
+      ]
+    },
+    "funFact": {
+      "en": "It lives only in the eastern Pacific, from Mexico to Colombia.",
+      "es": "Vive solo en el Pacífico oriental, de México a Colombia."
+    },
+    "wiki": "Pavona_chiriquiensis"
+  },
+  {
+    "id": "lettuce-coral",
+    "group": "sea",
+    "emoji": "🪸",
+    "scientific": "Agaricia agaricites",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Lettuce Coral",
+      "es": "Coral lechuga"
+    },
+    "summary": {
+      "en": "A tan coral with ridges and plates like lettuce leaves. It can grow as flat plates, bumps or crusts.",
+      "es": "Un coral café claro con crestas y placas como hojas de lechuga. Puede crecer en placas, bultos o costras."
+    },
+    "where": {
+      "en": "Caribbean reefs, like Cahuita.",
+      "es": "Arrecifes del Caribe, como Cahuita."
+    },
+    "threats": {
+      "en": "Hot water, coral diseases and pollution.",
+      "es": "El agua caliente, las enfermedades de corales y la contaminación."
+    },
+    "help": {
+      "en": [
+        "Float gently over the reef without touching.",
+        "Never buy coral souvenirs.",
+        "Keep beaches and rivers clean."
+      ],
+      "es": [
+        "Flota suavemente sobre el arrecife sin tocar.",
+        "Nunca compres recuerdos de coral.",
+        "Mantén las playas y los ríos limpios."
+      ]
+    },
+    "funFact": {
+      "en": "It's one of the most common corals in the Caribbean, but even common corals are now in trouble.",
+      "es": "Es uno de los corales más comunes del Caribe, pero hasta los corales comunes están ahora en problemas."
+    },
+    "wiki": "Agaricia_agaricites"
+  },
+  {
+    "id": "elliptical-star-coral",
+    "group": "sea",
+    "emoji": "🪸",
+    "scientific": "Dichocoenia stokesii",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Elliptical Star Coral",
+      "es": "Coral estrella elíptico"
+    },
+    "summary": {
+      "en": "A round coral with oval, star-like cups that stick out from its surface like little volcanoes.",
+      "es": "Un coral redondo con copas ovaladas como estrellas que sobresalen de su superficie como volcancitos."
+    },
+    "where": {
+      "en": "Caribbean reefs, like Cahuita.",
+      "es": "Arrecifes del Caribe, como Cahuita."
+    },
+    "threats": {
+      "en": "Coral diseases and warming water.",
+      "es": "Las enfermedades de corales y el calentamiento del agua."
+    },
+    "help": {
+      "en": [
+        "Never touch corals.",
+        "Support reef protection.",
+        "Use reef-safe sunscreen."
+      ],
+      "es": [
+        "Nunca toques los corales.",
+        "Apoya la protección de los arrecifes.",
+        "Usa bloqueador amigable con los arrecifes."
+      ]
+    },
+    "funFact": {
+      "en": "Its Spanish name 'coral piña' means 'pineapple coral', because of its bumpy pattern.",
+      "es": "También le dicen 'coral piña' por su patrón lleno de bultitos."
+    },
+    "wiki": "Dichocoenia"
+  },
+  {
+    "id": "porkchop-coral",
+    "group": "sea",
+    "emoji": "🪸",
+    "scientific": "Pavona duerdeni",
+    "status": "EN",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Porkchop Coral",
+      "es": "Coral chuleta"
+    },
+    "summary": {
+      "en": "A cream-colored Pacific coral that grows in rounded lobes shaped a bit like pork chops.",
+      "es": "Un coral color crema del Pacífico que crece en lóbulos redondeados, con forma de chuletas."
+    },
+    "where": {
+      "en": "Pacific reefs, especially around Isla del Coco.",
+      "es": "Arrecifes del Pacífico, sobre todo alrededor de la Isla del Coco."
+    },
+    "threats": {
+      "en": "Bleaching in hot years and damage to reefs.",
+      "es": "El blanqueamiento en años calientes y el daño a los arrecifes."
+    },
+    "help": {
+      "en": [
+        "Support Isla del Coco National Park.",
+        "Never touch corals.",
+        "Learn about climate change and how to reduce it."
+      ],
+      "es": [
+        "Apoya el Parque Nacional Isla del Coco.",
+        "Nunca toques los corales.",
+        "Aprende sobre el cambio climático y cómo reducirlo."
+      ]
+    },
+    "funFact": {
+      "en": "Its funny English name really does come from its shape!",
+      "es": "¡Su nombre en inglés, 'chuleta de cerdo', de verdad viene de su forma!"
+    },
+    "wiki": "Pavona_duerdeni"
+  },
+  {
+    "id": "longtail-stingray",
+    "group": "sea",
+    "emoji": "🐟",
+    "scientific": "Hypanus longus",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Longtail Stingray",
+      "es": "Raya látigo"
+    },
+    "summary": {
+      "en": "A big, diamond-shaped stingray with a very long whip-like tail. It rests on sandy bottoms near the shore.",
+      "es": "Una raya grande con forma de rombo y una cola larguísima como un látigo. Descansa en fondos de arena cerca de la costa."
+    },
+    "where": {
+      "en": "Sandy beaches and bays of the Pacific coast, from Guanacaste to Osa.",
+      "es": "Playas arenosas y bahías de la costa pacífica, de Guanacaste a Osa."
+    },
+    "threats": {
+      "en": "It's often caught by fishing nets and lines along the coast.",
+      "es": "A menudo cae en redes y líneas de pesca a lo largo de la costa."
+    },
+    "help": {
+      "en": [
+        "Do the 'stingray shuffle': slide your feet in shallow water so rays swim away.",
+        "Eat seafood from responsible fisheries.",
+        "Never keep rays caught by accident."
+      ],
+      "es": [
+        "Arrastra los pies en el agua bajita para que las rayas se alejen.",
+        "Consume mariscos de pesca responsable.",
+        "Nunca te quedes con rayas atrapadas por accidente."
+      ]
+    },
+    "funFact": {
+      "en": "Stingrays don't attack: they only use their tail spine if someone steps on them.",
+      "es": "Las rayas no atacan: solo usan la espina de su cola si alguien las pisa."
+    },
+    "wiki": "Longtail_stingray"
+  },
+  {
+    "id": "pacific-eagle-ray",
+    "group": "sea",
+    "emoji": "🐟",
+    "scientific": "Aetobatus laticeps",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Pacific White-spotted Eagle Ray",
+      "es": "Raya águila del Pacífico"
+    },
+    "summary": {
+      "en": "A dark ray covered with white spots that 'flies' through the water flapping its wings like a bird.",
+      "es": "Una raya oscura cubierta de manchas blancas que 'vuela' en el agua moviendo las aletas como un ave."
+    },
+    "where": {
+      "en": "Pacific bays and reefs, like Guanacaste, Isla del Caño and Isla del Coco.",
+      "es": "Bahías y arrecifes del Pacífico, como Guanacaste, Isla del Caño y la Isla del Coco."
+    },
+    "threats": {
+      "en": "Fishing nets catch many, and they grow slowly with few babies.",
+      "es": "Las redes de pesca atrapan a muchas, y crecen despacio con pocas crías."
+    },
+    "help": {
+      "en": [
+        "Support marine protected areas.",
+        "Eat seafood from responsible fisheries.",
+        "Watch rays without chasing them."
+      ],
+      "es": [
+        "Apoya las áreas marinas protegidas.",
+        "Consume mariscos de pesca responsable.",
+        "Observa las rayas sin perseguirlas."
+      ]
+    },
+    "funFact": {
+      "en": "Eagle rays sometimes leap high out of the water, landing with a big splash!",
+      "es": "¡Las rayas águila a veces saltan alto fuera del agua y caen con un gran chapuzón!"
+    },
+    "wiki": "Aetobatus_laticeps"
+  },
+  {
+    "id": "caribbean-whiptail-stingray",
+    "group": "sea",
+    "emoji": "🐟",
+    "scientific": "Styracura schmardae",
+    "status": "EN",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Caribbean Whiptail Stingray",
+      "es": "Raya látigo del Caribe"
+    },
+    "summary": {
+      "en": "A round, dark stingray with pale spots. It's actually a relative of river stingrays from South America.",
+      "es": "Una raya redonda y oscura con manchas claras. En realidad es pariente de las rayas de río de Sudamérica."
+    },
+    "where": {
+      "en": "Sandy and seagrass areas of the Caribbean coast, like Cahuita.",
+      "es": "Fondos de arena y pastos marinos de la costa caribe, como Cahuita."
+    },
+    "threats": {
+      "en": "Fishing and loss of seagrass beds and mangroves.",
+      "es": "La pesca y la pérdida de pastos marinos y manglares."
+    },
+    "help": {
+      "en": [
+        "Shuffle your feet in shallow water.",
+        "Protect seagrass and mangroves.",
+        "Never touch rays."
+      ],
+      "es": [
+        "Arrastra los pies en el agua bajita.",
+        "Protege los pastos marinos y los manglares.",
+        "Nunca toques las rayas."
+      ]
+    },
+    "funFact": {
+      "en": "Unlike most stingrays, it doesn't have a fin at the end of its tail.",
+      "es": "A diferencia de la mayoría de las rayas, no tiene aleta en la punta de la cola."
+    },
+    "wiki": "Styracura_schmardae"
+  },
+  {
+    "id": "golden-cownose-ray",
+    "group": "sea",
+    "emoji": "🐟",
+    "scientific": "Rhinoptera steindachneri",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Golden Cownose Ray",
+      "es": "Raya tecolote"
+    },
+    "summary": {
+      "en": "A golden-brown ray with a square forehead like a cow's nose. Big groups swim together in schools.",
+      "es": "Una raya café dorado con la frente cuadrada como el hocico de una vaca. Grupos grandes nadan juntos en cardúmenes."
+    },
+    "where": {
+      "en": "Pacific bays and coasts, like the Gulf of Papagayo and Gulf of Nicoya.",
+      "es": "Bahías y costas del Pacífico, como el golfo de Papagayo y el golfo de Nicoya."
+    },
+    "threats": {
+      "en": "Fishing nets catch whole schools at once.",
+      "es": "Las redes de pesca atrapan cardúmenes enteros de una vez."
+    },
+    "help": {
+      "en": [
+        "Support fishing rules that protect rays.",
+        "Eat seafood from responsible fisheries.",
+        "Report big ray schools to scientists."
+      ],
+      "es": [
+        "Apoya las reglas de pesca que protegen a las rayas.",
+        "Consume mariscos de pesca responsable.",
+        "Reporta los cardúmenes grandes de rayas a los científicos."
+      ]
+    },
+    "funFact": {
+      "en": "It crushes clams and snails with flat teeth that work like a nutcracker.",
+      "es": "Tritura almejas y caracoles con dientes planos que funcionan como un cascanueces."
+    },
+    "wiki": "Golden_cownose_ray"
+  },
+  {
+    "id": "nurse-shark",
+    "group": "sea",
+    "emoji": "🦈",
+    "scientific": "Ginglymostoma cirratum",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Nurse Shark",
+      "es": "Tiburón gata"
+    },
+    "summary": {
+      "en": "A slow, brown shark that rests on the sea floor and under ledges in the daytime. It sucks up food like a vacuum cleaner.",
+      "es": "Un tiburón café y lento que descansa en el fondo del mar y bajo las rocas de día. Aspira su comida como una aspiradora."
+    },
+    "where": {
+      "en": "Reefs and rocky areas on both coasts, especially the Caribbean and Isla del Coco.",
+      "es": "Arrecifes y zonas rocosas en ambas costas, sobre todo el Caribe y la Isla del Coco."
+    },
+    "threats": {
+      "en": "Fishing and damage to reefs where it lives.",
+      "es": "La pesca y el daño a los arrecifes donde vive."
+    },
+    "help": {
+      "en": [
+        "Never touch or feed sharks.",
+        "Support marine protected areas.",
+        "Learn that most sharks are not dangerous to people."
+      ],
+      "es": [
+        "Nunca toques ni alimentes tiburones.",
+        "Apoya las áreas marinas protegidas.",
+        "Aprende que la mayoría de los tiburones no son peligrosos para la gente."
+      ]
+    },
+    "funFact": {
+      "en": "Unlike many sharks, it can pump water over its gills, so it can rest without swimming.",
+      "es": "A diferencia de muchos tiburones, puede bombear agua por sus branquias, así que puede descansar sin nadar."
+    },
+    "wiki": "Nurse_shark"
+  },
+  {
+    "id": "gorgona-guitarfish",
+    "group": "sea",
+    "emoji": "🐟",
+    "scientific": "Pseudobatos prahli",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Gorgona Guitarfish",
+      "es": "Guitarra de Gorgona"
+    },
+    "summary": {
+      "en": "A flat fish shaped like a guitar: half ray, half shark. It lies on sandy bottoms near the shore.",
+      "es": "Un pez plano con forma de guitarra: mitad raya, mitad tiburón. Se acuesta en fondos de arena cerca de la costa."
+    },
+    "where": {
+      "en": "Sandy coasts of the Pacific, from Guanacaste to the south.",
+      "es": "Costas arenosas del Pacífico, de Guanacaste al sur."
+    },
+    "threats": {
+      "en": "It is caught by shrimp nets and other fishing near the coast.",
+      "es": "Cae en las redes de pesca de camarón y otras pesquerías cerca de la costa."
+    },
+    "help": {
+      "en": [
+        "Support shrimp fishing that uses safer nets.",
+        "Shuffle your feet in shallow water.",
+        "Eat seafood from responsible fisheries."
+      ],
+      "es": [
+        "Apoya la pesca de camarón con redes más seguras.",
+        "Arrastra los pies en el agua bajita.",
+        "Consume mariscos de pesca responsable."
+      ]
+    },
+    "funFact": {
+      "en": "Guitarfish are rays, even though their tail and fins look like a shark's.",
+      "es": "Las guitarras son rayas, aunque su cola y aletas parezcan de tiburón."
+    },
+    "wiki": "Pseudobatos_prahli"
+  },
+  {
+    "id": "silvertip-shark",
+    "group": "sea",
+    "emoji": "🦈",
+    "scientific": "Carcharhinus albimarginatus",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Silvertip Shark",
+      "es": "Tiburón puntas plateadas"
+    },
+    "summary": {
+      "en": "A big, sleek gray shark with bright white tips on its fins. It patrols offshore reefs and islands.",
+      "es": "Un tiburón gris grande y elegante con puntas blancas brillantes en las aletas. Patrulla arrecifes e islas mar adentro."
+    },
+    "where": {
+      "en": "Isla del Coco and offshore Pacific reefs.",
+      "es": "La Isla del Coco y arrecifes del Pacífico mar adentro."
+    },
+    "threats": {
+      "en": "Fishing, especially for shark fins.",
+      "es": "La pesca, sobre todo por sus aletas."
+    },
+    "help": {
+      "en": [
+        "Never buy shark fin products.",
+        "Support Isla del Coco National Park.",
+        "Teach friends that sharks keep oceans healthy."
+      ],
+      "es": [
+        "Nunca compres productos de aleta de tiburón.",
+        "Apoya el Parque Nacional Isla del Coco.",
+        "Enséñales a tus amigos que los tiburones mantienen sanos los océanos."
+      ]
+    },
+    "funFact": {
+      "en": "Divers at Isla del Coco can sometimes see silvertips close up near the island's reefs.",
+      "es": "Los buzos en la Isla del Coco a veces pueden ver tiburones puntas plateadas de cerca en los arrecifes."
+    },
+    "wiki": "Silvertip_shark"
+  },
+  {
+    "id": "longnose-stingray",
+    "group": "sea",
+    "emoji": "🐟",
+    "scientific": "Hypanus guttatus",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Longnose Stingray",
+      "es": "Raya hocicuda"
+    },
+    "summary": {
+      "en": "A brown stingray with a pointed snout that rests on sandy and muddy bottoms of the Caribbean.",
+      "es": "Una raya café con el hocico puntiagudo que descansa en fondos de arena y lodo del Caribe."
+    },
+    "where": {
+      "en": "Shallow sandy areas and river mouths of the Caribbean coast.",
+      "es": "Zonas arenosas poco profundas y desembocaduras de la costa caribe."
+    },
+    "threats": {
+      "en": "Fishing near the coast catches many.",
+      "es": "La pesca cerca de la costa atrapa a muchas."
+    },
+    "help": {
+      "en": [
+        "Shuffle your feet in shallow water.",
+        "Eat seafood from responsible fisheries.",
+        "Never keep rays caught by accident."
+      ],
+      "es": [
+        "Arrastra los pies en el agua bajita.",
+        "Consume mariscos de pesca responsable.",
+        "Nunca te quedes con rayas atrapadas por accidente."
+      ]
+    },
+    "funFact": {
+      "en": "It can live in salty seawater and in the less salty water of river mouths.",
+      "es": "Puede vivir en agua de mar salada y en el agua menos salada de las desembocaduras."
+    },
+    "wiki": "Longnose_stingray"
+  },
+  {
+    "id": "ocellated-eagle-ray",
+    "group": "sea",
+    "emoji": "🐟",
+    "scientific": "Aetobatus ocellatus",
+    "status": "EN",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Ocellated Eagle Ray",
+      "es": "Raya águila ocelada"
+    },
+    "summary": {
+      "en": "A spotted eagle ray with a long tail. In Costa Rica it's rarely seen, so every sighting is special.",
+      "es": "Una raya águila manchada con la cola larga. En Costa Rica casi no se ve, así que cada avistamiento es especial."
+    },
+    "where": {
+      "en": "Rarely seen in Pacific waters. Most live in the Indian and western Pacific Oceans.",
+      "es": "Se ve rara vez en aguas del Pacífico. La mayoría vive en el océano Índico y el Pacífico occidental."
+    },
+    "threats": {
+      "en": "Heavy fishing in much of its range.",
+      "es": "La pesca intensa en gran parte de su área."
+    },
+    "help": {
+      "en": [
+        "Support marine protected areas.",
+        "Report ray sightings with photos to scientists.",
+        "Eat seafood from responsible fisheries."
+      ],
+      "es": [
+        "Apoya las áreas marinas protegidas.",
+        "Reporta avistamientos de rayas con fotos a los científicos.",
+        "Consume mariscos de pesca responsable."
+      ]
+    },
+    "funFact": {
+      "en": "Its white spots often have dark rings, like little eyes, which is what 'ocellated' means.",
+      "es": "Sus manchas blancas a menudo tienen anillos oscuros, como ojitos: eso significa 'ocelada'."
+    },
+    "wiki": "Ocellated_eagle_ray"
+  },
+  {
+    "id": "blacktip-shark",
+    "group": "sea",
+    "emoji": "🦈",
+    "scientific": "Carcharhinus limbatus",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Blacktip Shark",
+      "es": "Tiburón puntas negras"
+    },
+    "summary": {
+      "en": "A fast gray shark with black tips on its fins. It sometimes spins and leaps out of the water chasing fish.",
+      "es": "Un tiburón gris y rápido con puntas negras en las aletas. A veces gira y salta fuera del agua persiguiendo peces."
+    },
+    "where": {
+      "en": "Coastal waters of both coasts, including bays and river mouths.",
+      "es": "Aguas costeras de ambas costas, incluidas bahías y desembocaduras."
+    },
+    "threats": {
+      "en": "Overfishing for meat and fins.",
+      "es": "La sobrepesca por su carne y sus aletas."
+    },
+    "help": {
+      "en": [
+        "Never buy shark fin products.",
+        "Eat seafood from responsible fisheries.",
+        "Support shark research."
+      ],
+      "es": [
+        "Nunca compres productos de aleta de tiburón.",
+        "Consume mariscos de pesca responsable.",
+        "Apoya la investigación de tiburones."
+      ]
+    },
+    "funFact": {
+      "en": "Young blacktips grow up in shallow bays called nurseries, safe from bigger sharks.",
+      "es": "Los tiburoncitos crecen en bahías poco profundas llamadas criaderos, a salvo de tiburones más grandes."
+    },
+    "wiki": "Blacktip_shark"
+  },
+  {
+    "id": "giant-electric-ray",
+    "group": "sea",
+    "emoji": "🐟",
+    "scientific": "Narcine entemedor",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Giant Electric Ray",
+      "es": "Raya eléctrica gigante"
+    },
+    "summary": {
+      "en": "A round, flat ray that can make electric shocks to stun prey and defend itself. Don't step on it!",
+      "es": "Una raya redonda y plana que produce descargas eléctricas para aturdir presas y defenderse. ¡No la pises!"
+    },
+    "where": {
+      "en": "Sandy bottoms of the Pacific coast.",
+      "es": "Fondos de arena de la costa pacífica."
+    },
+    "threats": {
+      "en": "It's caught by shrimp nets and other coastal fishing.",
+      "es": "Cae en las redes camaroneras y otras pesquerías costeras."
+    },
+    "help": {
+      "en": [
+        "Shuffle your feet in shallow water.",
+        "Support safer shrimp nets.",
+        "Never touch rays."
+      ],
+      "es": [
+        "Arrastra los pies en el agua bajita.",
+        "Apoya las redes camaroneras más seguras.",
+        "Nunca toques las rayas."
+      ]
+    },
+    "funFact": {
+      "en": "It has special muscles that work like batteries to make electricity.",
+      "es": "Tiene músculos especiales que funcionan como baterías para producir electricidad."
+    },
+    "wiki": "Giant_electric_ray"
+  },
+  {
+    "id": "longsnout-butterfly-ray",
+    "group": "sea",
+    "emoji": "🐟",
+    "scientific": "Gymnura crebripunctata",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Longsnout Butterfly Ray",
+      "es": "Raya mariposa"
+    },
+    "summary": {
+      "en": "A very wide, flat ray shaped like a butterfly, with a short tail. It hides under the sand.",
+      "es": "Una raya muy ancha y plana con forma de mariposa y la cola corta. Se esconde bajo la arena."
+    },
+    "where": {
+      "en": "Sandy coasts of the Pacific.",
+      "es": "Costas arenosas del Pacífico."
+    },
+    "threats": {
+      "en": "Coastal fishing nets.",
+      "es": "Las redes de pesca costeras."
+    },
+    "help": {
+      "en": [
+        "Shuffle your feet in shallow water.",
+        "Support safer fishing nets.",
+        "Eat seafood from responsible fisheries."
+      ],
+      "es": [
+        "Arrastra los pies en el agua bajita.",
+        "Apoya redes de pesca más seguras.",
+        "Consume mariscos de pesca responsable."
+      ]
+    },
+    "funFact": {
+      "en": "Its body is much wider than it is long, just like butterfly wings.",
+      "es": "Su cuerpo es mucho más ancho que largo, igual que las alas de una mariposa."
+    },
+    "wiki": "Gymnura_crebripunctata"
+  },
+  {
+    "id": "bentfin-devil-ray",
+    "group": "sea",
+    "emoji": "🐟",
+    "scientific": "Mobula thurstoni",
+    "status": "CR",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Bentfin Devil Ray",
+      "es": "Manta doblada"
+    },
+    "summary": {
+      "en": "A small manta relative with bent wing tips. Schools glide through the open sea and sometimes leap out of the water.",
+      "es": "Un pariente pequeño de la manta con las puntas de las aletas dobladas. Los cardúmenes planean en mar abierto y a veces saltan fuera del agua."
+    },
+    "where": {
+      "en": "Open Pacific waters, sometimes near the coast and around Isla del Coco.",
+      "es": "Aguas abiertas del Pacífico, a veces cerca de la costa y alrededor de la Isla del Coco."
+    },
+    "threats": {
+      "en": "It's caught in fishing nets and for its gill plates, which are sold in some countries.",
+      "es": "Cae en redes de pesca y la capturan por sus placas branquiales, que se venden en algunos países."
+    },
+    "help": {
+      "en": [
+        "Never buy products made from rays.",
+        "Support marine protected areas.",
+        "Report devil ray sightings."
+      ],
+      "es": [
+        "Nunca compres productos hechos de rayas.",
+        "Apoya las áreas marinas protegidas.",
+        "Reporta los avistamientos de mantas."
+      ]
+    },
+    "funFact": {
+      "en": "Devil rays have two 'horns' on their heads that unroll to help guide food into their mouths.",
+      "es": "Las mantas tienen dos 'cuernos' en la cabeza que se desenrollan para guiar la comida a su boca."
+    },
+    "wiki": "Bentfin_devil_ray"
+  },
+  {
+    "id": "southern-banded-guitarfish",
+    "group": "sea",
+    "emoji": "🐟",
+    "scientific": "Zapteryx xyster",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Southern Banded Guitarfish",
+      "es": "Guitarra bruja"
+    },
+    "summary": {
+      "en": "A small guitarfish with dark bands across its back and tail. It lives on sandy and rocky bottoms.",
+      "es": "Una guitarra pequeña con bandas oscuras en la espalda y la cola. Vive en fondos de arena y roca."
+    },
+    "where": {
+      "en": "Pacific coastal waters.",
+      "es": "Aguas costeras del Pacífico."
+    },
+    "threats": {
+      "en": "It's caught by shrimp nets and small-scale fishing.",
+      "es": "Cae en redes camaroneras y en la pesca artesanal."
+    },
+    "help": {
+      "en": [
+        "Support safer shrimp nets.",
+        "Eat seafood from responsible fisheries.",
+        "Shuffle your feet in shallow water."
+      ],
+      "es": [
+        "Apoya las redes camaroneras más seguras.",
+        "Consume mariscos de pesca responsable.",
+        "Arrastra los pies en el agua bajita."
+      ]
+    },
+    "funFact": {
+      "en": "Its Spanish name 'guitarra bruja' means 'witch guitar'.",
+      "es": "Le dicen 'guitarra bruja' por sus marcas oscuras."
+    },
+    "wiki": "Zapteryx_xyster"
+  },
+  {
+    "id": "speckled-guitarfish",
+    "group": "sea",
+    "emoji": "🐟",
+    "scientific": "Pseudobatos glaucostigma",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Speckled Guitarfish",
+      "es": "Guitarra punteada"
+    },
+    "summary": {
+      "en": "A guitar-shaped ray covered in tiny pale specks. It eats shrimp and crabs on the sea floor.",
+      "es": "Una raya con forma de guitarra cubierta de puntitos claros. Come camarones y cangrejos en el fondo del mar."
+    },
+    "where": {
+      "en": "Sandy Pacific coasts, especially the Gulf of Nicoya.",
+      "es": "Costas arenosas del Pacífico, sobre todo el golfo de Nicoya."
+    },
+    "threats": {
+      "en": "It's caught by shrimp nets.",
+      "es": "Cae en las redes camaroneras."
+    },
+    "help": {
+      "en": [
+        "Support safer shrimp fishing.",
+        "Shuffle your feet in shallow water.",
+        "Eat seafood from responsible fisheries."
+      ],
+      "es": [
+        "Apoya la pesca de camarón más segura.",
+        "Arrastra los pies en el agua bajita.",
+        "Consume mariscos de pesca responsable."
+      ]
+    },
+    "funFact": {
+      "en": "Guitarfish babies grow inside their mother and are born ready to swim.",
+      "es": "Las crías de guitarra crecen dentro de su mamá y nacen listas para nadar."
+    },
+    "wiki": "Pseudobatos_glaucostigma"
+  },
+  {
+    "id": "starry-round-ray",
+    "group": "sea",
+    "emoji": "🐟",
+    "scientific": "Urotrygon asterias",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Starry Round Ray",
+      "es": "Raya redonda estrellada"
+    },
+    "summary": {
+      "en": "A small round stingray covered with tiny spots like stars. It lives on sandy bottoms near the coast.",
+      "es": "Una raya redonda y pequeña cubierta de puntitos como estrellas. Vive en fondos de arena cerca de la costa."
+    },
+    "where": {
+      "en": "Shallow sandy areas of the Pacific coast.",
+      "es": "Zonas arenosas poco profundas de la costa pacífica."
+    },
+    "threats": {
+      "en": "It's often caught in shrimp nets.",
+      "es": "A menudo cae en las redes camaroneras."
+    },
+    "help": {
+      "en": [
+        "Shuffle your feet in shallow water.",
+        "Support safer shrimp nets.",
+        "Never touch rays."
+      ],
+      "es": [
+        "Arrastra los pies en el agua bajita.",
+        "Apoya las redes camaroneras más seguras.",
+        "Nunca toques las rayas."
+      ]
+    },
+    "funFact": {
+      "en": "Round rays have a short tail with a spine, so be careful when wading.",
+      "es": "Las rayas redondas tienen la cola corta con una espina, así que ten cuidado al caminar en el agua."
+    },
+    "wiki": "Urotrygon_asterias"
+  },
+  {
+    "id": "sicklefin-devil-ray",
+    "group": "sea",
+    "emoji": "🐟",
+    "scientific": "Mobula tarapacana",
+    "status": "CR",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Sicklefin Devil Ray",
+      "es": "Manta cornuda"
+    },
+    "summary": {
+      "en": "A large devil ray with olive-brown back and curved, sickle-shaped fins. It travels the open ocean.",
+      "es": "Una manta grande con la espalda café oliva y aletas curvas como hoces. Recorre el mar abierto."
+    },
+    "where": {
+      "en": "Open Pacific waters, especially around Isla del Coco.",
+      "es": "Aguas abiertas del Pacífico, sobre todo alrededor de la Isla del Coco."
+    },
+    "threats": {
+      "en": "Fishing nets and the trade in ray gill plates.",
+      "es": "Las redes de pesca y el comercio de placas branquiales de rayas."
+    },
+    "help": {
+      "en": [
+        "Never buy ray products.",
+        "Support Isla del Coco National Park.",
+        "Report sightings to scientists."
+      ],
+      "es": [
+        "Nunca compres productos de rayas.",
+        "Apoya el Parque Nacional Isla del Coco.",
+        "Reporta los avistamientos a los científicos."
+      ]
+    },
+    "funFact": {
+      "en": "It can dive more than 1,000 meters deep into the cold, dark ocean.",
+      "es": "Puede bucear a más de 1000 metros de profundidad en el océano frío y oscuro."
+    },
+    "wiki": "Chilean_devil_ray"
+  },
+  {
+    "id": "cimar-round-ray",
+    "group": "sea",
+    "emoji": "🐟",
+    "scientific": "Urotrygon cimar",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Cimar Round Ray",
+      "es": "Raya redonda del Cimar"
+    },
+    "summary": {
+      "en": "A small round ray found only in the eastern Pacific, named after a Costa Rican ocean science center.",
+      "es": "Una raya redonda y pequeña que solo vive en el Pacífico oriental, nombrada en honor a un centro costarricense de ciencias del mar."
+    },
+    "where": {
+      "en": "Sandy and muddy bottoms of the Pacific coast, like the Gulf of Nicoya.",
+      "es": "Fondos de arena y lodo de la costa pacífica, como el golfo de Nicoya."
+    },
+    "threats": {
+      "en": "It's caught in shrimp nets.",
+      "es": "Cae en las redes camaroneras."
+    },
+    "help": {
+      "en": [
+        "Support safer shrimp fishing.",
+        "Shuffle your feet in shallow water.",
+        "Learn about Costa Rican ocean science."
+      ],
+      "es": [
+        "Apoya la pesca de camarón más segura.",
+        "Arrastra los pies en el agua bajita.",
+        "Aprende sobre la ciencia marina costarricense."
+      ]
+    },
+    "funFact": {
+      "en": "Its name honors CIMAR, the University of Costa Rica's marine research center.",
+      "es": "Su nombre honra al CIMAR, el centro de investigación marina de la Universidad de Costa Rica."
+    },
+    "wiki": "Urotrygon_cimar"
+  },
+  {
+    "id": "whitesnout-guitarfish",
+    "group": "sea",
+    "emoji": "🐟",
+    "scientific": "Pseudobatos leucorhynchus",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Whitesnout Guitarfish",
+      "es": "Guitarra trompa blanca"
+    },
+    "summary": {
+      "en": "A guitarfish with a pale, see-through snout. It hunts small animals in the sand.",
+      "es": "Una guitarra con el hocico claro y casi transparente. Caza animalitos en la arena."
+    },
+    "where": {
+      "en": "Sandy Pacific coasts.",
+      "es": "Costas arenosas del Pacífico."
+    },
+    "threats": {
+      "en": "Shrimp nets and coastal fishing.",
+      "es": "Las redes camaroneras y la pesca costera."
+    },
+    "help": {
+      "en": [
+        "Support safer fishing nets.",
+        "Eat seafood from responsible fisheries.",
+        "Shuffle your feet in shallow water."
+      ],
+      "es": [
+        "Apoya redes de pesca más seguras.",
+        "Consume mariscos de pesca responsable.",
+        "Arrastra los pies en el agua bajita."
+      ]
+    },
+    "funFact": {
+      "en": "Guitarfish bury themselves in sand with only their eyes showing.",
+      "es": "Las guitarras se entierran en la arena dejando solo los ojos afuera."
+    },
+    "wiki": "Pseudobatos_leucorhynchus"
   }
 ];
