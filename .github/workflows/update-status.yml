@@ -42,6 +42,8 @@ jobs:
             git config user.name "animography-bot"
             git config user.email "animography-bot@users.noreply.github.com"
             git commit -am "Update animal statuses from the IUCN Red List"
+            # If someone (or another robot) saved while this one was working, catch up first, then save
+            git pull --rebase
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
