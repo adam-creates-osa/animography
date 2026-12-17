@@ -13,9 +13,9 @@ window.GROWNUPS = {
       id: "what", icon: "🦥",
       title: { en: "What is Animography?", es: "¿Qué es Animography?" },
       p: {
-        en: ["Animography is a free website, in English and Spanish, about Costa Rica's wild animals, especially the ones in danger. It has {animals} animals (including 50 sea creatures), each with its Red List status, facts and a photo.",
+        en: ["Animography is a free website, in English and Spanish, about Costa Rica's wild animals, especially the ones in danger. It has {animals} animals (including sea and river creatures), each with its Red List status, facts and a photo.",
              "Kids learn by exploring and playing: trivia ({questions} questions on 3 levels), Memory Match, Map Drop, collectible animal cards, sets and badges, a size Compare tool, and {stories} true Hope Stories about animals and places that people helped bring back."],
-        es: ["Animography es un sitio web gratuito, en inglés y español, sobre los animales silvestres de Costa Rica, sobre todo los que están en peligro. Tiene {animals} animales (incluyendo 50 criaturas marinas), cada uno con su estado en la Lista Roja, datos y una foto.",
+        es: ["Animography es un sitio web gratuito, en inglés y español, sobre los animales silvestres de Costa Rica, sobre todo los que están en peligro. Tiene {animals} animales (incluyendo criaturas del mar y de los ríos), cada uno con su estado en la Lista Roja, datos y una foto.",
              "Los niños aprenden explorando y jugando: trivia ({questions} preguntas en 3 niveles), Memoria, Map Drop, cartas coleccionables, colecciones e insignias, una herramienta para comparar tamaños y {stories} Historias de Esperanza reales sobre animales y lugares que la gente ayudó a recuperar."]
       }
     },

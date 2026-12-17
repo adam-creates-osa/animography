@@ -41,7 +41,7 @@ window.BADGES = [
   { id: "set-insect", icon: "🦋", test: s => s.groupDone.insect,
     name: { en: "Bug Buddy", es: "Amigo de los Insectos" }, how: { en: "Collect every insect card.", es: "Colecciona todas las cartas de insectos." } },
   { id: "set-sea", icon: "🌊", test: s => s.groupDone.sea,
-    name: { en: "Ocean Explorer", es: "Explorador del Océano" }, how: { en: "Collect every sea creature card.", es: "Colecciona todas las cartas de criaturas marinas." } },
+    name: { en: "Water Explorer", es: "Explorador Acuático" }, how: { en: "Collect every water creature card.", es: "Colecciona todas las cartas de criaturas acuáticas." } },
   { id: "legendary", icon: "👑", test: s => s.allDone,
     name: { en: "Legendary Collector", es: "Coleccionista Legendario" }, how: { en: "Collect every single card.", es: "Colecciona todas las cartas." } },
 

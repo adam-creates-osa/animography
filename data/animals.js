@@ -116,224 +116,6 @@ window.ANIMALS = [
     }
   },
   {
-    "id": "great-green-macaw",
-    "group": "bird",
-    "emoji": "🦜",
-    "scientific": "Ara ambiguus",
-    "status": "CR",
-    "checked": "2026-11-21",
-    "needsCheck": false,
-    "name": {
-      "en": "Great Green Macaw",
-      "es": "Lapa Verde"
-    },
-    "summary": {
-      "en": "A big, bright green parrot with a red forehead and blue wing tips. It is one of Costa Rica's rarest birds.",
-      "es": "Un loro grande y verde brillante, con la frente roja y las puntas de las alas azules. Es una de las aves más raras de Costa Rica."
-    },
-    "where": {
-      "en": "The northern Caribbean lowlands, around Maquenque and Sarapiquí.",
-      "es": "Las llanuras del Caribe norte, alrededor de Maquenque y Sarapiquí."
-    },
-    "threats": {
-      "en": "It depends on the almendro tree for food and nests, and many of these trees were cut down. Chicks are also stolen for the pet trade.",
-      "es": "Depende del árbol de almendro para comer y anidar, y muchos de esos árboles fueron talados. Además, roban pichones para venderlos como mascotas."
-    },
-    "help": {
-      "en": [
-        "Never buy a wild parrot or macaw as a pet.",
-        "Support projects that plant almendro trees.",
-        "Report anyone selling wild birds to SINAC, Costa Rica's park service."
-      ],
-      "es": [
-        "Nunca compres un loro o lapa silvestre como mascota.",
-        "Apoya proyectos que siembran árboles de almendro.",
-        "Denuncia ante el SINAC a quien venda aves silvestres."
-      ]
-    },
-    "funFact": {
-      "en": "Great green macaw pairs stay together and share the work of raising their chicks.",
-      "es": "Las parejas de lapa verde se mantienen juntas y comparten el trabajo de criar a sus pichones."
-    },
-    "wiki": "Great_green_macaw",
-    "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/331568941/medium.jpeg",
-      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/331568941/large.jpeg",
-      "author": "Millie Basden",
-      "license": "CC BY",
-      "page": "https://www.inaturalist.org/photos/331568941",
-      "source": "iNaturalist",
-      "cardOk": true,
-      "inCostaRica": true
-    }
-  },
-  {
-    "id": "scarlet-macaw",
-    "group": "bird",
-    "emoji": "🦜",
-    "scientific": "Ara macao",
-    "status": "LC",
-    "checked": "2026-11-21",
-    "needsCheck": false,
-    "name": {
-      "en": "Scarlet Macaw",
-      "es": "Lapa Roja"
-    },
-    "statusNote": {
-      "en": "Not threatened worldwide, but it disappeared from much of Costa Rica. Protection is helping it come back: a real success story!",
-      "es": "No está amenazada a nivel mundial, pero desapareció de gran parte de Costa Rica. La protección la está ayudando a regresar: ¡una historia de éxito!"
-    },
-    "summary": {
-      "en": "A rainbow-colored parrot with red, yellow and blue feathers and a loud, happy squawk.",
-      "es": "Un loro de colores de arcoíris, con plumas rojas, amarillas y azules, y un graznido fuerte y alegre."
-    },
-    "where": {
-      "en": "Carara National Park, the Osa Peninsula and the central Pacific coast.",
-      "es": "El Parque Nacional Carara, la península de Osa y el Pacífico central."
-    },
-    "threats": {
-      "en": "In the past, many were taken for the pet trade and their forests were cut down.",
-      "es": "En el pasado, muchas fueron capturadas para venderlas como mascotas y sus bosques fueron talados."
-    },
-    "help": {
-      "en": [
-        "Never buy a wild parrot as a pet.",
-        "Don't feed wild macaws; human food can make them sick.",
-        "Visit and support rescue centers that release macaws back into the wild."
-      ],
-      "es": [
-        "Nunca compres un loro silvestre como mascota.",
-        "No alimentes a las lapas silvestres; la comida humana puede enfermarlas.",
-        "Visita y apoya centros de rescate que liberan lapas a la naturaleza."
-      ]
-    },
-    "funFact": {
-      "en": "Scarlet macaws can live for decades and usually stay with the same partner.",
-      "es": "Las lapas rojas pueden vivir por décadas y suelen quedarse con la misma pareja."
-    },
-    "wiki": "Scarlet_macaw",
-    "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/395848909/medium.jpeg",
-      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/395848909/large.jpeg",
-      "author": "Cricket Raspet",
-      "license": "CC BY",
-      "page": "https://www.inaturalist.org/photos/395848909",
-      "source": "iNaturalist",
-      "cardOk": true,
-      "inCostaRica": true
-    }
-  },
-  {
-    "id": "leatherback-turtle",
-    "group": "reptile",
-    "emoji": "🐢",
-    "scientific": "Dermochelys coriacea",
-    "status": "VU",
-    "checked": "2026-11-21",
-    "needsCheck": false,
-    "name": {
-      "en": "Leatherback Sea Turtle",
-      "es": "Tortuga Baula"
-    },
-    "statusNote": {
-      "en": "Vulnerable worldwide. The population in the eastern Pacific, which nests in Guanacaste, is Critically Endangered.",
-      "es": "Vulnerable a nivel mundial. La población del Pacífico oriental, que anida en Guanacaste, está En peligro crítico."
-    },
-    "summary": {
-      "en": "The biggest turtle in the world. Instead of a hard shell, its back is covered in tough, leathery skin.",
-      "es": "La tortuga más grande del mundo. En vez de un caparazón duro, su espalda está cubierta de una piel gruesa como cuero."
-    },
-    "where": {
-      "en": "Nests at Playa Grande (Las Baulas National Park) on the Pacific and at beaches like Pacuare and Gandoca on the Caribbean.",
-      "es": "Anida en Playa Grande (Parque Nacional Marino Las Baulas) en el Pacífico y en playas como Pacuare y Gandoca en el Caribe."
-    },
-    "threats": {
-      "en": "Plastic bags that look like jellyfish, egg poaching, fishing nets and bright lights on nesting beaches.",
-      "es": "Bolsas plásticas que parecen medusas, el saqueo de huevos, las redes de pesca y las luces fuertes en las playas de anidación."
-    },
-    "help": {
-      "en": [
-        "Say no to plastic bags and balloons.",
-        "Keep lights off on nesting beaches at night.",
-        "Only watch turtles nesting with a certified guide.",
-        "Never buy or eat turtle eggs."
-      ],
-      "es": [
-        "Di no a las bolsas plásticas y los globos.",
-        "Mantén las luces apagadas en las playas de anidación por la noche.",
-        "Observa tortugas anidando solo con un guía certificado.",
-        "Nunca compres ni comas huevos de tortuga."
-      ]
-    },
-    "funFact": {
-      "en": "Leatherbacks can dive more than 1,000 meters deep to find jellyfish, their favorite food.",
-      "es": "Las baulas pueden bucear a más de 1.000 metros de profundidad para buscar medusas, su comida favorita."
-    },
-    "wiki": "Leatherback_sea_turtle",
-    "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180882941/medium.jpeg",
-      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/180882941/large.jpeg",
-      "author": "Joshua Smith",
-      "license": "CC0",
-      "page": "https://www.inaturalist.org/photos/180882941",
-      "source": "iNaturalist",
-      "cardOk": true,
-      "inCostaRica": true
-    }
-  },
-  {
-    "id": "hawksbill-turtle",
-    "group": "reptile",
-    "emoji": "🐢",
-    "scientific": "Eretmochelys imbricata",
-    "status": "CR",
-    "checked": "2026-11-21",
-    "needsCheck": false,
-    "name": {
-      "en": "Hawksbill Sea Turtle",
-      "es": "Tortuga Carey"
-    },
-    "summary": {
-      "en": "A beautiful sea turtle with a patterned shell and a pointy beak, like a hawk's.",
-      "es": "Una hermosa tortuga marina con un caparazón decorado y un pico puntiagudo, como el de un halcón."
-    },
-    "where": {
-      "en": "Coral reefs and beaches on the Caribbean (Tortuguero, Cahuita) and mangroves on the Pacific (Osa, Golfo Dulce).",
-      "es": "Arrecifes y playas del Caribe (Tortuguero, Cahuita) y manglares del Pacífico (Osa, Golfo Dulce)."
-    },
-    "threats": {
-      "en": "For centuries, people made jewelry from its shell. Egg poaching and damaged coral reefs also hurt it.",
-      "es": "Durante siglos se hicieron joyas con su caparazón. El saqueo de huevos y los arrecifes dañados también la afectan."
-    },
-    "help": {
-      "en": [
-        "Never buy 'tortoiseshell' (carey) jewelry or souvenirs.",
-        "When snorkeling, never touch or stand on coral.",
-        "Volunteer or donate to sea turtle projects."
-      ],
-      "es": [
-        "Nunca compres joyas o recuerdos de carey.",
-        "Cuando hagas snorkel, nunca toques ni te pares sobre el coral.",
-        "Haz voluntariado o dona a proyectos de tortugas marinas."
-      ]
-    },
-    "funFact": {
-      "en": "Hawksbills mostly eat sea sponges, which helps keep coral reefs healthy.",
-      "es": "Las tortugas carey comen sobre todo esponjas marinas, y eso ayuda a mantener sanos los arrecifes."
-    },
-    "wiki": "Hawksbill_sea_turtle",
-    "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186782696/medium.jpg",
-      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/186782696/large.jpg",
-      "author": "anasacuta",
-      "license": "CC BY",
-      "page": "https://www.inaturalist.org/photos/186782696",
-      "source": "iNaturalist",
-      "cardOk": true,
-      "inCostaRica": true
-    }
-  },
-  {
     "id": "spider-monkey",
     "group": "mammal",
     "emoji": "🐒",
@@ -432,58 +214,6 @@ window.ANIMALS = [
       "author": "Liam Steele",
       "license": "CC BY",
       "page": "https://www.inaturalist.org/photos/359064432",
-      "source": "iNaturalist",
-      "cardOk": true,
-      "inCostaRica": true
-    }
-  },
-  {
-    "id": "golden-toad",
-    "group": "amphibian",
-    "emoji": "🐸",
-    "scientific": "Incilius periglenes",
-    "status": "EX",
-    "checked": "2026-11-21",
-    "needsCheck": false,
-    "name": {
-      "en": "Golden Toad",
-      "es": "Sapo Dorado"
-    },
-    "summary": {
-      "en": "A tiny toad that lived only in the Monteverde cloud forest. Males were a brilliant golden orange. It was last seen in 1989.",
-      "es": "Un sapito que vivía solo en el bosque nuboso de Monteverde. Los machos eran de un naranja dorado brillante. Se vio por última vez en 1989."
-    },
-    "where": {
-      "en": "A small area of cloud forest in Monteverde, and nowhere else on Earth.",
-      "es": "Una pequeña zona de bosque nuboso en Monteverde, y en ningún otro lugar del mundo."
-    },
-    "threats": {
-      "en": "Scientists think unusual weather and a fungus disease that attacks frogs and toads worked together to wipe it out.",
-      "es": "Los científicos creen que un clima inusual y una enfermedad por hongos que ataca a ranas y sapos se combinaron y acabaron con él."
-    },
-    "help": {
-      "en": [
-        "Its story helps us protect the frogs that are still here.",
-        "Clean your boots between hikes in different forests.",
-        "Never move frogs from one place to another."
-      ],
-      "es": [
-        "Su historia nos ayuda a proteger a las ranas que todavía están aquí.",
-        "Limpia tus botas entre caminatas en bosques diferentes.",
-        "Nunca cambies ranas de un lugar a otro."
-      ]
-    },
-    "funFact": {
-      "en": "Males and females looked totally different: females were dark with bright red spots.",
-      "es": "Los machos y las hembras se veían totalmente distintos: las hembras eran oscuras con manchas rojas brillantes."
-    },
-    "wiki": "Golden_toad",
-    "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98915580/medium.jpeg",
-      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/98915580/large.jpeg",
-      "author": "Zac Peterson",
-      "license": "CC BY",
-      "page": "https://www.inaturalist.org/photos/98915580",
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
@@ -2852,6 +2582,1206 @@ window.ANIMALS = [
       "author": "Agustina Medina",
       "license": "CC BY",
       "page": "https://www.inaturalist.org/photos/411917278",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
+  },
+  {
+    "id": "galapagos-fur-seal",
+    "group": "mammal",
+    "emoji": "🦭",
+    "scientific": "Arctocephalus galapagoensis",
+    "status": "EN",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Galápagos Fur Seal",
+      "es": "Lobo fino de Galápagos"
+    },
+    "summary": {
+      "en": "The smallest fur seal in the world. It lives on the Galápagos Islands, but once in a while a tired young seal swims all the way to Costa Rica's Pacific beaches.",
+      "es": "El lobo fino más pequeño del mundo. Vive en las islas Galápagos, pero de vez en cuando un lobito joven y cansado nada hasta las playas del Pacífico de Costa Rica."
+    },
+    "where": {
+      "en": "A rare visitor to the Pacific coast and Isla del Coco. Its home is the Galápagos Islands of Ecuador.",
+      "es": "Un visitante raro de la costa pacífica y la Isla del Coco. Su hogar son las islas Galápagos, en Ecuador."
+    },
+    "threats": {
+      "en": "El Niño years warm the ocean and leave less fish to eat, so many pups starve. Fishing nets, plastic and dogs on beaches also hurt them.",
+      "es": "Los años de El Niño calientan el mar y dejan menos peces para comer, así que muchas crías pasan hambre. Las redes de pesca, el plástico y los perros en las playas también les hacen daño."
+    },
+    "help": {
+      "en": [
+        "If you see a seal resting on a beach, stay far away and keep dogs on a leash.",
+        "Call SINAC or MINAE so experts can check on it.",
+        "Never take plastic to the beach that could end up in the sea."
+      ],
+      "es": [
+        "Si ves un lobo marino descansando en la playa, mantente lejos y mantén a los perros con correa.",
+        "Llama al SINAC o al MINAE para que expertos lo revisen.",
+        "No lleves a la playa plásticos que puedan terminar en el mar."
+      ]
+    },
+    "funFact": {
+      "en": "Fur seals have tiny ear flaps, unlike true seals, and can walk on land by turning their back flippers forward.",
+      "es": "Los lobos finos tienen orejitas pequeñas, a diferencia de las focas verdaderas, y pueden caminar en tierra girando sus aletas traseras hacia adelante."
+    },
+    "wiki": "Galápagos_fur_seal"
+  },
+  {
+    "id": "common-raccoon",
+    "group": "mammal",
+    "emoji": "🦝",
+    "scientific": "Procyon lotor",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Common Raccoon",
+      "es": "Mapache"
+    },
+    "summary": {
+      "en": "A clever masked mammal with a ringed tail and nimble front paws that feel food almost like hands.",
+      "es": "Un mamífero astuto con antifaz, cola de anillos y patas delanteras muy hábiles que tocan la comida casi como manos."
+    },
+    "where": {
+      "en": "All over Costa Rica: beaches, mangroves, rivers, farms and towns, especially in the lowlands.",
+      "es": "En todo Costa Rica: playas, manglares, ríos, fincas y pueblos, sobre todo en las tierras bajas."
+    },
+    "threats": {
+      "en": "It isn't in danger, but raccoons that eat human food get sick, fight, and get hit by cars.",
+      "es": "No está en peligro, pero los mapaches que comen comida humana se enferman, pelean y son atropellados."
+    },
+    "help": {
+      "en": [
+        "Never feed raccoons, even at the beach or in a hotel.",
+        "Close trash cans tightly.",
+        "Drive slowly near beaches and rivers at night."
+      ],
+      "es": [
+        "Nunca alimentes a los mapaches, ni en la playa ni en un hotel.",
+        "Cierra bien los basureros.",
+        "Maneja despacio cerca de playas y ríos de noche."
+      ]
+    },
+    "funFact": {
+      "en": "Raccoons often dip their food in water. Scientists think wet paws help them feel the food better.",
+      "es": "Los mapaches a menudo mojan la comida en agua. Los científicos creen que las patas mojadas les ayudan a sentirla mejor."
+    },
+    "wiki": "Raccoon"
+  },
+  {
+    "id": "proboscis-bat",
+    "group": "mammal",
+    "emoji": "🦇",
+    "scientific": "Rhynchonycteris naso",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Proboscis Bat",
+      "es": "Murciélago narigón"
+    },
+    "summary": {
+      "en": "A tiny bat with a long pointy nose. In the daytime, small groups rest in a neat line on tree trunks over rivers.",
+      "es": "Un murciélago diminuto con una nariz larga y puntiaguda. De día, grupitos descansan en fila sobre troncos encima de los ríos."
+    },
+    "where": {
+      "en": "Rivers, canals and lagoons in the lowlands, like Tortuguero, Caño Negro and the Sarapiquí River.",
+      "es": "Ríos, canales y lagunas de las tierras bajas, como Tortuguero, Caño Negro y el río Sarapiquí."
+    },
+    "threats": {
+      "en": "It's common, but it needs riverside trees. Cutting forest along rivers and polluting the water hurts it.",
+      "es": "Es común, pero necesita árboles a la orilla de los ríos. Cortar el bosque ribereño y contaminar el agua lo afecta."
+    },
+    "help": {
+      "en": [
+        "On a boat tour, look but don't touch the bats on the trunks.",
+        "Keep the trees along rivers standing.",
+        "Never throw trash in rivers."
+      ],
+      "es": [
+        "En un tour en bote, míralos pero no toques los murciélagos de los troncos.",
+        "Protege los árboles a la orilla de los ríos.",
+        "Nunca tires basura a los ríos."
+      ]
+    },
+    "funFact": {
+      "en": "Their fur is gray and mottled like lichen, so a line of them on a tree looks like part of the bark.",
+      "es": "Su pelaje es gris y manchado como líquenes, así que una fila de ellos en un tronco parece parte de la corteza."
+    },
+    "wiki": "Proboscis_bat"
+  },
+  {
+    "id": "red-tailed-squirrel",
+    "group": "mammal",
+    "emoji": "🐿️",
+    "scientific": "Sciurus granatensis",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Red-tailed Squirrel",
+      "es": "Ardilla de cola roja"
+    },
+    "summary": {
+      "en": "A lively tree squirrel with a bushy reddish tail. It cracks hard palm nuts with its strong teeth.",
+      "es": "Una ardilla de árbol muy activa, con una cola esponjada rojiza. Rompe nueces duras de palma con sus fuertes dientes."
+    },
+    "where": {
+      "en": "Forests, gardens and parks in much of the country, from the lowlands up into the mountains.",
+      "es": "Bosques, jardines y parques en gran parte del país, desde las tierras bajas hasta las montañas."
+    },
+    "threats": {
+      "en": "It's common. Losing forest and being fed by people are the main problems.",
+      "es": "Es común. La pérdida de bosque y que la gente la alimente son los principales problemas."
+    },
+    "help": {
+      "en": [
+        "Don't feed squirrels: human food makes them sick.",
+        "Plant native fruit and nut trees.",
+        "Keep cats indoors."
+      ],
+      "es": [
+        "No alimentes a las ardillas: la comida humana las enferma.",
+        "Siembra árboles nativos de frutas y semillas.",
+        "Mantén a los gatos dentro de la casa."
+      ]
+    },
+    "funFact": {
+      "en": "Squirrels bury seeds and forget some of them, which helps plant new trees in the forest.",
+      "es": "Las ardillas entierran semillas y olvidan algunas, lo que ayuda a sembrar árboles nuevos en el bosque."
+    },
+    "wiki": "Red-tailed_squirrel"
+  },
+  {
+    "id": "common-opossum",
+    "group": "mammal",
+    "emoji": "🐾",
+    "scientific": "Didelphis marsupialis",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Common Opossum",
+      "es": "Zorro pelón"
+    },
+    "summary": {
+      "en": "A marsupial, like a kangaroo: the babies grow in their mom's pouch. Later they ride on her back.",
+      "es": "Un marsupial, como el canguro: las crías crecen en la bolsa de su mamá. Después viajan en su espalda."
+    },
+    "where": {
+      "en": "Almost everywhere: forests, farms, gardens and even cities, all over Costa Rica.",
+      "es": "Casi en todas partes: bosques, fincas, jardines y hasta ciudades, en todo Costa Rica."
+    },
+    "threats": {
+      "en": "It's common, but many are hit by cars or killed by people who think they're dangerous. They're harmless and helpful.",
+      "es": "Es común, pero muchos son atropellados o matados por gente que cree que son peligrosos. Son inofensivos y útiles."
+    },
+    "help": {
+      "en": [
+        "If you see one, leave it alone: it will go away by itself.",
+        "Drive slowly at night.",
+        "Tell your family that zorros pelones eat insects, snails and even snakes."
+      ],
+      "es": [
+        "Si ves uno, déjalo tranquilo: se irá solo.",
+        "Maneja despacio de noche.",
+        "Cuéntale a tu familia que los zorros pelones comen insectos, caracoles y hasta serpientes."
+      ]
+    },
+    "funFact": {
+      "en": "Opossums are the only marsupials in Costa Rica, and they have 50 teeth, more than any other land mammal here.",
+      "es": "Los zorros pelones y sus parientes son los únicos marsupiales de Costa Rica, y tienen 50 dientes, más que cualquier otro mamífero terrestre de aquí."
+    },
+    "wiki": "Common_opossum"
+  },
+  {
+    "id": "derbys-woolly-opossum",
+    "group": "mammal",
+    "emoji": "🐾",
+    "scientific": "Caluromys derbianus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Derby's Woolly Opossum",
+      "es": "Zorro de balsa"
+    },
+    "summary": {
+      "en": "A soft, woolly opossum that lives up in the trees and loves fruit and flower nectar. It comes out only at night.",
+      "es": "Un zorrillo de pelo suave y lanudo que vive en los árboles y ama las frutas y el néctar de las flores. Solo sale de noche."
+    },
+    "where": {
+      "en": "Forests from the lowlands to the middle mountains, on both the Caribbean and Pacific sides.",
+      "es": "Bosques desde las tierras bajas hasta las montañas medias, en el Caribe y en el Pacífico."
+    },
+    "threats": {
+      "en": "It's still common, but it needs connected treetops. Cutting forest and power lines are dangers.",
+      "es": "Todavía es común, pero necesita copas de árboles conectadas. La tala de bosques y los cables eléctricos son peligros."
+    },
+    "help": {
+      "en": [
+        "Support wildlife bridges over roads.",
+        "Plant native flowering trees like balsa.",
+        "Keep cats and dogs inside at night."
+      ],
+      "es": [
+        "Apoya los puentes para fauna sobre las carreteras.",
+        "Siembra árboles nativos con flores, como la balsa.",
+        "Mantén a gatos y perros dentro de noche."
+      ]
+    },
+    "funFact": {
+      "en": "Its Spanish name comes from the balsa tree: it visits balsa flowers at night to drink their nectar, helping pollinate them.",
+      "es": "Su nombre viene del árbol de balsa: visita sus flores de noche para tomar néctar y así ayuda a polinizarlas."
+    },
+    "wiki": "Derby's_woolly_opossum"
+  },
+  {
+    "id": "greater-sac-winged-bat",
+    "group": "mammal",
+    "emoji": "🦇",
+    "scientific": "Saccopteryx bilineata",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Greater Sac-winged Bat",
+      "es": "Murciélago rayado mayor"
+    },
+    "summary": {
+      "en": "A black bat with two wavy white stripes on its back. Males have little pockets on their wings that hold a special perfume.",
+      "es": "Un murciélago negro con dos rayas blancas onduladas en la espalda. Los machos tienen bolsitas en las alas donde guardan un perfume especial."
+    },
+    "where": {
+      "en": "Lowland forests on both coasts. It often roosts on big tree trunks and on the walls of buildings.",
+      "es": "Bosques de tierras bajas en ambas costas. A menudo descansa en troncos grandes y en paredes de edificios."
+    },
+    "threats": {
+      "en": "It's common. Cutting big old trees takes away its resting places.",
+      "es": "Es común. Cortar árboles grandes y viejos le quita sus lugares de descanso."
+    },
+    "help": {
+      "en": [
+        "Leave bats roosting on walls in peace: they eat lots of insects.",
+        "Protect big old trees.",
+        "Never knock bats down or touch them."
+      ],
+      "es": [
+        "Deja en paz a los murciélagos que descansan en paredes: comen muchos insectos.",
+        "Protege los árboles grandes y viejos.",
+        "Nunca bajes ni toques a los murciélagos."
+      ]
+    },
+    "funFact": {
+      "en": "Baby sac-winged bats practice 'babbling' like human babies, mixing sounds as they learn to sing like adults.",
+      "es": "Las crías de este murciélago practican 'balbuceos' como los bebés humanos, mezclando sonidos mientras aprenden a cantar como adultos."
+    },
+    "wiki": "Greater_sac-winged_bat"
+  },
+  {
+    "id": "coyote",
+    "group": "mammal",
+    "emoji": "🐺",
+    "scientific": "Canis latrans",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Coyote",
+      "es": "Coyote"
+    },
+    "summary": {
+      "en": "A wild relative of dogs, with big ears and a bushy tail. It howls and yips, especially at night.",
+      "es": "Un pariente salvaje de los perros, con orejas grandes y cola esponjada. Aúlla y ladra, sobre todo de noche."
+    },
+    "where": {
+      "en": "Open areas, farms and dry forest, especially in Guanacaste, the Central Valley and the highlands. It has spread south as forests were cleared.",
+      "es": "Áreas abiertas, fincas y bosque seco, sobre todo en Guanacaste, el Valle Central y las tierras altas. Se ha extendido hacia el sur conforme se talaron bosques."
+    },
+    "threats": {
+      "en": "It isn't in danger. Coyotes are sometimes hunted because people worry about chickens or calves.",
+      "es": "No está en peligro. A veces los cazan porque la gente se preocupa por sus gallinas o terneros."
+    },
+    "help": {
+      "en": [
+        "Keep chickens in a closed coop at night.",
+        "Never feed coyotes.",
+        "Don't leave pet food outside."
+      ],
+      "es": [
+        "Guarda las gallinas en un gallinero cerrado de noche.",
+        "Nunca alimentes a los coyotes.",
+        "No dejes comida de mascotas afuera."
+      ]
+    },
+    "funFact": {
+      "en": "Coyotes arrived in Costa Rica only in the last century. Now they live in almost every part of the country.",
+      "es": "Los coyotes llegaron a Costa Rica apenas el siglo pasado. Ahora viven en casi todo el país."
+    },
+    "wiki": "Coyote"
+  },
+  {
+    "id": "northern-ghost-bat",
+    "group": "mammal",
+    "emoji": "🦇",
+    "scientific": "Diclidurus albus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Northern Ghost Bat",
+      "es": "Murciélago blanco norteño"
+    },
+    "summary": {
+      "en": "A completely white bat, like a little ghost! It hunts insects high in the sky at night.",
+      "es": "¡Un murciélago completamente blanco, como un fantasmita! Caza insectos muy alto en el cielo de noche."
+    },
+    "where": {
+      "en": "Lowland forests and coconut palms, mostly on the Pacific and Caribbean coasts. It often hides under palm leaves.",
+      "es": "Bosques de tierras bajas y palmas de coco, sobre todo en las costas pacífica y caribeña. Se esconde debajo de las hojas de palma."
+    },
+    "threats": {
+      "en": "It's widespread but rarely seen. Cutting palms and forest takes away its hiding places.",
+      "es": "Está muy repartido, pero casi nunca se ve. Cortar palmas y bosques le quita sus escondites."
+    },
+    "help": {
+      "en": [
+        "Leave palm trees with dry leaves where bats might rest.",
+        "Turn off extra lights at night so insects and bats stay natural.",
+        "Never touch a bat, even if it's on the ground."
+      ],
+      "es": [
+        "Deja palmas con hojas secas donde los murciélagos puedan descansar.",
+        "Apaga luces extras de noche para que insectos y murciélagos vivan de forma natural.",
+        "Nunca toques un murciélago, aunque esté en el suelo."
+      ]
+    },
+    "funFact": {
+      "en": "It is one of the very few white bats in the world. Another one, the Honduran white bat, also lives in Costa Rica!",
+      "es": "Es uno de los poquísimos murciélagos blancos del mundo. ¡Otro, el murciélago blanco hondureño, también vive en Costa Rica!"
+    },
+    "wiki": "Northern_ghost_bat"
+  },
+  {
+    "id": "gray-fox",
+    "group": "mammal",
+    "emoji": "🦊",
+    "scientific": "Urocyon cinereoargenteus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Gray Fox",
+      "es": "Zorra gris"
+    },
+    "summary": {
+      "en": "A gray fox with red on its neck and legs. It is one of the only foxes in the world that can climb trees.",
+      "es": "Una zorra gris con tonos rojizos en el cuello y las patas. Es de los pocos zorros del mundo que pueden trepar árboles."
+    },
+    "where": {
+      "en": "Dry forests of Guanacaste, open areas and the highlands, including the volcanoes of the Central Valley.",
+      "es": "Bosques secos de Guanacaste, áreas abiertas y tierras altas, incluidos los volcanes del Valle Central."
+    },
+    "threats": {
+      "en": "It isn't in danger, but cars, dogs and diseases from dogs hurt it.",
+      "es": "No está en peligro, pero los carros, los perros y las enfermedades de perros le hacen daño."
+    },
+    "help": {
+      "en": [
+        "Vaccinate your dogs so they don't pass on diseases.",
+        "Keep dogs from chasing wildlife.",
+        "Drive slowly on rural roads."
+      ],
+      "es": [
+        "Vacuna a tus perros para que no contagien enfermedades.",
+        "No dejes que los perros persigan fauna silvestre.",
+        "Maneja despacio en caminos rurales."
+      ]
+    },
+    "funFact": {
+      "en": "Gray foxes climb using their sharp, curved claws and can jump from branch to branch.",
+      "es": "Las zorras grises trepan usando sus garras curvas y afiladas, y pueden saltar de rama en rama."
+    },
+    "wiki": "Gray_fox"
+  },
+  {
+    "id": "central-american-tapeti",
+    "group": "mammal",
+    "emoji": "🐇",
+    "scientific": "Sylvilagus gabbi",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Central American Tapeti",
+      "es": "Conejo de monte"
+    },
+    "summary": {
+      "en": "A small wild rabbit with short ears and a dark coat. It hides in thick plants by day and comes out at dusk.",
+      "es": "Un conejo silvestre pequeño, de orejas cortas y pelaje oscuro. Se esconde en la vegetación de día y sale al atardecer."
+    },
+    "where": {
+      "en": "Forest edges, clearings and pastures in the lowlands and mountains, especially on the Caribbean side.",
+      "es": "Bordes de bosque, claros y potreros de tierras bajas y montañas, sobre todo en el lado caribeño."
+    },
+    "threats": {
+      "en": "It's still common, but hunting and dogs reduce it in some places.",
+      "es": "Todavía es común, pero la cacería y los perros lo reducen en algunos lugares."
+    },
+    "help": {
+      "en": [
+        "Don't hunt wild rabbits.",
+        "Keep dogs from roaming in the forest.",
+        "Leave some wild bushes at the edges of farms."
+      ],
+      "es": [
+        "No caces conejos silvestres.",
+        "No dejes a los perros sueltos en el bosque.",
+        "Deja algunos matorrales silvestres en los bordes de las fincas."
+      ]
+    },
+    "funFact": {
+      "en": "Until 2017 scientists thought it was the same species as a South American rabbit. DNA showed it is its own species.",
+      "es": "Hasta 2017 los científicos creían que era la misma especie que un conejo sudamericano. El ADN mostró que es una especie propia."
+    },
+    "wiki": "Central_American_tapeti"
+  },
+  {
+    "id": "striped-hog-nosed-skunk",
+    "group": "mammal",
+    "emoji": "🦨",
+    "scientific": "Conepatus semistriatus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Striped Hog-nosed Skunk",
+      "es": "Zorrillo de espalda blanca"
+    },
+    "summary": {
+      "en": "A skunk with a bare, pig-like nose it uses to dig for beetles and grubs. Two white stripes warn: don't bother me!",
+      "es": "Un zorrillo con una nariz pelada como de cerdo, que usa para escarbar escarabajos y larvas. Dos rayas blancas avisan: ¡no me molestes!"
+    },
+    "where": {
+      "en": "Dry forests and open areas, mostly in Guanacaste and the Pacific side.",
+      "es": "Bosques secos y áreas abiertas, sobre todo en Guanacaste y el lado pacífico."
+    },
+    "threats": {
+      "en": "It isn't in danger. Cars and dogs are its biggest problems.",
+      "es": "No está en peligro. Los carros y los perros son sus mayores problemas."
+    },
+    "help": {
+      "en": [
+        "If you meet a skunk, back away slowly and quietly.",
+        "Keep dogs inside at night.",
+        "Drive slowly in the countryside after dark."
+      ],
+      "es": [
+        "Si te encuentras un zorrillo, aléjate despacio y en silencio.",
+        "Mantén a los perros dentro de noche.",
+        "Maneja despacio en el campo después de oscurecer."
+      ]
+    },
+    "funFact": {
+      "en": "Before spraying, a skunk stamps its feet and raises its tail as a last warning.",
+      "es": "Antes de rociar, el zorrillo patea el suelo y levanta la cola como último aviso."
+    },
+    "wiki": "Striped_hog-nosed_skunk"
+  },
+  {
+    "id": "pacific-tent-making-bat",
+    "group": "mammal",
+    "emoji": "🦇",
+    "scientific": "Uroderma convexum",
+    "status": "NE",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Pacific Tent-making Bat",
+      "es": "Murciélago toldero del Pacífico"
+    },
+    "summary": {
+      "en": "A fruit bat that builds its own tent! It bites along a big leaf so the leaf folds down like a roof.",
+      "es": "¡Un murciélago frutero que construye su propia carpa! Muerde una hoja grande para que se doble como un techo."
+    },
+    "where": {
+      "en": "Forests and gardens on the Pacific side of Costa Rica, wherever there are palms, bananas and fig trees.",
+      "es": "Bosques y jardines del lado pacífico de Costa Rica, donde haya palmas, bananos e higuerones."
+    },
+    "threats": {
+      "en": "Scientists separated it from its Caribbean cousin only recently, so it hasn't been assessed yet. Forest loss is its main danger.",
+      "es": "Los científicos lo separaron de su primo caribeño hace poco, así que todavía no ha sido evaluado. La pérdida de bosque es su mayor peligro."
+    },
+    "help": {
+      "en": [
+        "Leave big leaves and palms in gardens.",
+        "Plant native fig trees.",
+        "Never disturb bats sleeping under leaves."
+      ],
+      "es": [
+        "Deja hojas grandes y palmas en los jardines.",
+        "Siembra higuerones nativos.",
+        "Nunca molestes a los murciélagos que duermen bajo las hojas."
+      ]
+    },
+    "funFact": {
+      "en": "Fruit bats like this one spread seeds of hundreds of plants, helping forests grow back.",
+      "es": "Los murciélagos fruteros como este riegan semillas de cientos de plantas y ayudan a que los bosques vuelvan a crecer."
+    },
+    "wiki": "Uroderma_convexum"
+  },
+  {
+    "id": "sumichrasts-vesper-rat",
+    "group": "mammal",
+    "emoji": "🐭",
+    "scientific": "Nyctomys sumichrasti",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Sumichrast's Vesper Rat",
+      "es": "Rata vespertina"
+    },
+    "summary": {
+      "en": "A cute reddish rat with big dark eyes that lives in the trees and comes out at night.",
+      "es": "Una ratita rojiza y bonita, de ojos grandes y oscuros, que vive en los árboles y sale de noche."
+    },
+    "where": {
+      "en": "Forests from the lowlands to the mountains, often in vines and tangles of branches.",
+      "es": "Bosques desde las tierras bajas hasta las montañas, a menudo entre bejucos y ramas enredadas."
+    },
+    "threats": {
+      "en": "It's widespread. Like many forest animals, it loses its home when forests are cleared.",
+      "es": "Está muy repartida. Como muchos animales del bosque, pierde su hogar cuando se talan los bosques."
+    },
+    "help": {
+      "en": [
+        "Don't use rat poison outdoors: it kills wild animals and the owls that eat them.",
+        "Keep cats inside.",
+        "Protect forest patches near your home."
+      ],
+      "es": [
+        "No uses veneno para ratas afuera: mata animales silvestres y a los búhos que se los comen.",
+        "Mantén a los gatos dentro.",
+        "Protege los parches de bosque cerca de tu casa."
+      ]
+    },
+    "funFact": {
+      "en": "'Vesper' means evening: these rats wake up at sunset, just like their name says.",
+      "es": "'Vespertina' significa de la tarde: estas ratas despiertan al atardecer, como dice su nombre."
+    },
+    "wiki": "Sumichrast's_vesper_rat"
+  },
+  {
+    "id": "northern-olingo",
+    "group": "mammal",
+    "emoji": "🐾",
+    "scientific": "Bassaricyon gabbii",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Northern Olingo",
+      "es": "Olingo"
+    },
+    "summary": {
+      "en": "A raccoon relative with a long fluffy tail that lives high in the trees, eating fruit and nectar at night.",
+      "es": "Un pariente del mapache con una cola larga y esponjada, que vive en lo alto de los árboles comiendo frutas y néctar de noche."
+    },
+    "where": {
+      "en": "Wet forests in the middle mountains, like Monteverde and the slopes of the Talamanca range.",
+      "es": "Bosques húmedos de las montañas medias, como Monteverde y las laderas de la cordillera de Talamanca."
+    },
+    "threats": {
+      "en": "It isn't in danger now, but it needs big connected forests.",
+      "es": "Ahora no está en peligro, pero necesita bosques grandes y conectados."
+    },
+    "help": {
+      "en": [
+        "Support projects that connect forests.",
+        "On night walks, use a red light and don't shine it in its eyes for long.",
+        "Plant native fruit trees."
+      ],
+      "es": [
+        "Apoya proyectos que conectan bosques.",
+        "En caminatas nocturnas, usa luz roja y no la apuntes mucho tiempo a sus ojos.",
+        "Siembra árboles frutales nativos."
+      ]
+    },
+    "funFact": {
+      "en": "People often confuse olingos with kinkajous. The olingo has a bushy tail that can't grab branches.",
+      "es": "La gente a menudo confunde al olingo con la martilla. El olingo tiene la cola esponjada y no puede agarrarse con ella."
+    },
+    "wiki": "Northern_olingo"
+  },
+  {
+    "id": "spixs-disk-winged-bat",
+    "group": "mammal",
+    "emoji": "🦇",
+    "scientific": "Thyroptera tricolor",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Spix's Disk-winged Bat",
+      "es": "Murciélago de ventosas"
+    },
+    "summary": {
+      "en": "A tiny bat with suction cups on its thumbs and feet! It sleeps inside young rolled-up leaves, head up.",
+      "es": "¡Un murciélago chiquitito con ventosas en los pulgares y las patas! Duerme dentro de hojas jóvenes enrolladas, con la cabeza hacia arriba."
+    },
+    "where": {
+      "en": "Lowland rainforests, especially on the Caribbean side and the Osa Peninsula, where there are heliconias and wild bananas.",
+      "es": "Bosques lluviosos de tierras bajas, sobre todo en el Caribe y la península de Osa, donde hay heliconias y platanillas."
+    },
+    "threats": {
+      "en": "It's widespread, but it needs forest with lots of large rolled leaves to sleep in.",
+      "es": "Está muy repartido, pero necesita bosque con muchas hojas grandes enrolladas para dormir."
+    },
+    "help": {
+      "en": [
+        "Leave heliconia and platanilla plants in gardens near forest.",
+        "Don't open rolled leaves on forest walks.",
+        "Protect lowland rainforest."
+      ],
+      "es": [
+        "Deja heliconias y platanillas en jardines cerca del bosque.",
+        "No abras las hojas enrolladas en las caminatas.",
+        "Protege el bosque lluvioso de tierras bajas."
+      ]
+    },
+    "funFact": {
+      "en": "Rolled leaves open up in a day or two, so these bats move to a new 'bedroom' almost every day.",
+      "es": "Las hojas enrolladas se abren en uno o dos días, así que estos murciélagos se mudan a un nuevo 'cuarto' casi a diario."
+    },
+    "wiki": "Spix's_disk-winged_bat"
+  },
+  {
+    "id": "central-american-dwarf-squirrel",
+    "group": "mammal",
+    "emoji": "🐿️",
+    "scientific": "Microsciurus alfari",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Central American Dwarf Squirrel",
+      "es": "Ardilla enana"
+    },
+    "summary": {
+      "en": "One of the smallest squirrels in the world. It zips up tree trunks looking for insects and seeds.",
+      "es": "Una de las ardillas más pequeñas del mundo. Sube rapidísimo por los troncos buscando insectos y semillas."
+    },
+    "where": {
+      "en": "Wet forests on the Caribbean slope and in the southern Pacific, from the lowlands to the middle mountains.",
+      "es": "Bosques húmedos de la vertiente caribe y el Pacífico sur, desde las tierras bajas hasta las montañas medias."
+    },
+    "threats": {
+      "en": "It's common in good forest, but it disappears where forests are cut.",
+      "es": "Es común en buen bosque, pero desaparece donde se tala."
+    },
+    "help": {
+      "en": [
+        "Protect forest along rivers and hills.",
+        "Keep cats indoors.",
+        "Look for it quietly on tree trunks: no need to chase it."
+      ],
+      "es": [
+        "Protege el bosque a lo largo de ríos y cerros.",
+        "Mantén a los gatos dentro.",
+        "Búscala en silencio en los troncos: no hace falta perseguirla."
+      ]
+    },
+    "funFact": {
+      "en": "It's only about the size of a mouse plus its tail, and it moves in quick jerky hops like a wind-up toy.",
+      "es": "Es más o menos del tamaño de un ratón más su cola, y se mueve a saltitos rápidos como un juguete de cuerda."
+    },
+    "wiki": "Central_American_dwarf_squirrel"
+  },
+  {
+    "id": "honduran-cottontail",
+    "group": "mammal",
+    "emoji": "🐇",
+    "scientific": "Sylvilagus hondurensis",
+    "status": "NE",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Honduran Cottontail",
+      "es": "Conejo serrano"
+    },
+    "summary": {
+      "en": "A wild rabbit with a fluffy white tail. It flashes its tail as it runs, which may confuse predators.",
+      "es": "Un conejo silvestre con una cola blanca y esponjada. La muestra cuando corre, lo que puede confundir a los depredadores."
+    },
+    "where": {
+      "en": "Dry forest, pastures and open areas, especially in Guanacaste and the northwest.",
+      "es": "Bosque seco, potreros y áreas abiertas, sobre todo en Guanacaste y el noroeste."
+    },
+    "threats": {
+      "en": "Scientists recently treated it as its own species, so it hasn't been assessed yet. Hunting and fires can hurt it.",
+      "es": "Los científicos lo consideran especie propia desde hace poco, así que todavía no ha sido evaluado. La cacería y los incendios le pueden hacer daño."
+    },
+    "help": {
+      "en": [
+        "Don't hunt wild rabbits.",
+        "Never start fires in dry season.",
+        "Keep dogs from chasing wildlife."
+      ],
+      "es": [
+        "No caces conejos silvestres.",
+        "Nunca hagas quemas en la época seca.",
+        "No dejes que los perros persigan a la fauna."
+      ]
+    },
+    "funFact": {
+      "en": "'Cottontail' comes from its round white tail, which looks like a cotton ball.",
+      "es": "En inglés se llama 'cola de algodón' por su colita blanca y redonda, que parece una bola de algodón."
+    },
+    "wiki": "Sylvilagus_hondurensis"
+  },
+  {
+    "id": "jamaican-fruit-bat",
+    "group": "mammal",
+    "emoji": "🦇",
+    "scientific": "Artibeus jamaicensis",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Jamaican Fruit Bat",
+      "es": "Murciélago frutero"
+    },
+    "summary": {
+      "en": "A big-eyed bat with a leaf-shaped nose and faint white stripes on its face. It loves figs.",
+      "es": "Un murciélago de ojos grandes, con nariz en forma de hoja y rayitas blancas en la cara. Le encantan los higos."
+    },
+    "where": {
+      "en": "Almost everywhere in the lowlands: forests, farms, gardens and towns with fruit trees.",
+      "es": "Casi en todas las tierras bajas: bosques, fincas, jardines y pueblos con árboles frutales."
+    },
+    "threats": {
+      "en": "It's very common. Some people harm fruit bats by mistake, confusing them with vampire bats.",
+      "es": "Es muy común. Algunas personas los dañan por error, confundiéndolos con murciélagos vampiros."
+    },
+    "help": {
+      "en": [
+        "Remember: most bats are friendly and help plants and farmers.",
+        "Plant native fig and fruit trees.",
+        "Never knock bats from their roosts."
+      ],
+      "es": [
+        "Recuerda: la mayoría de los murciélagos son amigables y ayudan a las plantas y a los agricultores.",
+        "Siembra higuerones y árboles frutales nativos.",
+        "Nunca saques a los murciélagos de sus refugios."
+      ]
+    },
+    "funFact": {
+      "en": "A fruit bat carries a fig to a safe tree to eat it, dropping seeds that can grow into new trees far away.",
+      "es": "Un murciélago frutero lleva un higo a un árbol seguro para comérselo, y deja caer semillas que pueden crecer lejos."
+    },
+    "wiki": "Jamaican_fruit_bat"
+  },
+  {
+    "id": "dark-four-eyed-opossum",
+    "group": "mammal",
+    "emoji": "🐾",
+    "scientific": "Philander melanurus",
+    "status": "NE",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Dark Four-eyed Opossum",
+      "es": "Zorro de cuatro ojos"
+    },
+    "summary": {
+      "en": "A gray opossum with a white spot above each eye, so it looks like it has four eyes!",
+      "es": "¡Un zorro gris con una mancha blanca sobre cada ojo, así que parece que tiene cuatro ojos!"
+    },
+    "where": {
+      "en": "Wet forests near streams on the Caribbean side and in the south, from the lowlands to the middle mountains.",
+      "es": "Bosques húmedos cerca de quebradas en el lado caribe y el sur, desde las tierras bajas hasta las montañas medias."
+    },
+    "threats": {
+      "en": "Scientists recently split it from a similar opossum, so it hasn't been assessed yet. It loses home when forests are cut.",
+      "es": "Los científicos lo separaron hace poco de un zorro parecido, así que todavía no ha sido evaluado. Pierde su hogar cuando se talan los bosques."
+    },
+    "help": {
+      "en": [
+        "Protect forest along streams.",
+        "Leave it alone if you see one: it may hiss but it's harmless.",
+        "Drive slowly at night."
+      ],
+      "es": [
+        "Protege el bosque a la orilla de las quebradas.",
+        "Déjalo tranquilo si lo ves: puede bufar, pero es inofensivo.",
+        "Maneja despacio de noche."
+      ]
+    },
+    "funFact": {
+      "en": "The fake 'eyes' may make it look awake and alert even when it's looking away.",
+      "es": "Los 'ojos' falsos pueden hacerlo ver despierto y alerta aunque esté mirando hacia otro lado."
+    },
+    "wiki": "Dark_four-eyed_opossum"
+  },
+  {
+    "id": "great-fruit-eating-bat",
+    "group": "mammal",
+    "emoji": "🦇",
+    "scientific": "Artibeus lituratus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Great Fruit-eating Bat",
+      "es": "Murciélago frutero grande"
+    },
+    "summary": {
+      "en": "One of the biggest fruit bats in Costa Rica, with bold white stripes on its face.",
+      "es": "Uno de los murciélagos fruteros más grandes de Costa Rica, con rayas blancas bien marcadas en la cara."
+    },
+    "where": {
+      "en": "Forests, parks and cities across the country, even in San José, wherever there are fruit trees.",
+      "es": "Bosques, parques y ciudades en todo el país, incluso en San José, donde haya árboles frutales."
+    },
+    "threats": {
+      "en": "It's common and adapts well to cities. People sometimes harm bats out of fear.",
+      "es": "Es común y se adapta bien a las ciudades. A veces la gente daña a los murciélagos por miedo."
+    },
+    "help": {
+      "en": [
+        "Share what you know: fruit bats are helpers, not pests.",
+        "Plant native fruit trees in parks.",
+        "Never touch a bat with bare hands."
+      ],
+      "es": [
+        "Comparte lo que sabes: los murciélagos fruteros son ayudantes, no plagas.",
+        "Siembra árboles frutales nativos en los parques.",
+        "Nunca toques un murciélago con las manos."
+      ]
+    },
+    "funFact": {
+      "en": "Some of these bats roost under big leaves or in palms right in city parks, and most people never notice.",
+      "es": "Algunos de estos murciélagos duermen bajo hojas grandes o en palmas de parques en plena ciudad, y casi nadie lo nota."
+    },
+    "wiki": "Great_fruit-eating_bat"
+  },
+  {
+    "id": "common-vampire-bat",
+    "group": "mammal",
+    "emoji": "🦇",
+    "scientific": "Desmodus rotundus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Common Vampire Bat",
+      "es": "Murciélago vampiro"
+    },
+    "summary": {
+      "en": "A real vampire! It drinks a small amount of blood, mostly from cows and horses, while they sleep. It walks and even runs on the ground.",
+      "es": "¡Un vampiro de verdad! Toma un poquito de sangre, sobre todo de vacas y caballos, mientras duermen. Camina y hasta corre por el suelo."
+    },
+    "where": {
+      "en": "Across Costa Rica, especially where there is cattle. It rests in caves, hollow trees and old buildings.",
+      "es": "En todo Costa Rica, sobre todo donde hay ganado. Descansa en cuevas, árboles huecos y edificios viejos."
+    },
+    "threats": {
+      "en": "It's common because cattle give it easy food. People sometimes destroy whole bat caves trying to get rid of vampires, killing helpful bats too.",
+      "es": "Es común porque el ganado le da comida fácil. A veces la gente destruye cuevas enteras para eliminar vampiros, y mueren también murciélagos útiles."
+    },
+    "help": {
+      "en": [
+        "Farmers can ask the SENASA animal health service for safe help with vampire bats.",
+        "Never burn or block bat caves.",
+        "Don't touch any bat with bare hands."
+      ],
+      "es": [
+        "Los ganaderos pueden pedir ayuda segura al SENASA con los murciélagos vampiros.",
+        "Nunca quemes ni tapes cuevas de murciélagos.",
+        "No toques ningún murciélago con las manos."
+      ]
+    },
+    "funFact": {
+      "en": "Vampire bats share food: a well-fed bat will give some to a hungry friend in its colony.",
+      "es": "Los murciélagos vampiros comparten comida: uno bien alimentado le da un poco a un amigo hambriento de su colonia."
+    },
+    "wiki": "Common_vampire_bat"
+  },
+  {
+    "id": "greater-grison",
+    "group": "mammal",
+    "emoji": "🦡",
+    "scientific": "Galictis vittata",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Greater Grison",
+      "es": "Grisón"
+    },
+    "summary": {
+      "en": "A long, low weasel relative with a gray back and a black face and belly. It hunts fast and fearlessly in the daytime.",
+      "es": "Un pariente de la comadreja, largo y bajito, con la espalda gris y la cara y la panza negras. Caza rápido y sin miedo de día."
+    },
+    "where": {
+      "en": "Lowland forests and riverbanks on both coasts. It's seen only now and then.",
+      "es": "Bosques de tierras bajas y orillas de ríos en ambas costas. Se ve solo de vez en cuando."
+    },
+    "threats": {
+      "en": "It's widespread but uncommon. Losing forests and rivers, and dogs, are dangers.",
+      "es": "Está muy repartido, pero es poco común. La pérdida de bosques y ríos, y los perros, son peligros."
+    },
+    "help": {
+      "en": [
+        "Keep forests along rivers.",
+        "Report sightings to iNaturalist so scientists learn more.",
+        "Keep dogs from roaming in forests."
+      ],
+      "es": [
+        "Conserva los bosques a la orilla de los ríos.",
+        "Reporta tus avistamientos en iNaturalist para que los científicos aprendan más.",
+        "No dejes a los perros sueltos en el bosque."
+      ]
+    },
+    "funFact": {
+      "en": "Grisons often travel in pairs or family groups, running one after another like a little train.",
+      "es": "Los grisones suelen andar en parejas o en familia, corriendo uno detrás del otro como un trencito."
+    },
+    "wiki": "Greater_grison"
+  },
+  {
+    "id": "hooded-skunk",
+    "group": "mammal",
+    "emoji": "🦨",
+    "scientific": "Mephitis macroura",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Hooded Skunk",
+      "es": "Zorrillo listado"
+    },
+    "summary": {
+      "en": "A black-and-white skunk with a very long fluffy tail and a ruff of fur on its neck, like a hood.",
+      "es": "Un zorrillo blanco y negro con una cola larguísima y esponjada, y un collar de pelo en el cuello, como una capucha."
+    },
+    "where": {
+      "en": "Dry forest and farmland in Guanacaste and the northwest.",
+      "es": "Bosque seco y zonas de cultivo en Guanacaste y el noroeste."
+    },
+    "threats": {
+      "en": "It isn't in danger. Cars and dogs are its main problems.",
+      "es": "No está en peligro. Los carros y los perros son sus principales problemas."
+    },
+    "help": {
+      "en": [
+        "Give skunks space: they only spray when scared.",
+        "Drive carefully at night.",
+        "Don't leave pet food outside."
+      ],
+      "es": [
+        "Dales espacio a los zorrillos: solo rocían cuando se asustan.",
+        "Maneja con cuidado de noche.",
+        "No dejes comida de mascotas afuera."
+      ]
+    },
+    "funFact": {
+      "en": "Its scientific name Mephitis means 'bad smell' in Latin.",
+      "es": "Su nombre científico Mephitis significa 'mal olor' en latín."
+    },
+    "wiki": "Hooded_skunk"
+  },
+  {
+    "id": "mexican-mouse-opossum",
+    "group": "mammal",
+    "emoji": "🐭",
+    "scientific": "Marmosa mexicana",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Mexican Mouse Opossum",
+      "es": "Zorricí"
+    },
+    "summary": {
+      "en": "A tiny opossum the size of a mouse, with a dark mask around its eyes. It climbs with its grabbing tail.",
+      "es": "Un zorro chiquitito del tamaño de un ratón, con un antifaz oscuro alrededor de los ojos. Trepa usando su cola prensil."
+    },
+    "where": {
+      "en": "Forests and plantations from the lowlands to the mountains, on both sides of the country.",
+      "es": "Bosques y plantaciones desde las tierras bajas hasta las montañas, en ambos lados del país."
+    },
+    "threats": {
+      "en": "It's common, but cats and rat poison kill many.",
+      "es": "Es común, pero los gatos y el veneno para ratas matan a muchos."
+    },
+    "help": {
+      "en": [
+        "Keep cats indoors.",
+        "Don't use rat poison outdoors.",
+        "Leave some messy plants and vines in your garden."
+      ],
+      "es": [
+        "Mantén a los gatos dentro.",
+        "No uses veneno para ratas afuera.",
+        "Deja algunas plantas y bejucos silvestres en tu jardín."
+      ]
+    },
+    "funFact": {
+      "en": "Unlike the bigger opossums, mouse opossum moms don't have a full pouch: the babies just hang on to her belly.",
+      "es": "A diferencia de los zorros grandes, la mamá zorricí no tiene una bolsa completa: las crías se agarran de su panza."
+    },
+    "wiki": "Mexican_mouse_opossum"
+  },
+  {
+    "id": "thomass-shaggy-bat",
+    "group": "mammal",
+    "emoji": "🦇",
+    "scientific": "Centronycteris centralis",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Thomas's Shaggy Bat",
+      "es": "Murciélago greñudo"
+    },
+    "summary": {
+      "en": "A small bat with long, messy, golden-brown fur, like it just woke up! It hunts insects slowly along forest trails.",
+      "es": "¡Un murciélago pequeño con pelo largo, despeinado y café dorado, como si se acabara de despertar! Caza insectos despacio por los senderos del bosque."
+    },
+    "where": {
+      "en": "Lowland and middle-elevation forests, mostly on the Caribbean side and in the south Pacific.",
+      "es": "Bosques de tierras bajas y medias, sobre todo en el lado caribe y el Pacífico sur."
+    },
+    "threats": {
+      "en": "It's rarely seen and little is known about it. Forest loss is the main danger.",
+      "es": "Casi nunca se ve y se sabe poco de él. La pérdida de bosque es el principal peligro."
+    },
+    "help": {
+      "en": [
+        "Protect old forest.",
+        "Share photos of unusual bats on iNaturalist to help scientists.",
+        "Never touch bats."
+      ],
+      "es": [
+        "Protege el bosque viejo.",
+        "Comparte fotos de murciélagos raros en iNaturalist para ayudar a los científicos.",
+        "Nunca toques murciélagos."
+      ]
+    },
+    "funFact": {
+      "en": "It starts hunting before it's fully dark, so lucky hikers sometimes see it fluttering at sunset.",
+      "es": "Empieza a cazar antes de que oscurezca del todo, así que los caminantes con suerte a veces lo ven revoloteando al atardecer."
+    },
+    "wiki": "Thomas's_shaggy_bat"
+  },
+  {
+    "id": "great-green-macaw",
+    "group": "bird",
+    "emoji": "🦜",
+    "scientific": "Ara ambiguus",
+    "status": "CR",
+    "checked": "2026-11-21",
+    "needsCheck": false,
+    "name": {
+      "en": "Great Green Macaw",
+      "es": "Lapa Verde"
+    },
+    "summary": {
+      "en": "A big, bright green parrot with a red forehead and blue wing tips. It is one of Costa Rica's rarest birds.",
+      "es": "Un loro grande y verde brillante, con la frente roja y las puntas de las alas azules. Es una de las aves más raras de Costa Rica."
+    },
+    "where": {
+      "en": "The northern Caribbean lowlands, around Maquenque and Sarapiquí.",
+      "es": "Las llanuras del Caribe norte, alrededor de Maquenque y Sarapiquí."
+    },
+    "threats": {
+      "en": "It depends on the almendro tree for food and nests, and many of these trees were cut down. Chicks are also stolen for the pet trade.",
+      "es": "Depende del árbol de almendro para comer y anidar, y muchos de esos árboles fueron talados. Además, roban pichones para venderlos como mascotas."
+    },
+    "help": {
+      "en": [
+        "Never buy a wild parrot or macaw as a pet.",
+        "Support projects that plant almendro trees.",
+        "Report anyone selling wild birds to SINAC, Costa Rica's park service."
+      ],
+      "es": [
+        "Nunca compres un loro o lapa silvestre como mascota.",
+        "Apoya proyectos que siembran árboles de almendro.",
+        "Denuncia ante el SINAC a quien venda aves silvestres."
+      ]
+    },
+    "funFact": {
+      "en": "Great green macaw pairs stay together and share the work of raising their chicks.",
+      "es": "Las parejas de lapa verde se mantienen juntas y comparten el trabajo de criar a sus pichones."
+    },
+    "wiki": "Great_green_macaw",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/331568941/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/331568941/large.jpeg",
+      "author": "Millie Basden",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/331568941",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
+  },
+  {
+    "id": "scarlet-macaw",
+    "group": "bird",
+    "emoji": "🦜",
+    "scientific": "Ara macao",
+    "status": "LC",
+    "checked": "2026-11-21",
+    "needsCheck": false,
+    "name": {
+      "en": "Scarlet Macaw",
+      "es": "Lapa Roja"
+    },
+    "statusNote": {
+      "en": "Not threatened worldwide, but it disappeared from much of Costa Rica. Protection is helping it come back: a real success story!",
+      "es": "No está amenazada a nivel mundial, pero desapareció de gran parte de Costa Rica. La protección la está ayudando a regresar: ¡una historia de éxito!"
+    },
+    "summary": {
+      "en": "A rainbow-colored parrot with red, yellow and blue feathers and a loud, happy squawk.",
+      "es": "Un loro de colores de arcoíris, con plumas rojas, amarillas y azules, y un graznido fuerte y alegre."
+    },
+    "where": {
+      "en": "Carara National Park, the Osa Peninsula and the central Pacific coast.",
+      "es": "El Parque Nacional Carara, la península de Osa y el Pacífico central."
+    },
+    "threats": {
+      "en": "In the past, many were taken for the pet trade and their forests were cut down.",
+      "es": "En el pasado, muchas fueron capturadas para venderlas como mascotas y sus bosques fueron talados."
+    },
+    "help": {
+      "en": [
+        "Never buy a wild parrot as a pet.",
+        "Don't feed wild macaws; human food can make them sick.",
+        "Visit and support rescue centers that release macaws back into the wild."
+      ],
+      "es": [
+        "Nunca compres un loro silvestre como mascota.",
+        "No alimentes a las lapas silvestres; la comida humana puede enfermarlas.",
+        "Visita y apoya centros de rescate que liberan lapas a la naturaleza."
+      ]
+    },
+    "funFact": {
+      "en": "Scarlet macaws can live for decades and usually stay with the same partner.",
+      "es": "Las lapas rojas pueden vivir por décadas y suelen quedarse con la misma pareja."
+    },
+    "wiki": "Scarlet_macaw",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/395848909/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/395848909/large.jpeg",
+      "author": "Cricket Raspet",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/395848909",
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
@@ -5350,6 +6280,3098 @@ window.ANIMALS = [
       "author": "Forest Botial-Jarvis",
       "license": "CC BY",
       "page": "https://www.inaturalist.org/photos/363553991",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
+  },
+  {
+    "id": "crested-guan",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Penelope purpurascens",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Crested Guan",
+      "es": "Pava crestada"
+    },
+    "summary": {
+      "en": "A big dark forest bird, almost like a turkey, with a bright red throat flap. It walks along branches eating fruit.",
+      "es": "Un ave grande y oscura del bosque, casi como un pavo, con una papada roja brillante. Camina por las ramas comiendo frutas."
+    },
+    "where": {
+      "en": "Forests from the lowlands to the middle mountains on both sides of the country, especially in parks like Corcovado and Carara.",
+      "es": "Bosques desde las tierras bajas hasta las montañas medias en ambos lados del país, sobre todo en parques como Corcovado y Carara."
+    },
+    "threats": {
+      "en": "Hunting and forest loss. Where people hunt, guans disappear quickly, so they live mostly in protected areas.",
+      "es": "La cacería y la pérdida de bosque. Donde se caza, las pavas desaparecen rápido, así que viven sobre todo en áreas protegidas."
+    },
+    "help": {
+      "en": [
+        "Never hunt or buy wild birds or their meat.",
+        "Visit and support national parks.",
+        "Plant native fruit trees."
+      ],
+      "es": [
+        "Nunca caces ni compres aves silvestres o su carne.",
+        "Visita y apoya los parques nacionales.",
+        "Siembra árboles frutales nativos."
+      ]
+    },
+    "funFact": {
+      "en": "Before dawn, males make a loud drumming sound with their wings as they fly between trees.",
+      "es": "Antes del amanecer, los machos hacen un sonido fuerte de tambor con las alas al volar entre los árboles."
+    },
+    "wiki": "Crested_guan"
+  },
+  {
+    "id": "orange-fronted-parakeet",
+    "group": "bird",
+    "emoji": "🦜",
+    "scientific": "Eupsittula canicularis",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Orange-fronted Parakeet",
+      "es": "Perico frentinaranja"
+    },
+    "summary": {
+      "en": "A noisy green parakeet with an orange forehead and blue on its head. Flocks zoom over the dry forest screeching.",
+      "es": "Un perico verde y bullicioso, con la frente anaranjada y azul en la cabeza. Las bandadas pasan volando por el bosque seco chillando."
+    },
+    "where": {
+      "en": "Dry forest and farms of Guanacaste and the North Pacific, and the drier parts of the Central Valley.",
+      "es": "Bosque seco y fincas de Guanacaste y el Pacífico Norte, y las partes más secas del Valle Central."
+    },
+    "threats": {
+      "en": "Many chicks are taken from nests to be sold as pets, and dry forest has been cut. That's why it's now vulnerable.",
+      "es": "Muchos pichones son sacados de los nidos para venderlos como mascotas, y se ha talado el bosque seco. Por eso ahora es vulnerable."
+    },
+    "help": {
+      "en": [
+        "Never buy a wild parrot or parakeet as a pet.",
+        "Report anyone selling wild birds to SINAC (1192).",
+        "Protect old trees and termite nests where they nest."
+      ],
+      "es": [
+        "Nunca compres un loro o perico silvestre como mascota.",
+        "Denuncia la venta de aves silvestres al SINAC (1192).",
+        "Protege los árboles viejos y los comejenes donde anidan."
+      ]
+    },
+    "funFact": {
+      "en": "It often digs its nest inside a termite nest in a tree. The termites just seal off their part!",
+      "es": "A menudo excava su nido dentro de un comején en un árbol. ¡Las termitas simplemente sellan su parte!"
+    },
+    "wiki": "Orange-fronted_parakeet"
+  },
+  {
+    "id": "ruddy-turnstone",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Arenaria interpres",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Ruddy Turnstone",
+      "es": "Vuelvepiedras"
+    },
+    "summary": {
+      "en": "A chunky shorebird with orange legs that flips over stones, shells and seaweed with its beak to find food.",
+      "es": "Un ave playera regordeta, de patas anaranjadas, que voltea piedras, conchas y algas con el pico para buscar comida."
+    },
+    "where": {
+      "en": "Rocky beaches and shores on both coasts, from about August to May. It nests in the Arctic.",
+      "es": "Playas rocosas y costas en ambos litorales, más o menos de agosto a mayo. Anida en el Ártico."
+    },
+    "threats": {
+      "en": "It flies thousands of kilometers each year, and the beaches where it rests and eats are being lost or disturbed.",
+      "es": "Vuela miles de kilómetros cada año, y las playas donde descansa y come se están perdiendo o se ven perturbadas."
+    },
+    "help": {
+      "en": [
+        "On the beach, walk around flocks of shorebirds instead of through them.",
+        "Keep dogs on a leash at the beach.",
+        "Pick up trash on the shore."
+      ],
+      "es": [
+        "En la playa, rodea las bandadas de aves playeras en vez de pasar por en medio.",
+        "Mantén a los perros con correa en la playa.",
+        "Recoge la basura de la costa."
+      ]
+    },
+    "funFact": {
+      "en": "Its name says it all: it 'turns stones' looking for little crabs and worms hiding underneath.",
+      "es": "Su nombre lo dice todo: 'vuelve piedras' buscando cangrejitos y gusanos escondidos debajo."
+    },
+    "wiki": "Ruddy_turnstone"
+  },
+  {
+    "id": "least-sandpiper",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Calidris minutilla",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Least Sandpiper",
+      "es": "Playero diminuto"
+    },
+    "summary": {
+      "en": "The smallest shorebird in the world, about the size of a sparrow, with yellowish legs. It pecks quickly in the mud.",
+      "es": "El ave playera más pequeña del mundo, del tamaño de un gorrión, con patas amarillentas. Picotea rápido en el lodo."
+    },
+    "where": {
+      "en": "Mudflats, mangroves, salt ponds and riverbanks on both coasts, mostly from August to May.",
+      "es": "Lodazales, manglares, salinas y orillas de ríos en ambas costas, sobre todo de agosto a mayo."
+    },
+    "threats": {
+      "en": "Its numbers are dropping because wetlands where it stops to rest are drained or polluted.",
+      "es": "Sus números están bajando porque los humedales donde se detiene a descansar se secan o contaminan."
+    },
+    "help": {
+      "en": [
+        "Protect mangroves and mudflats.",
+        "Don't chase flocks of shorebirds: they need every bit of energy for their long trip.",
+        "Join a shorebird count with a local birding club."
+      ],
+      "es": [
+        "Protege los manglares y los lodazales.",
+        "No persigas bandadas de aves playeras: necesitan toda su energía para su largo viaje.",
+        "Participa en un conteo de aves playeras con un club de observación."
+      ]
+    },
+    "funFact": {
+      "en": "It weighs about as much as two tablespoons of water, yet it flies between the Arctic and Costa Rica every year.",
+      "es": "Pesa más o menos lo que dos cucharadas de agua, y aun así vuela entre el Ártico y Costa Rica cada año."
+    },
+    "wiki": "Least_sandpiper"
+  },
+  {
+    "id": "black-bellied-plover",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Pluvialis squatarola",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Black-bellied Plover",
+      "es": "Chorlo gris"
+    },
+    "summary": {
+      "en": "A large plover with a short beak and big eyes. In the Arctic summer it has a black belly, but in Costa Rica it is mostly gray.",
+      "es": "Un chorlo grande, de pico corto y ojos grandes. En el verano del Ártico tiene la panza negra, pero en Costa Rica es casi todo gris."
+    },
+    "where": {
+      "en": "Beaches, mudflats and river mouths on both coasts, mainly from August to May.",
+      "es": "Playas, lodazales y desembocaduras de ríos en ambas costas, sobre todo de agosto a mayo."
+    },
+    "threats": {
+      "en": "Its population has fallen in recent years because of lost and disturbed coastal wetlands along its migration.",
+      "es": "Su población ha bajado en los últimos años por la pérdida y perturbación de humedales costeros a lo largo de su migración."
+    },
+    "help": {
+      "en": [
+        "Give shorebirds space on beaches and mudflats.",
+        "Keep dogs leashed on the beach.",
+        "Support protection of the Gulf of Nicoya and other wetlands."
+      ],
+      "es": [
+        "Dales espacio a las aves playeras en playas y lodazales.",
+        "Mantén a los perros con correa en la playa.",
+        "Apoya la protección del golfo de Nicoya y otros humedales."
+      ]
+    },
+    "funFact": {
+      "en": "Its sad three-note whistle, 'pee-oo-ee', is one of the classic sounds of beaches in the dry season.",
+      "es": "Su silbido triste de tres notas, 'pi-u-i', es uno de los sonidos clásicos de las playas en la época seca."
+    },
+    "wiki": "Grey_plover"
+  },
+  {
+    "id": "white-throated-shrike-tanager",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Lanio leucothorax",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "White-throated Shrike-Tanager",
+      "es": "Tangara gorgiblanca"
+    },
+    "summary": {
+      "en": "A yellow-and-black tanager with a hooked beak. It is the 'lookout' of mixed bird flocks, giving loud alarm calls.",
+      "es": "Una tangara amarilla y negra con el pico ganchudo. Es la 'vigilante' de las bandadas mixtas y da fuertes llamadas de alarma."
+    },
+    "where": {
+      "en": "Wet lowland and foothill forests on the Caribbean slope, like Sarapiquí and Braulio Carrillo.",
+      "es": "Bosques húmedos de tierras bajas y faldas de montaña en la vertiente caribe, como Sarapiquí y Braulio Carrillo."
+    },
+    "threats": {
+      "en": "It needs big, old forests and disappears where forests are broken into small pieces.",
+      "es": "Necesita bosques grandes y viejos, y desaparece donde los bosques se cortan en pedacitos."
+    },
+    "help": {
+      "en": [
+        "Support protected areas and biological corridors.",
+        "Choose ecolodges that protect their forest.",
+        "Report sightings on eBird or iNaturalist."
+      ],
+      "es": [
+        "Apoya las áreas protegidas y los corredores biológicos.",
+        "Escoge albergues que protegen su bosque.",
+        "Reporta tus avistamientos en eBird o iNaturalist."
+      ]
+    },
+    "funFact": {
+      "en": "Its hooked beak helps it grab big insects that other birds in the flock scare out of the leaves.",
+      "es": "Su pico ganchudo le ayuda a atrapar insectos grandes que otras aves de la bandada espantan de entre las hojas."
+    },
+    "wiki": "White-throated_shrike-tanager"
+  },
+  {
+    "id": "eastern-meadowlark",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Sturnella magna",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Eastern Meadowlark",
+      "es": "Zacatero común"
+    },
+    "summary": {
+      "en": "A bird of open fields with a bright yellow chest and a black V like a necklace. It sings sweet whistles from fence posts.",
+      "es": "Un ave de campo abierto con el pecho amarillo brillante y una V negra como un collar. Canta silbidos dulces desde los postes de las cercas."
+    },
+    "where": {
+      "en": "Pastures and grasslands in the highlands and Guanacaste, like around Cartago and the Central Valley.",
+      "es": "Potreros y pastizales en las tierras altas y Guanacaste, como alrededor de Cartago y el Valle Central."
+    },
+    "threats": {
+      "en": "Its numbers are falling across the Americas because grasslands are plowed, mowed or turned into cities.",
+      "es": "Sus números bajan en todo el continente porque los pastizales se aran, chapean o se convierten en ciudades."
+    },
+    "help": {
+      "en": [
+        "Leave some tall grass unmowed during nesting season.",
+        "Avoid pesticides that kill the insects it eats.",
+        "Keep cats indoors."
+      ],
+      "es": [
+        "Deja un poco de zacate alto sin chapear en la época de anidación.",
+        "Evita los plaguicidas que matan los insectos que come.",
+        "Mantén a los gatos dentro."
+      ]
+    },
+    "funFact": {
+      "en": "It isn't really a lark: it's a cousin of orioles and grackles.",
+      "es": "No es una alondra de verdad: es primo de los bolseros y los zanates."
+    },
+    "wiki": "Eastern_meadowlark"
+  },
+  {
+    "id": "greater-yellowlegs",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Tringa melanoleuca",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Greater Yellowlegs",
+      "es": "Patiamarillo mayor"
+    },
+    "summary": {
+      "en": "A tall gray shorebird with long bright yellow legs. It runs through shallow water chasing small fish.",
+      "es": "Un ave playera alta y gris, con patas largas de amarillo brillante. Corre por el agua bajita persiguiendo pececitos."
+    },
+    "where": {
+      "en": "Mangroves, lagoons, rice fields and river mouths on both coasts, mostly from August to May.",
+      "es": "Manglares, lagunas, arrozales y desembocaduras en ambas costas, sobre todo de agosto a mayo."
+    },
+    "threats": {
+      "en": "Wetland loss along its migration route, and hunting in some countries it passes through.",
+      "es": "La pérdida de humedales en su ruta migratoria y la cacería en algunos países por donde pasa."
+    },
+    "help": {
+      "en": [
+        "Protect wetlands like Palo Verde and Caño Negro.",
+        "Don't disturb shorebirds that are feeding.",
+        "Learn which birds visit Costa Rica each year and share it."
+      ],
+      "es": [
+        "Protege humedales como Palo Verde y Caño Negro.",
+        "No molestes a las aves playeras que están comiendo.",
+        "Aprende qué aves visitan Costa Rica cada año y compártelo."
+      ]
+    },
+    "funFact": {
+      "en": "When scared, it shouts a loud 'tew-tew-tew' that warns every other bird on the beach.",
+      "es": "Cuando se asusta, grita un fuerte 'tiu-tiu-tiu' que avisa a todas las demás aves de la playa."
+    },
+    "wiki": "Greater_yellowlegs"
+  },
+  {
+    "id": "reddish-egret",
+    "group": "bird",
+    "emoji": "🦩",
+    "scientific": "Egretta rufescens",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Reddish Egret",
+      "es": "Garceta rojiza"
+    },
+    "summary": {
+      "en": "A heron with a shaggy reddish neck that 'dances' in shallow water, running, spinning and spreading its wings to catch fish.",
+      "es": "Una garza con el cuello rojizo y despeinado que 'baila' en el agua bajita, corriendo, girando y abriendo las alas para atrapar peces."
+    },
+    "where": {
+      "en": "A rare visitor to mangroves, salt ponds and lagoons on the Pacific coast, especially in Guanacaste and the Gulf of Nicoya.",
+      "es": "Un visitante raro de manglares, salinas y lagunas de la costa pacífica, sobre todo en Guanacaste y el golfo de Nicoya."
+    },
+    "threats": {
+      "en": "In the past it was hunted for its feathers. Today coastal wetland loss is the biggest problem.",
+      "es": "En el pasado la cazaban por sus plumas. Hoy el mayor problema es la pérdida de humedales costeros."
+    },
+    "help": {
+      "en": [
+        "Protect mangroves and salt marshes.",
+        "Watch herons from a distance.",
+        "Never buy feather decorations from wild birds."
+      ],
+      "es": [
+        "Protege los manglares y las salinas.",
+        "Observa las garzas desde lejos.",
+        "Nunca compres adornos con plumas de aves silvestres."
+      ]
+    },
+    "funFact": {
+      "en": "Some reddish egrets are all white! Scientists call this the 'white form'.",
+      "es": "¡Algunas garcetas rojizas son completamente blancas! Los científicos le llaman la 'forma blanca'."
+    },
+    "wiki": "Reddish_egret"
+  },
+  {
+    "id": "cabaniss-ground-sparrow",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Melozone cabanisi",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Cabanis's Ground-Sparrow",
+      "es": "Pinzón cafetalero"
+    },
+    "summary": {
+      "en": "A sparrow found only in Costa Rica! It has a chestnut head, a white throat and black spots on its chest, and hops among coffee bushes.",
+      "es": "¡Un pinzón que solo existe en Costa Rica! Tiene la cabeza castaña, la garganta blanca y manchas negras en el pecho, y brinca entre los cafetales."
+    },
+    "where": {
+      "en": "Only in the Central Valley and nearby hills: coffee farms, hedges and bushy gardens around San José, Heredia, Alajuela and Cartago.",
+      "es": "Solo en el Valle Central y cerros cercanos: cafetales, cercas vivas y jardines con arbustos alrededor de San José, Heredia, Alajuela y Cartago."
+    },
+    "threats": {
+      "en": "Cities are growing over its coffee farms and bushes, and pet cats hunt it.",
+      "es": "Las ciudades crecen sobre sus cafetales y matorrales, y los gatos domésticos lo cazan."
+    },
+    "help": {
+      "en": [
+        "Keep bushy hedges and native shrubs in gardens.",
+        "Keep cats indoors.",
+        "Support shade-grown coffee farms."
+      ],
+      "es": [
+        "Conserva cercas vivas y arbustos nativos en los jardines.",
+        "Mantén a los gatos dentro.",
+        "Apoya los cafetales con sombra."
+      ]
+    },
+    "funFact": {
+      "en": "Its Spanish name means 'coffee-farm finch', because that's where people see it most.",
+      "es": "Se llama 'cafetalero' porque es en los cafetales donde más se ve."
+    },
+    "wiki": "Cabanis's_ground_sparrow"
+  },
+  {
+    "id": "blue-and-gold-tanager",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Bangsia arcaei",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Blue-and-gold Tanager",
+      "es": "Tangara azul y oro"
+    },
+    "summary": {
+      "en": "A dark blue tanager with a bright golden-yellow belly and red eyes. It lives in misty, mossy forests.",
+      "es": "Una tangara azul oscuro con la panza amarillo dorado brillante y los ojos rojos. Vive en bosques nubosos llenos de musgo."
+    },
+    "where": {
+      "en": "Very wet foothill and cloud forests on the Caribbean slope, like Braulio Carrillo, Rara Avis and the Talamanca foothills.",
+      "es": "Bosques muy húmedos de faldas de montaña y nubosos en la vertiente caribe, como Braulio Carrillo, Rara Avis y las faldas de Talamanca."
+    },
+    "threats": {
+      "en": "It lives only in a narrow band of mountain forest in Costa Rica and Panama, so cutting that forest hurts it a lot.",
+      "es": "Vive solo en una franja angosta de bosque de montaña en Costa Rica y Panamá, así que talar ese bosque le hace mucho daño."
+    },
+    "help": {
+      "en": [
+        "Support Braulio Carrillo and other mountain parks.",
+        "Choose lodges that protect forest.",
+        "Report sightings on eBird."
+      ],
+      "es": [
+        "Apoya Braulio Carrillo y otros parques de montaña.",
+        "Escoge albergues que protegen el bosque.",
+        "Reporta tus avistamientos en eBird."
+      ]
+    },
+    "funFact": {
+      "en": "It is found only in Costa Rica and Panama, nowhere else on Earth.",
+      "es": "Solo se encuentra en Costa Rica y Panamá, en ningún otro lugar del mundo."
+    },
+    "wiki": "Blue-and-gold_tanager"
+  },
+  {
+    "id": "elegant-tern",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Thalasseus elegans",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Elegant Tern",
+      "es": "Pagaza elegante"
+    },
+    "summary": {
+      "en": "A white seabird with a black shaggy crest and a long orange beak. It dives headfirst into the sea to catch fish.",
+      "es": "Un ave marina blanca con un copete negro despeinado y un pico largo anaranjado. Se lanza de cabeza al mar para pescar."
+    },
+    "where": {
+      "en": "The Pacific coast, mostly outside its nesting season, from about July to April.",
+      "es": "La costa pacífica, sobre todo fuera de su época de anidación, más o menos de julio a abril."
+    },
+    "threats": {
+      "en": "Almost all of them nest on one tiny island in Mexico, so a single disaster or warm-water year can hurt the whole species.",
+      "es": "Casi todas anidan en una islita de México, así que un solo desastre o un año de agua caliente puede afectar a toda la especie."
+    },
+    "help": {
+      "en": [
+        "Give resting terns space on beaches.",
+        "Never leave fishing line on the shore.",
+        "Eat seafood from responsible fisheries."
+      ],
+      "es": [
+        "Dales espacio a las pagazas que descansan en la playa.",
+        "Nunca dejes línea de pesca en la costa.",
+        "Consume mariscos de pesca responsable."
+      ]
+    },
+    "funFact": {
+      "en": "Up to 9 out of 10 elegant terns in the world nest on Isla Rasa, an island smaller than a big farm.",
+      "es": "Hasta 9 de cada 10 pagazas elegantes del mundo anidan en Isla Rasa, una isla más pequeña que una finca grande."
+    },
+    "wiki": "Elegant_tern"
+  },
+  {
+    "id": "lesser-yellowlegs",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Tringa flavipes",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Lesser Yellowlegs",
+      "es": "Patiamarillo menor"
+    },
+    "summary": {
+      "en": "A slim gray shorebird with yellow legs and a thin straight beak, smaller than its cousin the greater yellowlegs.",
+      "es": "Un ave playera delgada y gris, con patas amarillas y pico fino y recto, más pequeña que su prima el patiamarillo mayor."
+    },
+    "where": {
+      "en": "Wetlands, rice fields and coasts across the lowlands, mostly from August to May.",
+      "es": "Humedales, arrozales y costas de las tierras bajas, sobre todo de agosto a mayo."
+    },
+    "threats": {
+      "en": "Its numbers have dropped sharply because of wetland loss and hunting in some places along its route.",
+      "es": "Sus números han bajado mucho por la pérdida de humedales y la cacería en algunos lugares de su ruta."
+    },
+    "help": {
+      "en": [
+        "Protect wetlands and rice-field edges.",
+        "Don't disturb feeding shorebirds.",
+        "Share what you learn about migrating birds."
+      ],
+      "es": [
+        "Protege los humedales y los bordes de los arrozales.",
+        "No molestes a las aves playeras que comen.",
+        "Comparte lo que aprendas sobre las aves migratorias."
+      ]
+    },
+    "funFact": {
+      "en": "Some lesser yellowlegs fly over the open ocean for days without stopping during migration.",
+      "es": "Algunos patiamarillos menores vuelan sobre el mar abierto durante días sin parar en su migración."
+    },
+    "wiki": "Lesser_yellowlegs"
+  },
+  {
+    "id": "killdeer",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Charadrius vociferus",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Killdeer",
+      "es": "Chorlo tildío"
+    },
+    "summary": {
+      "en": "A plover with two black bands across its chest. It shouts its own name: 'kill-deer! kill-deer!'",
+      "es": "Un chorlo con dos bandas negras en el pecho. Grita su propio nombre en inglés: '¡kil-dir, kil-dir!'"
+    },
+    "where": {
+      "en": "Fields, pastures, rice farms and even soccer fields in the Central Valley and lowlands, mostly from October to April.",
+      "es": "Campos, potreros, arrozales y hasta plazas de fútbol en el Valle Central y las tierras bajas, sobre todo de octubre a abril."
+    },
+    "threats": {
+      "en": "Its numbers have been falling, possibly because of pesticides and loss of open wet fields.",
+      "es": "Sus números han bajado, posiblemente por los plaguicidas y la pérdida de campos abiertos y húmedos."
+    },
+    "help": {
+      "en": [
+        "Avoid pesticides in fields and gardens.",
+        "Watch where you walk in open fields: its eggs look like pebbles.",
+        "Keep dogs from chasing birds."
+      ],
+      "es": [
+        "Evita los plaguicidas en campos y jardines.",
+        "Fíjate dónde pisas en campos abiertos: sus huevos parecen piedritas.",
+        "No dejes que los perros persigan aves."
+      ]
+    },
+    "funFact": {
+      "en": "To protect its nest, it pretends to have a broken wing and leads danger away. Then it flies off perfectly fine!",
+      "es": "Para proteger su nido, finge tener un ala rota y aleja el peligro. ¡Luego se va volando perfectamente!"
+    },
+    "wiki": "Killdeer"
+  },
+  {
+    "id": "streak-crowned-antvireo",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Dysithamnus striaticeps",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Streak-crowned Antvireo",
+      "es": "Batarito pechirrayado"
+    },
+    "summary": {
+      "en": "A small, plump forest bird with a streaky head and chest. It searches leaves slowly for insects.",
+      "es": "Un ave pequeña y gordita del bosque, con la cabeza y el pecho rayados. Busca insectos despacio entre las hojas."
+    },
+    "where": {
+      "en": "Wet lowland and foothill forests on the Caribbean side, like Sarapiquí and the northern plains.",
+      "es": "Bosques húmedos de tierras bajas y faldas de montaña del Caribe, como Sarapiquí y las llanuras del norte."
+    },
+    "threats": {
+      "en": "It needs the shady understory of mature forest and disappears when forests are cut or broken up.",
+      "es": "Necesita el sotobosque sombreado del bosque maduro y desaparece cuando el bosque se tala o se fragmenta."
+    },
+    "help": {
+      "en": [
+        "Support biological corridors that connect forests.",
+        "Stay on trails so the forest floor stays healthy.",
+        "Report sightings on eBird."
+      ],
+      "es": [
+        "Apoya los corredores biológicos que conectan bosques.",
+        "Camina solo por los senderos para cuidar el suelo del bosque.",
+        "Reporta tus avistamientos en eBird."
+      ]
+    },
+    "funFact": {
+      "en": "It lives only from Honduras to Costa Rica, so our forests are a big part of its whole world.",
+      "es": "Vive solo de Honduras a Costa Rica, así que nuestros bosques son gran parte de todo su mundo."
+    },
+    "wiki": "Streak-crowned_antvireo"
+  },
+  {
+    "id": "short-billed-dowitcher",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Limnodromus griseus",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Short-billed Dowitcher",
+      "es": "Costurero piquicorto"
+    },
+    "summary": {
+      "en": "A stocky shorebird with a very long beak that pokes up and down in the mud like a sewing machine.",
+      "es": "Un ave playera robusta con un pico larguísimo que sube y baja en el lodo como una máquina de coser."
+    },
+    "where": {
+      "en": "Mudflats and mangroves, especially in the Gulf of Nicoya and on the Pacific coast, from August to May.",
+      "es": "Lodazales y manglares, sobre todo en el golfo de Nicoya y la costa pacífica, de agosto a mayo."
+    },
+    "threats": {
+      "en": "Its numbers have dropped a lot, mostly because of lost coastal wetlands where it stops to eat.",
+      "es": "Sus números han bajado mucho, sobre todo por la pérdida de humedales costeros donde se detiene a comer."
+    },
+    "help": {
+      "en": [
+        "Protect mudflats and mangroves.",
+        "Don't walk dogs through flocks of shorebirds.",
+        "Join World Shorebird Day counts."
+      ],
+      "es": [
+        "Protege lodazales y manglares.",
+        "No pasees perros entre bandadas de aves playeras.",
+        "Participa en los conteos del Día Mundial de las Aves Playeras."
+      ]
+    },
+    "funFact": {
+      "en": "Its Spanish name 'costurero' means 'sewer', because its beak goes up and down like a sewing needle.",
+      "es": "Se llama 'costurero' porque su pico sube y baja como una aguja de coser."
+    },
+    "wiki": "Short-billed_dowitcher"
+  },
+  {
+    "id": "semipalmated-sandpiper",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Calidris pusilla",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Semipalmated Sandpiper",
+      "es": "Playero semipalmeado"
+    },
+    "summary": {
+      "en": "A tiny gray shorebird with black legs. Its toes are partly webbed, like it's wearing half a flipper.",
+      "es": "Un ave playera chiquita y gris, de patas negras. Sus dedos están medio unidos por membranas, como si tuviera media aleta."
+    },
+    "where": {
+      "en": "Beaches and mudflats on both coasts, mostly during migration from August to May.",
+      "es": "Playas y lodazales en ambas costas, sobre todo durante la migración de agosto a mayo."
+    },
+    "threats": {
+      "en": "It has declined because of hunting in some countries and loss of wetlands along its migration.",
+      "es": "Ha disminuido por la cacería en algunos países y la pérdida de humedales en su ruta migratoria."
+    },
+    "help": {
+      "en": [
+        "Walk around flocks of small shorebirds.",
+        "Keep beaches clean.",
+        "Support protection of coastal wetlands."
+      ],
+      "es": [
+        "Rodea las bandadas de aves playeras pequeñas.",
+        "Mantén las playas limpias.",
+        "Apoya la protección de los humedales costeros."
+      ]
+    },
+    "funFact": {
+      "en": "'Semipalmated' means 'half-webbed': the small webs help it walk on soft mud without sinking.",
+      "es": "'Semipalmeado' significa 'medio palmeado': las membranitas le ayudan a caminar en el lodo sin hundirse."
+    },
+    "wiki": "Semipalmated_sandpiper"
+  },
+  {
+    "id": "tawny-chested-flycatcher",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Aphanotriccus capitalis",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Tawny-chested Flycatcher",
+      "es": "Mosquerito pechileonado"
+    },
+    "summary": {
+      "en": "A small olive bird with a tawny-orange chest and a gray head that catches insects in quick sallies from low branches.",
+      "es": "Un pajarito verde oliva con el pecho anaranjado leonado y la cabeza gris que atrapa insectos con vuelos cortos desde ramas bajas."
+    },
+    "where": {
+      "en": "Wet forest edges and old second growth on the Caribbean slope and northern plains.",
+      "es": "Bordes de bosque húmedo y charrales viejos en la vertiente caribe y las llanuras del norte."
+    },
+    "threats": {
+      "en": "It lives only in Nicaragua and Costa Rica, and much of its forest has been cleared.",
+      "es": "Vive solo en Nicaragua y Costa Rica, y gran parte de su bosque ha sido talado."
+    },
+    "help": {
+      "en": [
+        "Protect forest along streams on farms.",
+        "Support reforestation in the northern plains.",
+        "Report sightings on eBird."
+      ],
+      "es": [
+        "Protege el bosque a la orilla de las quebradas en las fincas.",
+        "Apoya la reforestación en las llanuras del norte.",
+        "Reporta tus avistamientos en eBird."
+      ]
+    },
+    "funFact": {
+      "en": "Almost its whole world is in northern Costa Rica and southern Nicaragua.",
+      "es": "Casi todo su mundo está en el norte de Costa Rica y el sur de Nicaragua."
+    },
+    "wiki": "Tawny-chested_flycatcher"
+  },
+  {
+    "id": "marbled-godwit",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Limosa fedoa",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Marbled Godwit",
+      "es": "Picopando canelo"
+    },
+    "summary": {
+      "en": "A big cinnamon shorebird with a very long beak that curves slightly up and is pink at the base.",
+      "es": "Un ave playera grande y canela, con un pico larguísimo un poco curvado hacia arriba y rosado en la base."
+    },
+    "where": {
+      "en": "Mudflats and beaches on the Pacific coast, especially the Gulf of Nicoya, mostly from August to April.",
+      "es": "Lodazales y playas de la costa pacífica, sobre todo el golfo de Nicoya, principalmente de agosto a abril."
+    },
+    "threats": {
+      "en": "Its prairie nesting grounds in North America have been turned into farms, and its winter beaches are disturbed.",
+      "es": "Sus praderas de anidación en Norteamérica se han convertido en cultivos, y las playas donde pasa el invierno se perturban."
+    },
+    "help": {
+      "en": [
+        "Give shorebirds space on mudflats.",
+        "Keep dogs leashed on beaches.",
+        "Support protection of the Gulf of Nicoya."
+      ],
+      "es": [
+        "Dales espacio a las aves playeras en los lodazales.",
+        "Mantén a los perros con correa en la playa.",
+        "Apoya la protección del golfo de Nicoya."
+      ]
+    },
+    "funFact": {
+      "en": "Its beak can be as long as a pencil, perfect for reaching worms deep in the mud.",
+      "es": "Su pico puede ser tan largo como un lápiz, perfecto para alcanzar gusanos en lo profundo del lodo."
+    },
+    "wiki": "Marbled_godwit"
+  },
+  {
+    "id": "nightingale-wren",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Microcerculus philomela",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Nightingale Wren",
+      "es": "Soterrey ruiseñor"
+    },
+    "summary": {
+      "en": "A tiny brown wren that walks on the dark forest floor bobbing its tail. Its song is a slow series of single whistles.",
+      "es": "Un soterrey café chiquito que camina por el suelo oscuro del bosque moviendo la cola. Su canto es una serie lenta de silbidos sueltos."
+    },
+    "where": {
+      "en": "Wet forests on the Caribbean slope and northern plains, mostly in the foothills.",
+      "es": "Bosques húmedos de la vertiente caribe y las llanuras del norte, sobre todo en las faldas de las montañas."
+    },
+    "threats": {
+      "en": "It needs dark, old forest floor and disappears when forests are cut or opened up.",
+      "es": "Necesita el suelo oscuro del bosque viejo y desaparece cuando el bosque se tala o se abre."
+    },
+    "help": {
+      "en": [
+        "Protect old forest.",
+        "Stay quiet on trails to hear its song.",
+        "Support biological corridors."
+      ],
+      "es": [
+        "Protege el bosque viejo.",
+        "Quédate en silencio en los senderos para oír su canto.",
+        "Apoya los corredores biológicos."
+      ]
+    },
+    "funFact": {
+      "en": "Each note of its song is a different pitch, like someone slowly testing piano keys in the forest.",
+      "es": "Cada nota de su canto tiene un tono distinto, como alguien probando teclas de piano despacio en el bosque."
+    },
+    "wiki": "Northern_nightingale-wren"
+  },
+  {
+    "id": "stilt-sandpiper",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Calidris himantopus",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Stilt Sandpiper",
+      "es": "Playero zancón"
+    },
+    "summary": {
+      "en": "A shorebird with long greenish legs and a long, slightly drooping beak. It feeds in deeper water than most sandpipers.",
+      "es": "Un ave playera de patas largas verdosas y pico largo, un poco caído. Come en agua más honda que la mayoría de los playeros."
+    },
+    "where": {
+      "en": "Lagoons, salt ponds and rice fields, especially in Guanacaste and the Gulf of Nicoya, during migration.",
+      "es": "Lagunas, salinas y arrozales, sobre todo en Guanacaste y el golfo de Nicoya, durante la migración."
+    },
+    "threats": {
+      "en": "Loss of wetlands along its long migration between the Arctic and South America.",
+      "es": "La pérdida de humedales a lo largo de su larga migración entre el Ártico y Sudamérica."
+    },
+    "help": {
+      "en": [
+        "Protect wetlands and lagoons.",
+        "Don't disturb feeding shorebirds.",
+        "Support salt-pond and rice farms that are friendly to birds."
+      ],
+      "es": [
+        "Protege humedales y lagunas.",
+        "No molestes a las aves playeras que comen.",
+        "Apoya salinas y arrozales amigables con las aves."
+      ]
+    },
+    "funFact": {
+      "en": "It feeds with its head underwater, poking the mud fast, like it's snorkeling!",
+      "es": "¡Come con la cabeza bajo el agua, picoteando el lodo rápido, como si estuviera buceando!"
+    },
+    "wiki": "Stilt_sandpiper"
+  },
+  {
+    "id": "black-swift",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Cypseloides niger",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Black Swift",
+      "es": "Vencejo negro"
+    },
+    "summary": {
+      "en": "A dark swift that spends almost its whole life flying. It nests behind waterfalls, on wet cliffs.",
+      "es": "Un vencejo oscuro que pasa casi toda su vida volando. Anida detrás de cataratas, en paredes de roca mojadas."
+    },
+    "where": {
+      "en": "Seen flying high over the mountains of the Central Valley and Talamanca, sometimes in flocks with other swifts.",
+      "es": "Se ve volando alto sobre las montañas del Valle Central y Talamanca, a veces en bandadas con otros vencejos."
+    },
+    "threats": {
+      "en": "Its numbers are falling, possibly because there are fewer flying insects and waterfalls change with climate.",
+      "es": "Sus números bajan, quizás porque hay menos insectos voladores y las cataratas cambian con el clima."
+    },
+    "help": {
+      "en": [
+        "Never disturb nests near waterfalls.",
+        "Avoid pesticides that kill flying insects.",
+        "Look up on cloudy days: swifts fly low before rain."
+      ],
+      "es": [
+        "Nunca molestes nidos cerca de las cataratas.",
+        "Evita los plaguicidas que matan insectos voladores.",
+        "Mira hacia arriba en días nublados: los vencejos vuelan bajo antes de la lluvia."
+      ]
+    },
+    "funFact": {
+      "en": "It lays just one egg a year, often in a spot where waterfall spray keeps the nest wet and cool.",
+      "es": "Pone un solo huevo al año, a menudo en un sitio donde la brisa de la catarata mantiene el nido húmedo y fresco."
+    },
+    "wiki": "American_black_swift"
+  },
+  {
+    "id": "white-crowned-pigeon",
+    "group": "bird",
+    "emoji": "🕊️",
+    "scientific": "Patagioenas leucocephala",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "White-crowned Pigeon",
+      "es": "Paloma coroniblanca"
+    },
+    "summary": {
+      "en": "A dark slate-gray pigeon with a bright white cap. It is a Caribbean island bird that rarely visits Costa Rica.",
+      "es": "Una paloma gris oscuro con un gorro blanco brillante. Es un ave de las islas del Caribe que visita Costa Rica muy pocas veces."
+    },
+    "where": {
+      "en": "A rare visitor to the southern Caribbean coast, around Cahuita and Puerto Viejo, and nearby islands.",
+      "es": "Un visitante raro de la costa sur del Caribe, alrededor de Cahuita y Puerto Viejo, y de islas cercanas."
+    },
+    "threats": {
+      "en": "Hunting and the loss of mangroves and island forests where it nests.",
+      "es": "La cacería y la pérdida de manglares y bosques de islas donde anida."
+    },
+    "help": {
+      "en": [
+        "Protect Caribbean mangroves.",
+        "Never hunt pigeons in natural areas.",
+        "Report rare birds on eBird with a photo."
+      ],
+      "es": [
+        "Protege los manglares del Caribe.",
+        "Nunca caces palomas en áreas naturales.",
+        "Reporta aves raras en eBird con una foto."
+      ]
+    },
+    "funFact": {
+      "en": "It eats poisonwood fruits that would make people sick, and spreads their seeds around the islands.",
+      "es": "Come frutos de un árbol venenoso que enfermarían a las personas, y riega sus semillas por las islas."
+    },
+    "wiki": "White-crowned_pigeon"
+  },
+  {
+    "id": "slaty-breasted-tinamou",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Crypturellus boucardi",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Slaty-breasted Tinamou",
+      "es": "Yerre"
+    },
+    "summary": {
+      "en": "A round, almost tailless forest bird that walks quietly on the ground. You hear its low, sad whistle more than you see it.",
+      "es": "Un ave redonda, casi sin cola, que camina en silencio por el suelo del bosque. Se oye su silbido grave y triste más de lo que se ve."
+    },
+    "where": {
+      "en": "Wet lowland forests in the north Caribbean, like Sarapiquí and the northern plains.",
+      "es": "Bosques húmedos de tierras bajas del Caribe norte, como Sarapiquí y las llanuras del norte."
+    },
+    "threats": {
+      "en": "Hunting and forest loss. Tinamous are shy and need big patches of forest.",
+      "es": "La cacería y la pérdida de bosque. Los tinamúes son tímidos y necesitan parches grandes de bosque."
+    },
+    "help": {
+      "en": [
+        "Never hunt tinamous.",
+        "Protect large forests in the northern plains.",
+        "Walk quietly on trails to hear it."
+      ],
+      "es": [
+        "Nunca caces tinamúes.",
+        "Protege los bosques grandes de las llanuras del norte.",
+        "Camina en silencio por los senderos para oírlo."
+      ]
+    },
+    "funFact": {
+      "en": "In tinamous, the dad sits on the eggs and raises the chicks by himself.",
+      "es": "En los tinamúes, el papá empolla los huevos y cría a los pollitos él solo."
+    },
+    "wiki": "Slaty-breasted_tinamou"
+  },
+  {
+    "id": "chuck-wills-widow",
+    "group": "bird",
+    "emoji": "🦉",
+    "scientific": "Antrostomus carolinensis",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Chuck-will's-widow",
+      "es": "Chotacabras de Carolina"
+    },
+    "summary": {
+      "en": "A big nightjar with brown, bark-like feathers and a huge mouth for catching moths at night. It visits Costa Rica in winter.",
+      "es": "Un chotacabras grande, de plumas cafés como corteza y una boca enorme para atrapar polillas de noche. Visita Costa Rica en invierno."
+    },
+    "where": {
+      "en": "Forest edges and woodlands, mostly in the north and on the Pacific side, from about October to April.",
+      "es": "Bordes de bosque y arboledas, sobre todo en el norte y el lado pacífico, más o menos de octubre a abril."
+    },
+    "threats": {
+      "en": "Fewer big insects and lost forest edges, plus many are hit by cars while resting on roads at night.",
+      "es": "Menos insectos grandes y pérdida de bordes de bosque; además, muchos son atropellados al descansar en las calles de noche."
+    },
+    "help": {
+      "en": [
+        "Drive slowly on rural roads at night.",
+        "Turn off extra lights that trap moths.",
+        "Avoid pesticides."
+      ],
+      "es": [
+        "Maneja despacio en caminos rurales de noche.",
+        "Apaga luces extras que atrapan polillas.",
+        "Evita los plaguicidas."
+      ]
+    },
+    "funFact": {
+      "en": "Its name is how its call sounds: 'chuck-will's-WI-dow!'",
+      "es": "Su nombre en inglés imita su canto: '¡chak-wils-UI-dou!'"
+    },
+    "wiki": "Chuck-will's-widow"
+  },
+  {
+    "id": "inca-tern",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Larosterna inca",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Inca Tern",
+      "es": "Gaviotín inca"
+    },
+    "summary": {
+      "en": "A dark gray tern with a red beak and long white curly 'mustaches'! It belongs to the cold seas of Peru and Chile.",
+      "es": "¡Un gaviotín gris oscuro con el pico rojo y largos 'bigotes' blancos y rizados! Es de los mares fríos de Perú y Chile."
+    },
+    "where": {
+      "en": "A very rare visitor to the Pacific coast, usually after El Niño years push it north.",
+      "es": "Un visitante rarísimo de la costa pacífica, por lo general después de años de El Niño que lo empujan al norte."
+    },
+    "threats": {
+      "en": "Overfishing of anchovies, its main food, and disturbance of the coastal cliffs where it nests.",
+      "es": "La sobrepesca de anchovetas, su alimento principal, y la perturbación de los acantilados donde anida."
+    },
+    "help": {
+      "en": [
+        "Eat seafood from responsible fisheries.",
+        "Report rare birds with photos on eBird.",
+        "Keep beaches clean."
+      ],
+      "es": [
+        "Consume mariscos de pesca responsable.",
+        "Reporta aves raras con fotos en eBird.",
+        "Mantén las playas limpias."
+      ]
+    },
+    "funFact": {
+      "en": "Both males and females have the fancy white mustache, and a longer mustache may mean a healthier bird.",
+      "es": "Machos y hembras tienen el elegante bigote blanco, y un bigote más largo puede indicar un ave más sana."
+    },
+    "wiki": "Inca_tern"
+  },
+  {
+    "id": "blackpoll-warbler",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Setophaga striata",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Blackpoll Warbler",
+      "es": "Reinita rayada"
+    },
+    "summary": {
+      "en": "A tiny striped warbler that makes one of the longest migrations of any songbird, flying nonstop over the ocean.",
+      "es": "Una reinita rayada chiquita que hace una de las migraciones más largas de cualquier pájaro cantor, volando sin parar sobre el mar."
+    },
+    "where": {
+      "en": "A rare migrant, mostly on the Caribbean coast in October and in spring, on its way to and from South America.",
+      "es": "Un migrante raro, sobre todo en la costa caribe en octubre y en primavera, de camino hacia o desde Sudamérica."
+    },
+    "threats": {
+      "en": "Its numbers have dropped a lot. Forest loss, windows and fewer insects are some of the reasons.",
+      "es": "Sus números han bajado mucho. La pérdida de bosques, las ventanas y la escasez de insectos son algunas razones."
+    },
+    "help": {
+      "en": [
+        "Put stickers on big windows so birds don't crash.",
+        "Turn off outside lights at night during migration.",
+        "Keep trees in towns and gardens."
+      ],
+      "es": [
+        "Pon calcomanías en las ventanas grandes para que las aves no choquen.",
+        "Apaga las luces de afuera de noche durante la migración.",
+        "Conserva árboles en pueblos y jardines."
+      ]
+    },
+    "funFact": {
+      "en": "It can fly about three days without stopping over the Atlantic Ocean, from North America to South America.",
+      "es": "Puede volar unos tres días sin parar sobre el océano Atlántico, de Norteamérica a Sudamérica."
+    },
+    "wiki": "Blackpoll_warbler"
+  },
+  {
+    "id": "long-billed-dowitcher",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Limnodromus scolopaceus",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Long-billed Dowitcher",
+      "es": "Costurero piquilargo"
+    },
+    "summary": {
+      "en": "A chunky shorebird with an extra-long beak, very similar to its cousin the short-billed dowitcher. It prefers fresh water.",
+      "es": "Un ave playera robusta con el pico larguísimo, muy parecida a su primo el costurero piquicorto. Prefiere el agua dulce."
+    },
+    "where": {
+      "en": "Freshwater marshes, lagoons and rice fields in Guanacaste and the northern lowlands, during the dry season.",
+      "es": "Pantanos de agua dulce, lagunas y arrozales de Guanacaste y las tierras bajas del norte, durante la época seca."
+    },
+    "threats": {
+      "en": "Freshwater wetlands where it rests are being drained for farms and towns.",
+      "es": "Los humedales de agua dulce donde descansa se drenan para cultivos y pueblos."
+    },
+    "help": {
+      "en": [
+        "Protect wetlands like Palo Verde and Caño Negro.",
+        "Don't disturb feeding flocks.",
+        "Learn to tell the two dowitchers apart by their calls."
+      ],
+      "es": [
+        "Protege humedales como Palo Verde y Caño Negro.",
+        "No molestes a las bandadas que comen.",
+        "Aprende a distinguir a los dos costureros por sus llamadas."
+      ]
+    },
+    "funFact": {
+      "en": "The two dowitchers look almost the same. Birders often tell them apart only by their calls.",
+      "es": "Los dos costureros se ven casi iguales. Los pajareros a menudo solo los distinguen por sus llamadas."
+    },
+    "wiki": "Long-billed_dowitcher"
+  },
+  {
+    "id": "heermanns-gull",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Larus heermanni",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Heermann's Gull",
+      "es": "Gaviota plomiza"
+    },
+    "summary": {
+      "en": "A dark gray gull with a bright red beak and a white head in breeding season. It visits Costa Rica only rarely.",
+      "es": "Una gaviota gris oscuro con el pico rojo brillante y la cabeza blanca en época de cría. Visita Costa Rica muy pocas veces."
+    },
+    "where": {
+      "en": "A rare visitor to Pacific beaches, mostly in Guanacaste.",
+      "es": "Un visitante raro de las playas del Pacífico, sobre todo en Guanacaste."
+    },
+    "threats": {
+      "en": "Almost all of them nest on one small island in Mexico, so problems there affect the whole species.",
+      "es": "Casi todas anidan en una islita de México, así que los problemas allí afectan a toda la especie."
+    },
+    "help": {
+      "en": [
+        "Never feed gulls.",
+        "Keep beaches free of trash and fishing line.",
+        "Report rare gulls on eBird with photos."
+      ],
+      "es": [
+        "Nunca alimentes a las gaviotas.",
+        "Mantén las playas libres de basura y línea de pesca.",
+        "Reporta gaviotas raras en eBird con fotos."
+      ]
+    },
+    "funFact": {
+      "en": "It sometimes steals fish right out of the beaks of pelicans!",
+      "es": "¡A veces les roba los peces del pico a los pelícanos!"
+    },
+    "wiki": "Heermann's_gull"
+  },
+  {
+    "id": "black-eared-wood-quail",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Odontophorus melanotis",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Black-eared Wood-Quail",
+      "es": "Codorniz orejinegra"
+    },
+    "summary": {
+      "en": "A chestnut quail with a black face that lives in groups on the forest floor. Groups sing together in a loud duet at dawn.",
+      "es": "Una codorniz castaña con la cara negra que vive en grupos en el suelo del bosque. Los grupos cantan juntos un fuerte dueto al amanecer."
+    },
+    "where": {
+      "en": "Wet forests on the Caribbean slope and northern plains, from the lowlands to the foothills.",
+      "es": "Bosques húmedos de la vertiente caribe y las llanuras del norte, desde las tierras bajas hasta las faldas de montaña."
+    },
+    "threats": {
+      "en": "Hunting and forest loss. It is shy and almost never leaves the forest.",
+      "es": "La cacería y la pérdida de bosque. Es tímida y casi nunca sale del bosque."
+    },
+    "help": {
+      "en": [
+        "Never hunt wood-quail.",
+        "Keep dogs out of forests.",
+        "Protect large forests."
+      ],
+      "es": [
+        "Nunca caces codornices de montaña.",
+        "No dejes entrar perros al bosque.",
+        "Protege los bosques grandes."
+      ]
+    },
+    "funFact": {
+      "en": "In its duet, one bird starts the song and another finishes it so perfectly that it sounds like one bird.",
+      "es": "En su dueto, un ave empieza el canto y otra lo termina tan perfectamente que parece una sola."
+    },
+    "wiki": "Black-eared_wood_quail"
+  },
+  {
+    "id": "buff-breasted-sandpiper",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Calidris subruficollis",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Buff-breasted Sandpiper",
+      "es": "Playero canelo"
+    },
+    "summary": {
+      "en": "A golden-buff sandpiper with a small dove-like head. Unlike most shorebirds, it prefers short grass, not water.",
+      "es": "Un playero de color dorado ante con la cabeza pequeña como de paloma. A diferencia de la mayoría de las aves playeras, prefiere el zacate corto, no el agua."
+    },
+    "where": {
+      "en": "A rare migrant on short grass, like airfields, golf courses and pastures, mostly in September and October.",
+      "es": "Un migrante raro en zacate corto, como aeropuertos, campos de golf y potreros, sobre todo en setiembre y octubre."
+    },
+    "threats": {
+      "en": "It lost much of its grassland stopovers in the Americas, and pesticides reduce its insect food.",
+      "es": "Perdió gran parte de sus pastizales de descanso en América, y los plaguicidas reducen los insectos que come."
+    },
+    "help": {
+      "en": [
+        "Avoid pesticides on lawns and fields.",
+        "Report rare sandpipers on eBird.",
+        "Keep dogs from chasing birds on fields."
+      ],
+      "es": [
+        "Evita los plaguicidas en zacates y campos.",
+        "Reporta playeros raros en eBird.",
+        "No dejes que los perros persigan aves en los campos."
+      ]
+    },
+    "funFact": {
+      "en": "Males show off by raising one wing to flash its white underside, like waving hello.",
+      "es": "Los machos presumen levantando un ala para mostrar su parte blanca de abajo, como saludando."
+    },
+    "wiki": "Buff-breasted_sandpiper"
+  },
+  {
+    "id": "ruddy-foliage-gleaner",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Clibanornis rubiginosus",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Ruddy Foliage-gleaner",
+      "es": "Hojarasquero rojizo"
+    },
+    "summary": {
+      "en": "A rusty-brown bird that hops low in thick forest, tossing leaves to find insects. It is very shy.",
+      "es": "Un ave café rojiza que brinca bajito en el bosque espeso, tirando hojas para buscar insectos. Es muy tímida."
+    },
+    "where": {
+      "en": "Wet foothill and mountain forests, like the Talamanca range and the Caribbean slope of the volcanoes.",
+      "es": "Bosques húmedos de faldas y montañas, como la cordillera de Talamanca y la vertiente caribe de los volcanes."
+    },
+    "threats": {
+      "en": "It lives in dense forest understory, which disappears when forests are cleared or thinned.",
+      "es": "Vive en el sotobosque espeso, que desaparece cuando los bosques se talan o se ralean."
+    },
+    "help": {
+      "en": [
+        "Protect mountain forests.",
+        "Stay on trails.",
+        "Report sightings on eBird."
+      ],
+      "es": [
+        "Protege los bosques de montaña.",
+        "Camina solo por los senderos.",
+        "Reporta tus avistamientos en eBird."
+      ]
+    },
+    "funFact": {
+      "en": "It's heard much more than seen: listen for a sharp nasal call from deep in the tangles.",
+      "es": "Se oye mucho más de lo que se ve: escucha una llamada nasal aguda desde lo profundo del enredo."
+    },
+    "wiki": "Ruddy_foliage-gleaner"
+  },
+  {
+    "id": "sooty-shearwater",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Ardenna grisea",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Sooty Shearwater",
+      "es": "Pardela gris"
+    },
+    "summary": {
+      "en": "A dark seabird with long narrow wings that glides low over the waves. It travels around the whole Pacific Ocean.",
+      "es": "Un ave marina oscura de alas largas y angostas que planea bajito sobre las olas. Recorre todo el océano Pacífico."
+    },
+    "where": {
+      "en": "Far out at sea off the Pacific coast, seen from boats, mostly during migration.",
+      "es": "Mar adentro frente a la costa pacífica, se ve desde lanchas, sobre todo durante la migración."
+    },
+    "threats": {
+      "en": "Fishing nets and hooks, overfishing and changes in ocean temperature.",
+      "es": "Las redes y anzuelos de pesca, la sobrepesca y los cambios en la temperatura del mar."
+    },
+    "help": {
+      "en": [
+        "Support fishing methods that don't catch seabirds.",
+        "Never leave fishing line in the sea.",
+        "Use less plastic: seabirds mistake it for food."
+      ],
+      "es": [
+        "Apoya métodos de pesca que no atrapan aves marinas.",
+        "Nunca dejes línea de pesca en el mar.",
+        "Usa menos plástico: las aves marinas lo confunden con comida."
+      ]
+    },
+    "funFact": {
+      "en": "Some fly about 64,000 km in a year, one of the longest migrations of any animal.",
+      "es": "Algunas vuelan unos 64 000 km en un año, una de las migraciones más largas de cualquier animal."
+    },
+    "wiki": "Sooty_shearwater"
+  },
+  {
+    "id": "red-knot",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Calidris canutus",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Red Knot",
+      "es": "Playero rojizo"
+    },
+    "summary": {
+      "en": "A chunky sandpiper that turns brick-red in spring. It is one of the champion long-distance flyers of the bird world.",
+      "es": "Un playero regordete que se pone rojo ladrillo en primavera. Es uno de los campeones de vuelos largos del mundo de las aves."
+    },
+    "where": {
+      "en": "A rare migrant on Pacific and Caribbean beaches and mudflats.",
+      "es": "Un migrante raro en playas y lodazales del Pacífico y el Caribe."
+    },
+    "threats": {
+      "en": "Fewer food stops along its route, like horseshoe crab eggs in North America, have made its numbers drop.",
+      "es": "Menos sitios de comida en su ruta, como los huevos de cangrejo herradura en Norteamérica, han hecho bajar sus números."
+    },
+    "help": {
+      "en": [
+        "Give shorebirds space on beaches.",
+        "Keep beaches clean.",
+        "Support protection of coastal wetlands."
+      ],
+      "es": [
+        "Dales espacio a las aves playeras en la playa.",
+        "Mantén las playas limpias.",
+        "Apoya la protección de los humedales costeros."
+      ]
+    },
+    "funFact": {
+      "en": "Some red knots fly about 15,000 km each way between the Arctic and the tip of South America.",
+      "es": "Algunos playeros rojizos vuelan unos 15 000 km de ida entre el Ártico y la punta de Sudamérica."
+    },
+    "wiki": "Red_knot"
+  },
+  {
+    "id": "chimney-swift",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Chaetura pelagica",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Chimney Swift",
+      "es": "Vencejo de chimenea"
+    },
+    "summary": {
+      "en": "A small dark swift shaped like a flying cigar. It passes over Costa Rica on its way between North and South America.",
+      "es": "Un vencejo pequeño y oscuro con forma de puro volador. Pasa por Costa Rica en su viaje entre Norte y Sudamérica."
+    },
+    "where": {
+      "en": "Seen flying overhead during migration, mostly over the Caribbean side in spring and fall.",
+      "es": "Se ve volando en lo alto durante la migración, sobre todo en el lado caribe en primavera y otoño."
+    },
+    "threats": {
+      "en": "Old chimneys where it nests are being capped or torn down, and there are fewer flying insects.",
+      "es": "Las chimeneas viejas donde anida se tapan o se demuelen, y hay menos insectos voladores."
+    },
+    "help": {
+      "en": [
+        "Avoid pesticides that kill flying insects.",
+        "Leave hollow trees standing.",
+        "Look up in migration season and count swifts."
+      ],
+      "es": [
+        "Evita los plaguicidas que matan insectos voladores.",
+        "Deja en pie los árboles huecos.",
+        "Mira hacia arriba en temporada de migración y cuenta vencejos."
+      ]
+    },
+    "funFact": {
+      "en": "It can't perch like other birds: it clings to walls with its tiny feet and stiff tail feathers.",
+      "es": "No puede posarse como otras aves: se agarra de las paredes con sus patitas y las plumas tiesas de la cola."
+    },
+    "wiki": "Chimney_swift"
+  },
+  {
+    "id": "white-rumped-sandpiper",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Calidris fuscicollis",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "White-rumped Sandpiper",
+      "es": "Playero lomiblanco"
+    },
+    "summary": {
+      "en": "A small sandpiper with long wings that shows a white patch on its back when it flies.",
+      "es": "Un playero pequeño de alas largas que muestra una mancha blanca en la espalda cuando vuela."
+    },
+    "where": {
+      "en": "A rare migrant on beaches, lagoons and rice fields, mostly in spring.",
+      "es": "Un migrante raro en playas, lagunas y arrozales, sobre todo en primavera."
+    },
+    "threats": {
+      "en": "Wetland loss along its very long migration from the Arctic to the far south of South America.",
+      "es": "La pérdida de humedales en su larguísima migración del Ártico al extremo sur de Sudamérica."
+    },
+    "help": {
+      "en": [
+        "Protect wetlands and beaches.",
+        "Don't chase shorebirds.",
+        "Report rare migrants on eBird."
+      ],
+      "es": [
+        "Protege humedales y playas.",
+        "No persigas aves playeras.",
+        "Reporta migrantes raros en eBird."
+      ]
+    },
+    "funFact": {
+      "en": "Its wings stick out past its tail when it stands, a clue birders use to identify it.",
+      "es": "Sus alas sobresalen más allá de la cola cuando está parado, una pista que usan los pajareros para identificarlo."
+    },
+    "wiki": "White-rumped_sandpiper"
+  },
+  {
+    "id": "tawny-faced-quail",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Rhynchortyx cinctus",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Tawny-faced Quail",
+      "es": "Codorniz carirrufa"
+    },
+    "summary": {
+      "en": "A small, secretive quail with an orange-brown face that lives on the floor of wet forests.",
+      "es": "Una codorniz pequeña y escondida, con la cara café anaranjado, que vive en el suelo de los bosques húmedos."
+    },
+    "where": {
+      "en": "Wet lowland forests of the Caribbean side and northern plains. It is very rarely seen.",
+      "es": "Bosques húmedos de tierras bajas del Caribe y las llanuras del norte. Se ve muy pocas veces."
+    },
+    "threats": {
+      "en": "Forest loss and hunting. It needs undisturbed forest floor.",
+      "es": "La pérdida de bosque y la cacería. Necesita suelo de bosque sin perturbar."
+    },
+    "help": {
+      "en": [
+        "Protect lowland rainforest.",
+        "Keep dogs out of forests.",
+        "Stay on trails."
+      ],
+      "es": [
+        "Protege el bosque lluvioso de tierras bajas.",
+        "No dejes entrar perros al bosque.",
+        "Camina solo por los senderos."
+      ]
+    },
+    "funFact": {
+      "en": "It's the only species in its group of birds: it has no close relatives anywhere.",
+      "es": "Es la única especie de su grupo de aves: no tiene parientes cercanos en ningún lugar."
+    },
+    "wiki": "Tawny-faced_quail"
+  },
+  {
+    "id": "tahiti-petrel",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Pseudobulweria rostrata",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Tahiti Petrel",
+      "es": "Petrel de Tahití"
+    },
+    "summary": {
+      "en": "A large dark seabird with a white belly that nests on Pacific islands and wanders across the ocean.",
+      "es": "Un ave marina grande y oscura, con la panza blanca, que anida en islas del Pacífico y recorre el océano."
+    },
+    "where": {
+      "en": "Far offshore in the Pacific, sometimes seen from boats near Isla del Coco.",
+      "es": "Mar adentro en el Pacífico, a veces se ve desde lanchas cerca de la Isla del Coco."
+    },
+    "threats": {
+      "en": "Rats and cats on islands eat eggs and chicks, and lights confuse young birds.",
+      "es": "Las ratas y los gatos en las islas se comen los huevos y los pichones, y las luces confunden a las aves jóvenes."
+    },
+    "help": {
+      "en": [
+        "Support projects that remove rats from seabird islands.",
+        "Use less plastic.",
+        "Report seabirds seen from boats on eBird."
+      ],
+      "es": [
+        "Apoya proyectos que eliminan ratas de islas con aves marinas.",
+        "Usa menos plástico.",
+        "Reporta aves marinas vistas desde lanchas en eBird."
+      ]
+    },
+    "funFact": {
+      "en": "Petrels have tube-shaped nostrils that help them smell food from far away over the sea.",
+      "es": "Los petreles tienen las narices en forma de tubo, que les ayudan a oler comida desde lejos en el mar."
+    },
+    "wiki": "Tahiti_petrel"
+  },
+  {
+    "id": "gray-bellied-hawk",
+    "group": "bird",
+    "emoji": "🦅",
+    "scientific": "Accipiter poliogaster",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Gray-bellied Hawk",
+      "es": "Gavilán pechigrís"
+    },
+    "summary": {
+      "en": "A rare forest hawk with a dark cap and a pale gray belly. It hunts birds inside the forest.",
+      "es": "Un gavilán raro del bosque con el gorro oscuro y la panza gris pálido. Caza aves dentro del bosque."
+    },
+    "where": {
+      "en": "A very rare visitor to lowland forests of the south and Caribbean. Most live in South America.",
+      "es": "Un visitante rarísimo de los bosques de tierras bajas del sur y el Caribe. La mayoría vive en Sudamérica."
+    },
+    "threats": {
+      "en": "Forest loss in the Amazon and other South American forests.",
+      "es": "La pérdida de bosque en la Amazonía y otros bosques de Sudamérica."
+    },
+    "help": {
+      "en": [
+        "Protect large forests.",
+        "Report rare hawks with photos on eBird.",
+        "Never shoot birds of prey."
+      ],
+      "es": [
+        "Protege los bosques grandes.",
+        "Reporta gavilanes raros con fotos en eBird.",
+        "Nunca le dispares a las aves rapaces."
+      ]
+    },
+    "funFact": {
+      "en": "Its young look completely different from adults, with a pattern like the much bigger ornate hawk-eagle.",
+      "es": "Sus jóvenes se ven totalmente distintos a los adultos, con un patrón parecido al del águila crestada, mucho más grande."
+    },
+    "wiki": "Grey-bellied_hawk"
+  },
+  {
+    "id": "bobolink",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Dolichonyx oryzivorus",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Bobolink",
+      "es": "Tordo arrocero"
+    },
+    "summary": {
+      "en": "A sparrow-like blackbird that migrates through Costa Rica. In spring the males turn black and white with a yellow neck.",
+      "es": "Un tordo parecido a un gorrión que migra por Costa Rica. En primavera los machos se ponen blanco y negro con la nuca amarilla."
+    },
+    "where": {
+      "en": "A rare migrant in grassy and rice fields, mostly on the Caribbean side, in fall and spring.",
+      "es": "Un migrante raro en zacatales y arrozales, sobre todo en el lado caribe, en otoño y primavera."
+    },
+    "threats": {
+      "en": "Hayfields where it nests are mowed during nesting, and it's sometimes poisoned as a rice pest in South America.",
+      "es": "Los campos de heno donde anida se chapean en plena anidación, y en Sudamérica a veces lo envenenan como plaga del arroz."
+    },
+    "help": {
+      "en": [
+        "Avoid pesticides on farms.",
+        "Leave some grassy areas unmowed.",
+        "Report migrants on eBird."
+      ],
+      "es": [
+        "Evita los plaguicidas en las fincas.",
+        "Deja algunas áreas de zacate sin chapear.",
+        "Reporta migrantes en eBird."
+      ]
+    },
+    "funFact": {
+      "en": "It flies about 20,000 km round trip each year between North America and Argentina.",
+      "es": "Vuela unos 20 000 km de ida y vuelta cada año entre Norteamérica y Argentina."
+    },
+    "wiki": "Bobolink"
+  },
+  {
+    "id": "hudsonian-godwit",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Limosa haemastica",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Hudsonian Godwit",
+      "es": "Picopando ornamentado"
+    },
+    "summary": {
+      "en": "A large shorebird with a long upturned beak. It makes one of the longest nonstop flights of any bird.",
+      "es": "Un ave playera grande con un pico largo y respingado. Hace uno de los vuelos sin parar más largos de cualquier ave."
+    },
+    "where": {
+      "en": "A rare migrant on beaches and lagoons, passing between the Arctic and southern South America.",
+      "es": "Un migrante raro en playas y lagunas, de paso entre el Ártico y el sur de Sudamérica."
+    },
+    "threats": {
+      "en": "Climate change in the Arctic and lost stopover wetlands along its route.",
+      "es": "El cambio climático en el Ártico y la pérdida de humedales de descanso en su ruta."
+    },
+    "help": {
+      "en": [
+        "Protect coastal wetlands.",
+        "Give resting shorebirds space.",
+        "Report rare migrants on eBird."
+      ],
+      "es": [
+        "Protege los humedales costeros.",
+        "Dales espacio a las aves playeras que descansan.",
+        "Reporta migrantes raros en eBird."
+      ]
+    },
+    "funFact": {
+      "en": "Some fly more than 10,000 km without stopping to rest or eat.",
+      "es": "Algunos vuelan más de 10 000 km sin parar a descansar ni comer."
+    },
+    "wiki": "Hudsonian_godwit"
+  },
+  {
+    "id": "spectacled-petrel",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Procellaria conspicillata",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Spectacled Petrel",
+      "es": "Petrel de anteojos"
+    },
+    "summary": {
+      "en": "A big dark seabird with a white ring around its face, like glasses. It nests on just one island in the South Atlantic.",
+      "es": "Un ave marina grande y oscura con un anillo blanco en la cara, como anteojos. Anida en una sola isla del Atlántico Sur."
+    },
+    "where": {
+      "en": "An extremely rare wanderer that has been seen at sea off Costa Rica.",
+      "es": "Un viajero rarísimo que se ha visto en el mar frente a Costa Rica."
+    },
+    "threats": {
+      "en": "Fishing hooks catch and drown many of them.",
+      "es": "Los anzuelos de pesca atrapan y ahogan a muchos."
+    },
+    "help": {
+      "en": [
+        "Support seabird-safe fishing.",
+        "Use less plastic.",
+        "Report rare seabirds with photos."
+      ],
+      "es": [
+        "Apoya la pesca segura para aves marinas.",
+        "Usa menos plástico.",
+        "Reporta aves marinas raras con fotos."
+      ]
+    },
+    "funFact": {
+      "en": "Its whole population nests on Inaccessible Island, a tiny island with a perfect name for a hidden bird home.",
+      "es": "Toda su población anida en la isla Inaccesible, un nombre perfecto para un hogar escondido de aves."
+    },
+    "wiki": "Spectacled_petrel"
+  },
+  {
+    "id": "eastern-whip-poor-will",
+    "group": "bird",
+    "emoji": "🦉",
+    "scientific": "Antrostomus vociferus",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Eastern Whip-poor-will",
+      "es": "Chotacabras cuerporruín"
+    },
+    "summary": {
+      "en": "A nightjar so well camouflaged it looks like a pile of dead leaves. It catches moths at night with a wide mouth.",
+      "es": "Un chotacabras tan bien camuflado que parece un montón de hojas secas. Atrapa polillas de noche con su boca ancha."
+    },
+    "where": {
+      "en": "A rare winter visitor to forests in the north and Pacific side.",
+      "es": "Un visitante raro de invierno en bosques del norte y el lado pacífico."
+    },
+    "threats": {
+      "en": "There are fewer moths and big insects, and its forest homes are shrinking.",
+      "es": "Hay menos polillas e insectos grandes, y sus bosques se están reduciendo."
+    },
+    "help": {
+      "en": [
+        "Turn off outdoor lights you don't need.",
+        "Avoid pesticides.",
+        "Drive slowly at night on country roads."
+      ],
+      "es": [
+        "Apaga las luces de afuera que no necesites.",
+        "Evita los plaguicidas.",
+        "Maneja despacio de noche en caminos rurales."
+      ]
+    },
+    "funFact": {
+      "en": "Its name copies its song: 'whip-poor-WILL', which it can repeat hundreds of times without stopping.",
+      "es": "Su nombre en inglés imita su canto: 'güip-pur-UIL', que puede repetir cientos de veces sin parar."
+    },
+    "wiki": "Eastern_whip-poor-will"
+  },
+  {
+    "id": "piping-plover",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Charadrius melodus",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Piping Plover",
+      "es": "Chorlo silbador"
+    },
+    "summary": {
+      "en": "A tiny pale plover, the color of dry sand, with orange legs. It has only been seen in Costa Rica a few times.",
+      "es": "Un chorlo pequeñito y pálido, del color de la arena seca, con patas anaranjadas. Se ha visto en Costa Rica solo unas pocas veces."
+    },
+    "where": {
+      "en": "An extremely rare visitor to beaches. It normally spends winter on beaches of the USA and the Caribbean.",
+      "es": "Un visitante rarísimo de las playas. Normalmente pasa el invierno en playas de Estados Unidos y el Caribe."
+    },
+    "threats": {
+      "en": "People, dogs and cars on beaches disturb its nests, and many beaches have been built on.",
+      "es": "La gente, los perros y los carros en las playas molestan sus nidos, y se ha construido en muchas playas."
+    },
+    "help": {
+      "en": [
+        "Never drive on beaches.",
+        "Keep dogs leashed on the sand.",
+        "Report rare plovers with photos on eBird."
+      ],
+      "es": [
+        "Nunca manejes por la playa.",
+        "Mantén a los perros con correa en la arena.",
+        "Reporta chorlos raros con fotos en eBird."
+      ]
+    },
+    "funFact": {
+      "en": "Its name comes from its soft, piping whistle, which sounds a bit like a flute.",
+      "es": "Su nombre viene de su silbido suave, que suena un poco como una flauta."
+    },
+    "wiki": "Piping_plover"
+  },
+  {
+    "id": "markhams-storm-petrel",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Hydrobates markhami",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Markham's Storm-Petrel",
+      "es": "Paíño de Markham"
+    },
+    "summary": {
+      "en": "A small, all-dark seabird that flutters low over the waves picking tiny food from the water.",
+      "es": "Un ave marina pequeña y completamente oscura que revolotea sobre las olas recogiendo comida diminuta del agua."
+    },
+    "where": {
+      "en": "Far out at sea in the Pacific, a rare visitor that nests in the deserts of Peru and Chile.",
+      "es": "Mar adentro en el Pacífico, un visitante raro que anida en los desiertos de Perú y Chile."
+    },
+    "threats": {
+      "en": "Bright city lights near its desert nests confuse young birds, which crash and can't reach the sea.",
+      "es": "Las luces brillantes de las ciudades cerca de sus nidos en el desierto confunden a los jóvenes, que caen y no logran llegar al mar."
+    },
+    "help": {
+      "en": [
+        "Use warm, shielded outdoor lights.",
+        "Use less plastic.",
+        "Report seabirds seen from boats."
+      ],
+      "es": [
+        "Usa luces de afuera cálidas y con pantalla.",
+        "Usa menos plástico.",
+        "Reporta aves marinas vistas desde lanchas."
+      ]
+    },
+    "funFact": {
+      "en": "It nests in cracks in salt crusts in one of the driest deserts on Earth, then flies to sea to eat.",
+      "es": "Anida en grietas de costras de sal en uno de los desiertos más secos del planeta, y luego vuela al mar a comer."
+    },
+    "wiki": "Markham's_storm_petrel"
+  },
+  {
+    "id": "leachs-storm-petrel",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Hydrobates leucorhous",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Leach's Storm-Petrel",
+      "es": "Paíño de Leach"
+    },
+    "summary": {
+      "en": "A small dark seabird with a white patch above its tail that bounces over the waves like a bat.",
+      "es": "Un ave marina pequeña y oscura con una mancha blanca encima de la cola, que rebota sobre las olas como un murciélago."
+    },
+    "where": {
+      "en": "Far offshore in the Pacific, a rare visitor seen from boats.",
+      "es": "Mar adentro en el Pacífico, un visitante raro que se ve desde lanchas."
+    },
+    "threats": {
+      "en": "Its numbers have fallen at its biggest nesting islands, from predators, lights and changes in the ocean.",
+      "es": "Sus números han bajado en sus islas de anidación más grandes por depredadores, luces y cambios en el mar."
+    },
+    "help": {
+      "en": [
+        "Support seabird island protection.",
+        "Use less plastic.",
+        "Report seabirds seen from boats on eBird."
+      ],
+      "es": [
+        "Apoya la protección de islas con aves marinas.",
+        "Usa menos plástico.",
+        "Reporta aves marinas vistas desde lanchas en eBird."
+      ]
+    },
+    "funFact": {
+      "en": "It visits its burrow only at night, and it finds it in the dark by smell.",
+      "es": "Visita su madriguera solo de noche, y la encuentra en la oscuridad por el olfato."
+    },
+    "wiki": "Leach's_storm_petrel"
+  },
+  {
+    "id": "passerinis-tanager",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Ramphocelus passerinii",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Passerini's Tanager",
+      "es": "Sargento"
+    },
+    "summary": {
+      "en": "The male is velvet black with a bright scarlet back and a silver-blue beak. The female is olive and orange.",
+      "es": "El macho es negro aterciopelado con la espalda roja brillante y el pico azul plateado. La hembra es oliva y anaranjada."
+    },
+    "where": {
+      "en": "Gardens, farms, forest edges and riverbanks of the Caribbean lowlands and northern plains, up into the foothills.",
+      "es": "Jardines, fincas, bordes de bosque y orillas de ríos de las tierras bajas del Caribe y las llanuras del norte, hasta las faldas de montaña."
+    },
+    "threats": {
+      "en": "It isn't in danger. It's one of the most common birds around homes on the Caribbean side.",
+      "es": "No está en peligro. Es una de las aves más comunes alrededor de las casas en el Caribe."
+    },
+    "help": {
+      "en": [
+        "Plant native shrubs with berries.",
+        "Keep cats indoors.",
+        "Avoid pesticides in gardens."
+      ],
+      "es": [
+        "Siembra arbustos nativos con frutitos.",
+        "Mantén a los gatos dentro.",
+        "Evita los plaguicidas en el jardín."
+      ]
+    },
+    "funFact": {
+      "en": "On the Pacific side lives a very similar bird, Cherrie's tanager. The females have different colors, so that's how you tell them apart.",
+      "es": "En el Pacífico vive un ave muy parecida, el sargento de Cherrie. Las hembras tienen colores distintos, y así se diferencian."
+    },
+    "wiki": "Passerini's_tanager"
+  },
+  {
+    "id": "great-kiskadee",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Pitangus sulphuratus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Great Kiskadee",
+      "es": "Cristo fue"
+    },
+    "summary": {
+      "en": "A loud bird with a bright yellow belly and a black-and-white striped head. It shouts 'Cris-to-fue!' all day long.",
+      "es": "Un ave bulliciosa con la panza amarillo brillante y la cabeza con rayas blancas y negras. Grita '¡Cris-to-fue!' todo el día."
+    },
+    "where": {
+      "en": "Everywhere in the lowlands and the Central Valley: towns, parks, farms and riversides.",
+      "es": "En todas las tierras bajas y el Valle Central: pueblos, parques, fincas y orillas de ríos."
+    },
+    "threats": {
+      "en": "It isn't in danger. It does very well near people.",
+      "es": "No está en peligro. Le va muy bien cerca de la gente."
+    },
+    "help": {
+      "en": [
+        "Keep some trees in your yard for nesting.",
+        "Never use sticky traps or poisons outdoors.",
+        "Learn its call and teach it to friends."
+      ],
+      "es": [
+        "Conserva algunos árboles en tu patio para que aniden.",
+        "Nunca uses trampas pegajosas ni venenos afuera.",
+        "Aprende su canto y enséñaselo a tus amigos."
+      ]
+    },
+    "funFact": {
+      "en": "It eats almost anything: insects, fruit, lizards, and it even dives into water to catch small fish like a kingfisher.",
+      "es": "Come casi de todo: insectos, frutas, lagartijas, y hasta se lanza al agua a pescar pececitos como un martín pescador."
+    },
+    "wiki": "Great_kiskadee"
+  },
+  {
+    "id": "great-tailed-grackle",
+    "group": "bird",
+    "emoji": "🐦‍⬛",
+    "scientific": "Quiscalus mexicanus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Great-tailed Grackle",
+      "es": "Zanate"
+    },
+    "summary": {
+      "en": "A shiny black bird with yellow eyes and a long tail shaped like a boat's keel. Females are brown and smaller.",
+      "es": "Un ave negra y brillante, de ojos amarillos y cola larga en forma de quilla de barco. Las hembras son cafés y más pequeñas."
+    },
+    "where": {
+      "en": "Towns, parks and farms across the country, especially in the Central Valley and Guanacaste.",
+      "es": "Pueblos, parques y fincas en todo el país, sobre todo en el Valle Central y Guanacaste."
+    },
+    "threats": {
+      "en": "It isn't in danger at all. It has spread a lot as cities have grown.",
+      "es": "No está en peligro para nada. Se ha extendido mucho conforme crecieron las ciudades."
+    },
+    "help": {
+      "en": [
+        "Don't leave food scraps or trash open.",
+        "Watch its funny displays from a distance.",
+        "Keep parks green with native trees."
+      ],
+      "es": [
+        "No dejes restos de comida ni basura destapada.",
+        "Observa sus divertidas exhibiciones desde lejos.",
+        "Mantén los parques verdes con árboles nativos."
+      ]
+    },
+    "funFact": {
+      "en": "Males puff up, point their beaks to the sky and make squeaky, rattling sounds like a rusty gate to impress females.",
+      "es": "Los machos se esponjan, apuntan el pico al cielo y hacen chillidos y matracas como un portón oxidado para impresionar a las hembras."
+    },
+    "wiki": "Great-tailed_grackle"
+  },
+  {
+    "id": "black-vulture",
+    "group": "bird",
+    "emoji": "🦅",
+    "scientific": "Coragyps atratus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Black Vulture",
+      "es": "Zopilote negro"
+    },
+    "summary": {
+      "en": "A big black bird with a bare gray head. It soars in groups looking for dead animals to eat, cleaning up nature.",
+      "es": "Un ave grande y negra con la cabeza pelada y gris. Planea en grupos buscando animales muertos para comer, limpiando la naturaleza."
+    },
+    "where": {
+      "en": "All over Costa Rica, from beaches to mountains, often around towns, farms and garbage dumps.",
+      "es": "En todo Costa Rica, desde las playas hasta las montañas, a menudo cerca de pueblos, fincas y botaderos."
+    },
+    "threats": {
+      "en": "It isn't in danger, but some die from poison put out for other animals.",
+      "es": "No está en peligro, pero algunos mueren por venenos puestos para otros animales."
+    },
+    "help": {
+      "en": [
+        "Never use poison baits.",
+        "Remember: vultures stop diseases from spreading by eating dead animals.",
+        "Watch them soar on warm mornings."
+      ],
+      "es": [
+        "Nunca uses cebos envenenados.",
+        "Recuerda: los zopilotes evitan que se propaguen enfermedades al comerse animales muertos.",
+        "Obsérvalos planear en las mañanas calientes."
+      ]
+    },
+    "funFact": {
+      "en": "Its stomach acid is so strong it can kill germs that would make other animals very sick.",
+      "es": "El ácido de su estómago es tan fuerte que mata gérmenes que enfermarían mucho a otros animales."
+    },
+    "wiki": "Black_vulture"
+  },
+  {
+    "id": "rufous-tailed-hummingbird",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Amazilia tzacatl",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Rufous-tailed Hummingbird",
+      "es": "Colibrí colirrufo"
+    },
+    "summary": {
+      "en": "A shiny green hummingbird with a reddish-brown tail and a red beak with a black tip. It's the hummingbird you'll see most often.",
+      "es": "Un colibrí verde brillante con la cola café rojiza y el pico rojo con la punta negra. Es el colibrí que más vas a ver."
+    },
+    "where": {
+      "en": "Gardens, parks, farms and forest edges almost everywhere below the high mountains.",
+      "es": "Jardines, parques, fincas y bordes de bosque casi en todas partes por debajo de las montañas altas."
+    },
+    "threats": {
+      "en": "It isn't in danger. Pesticides on flowers can hurt it.",
+      "es": "No está en peligro. Los plaguicidas en las flores le pueden hacer daño."
+    },
+    "help": {
+      "en": [
+        "Plant native flowers like heliconias and porterweed.",
+        "Avoid pesticides in your garden.",
+        "If you use a feeder, clean it every few days."
+      ],
+      "es": [
+        "Siembra flores nativas como heliconias y rabo de gato.",
+        "Evita los plaguicidas en tu jardín.",
+        "Si usas un bebedero, límpialo cada pocos días."
+      ]
+    },
+    "funFact": {
+      "en": "It's tiny but bossy: it chases other hummingbirds, and even big bees, away from 'its' flowers.",
+      "es": "Es chiquito pero mandón: persigue a otros colibríes, y hasta a abejas grandes, para alejarlos de 'sus' flores."
+    },
+    "wiki": "Rufous-tailed_hummingbird"
+  },
+  {
+    "id": "blue-gray-tanager",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Thraupis episcopus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Blue-gray Tanager",
+      "es": "Viudita"
+    },
+    "summary": {
+      "en": "A soft blue-gray bird with brighter blue wings. It loves bananas and papayas at bird feeders.",
+      "es": "Un ave de color azul grisáceo suave con las alas de un azul más intenso. Le encantan los bananos y las papayas en los comederos."
+    },
+    "where": {
+      "en": "Gardens, parks, farms and towns almost everywhere below the high mountains.",
+      "es": "Jardines, parques, fincas y pueblos casi en todas partes por debajo de las montañas altas."
+    },
+    "threats": {
+      "en": "It isn't in danger. It's one of the most common birds in Costa Rican gardens.",
+      "es": "No está en peligro. Es una de las aves más comunes de los jardines de Costa Rica."
+    },
+    "help": {
+      "en": [
+        "Offer a little ripe fruit on a clean feeder.",
+        "Plant native fruiting trees.",
+        "Keep cats indoors."
+      ],
+      "es": [
+        "Ofrece un poco de fruta madura en un comedero limpio.",
+        "Siembra árboles frutales nativos.",
+        "Mantén a los gatos dentro."
+      ]
+    },
+    "funFact": {
+      "en": "It often builds its nest in palms, banana plants and even on buildings, right next to people.",
+      "es": "Suele hacer su nido en palmas, matas de banano y hasta en edificios, justo al lado de la gente."
+    },
+    "wiki": "Blue-grey_tanager"
+  },
+  {
+    "id": "lessons-motmot",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Momotus lessonii",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Lesson's Motmot",
+      "es": "Bobo"
+    },
+    "summary": {
+      "en": "A green bird with a turquoise crown and a long tail with two 'rackets' at the tip, which it swings like a clock pendulum.",
+      "es": "Un ave verde con la corona turquesa y una cola larga con dos 'raquetas' en la punta, que mueve como el péndulo de un reloj."
+    },
+    "where": {
+      "en": "Forests, coffee farms and shady gardens, especially in the Central Valley and the Pacific side.",
+      "es": "Bosques, cafetales y jardines con sombra, sobre todo en el Valle Central y el lado pacífico."
+    },
+    "threats": {
+      "en": "It isn't in danger, but it needs earth banks to dig its nest tunnels.",
+      "es": "No está en peligro, pero necesita taludes de tierra para excavar sus túneles de nido."
+    },
+    "help": {
+      "en": [
+        "Leave dirt banks and ravines with plants.",
+        "Keep shade trees in coffee farms.",
+        "Keep cats indoors."
+      ],
+      "es": [
+        "Conserva los taludes y barrancos con plantas.",
+        "Mantén árboles de sombra en los cafetales.",
+        "Mantén a los gatos dentro."
+      ]
+    },
+    "funFact": {
+      "en": "Its call is a soft 'hoot-hoot', and its Spanish name 'bobo' means silly, because it sits still and lets people come close.",
+      "es": "Su canto es un suave 'hu-hu', y le dicen 'bobo' porque se queda quieto y deja que la gente se acerque."
+    },
+    "wiki": "Lesson's_motmot"
+  },
+  {
+    "id": "tropical-kingbird",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Tyrannus melancholicus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Tropical Kingbird",
+      "es": "Tirano tropical"
+    },
+    "summary": {
+      "en": "A gray-headed bird with a yellow belly that sits on wires and flies out to snap up insects in the air.",
+      "es": "Un ave de cabeza gris y panza amarilla que se posa en los cables y sale volando a atrapar insectos en el aire."
+    },
+    "where": {
+      "en": "Open areas everywhere: towns, pastures, beaches and roadsides, all over the country.",
+      "es": "Áreas abiertas en todas partes: pueblos, potreros, playas y orillas de caminos, en todo el país."
+    },
+    "threats": {
+      "en": "It isn't in danger. It does well in open places made by people.",
+      "es": "No está en peligro. Le va bien en lugares abiertos hechos por la gente."
+    },
+    "help": {
+      "en": [
+        "Avoid pesticides that kill flying insects.",
+        "Keep some trees in pastures and towns.",
+        "Watch it hunt from a power line."
+      ],
+      "es": [
+        "Evita los plaguicidas que matan insectos voladores.",
+        "Conserva algunos árboles en potreros y pueblos.",
+        "Obsérvalo cazar desde un cable eléctrico."
+      ]
+    },
+    "funFact": {
+      "en": "It is brave: it will chase hawks and vultures that get too close to its nest.",
+      "es": "Es valiente: persigue a gavilanes y zopilotes que se acercan demasiado a su nido."
+    },
+    "wiki": "Tropical_kingbird"
+  },
+  {
+    "id": "green-crowned-brilliant",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Heliodoxa jacula",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Green-crowned Brilliant",
+      "es": "Brillante frentiverde"
+    },
+    "summary": {
+      "en": "A large, sparkling green hummingbird. Males have a small violet spot on the throat that shines in the light.",
+      "es": "Un colibrí grande y verde brillante. Los machos tienen una manchita violeta en la garganta que brilla con la luz."
+    },
+    "where": {
+      "en": "Cloud and mountain forests, like Monteverde, the volcanoes of the Central Valley and the Talamanca foothills.",
+      "es": "Bosques nubosos y de montaña, como Monteverde, los volcanes del Valle Central y las faldas de Talamanca."
+    },
+    "threats": {
+      "en": "It isn't in danger, but it needs mountain forests with flowers.",
+      "es": "No está en peligro, pero necesita bosques de montaña con flores."
+    },
+    "help": {
+      "en": [
+        "Protect cloud forests.",
+        "Plant native mountain flowers.",
+        "Support lodges that keep forest around their gardens."
+      ],
+      "es": [
+        "Protege los bosques nubosos.",
+        "Siembra flores nativas de montaña.",
+        "Apoya los albergues que conservan bosque alrededor de sus jardines."
+      ]
+    },
+    "funFact": {
+      "en": "Unlike most hummingbirds, it often lands on a flower to drink instead of hovering.",
+      "es": "A diferencia de la mayoría de los colibríes, a menudo se posa en la flor para beber en vez de quedarse en el aire."
+    },
+    "wiki": "Green-crowned_brilliant"
+  },
+  {
+    "id": "lesser-violetear",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Colibri cyanotus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Lesser Violetear",
+      "es": "Colibrí orejivioláceo"
+    },
+    "summary": {
+      "en": "A green hummingbird with a shiny violet patch by each ear. It sings a squeaky song over and over from a high branch.",
+      "es": "Un colibrí verde con una mancha violeta brillante junto a cada oreja. Canta una canción chillona una y otra vez desde una rama alta."
+    },
+    "where": {
+      "en": "Mountain gardens, pastures and forest edges, like Monteverde, Poás, Irazú and San Gerardo de Dota.",
+      "es": "Jardines de montaña, potreros y bordes de bosque, como Monteverde, Poás, Irazú y San Gerardo de Dota."
+    },
+    "threats": {
+      "en": "It isn't in danger. It's common in the mountains, as long as there are flowers.",
+      "es": "No está en peligro. Es común en las montañas, siempre que haya flores."
+    },
+    "help": {
+      "en": [
+        "Plant native mountain flowers.",
+        "Clean hummingbird feeders often.",
+        "Protect forest edges in the highlands."
+      ],
+      "es": [
+        "Siembra flores nativas de montaña.",
+        "Limpia a menudo los bebederos de colibríes.",
+        "Protege los bordes de bosque en las tierras altas."
+      ]
+    },
+    "funFact": {
+      "en": "Males sing for hours from the same perch, which can make them easy to find.",
+      "es": "Los machos cantan durante horas desde la misma rama, lo que los hace fáciles de encontrar."
+    },
+    "wiki": "Lesser_violetear"
+  },
+  {
+    "id": "collared-aracari",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Pteroglossus torquatus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Collared Aracari",
+      "es": "Cusingo"
+    },
+    "summary": {
+      "en": "A small toucan with a yellow belly, a red band and a big striped beak. Groups hop through the treetops eating fruit.",
+      "es": "Un tucán pequeño con la panza amarilla, una banda roja y un pico grande rayado. Los grupos brincan por las copas comiendo frutas."
+    },
+    "where": {
+      "en": "Lowland forests and farms with tall trees on the Caribbean side and northern plains, and some parts of the Pacific.",
+      "es": "Bosques de tierras bajas y fincas con árboles altos en el Caribe y las llanuras del norte, y algunas partes del Pacífico."
+    },
+    "threats": {
+      "en": "It isn't in danger, but it needs big trees with holes for nesting.",
+      "es": "No está en peligro, pero necesita árboles grandes con huecos para anidar."
+    },
+    "help": {
+      "en": [
+        "Keep big old trees on farms.",
+        "Never buy wild birds as pets.",
+        "Plant native fruit trees."
+      ],
+      "es": [
+        "Conserva los árboles grandes y viejos en las fincas.",
+        "Nunca compres aves silvestres como mascotas.",
+        "Siembra árboles frutales nativos."
+      ]
+    },
+    "funFact": {
+      "en": "Up to six aracaris sleep together in one tree hole, folding their tails over their backs to fit!",
+      "es": "¡Hasta seis cusingos duermen juntos en un hueco de árbol, doblando la cola sobre la espalda para caber!"
+    },
+    "wiki": "Collared_aracari"
+  },
+  {
+    "id": "little-blue-heron",
+    "group": "bird",
+    "emoji": "🦩",
+    "scientific": "Egretta caerulea",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Little Blue Heron",
+      "es": "Garceta azul"
+    },
+    "summary": {
+      "en": "A slate-blue heron that walks slowly in shallow water to catch fish. Young ones are completely white!",
+      "es": "Una garza azul pizarra que camina despacio por el agua bajita para pescar. ¡Las jóvenes son completamente blancas!"
+    },
+    "where": {
+      "en": "Mangroves, rivers, rice fields and lagoons all along both coasts and the lowlands.",
+      "es": "Manglares, ríos, arrozales y lagunas a lo largo de ambas costas y las tierras bajas."
+    },
+    "threats": {
+      "en": "It isn't in danger, but it needs clean wetlands.",
+      "es": "No está en peligro, pero necesita humedales limpios."
+    },
+    "help": {
+      "en": [
+        "Protect mangroves and wetlands.",
+        "Never throw trash in rivers.",
+        "Watch herons quietly from a distance."
+      ],
+      "es": [
+        "Protege los manglares y humedales.",
+        "Nunca tires basura a los ríos.",
+        "Observa las garzas en silencio y desde lejos."
+      ]
+    },
+    "funFact": {
+      "en": "White young herons can feed among snowy egrets, and scientists think the disguise helps them catch more fish.",
+      "es": "Las garzas jóvenes blancas pueden comer junto a las garcetas nivosas, y los científicos creen que ese disfraz les ayuda a pescar más."
+    },
+    "wiki": "Little_blue_heron"
+  },
+  {
+    "id": "green-heron",
+    "group": "bird",
+    "emoji": "🦩",
+    "scientific": "Butorides virescens",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Green Heron",
+      "es": "Garcilla verde"
+    },
+    "summary": {
+      "en": "A small, hunched heron with a chestnut neck and greenish back. It waits very still at the water's edge, then strikes fast.",
+      "es": "Una garza pequeña y encorvada, con el cuello castaño y la espalda verdosa. Espera muy quieta a la orilla del agua y luego ataca rapidísimo."
+    },
+    "where": {
+      "en": "Rivers, ponds, mangroves and canals almost everywhere in the lowlands and the Central Valley.",
+      "es": "Ríos, lagunas, manglares y canales casi en todas las tierras bajas y el Valle Central."
+    },
+    "threats": {
+      "en": "It isn't in danger. Water pollution is the main problem.",
+      "es": "No está en peligro. La contaminación del agua es el principal problema."
+    },
+    "help": {
+      "en": [
+        "Keep rivers and ponds clean.",
+        "Don't throw fishing line in the water.",
+        "Protect plants along riverbanks."
+      ],
+      "es": [
+        "Mantén limpios los ríos y las lagunas.",
+        "No tires línea de pesca al agua.",
+        "Protege las plantas a la orilla de los ríos."
+      ]
+    },
+    "funFact": {
+      "en": "It's one of the few birds that uses tools: it drops bits of bread or insects on the water as bait to attract fish!",
+      "es": "Es de las pocas aves que usan herramientas: ¡deja caer pedacitos de pan o insectos en el agua como carnada para atraer peces!"
+    },
+    "wiki": "Green_heron"
+  },
+  {
+    "id": "red-legged-honeycreeper",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Cyanerpes cyaneus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Red-legged Honeycreeper",
+      "es": "Mielero patirrojo"
+    },
+    "summary": {
+      "en": "The male is bright blue and black with a turquoise cap and bright red legs. It drinks nectar and eats fruit.",
+      "es": "El macho es azul brillante y negro, con un gorro turquesa y patas rojas brillantes. Toma néctar y come frutas."
+    },
+    "where": {
+      "en": "Forest edges, gardens and farms in the lowlands and foothills of both coasts.",
+      "es": "Bordes de bosque, jardines y fincas de las tierras bajas y faldas de montaña de ambas costas."
+    },
+    "threats": {
+      "en": "It isn't in danger, but it's sometimes caught and sold as a cage bird.",
+      "es": "No está en peligro, pero a veces lo atrapan y venden como ave de jaula."
+    },
+    "help": {
+      "en": [
+        "Never buy wild birds in cages.",
+        "Plant flowering native trees.",
+        "Offer fruit on a clean feeder."
+      ],
+      "es": [
+        "Nunca compres aves silvestres en jaulas.",
+        "Siembra árboles nativos con flores.",
+        "Ofrece fruta en un comedero limpio."
+      ]
+    },
+    "funFact": {
+      "en": "After nesting, males lose their blue colors and turn greenish like females for a few months.",
+      "es": "Después de anidar, los machos pierden su azul y se vuelven verdosos como las hembras por unos meses."
+    },
+    "wiki": "Red-legged_honeycreeper"
+  },
+  {
+    "id": "rufous-collared-sparrow",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Zonotrichia capensis",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Rufous-collared Sparrow",
+      "es": "Comemaíz"
+    },
+    "summary": {
+      "en": "A sparrow with a little crest, a striped head and a rusty collar. It sings a sweet whistle on rooftops and lawns.",
+      "es": "Un pinzón con un copetito, la cabeza rayada y un collar rojizo. Canta un silbido dulce en techos y zacates."
+    },
+    "where": {
+      "en": "Towns, gardens, farms and pastures in the Central Valley and the mountains.",
+      "es": "Pueblos, jardines, fincas y potreros del Valle Central y las montañas."
+    },
+    "threats": {
+      "en": "It isn't in danger. It's one of the most familiar birds in Costa Rican cities.",
+      "es": "No está en peligro. Es una de las aves más conocidas en las ciudades de Costa Rica."
+    },
+    "help": {
+      "en": [
+        "Keep cats indoors.",
+        "Leave some seed-bearing grass and plants.",
+        "Avoid pesticides on lawns."
+      ],
+      "es": [
+        "Mantén a los gatos dentro.",
+        "Deja algunos zacates y plantas con semillas.",
+        "Evita los plaguicidas en el zacate."
+      ]
+    },
+    "funFact": {
+      "en": "Its song is so common that many Ticos hear it every morning without knowing which bird it is.",
+      "es": "Su canto es tan común que muchos ticos lo oyen cada mañana sin saber qué ave es."
+    },
+    "wiki": "Rufous-collared_sparrow"
+  },
+  {
+    "id": "white-throated-magpie-jay",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Cyanocorax formosus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "White-throated Magpie-Jay",
+      "es": "Urraca"
+    },
+    "summary": {
+      "en": "A big, noisy blue-and-white jay with a long tail and a curly crest. Groups explore everything, including picnics!",
+      "es": "Una urraca grande y bulliciosa, azul y blanca, con la cola larga y un copete rizado. ¡Los grupos exploran todo, hasta los picnics!"
+    },
+    "where": {
+      "en": "Dry forest, farms and beach towns of Guanacaste and the North Pacific.",
+      "es": "Bosque seco, fincas y pueblos de playa de Guanacaste y el Pacífico Norte."
+    },
+    "threats": {
+      "en": "It isn't in danger. People feeding it human food can make it sick.",
+      "es": "No está en peligro. Darle comida humana la puede enfermar."
+    },
+    "help": {
+      "en": [
+        "Don't feed magpie-jays snacks.",
+        "Keep food covered at picnics.",
+        "Protect trees in beach towns."
+      ],
+      "es": [
+        "No les des boquitas a las urracas.",
+        "Mantén la comida tapada en los paseos.",
+        "Protege los árboles de los pueblos de playa."
+      ]
+    },
+    "funFact": {
+      "en": "Young magpie-jays from earlier years help their parents feed the new chicks.",
+      "es": "Las urracas jóvenes de años anteriores ayudan a sus papás a alimentar a los nuevos pichones."
+    },
+    "wiki": "White-throated_magpie-jay"
+  },
+  {
+    "id": "summer-tanager",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Piranga rubra",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Summer Tanager",
+      "es": "Cardenal veranero"
+    },
+    "summary": {
+      "en": "The male is completely rosy red. It visits Costa Rica from North America for the winter and loves to eat wasps and bees.",
+      "es": "El macho es completamente rojo rosado. Visita Costa Rica desde Norteamérica en invierno y le encanta comer avispas y abejas."
+    },
+    "where": {
+      "en": "Gardens, parks, coffee farms and forests across the country, from about September to April.",
+      "es": "Jardines, parques, cafetales y bosques en todo el país, más o menos de setiembre a abril."
+    },
+    "threats": {
+      "en": "It isn't in danger, but migrant birds face many dangers on their long trips.",
+      "es": "No está en peligro, pero las aves migratorias enfrentan muchos peligros en sus largos viajes."
+    },
+    "help": {
+      "en": [
+        "Keep trees in towns and gardens.",
+        "Put stickers on big windows.",
+        "Support shade-grown coffee."
+      ],
+      "es": [
+        "Conserva árboles en pueblos y jardines.",
+        "Pon calcomanías en las ventanas grandes.",
+        "Apoya el café de sombra."
+      ]
+    },
+    "funFact": {
+      "en": "It catches wasps in the air and rubs them on a branch to remove the stinger before eating them.",
+      "es": "Atrapa avispas en el aire y las frota en una rama para quitarles el aguijón antes de comérselas."
+    },
+    "wiki": "Summer_tanager"
+  },
+  {
+    "id": "common-black-hawk",
+    "group": "bird",
+    "emoji": "🦅",
+    "scientific": "Buteogallus anthracinus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Common Black Hawk",
+      "es": "Gavilán cangrejero"
+    },
+    "summary": {
+      "en": "A chunky black hawk with yellow legs and a white band on its tail. Its Spanish name means 'crab hawk', because it loves crabs.",
+      "es": "Un gavilán negro y robusto, de patas amarillas y una banda blanca en la cola. Le dicen 'cangrejero' porque le encantan los cangrejos."
+    },
+    "where": {
+      "en": "Mangroves, beaches and rivers on both coasts.",
+      "es": "Manglares, playas y ríos de ambas costas."
+    },
+    "threats": {
+      "en": "It isn't in danger, but it depends on healthy mangroves.",
+      "es": "No está en peligro, pero depende de manglares sanos."
+    },
+    "help": {
+      "en": [
+        "Protect mangroves.",
+        "Never shoot hawks: they keep nature in balance.",
+        "Keep beaches clean."
+      ],
+      "es": [
+        "Protege los manglares.",
+        "Nunca le dispares a los gavilanes: mantienen el equilibrio de la naturaleza.",
+        "Mantén las playas limpias."
+      ]
+    },
+    "funFact": {
+      "en": "It hunts by walking along beaches and mudflats like a chicken, grabbing crabs with its feet.",
+      "es": "Caza caminando por playas y lodazales como una gallina, agarrando cangrejos con las patas."
+    },
+    "wiki": "Common_black_hawk"
+  },
+  {
+    "id": "northern-jacana",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Jacana spinosa",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Northern Jacana",
+      "es": "Gallito de agua"
+    },
+    "summary": {
+      "en": "A chestnut bird with a yellow forehead and huge, long toes that let it walk on floating plants as if walking on water.",
+      "es": "Un ave castaña con la frente amarilla y dedos larguísimos que le permiten caminar sobre plantas flotantes, como si caminara sobre el agua."
+    },
+    "where": {
+      "en": "Marshes, ponds and rivers with floating plants in the lowlands, like Palo Verde, Caño Negro and Tortuguero.",
+      "es": "Pantanos, lagunas y ríos con plantas flotantes en las tierras bajas, como Palo Verde, Caño Negro y Tortuguero."
+    },
+    "threats": {
+      "en": "It isn't in danger, but it needs wetlands.",
+      "es": "No está en peligro, pero necesita humedales."
+    },
+    "help": {
+      "en": [
+        "Protect wetlands and ponds.",
+        "Never throw trash in lagoons.",
+        "Watch them from boats quietly."
+      ],
+      "es": [
+        "Protege los humedales y lagunas.",
+        "Nunca tires basura en las lagunas.",
+        "Obsérvalos en silencio desde los botes."
+      ]
+    },
+    "funFact": {
+      "en": "Jacana dads sit on the eggs and care for the chicks, and can even carry them under their wings!",
+      "es": "¡Los papás gallito de agua empollan los huevos y cuidan a los pollitos, y hasta los cargan bajo las alas!"
+    },
+    "wiki": "Northern_jacana"
+  },
+  {
+    "id": "yellow-headed-caracara",
+    "group": "bird",
+    "emoji": "🦅",
+    "scientific": "Daptrius chimachima",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Yellow-headed Caracara",
+      "es": "Caracara cabecigualdo"
+    },
+    "summary": {
+      "en": "A falcon with a creamy-yellow head and dark wings. It often rides on cows and picks ticks off them!",
+      "es": "¡Un halcón con la cabeza amarillo crema y las alas oscuras. A menudo se monta en las vacas y les quita las garrapatas!"
+    },
+    "where": {
+      "en": "Pastures, farms and roadsides, mostly on the Pacific side and in the south.",
+      "es": "Potreros, fincas y orillas de caminos, sobre todo en el Pacífico y el sur."
+    },
+    "threats": {
+      "en": "It isn't in danger. It's common and has been spreading as forests were turned into pastures.",
+      "es": "No está en peligro. Es común y se ha extendido conforme los bosques se convirtieron en potreros."
+    },
+    "help": {
+      "en": [
+        "Never shoot birds of prey.",
+        "Avoid poison baits on farms.",
+        "Watch it help cattle by eating ticks."
+      ],
+      "es": [
+        "Nunca le dispares a las aves rapaces.",
+        "Evita los cebos envenenados en las fincas.",
+        "Observa cómo ayuda al ganado comiéndole garrapatas."
+      ]
+    },
+    "funFact": {
+      "en": "It arrived in Costa Rica from Panama only in the 1970s and has spread across the country.",
+      "es": "Llegó a Costa Rica desde Panamá apenas en los años setenta y se ha extendido por el país."
+    },
+    "wiki": "Yellow-headed_caracara"
+  },
+  {
+    "id": "gray-headed-chachalaca",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Ortalis cinereiceps",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Gray-headed Chachalaca",
+      "es": "Chachalaca cabecigrís"
+    },
+    "summary": {
+      "en": "A brown, chicken-like bird with a gray head and reddish wings. Groups make a loud racket in the treetops.",
+      "es": "Un ave café, parecida a una gallina, con la cabeza gris y las alas rojizas. Los grupos hacen un escándalo en las copas de los árboles."
+    },
+    "where": {
+      "en": "Forest edges, farms and gardens on the Caribbean side and the South Pacific.",
+      "es": "Bordes de bosque, fincas y jardines en el Caribe y el Pacífico Sur."
+    },
+    "threats": {
+      "en": "It isn't in danger, but it's hunted in some places.",
+      "es": "No está en peligro, pero la cazan en algunos lugares."
+    },
+    "help": {
+      "en": [
+        "Never hunt chachalacas.",
+        "Plant native fruit trees.",
+        "Keep dogs from chasing birds."
+      ],
+      "es": [
+        "Nunca caces chachalacas.",
+        "Siembra árboles frutales nativos.",
+        "No dejes que los perros persigan aves."
+      ]
+    },
+    "funFact": {
+      "en": "Its name sounds like its noisy call: 'cha-cha-LAC-a!'",
+      "es": "Su nombre suena como su llamada bulliciosa: '¡cha-cha-LA-ca!'"
+    },
+    "wiki": "Grey-headed_chachalaca"
+  },
+  {
+    "id": "palm-tanager",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Thraupis palmarum",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Palm Tanager",
+      "es": "Tangara palmera"
+    },
+    "summary": {
+      "en": "A dull olive tanager with black flight feathers. It hangs upside down in palm leaves looking for insects and fruit.",
+      "es": "Una tangara verde oliva opaco, con las plumas de vuelo negras. Se cuelga de cabeza en las hojas de palma buscando insectos y frutas."
+    },
+    "where": {
+      "en": "Gardens, towns and farms with palms in the lowlands and foothills, mostly on the Caribbean side and the South Pacific.",
+      "es": "Jardines, pueblos y fincas con palmas en las tierras bajas y faldas de montaña, sobre todo en el Caribe y el Pacífico Sur."
+    },
+    "threats": {
+      "en": "It isn't in danger. It loves places with palms near people.",
+      "es": "No está en peligro. Le encantan los lugares con palmas cerca de la gente."
+    },
+    "help": {
+      "en": [
+        "Plant native palms.",
+        "Offer fruit on a clean feeder.",
+        "Keep cats indoors."
+      ],
+      "es": [
+        "Siembra palmas nativas.",
+        "Ofrece fruta en un comedero limpio.",
+        "Mantén a los gatos dentro."
+      ]
+    },
+    "funFact": {
+      "en": "It often builds its nest right inside the crown of a palm tree.",
+      "es": "A menudo hace su nido justo dentro de la copa de una palmera."
+    },
+    "wiki": "Palm_tanager"
+  },
+  {
+    "id": "violet-sabrewing",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Campylopterus hemileucurus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Violet Sabrewing",
+      "es": "Ala de sable violáceo"
+    },
+    "summary": {
+      "en": "A huge hummingbird, deep violet with flashing white tail corners. It's the biggest hummingbird in Costa Rica.",
+      "es": "Un colibrí enorme, violeta profundo con las esquinas de la cola blancas. Es el colibrí más grande de Costa Rica."
+    },
+    "where": {
+      "en": "Mountain and cloud forests, like Monteverde and the slopes of the volcanoes, especially near heliconias and wild bananas.",
+      "es": "Bosques de montaña y nubosos, como Monteverde y las laderas de los volcanes, sobre todo cerca de heliconias y platanillas."
+    },
+    "threats": {
+      "en": "It isn't in danger, but it needs forest with lots of flowers.",
+      "es": "No está en peligro, pero necesita bosque con muchas flores."
+    },
+    "help": {
+      "en": [
+        "Plant heliconias and other native flowers.",
+        "Protect cloud forests.",
+        "Clean hummingbird feeders often."
+      ],
+      "es": [
+        "Siembra heliconias y otras flores nativas.",
+        "Protege los bosques nubosos.",
+        "Limpia a menudo los bebederos de colibríes."
+      ]
+    },
+    "funFact": {
+      "en": "Males have thick, bent wing feathers like little sabers, which gave them their name.",
+      "es": "Los machos tienen plumas del ala gruesas y dobladas como pequeños sables, y de ahí viene su nombre."
+    },
+    "wiki": "Violet_sabrewing"
+  },
+  {
+    "id": "spotted-sandpiper",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Actitis macularius",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Spotted Sandpiper",
+      "es": "Alzacolita"
+    },
+    "summary": {
+      "en": "A small shorebird that bobs its tail up and down all the time as it walks along rivers and beaches.",
+      "es": "Un ave playera pequeña que sube y baja la cola todo el tiempo mientras camina por ríos y playas."
+    },
+    "where": {
+      "en": "Rivers, beaches, lakes and even city streams all over the country, mostly from August to May.",
+      "es": "Ríos, playas, lagos y hasta quebradas de la ciudad en todo el país, sobre todo de agosto a mayo."
+    },
+    "threats": {
+      "en": "It isn't in danger. It's one of the most widespread migrant shorebirds.",
+      "es": "No está en peligro. Es una de las aves playeras migratorias más repartidas."
+    },
+    "help": {
+      "en": [
+        "Keep rivers and streams clean.",
+        "Give birds space on the shore.",
+        "Learn which birds come from far away each year."
+      ],
+      "es": [
+        "Mantén limpios los ríos y las quebradas.",
+        "Dales espacio a las aves en la orilla.",
+        "Aprende qué aves vienen de lejos cada año."
+      ]
+    },
+    "funFact": {
+      "en": "Its Spanish name 'alzacolita' means 'little tail-lifter', because of its constant bobbing.",
+      "es": "Le dicen 'alzacolita' porque no deja de subir y bajar la cola."
+    },
+    "wiki": "Spotted_sandpiper"
+  },
+  {
+    "id": "hoffmanns-woodpecker",
+    "group": "bird",
+    "emoji": "🐦",
+    "scientific": "Melanerpes hoffmannii",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Hoffmann's Woodpecker",
+      "es": "Carpintero de Hoffmann"
+    },
+    "summary": {
+      "en": "A woodpecker with a barred black-and-white back, a yellow nape, and a red cap on the males. You often hear it drumming on wood.",
+      "es": "Un carpintero con la espalda barrada de blanco y negro, la nuca amarilla y un gorro rojo en los machos. A menudo se le oye tamboreando en la madera."
+    },
+    "where": {
+      "en": "Gardens, parks, coffee farms and dry forest in the Central Valley and the North Pacific.",
+      "es": "Jardines, parques, cafetales y bosque seco del Valle Central y el Pacífico Norte."
+    },
+    "threats": {
+      "en": "It isn't in danger. It has even spread as forests turned into open areas.",
+      "es": "No está en peligro. Incluso se ha extendido conforme los bosques se volvieron áreas abiertas."
+    },
+    "help": {
+      "en": [
+        "Leave dead trees standing when it's safe: woodpeckers nest in them.",
+        "Plant native trees in towns.",
+        "Keep cats indoors."
+      ],
+      "es": [
+        "Deja en pie los árboles muertos cuando sea seguro: los carpinteros anidan en ellos.",
+        "Siembra árboles nativos en los pueblos.",
+        "Mantén a los gatos dentro."
+      ]
+    },
+    "funFact": {
+      "en": "It lives only from Honduras to Costa Rica, and it's one of the most common woodpeckers in San José.",
+      "es": "Vive solo de Honduras a Costa Rica, y es uno de los carpinteros más comunes de San José."
+    },
+    "wiki": "Hoffmann's_woodpecker"
+  },
+  {
+    "id": "leatherback-turtle",
+    "group": "reptile",
+    "emoji": "🐢",
+    "scientific": "Dermochelys coriacea",
+    "status": "VU",
+    "checked": "2026-11-21",
+    "needsCheck": false,
+    "name": {
+      "en": "Leatherback Sea Turtle",
+      "es": "Tortuga Baula"
+    },
+    "statusNote": {
+      "en": "Vulnerable worldwide. The population in the eastern Pacific, which nests in Guanacaste, is Critically Endangered.",
+      "es": "Vulnerable a nivel mundial. La población del Pacífico oriental, que anida en Guanacaste, está En peligro crítico."
+    },
+    "summary": {
+      "en": "The biggest turtle in the world. Instead of a hard shell, its back is covered in tough, leathery skin.",
+      "es": "La tortuga más grande del mundo. En vez de un caparazón duro, su espalda está cubierta de una piel gruesa como cuero."
+    },
+    "where": {
+      "en": "Nests at Playa Grande (Las Baulas National Park) on the Pacific and at beaches like Pacuare and Gandoca on the Caribbean.",
+      "es": "Anida en Playa Grande (Parque Nacional Marino Las Baulas) en el Pacífico y en playas como Pacuare y Gandoca en el Caribe."
+    },
+    "threats": {
+      "en": "Plastic bags that look like jellyfish, egg poaching, fishing nets and bright lights on nesting beaches.",
+      "es": "Bolsas plásticas que parecen medusas, el saqueo de huevos, las redes de pesca y las luces fuertes en las playas de anidación."
+    },
+    "help": {
+      "en": [
+        "Say no to plastic bags and balloons.",
+        "Keep lights off on nesting beaches at night.",
+        "Only watch turtles nesting with a certified guide.",
+        "Never buy or eat turtle eggs."
+      ],
+      "es": [
+        "Di no a las bolsas plásticas y los globos.",
+        "Mantén las luces apagadas en las playas de anidación por la noche.",
+        "Observa tortugas anidando solo con un guía certificado.",
+        "Nunca compres ni comas huevos de tortuga."
+      ]
+    },
+    "funFact": {
+      "en": "Leatherbacks can dive more than 1,000 meters deep to find jellyfish, their favorite food.",
+      "es": "Las baulas pueden bucear a más de 1.000 metros de profundidad para buscar medusas, su comida favorita."
+    },
+    "wiki": "Leatherback_sea_turtle",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180882941/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/180882941/large.jpeg",
+      "author": "Joshua Smith",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/180882941",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
+  },
+  {
+    "id": "hawksbill-turtle",
+    "group": "reptile",
+    "emoji": "🐢",
+    "scientific": "Eretmochelys imbricata",
+    "status": "CR",
+    "checked": "2026-11-21",
+    "needsCheck": false,
+    "name": {
+      "en": "Hawksbill Sea Turtle",
+      "es": "Tortuga Carey"
+    },
+    "summary": {
+      "en": "A beautiful sea turtle with a patterned shell and a pointy beak, like a hawk's.",
+      "es": "Una hermosa tortuga marina con un caparazón decorado y un pico puntiagudo, como el de un halcón."
+    },
+    "where": {
+      "en": "Coral reefs and beaches on the Caribbean (Tortuguero, Cahuita) and mangroves on the Pacific (Osa, Golfo Dulce).",
+      "es": "Arrecifes y playas del Caribe (Tortuguero, Cahuita) y manglares del Pacífico (Osa, Golfo Dulce)."
+    },
+    "threats": {
+      "en": "For centuries, people made jewelry from its shell. Egg poaching and damaged coral reefs also hurt it.",
+      "es": "Durante siglos se hicieron joyas con su caparazón. El saqueo de huevos y los arrecifes dañados también la afectan."
+    },
+    "help": {
+      "en": [
+        "Never buy 'tortoiseshell' (carey) jewelry or souvenirs.",
+        "When snorkeling, never touch or stand on coral.",
+        "Volunteer or donate to sea turtle projects."
+      ],
+      "es": [
+        "Nunca compres joyas o recuerdos de carey.",
+        "Cuando hagas snorkel, nunca toques ni te pares sobre el coral.",
+        "Haz voluntariado o dona a proyectos de tortugas marinas."
+      ]
+    },
+    "funFact": {
+      "en": "Hawksbills mostly eat sea sponges, which helps keep coral reefs healthy.",
+      "es": "Las tortugas carey comen sobre todo esponjas marinas, y eso ayuda a mantener sanos los arrecifes."
+    },
+    "wiki": "Hawksbill_sea_turtle",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186782696/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/186782696/large.jpg",
+      "author": "anasacuta",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/186782696",
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
@@ -7857,6 +11879,1402 @@ window.ANIMALS = [
     }
   },
   {
+    "id": "south-american-snapping-turtle",
+    "group": "reptile",
+    "emoji": "🐢",
+    "scientific": "Chelydra acutirostris",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "South American Snapping Turtle",
+      "es": "Tortuga lagarto"
+    },
+    "summary": {
+      "en": "A big freshwater turtle with a rough shell, a long tail with ridges, and powerful jaws that snap shut fast.",
+      "es": "Una tortuga grande de agua dulce con el caparazón rugoso, una cola larga con crestas y mandíbulas poderosas que se cierran rapidísimo."
+    },
+    "where": {
+      "en": "Rivers, swamps and lagoons in the Caribbean lowlands and the South Pacific, like Tortuguero and Caño Negro.",
+      "es": "Ríos, pantanos y lagunas de las tierras bajas del Caribe y el Pacífico Sur, como Tortuguero y Caño Negro."
+    },
+    "threats": {
+      "en": "It is hunted for meat and eggs, and many get caught in fishing nets. Wetland loss also hurts it.",
+      "es": "La cazan por su carne y sus huevos, y muchas quedan atrapadas en redes de pesca. La pérdida de humedales también la afecta."
+    },
+    "help": {
+      "en": [
+        "Never buy turtle meat or eggs.",
+        "Keep a safe distance: its bite is very strong.",
+        "Report illegal turtle hunting to SINAC (1192)."
+      ],
+      "es": [
+        "Nunca compres carne ni huevos de tortuga.",
+        "Mantén una distancia segura: su mordida es muy fuerte.",
+        "Denuncia la cacería ilegal de tortugas al SINAC (1192)."
+      ]
+    },
+    "funFact": {
+      "en": "It can't hide its head fully in its shell, so it defends itself by snapping instead.",
+      "es": "No puede esconder bien la cabeza en el caparazón, así que se defiende tirando mordiscos."
+    },
+    "wiki": "South_American_snapping_turtle"
+  },
+  {
+    "id": "taylors-snail-eater",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Dipsas tenuissima",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Taylor's Snail-eater",
+      "es": "Caracolera de Taylor"
+    },
+    "summary": {
+      "en": "A very thin, harmless snake with a blunt head and big eyes that hunts snails and slugs at night in the trees.",
+      "es": "Una serpiente delgadísima e inofensiva, de cabeza chata y ojos grandes, que caza caracoles y babosas de noche en los árboles."
+    },
+    "where": {
+      "en": "Wet forests of the South Pacific and Talamanca foothills, near the Panama border.",
+      "es": "Bosques húmedos del Pacífico Sur y las faldas de Talamanca, cerca de la frontera con Panamá."
+    },
+    "threats": {
+      "en": "It lives in a small area, and forests there are being cut.",
+      "es": "Vive en un área pequeña, y allí se están talando bosques."
+    },
+    "help": {
+      "en": [
+        "Never kill snakes: most are harmless.",
+        "Protect forest in the south.",
+        "Avoid snail poison in gardens."
+      ],
+      "es": [
+        "Nunca mates serpientes: la mayoría son inofensivas.",
+        "Protege el bosque del sur.",
+        "Evita el veneno para caracoles en los jardines."
+      ]
+    },
+    "funFact": {
+      "en": "Its jaw is shaped to pull snails right out of their shells.",
+      "es": "Su mandíbula tiene la forma justa para sacar a los caracoles de su concha."
+    },
+    "wiki": "Dipsas_tenuissima"
+  },
+  {
+    "id": "talamanca-earth-snake",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Geophis talamancae",
+    "status": "EN",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Talamanca Earth Snake",
+      "es": "Culebra de tierra de Talamanca"
+    },
+    "summary": {
+      "en": "A small, shiny, harmless snake that lives underground in mountain forests, eating worms and insect larvae.",
+      "es": "Una serpiente pequeña, brillante e inofensiva que vive bajo tierra en bosques de montaña, comiendo lombrices y larvas."
+    },
+    "where": {
+      "en": "Mountain forests of the Talamanca range.",
+      "es": "Bosques de montaña de la cordillera de Talamanca."
+    },
+    "threats": {
+      "en": "It lives in a small area, and forest loss changes the soil it needs.",
+      "es": "Vive en un área pequeña, y la pérdida de bosque cambia el suelo que necesita."
+    },
+    "help": {
+      "en": [
+        "Protect mountain forests.",
+        "Never kill snakes you find.",
+        "Put logs and stones back as you found them."
+      ],
+      "es": [
+        "Protege los bosques de montaña.",
+        "Nunca mates las serpientes que encuentres.",
+        "Devuelve troncos y piedras como estaban."
+      ]
+    },
+    "funFact": {
+      "en": "'Geophis' means 'earth snake': it spends almost all its life burrowing.",
+      "es": "'Geophis' significa 'serpiente de tierra': pasa casi toda su vida excavando."
+    },
+    "wiki": "Geophis_talamancae"
+  },
+  {
+    "id": "costa-rican-coffee-snake",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Ninia celata",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Hidden Coffee Snake",
+      "es": "Culebra de café escondida"
+    },
+    "summary": {
+      "en": "A small, harmless snake of mountain forests and coffee farms. When scared, it flattens its neck to look bigger.",
+      "es": "Una serpiente pequeña e inofensiva de bosques de montaña y cafetales. Cuando se asusta, aplana el cuello para verse más grande."
+    },
+    "where": {
+      "en": "Mountain forests and coffee farms of the Talamanca range and southern mountains.",
+      "es": "Bosques de montaña y cafetales de la cordillera de Talamanca y las montañas del sur."
+    },
+    "threats": {
+      "en": "It lives in a small area, and forests there are being cleared.",
+      "es": "Vive en un área pequeña, y allí se están talando bosques."
+    },
+    "help": {
+      "en": [
+        "Never kill small snakes in gardens: they eat slugs and insects.",
+        "Leave leaf litter in coffee farms.",
+        "Protect mountain forests."
+      ],
+      "es": [
+        "Nunca mates las culebritas del jardín: comen babosas e insectos.",
+        "Deja la hojarasca en los cafetales.",
+        "Protege los bosques de montaña."
+      ]
+    },
+    "funFact": {
+      "en": "Its scientific name 'celata' means 'hidden', because it was found only recently.",
+      "es": "Su nombre científico 'celata' significa 'escondida', porque fue descubierta hace poco."
+    },
+    "wiki": "Ninia_celata"
+  },
+  {
+    "id": "lamars-snail-eater",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Sibon lamari",
+    "status": "EN",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Lamar's Snail-eater",
+      "es": "Caracolera de Lamar"
+    },
+    "summary": {
+      "en": "A thin, harmless tree snake with big eyes and red-and-white rings, discovered by scientists only in 2007.",
+      "es": "Una serpiente de árbol delgada e inofensiva, de ojos grandes y anillos rojos y blancos, descubierta por científicos apenas en 2007."
+    },
+    "where": {
+      "en": "Wet forests of the Caribbean foothills, near the Panama border.",
+      "es": "Bosques húmedos de las faldas del Caribe, cerca de la frontera con Panamá."
+    },
+    "threats": {
+      "en": "It is known from very few places, and forests there are being cut.",
+      "es": "Se conoce de muy pocos lugares, y allí se están talando bosques."
+    },
+    "help": {
+      "en": [
+        "Protect forests in the southern Caribbean.",
+        "Never kill snakes.",
+        "Share photos of unusual snakes on iNaturalist."
+      ],
+      "es": [
+        "Protege los bosques del Caribe sur.",
+        "Nunca mates serpientes.",
+        "Comparte fotos de serpientes raras en iNaturalist."
+      ]
+    },
+    "funFact": {
+      "en": "Its colors copy the venomous coral snakes, which may keep predators away, but it is harmless.",
+      "es": "Sus colores imitan a las corales venenosas, lo que quizás aleja a los depredadores, pero es inofensiva."
+    },
+    "wiki": "Sibon_lamari"
+  },
+  {
+    "id": "monteverde-anole",
+    "group": "reptile",
+    "emoji": "🦎",
+    "scientific": "Anolis monteverde",
+    "status": "CR",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Monteverde Anole",
+      "es": "Anolis de Monteverde"
+    },
+    "summary": {
+      "en": "A small lizard of the misty cloud forest, found only in Costa Rica. For years it seemed to have disappeared.",
+      "es": "Una lagartija pequeña del bosque nuboso que solo vive en Costa Rica. Durante años pareció haber desaparecido."
+    },
+    "where": {
+      "en": "Only in the cloud forests of the Tilarán mountains, around Monteverde.",
+      "es": "Solo en los bosques nubosos de la cordillera de Tilarán, alrededor de Monteverde."
+    },
+    "threats": {
+      "en": "Climate change brings less mist and warmer days to its tiny mountain home.",
+      "es": "El cambio climático trae menos neblina y días más calientes a su pequeño hogar de montaña."
+    },
+    "help": {
+      "en": [
+        "Support the Monteverde reserves.",
+        "Stay on trails in cloud forests.",
+        "Report sightings to scientists on iNaturalist."
+      ],
+      "es": [
+        "Apoya las reservas de Monteverde.",
+        "Camina solo por los senderos del bosque nuboso.",
+        "Reporta tus avistamientos a los científicos en iNaturalist."
+      ]
+    },
+    "funFact": {
+      "en": "Male anoles flash a colorful throat fan, called a dewlap, to talk to other lizards.",
+      "es": "Los anolis machos muestran un abanico de colores en la garganta para 'hablar' con otras lagartijas."
+    },
+    "wiki": "Anolis_monteverde"
+  },
+  {
+    "id": "tenorio-anole",
+    "group": "reptile",
+    "emoji": "🦎",
+    "scientific": "Anolis tenorioensis",
+    "status": "CR",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Tenorio Anole",
+      "es": "Anolis del Tenorio"
+    },
+    "summary": {
+      "en": "A rare lizard found only on the Tenorio Volcano, in Costa Rica. Very few people have ever seen one.",
+      "es": "Una lagartija rara que solo vive en el volcán Tenorio, en Costa Rica. Muy poca gente ha visto una."
+    },
+    "where": {
+      "en": "Only in the cloud forests of the Tenorio Volcano.",
+      "es": "Solo en los bosques nubosos del volcán Tenorio."
+    },
+    "threats": {
+      "en": "Its whole world is one volcano, so climate change and forest loss there could wipe it out.",
+      "es": "Todo su mundo es un volcán, así que el cambio climático y la pérdida de bosque allí podrían acabar con ella."
+    },
+    "help": {
+      "en": [
+        "Support Tenorio Volcano National Park.",
+        "Stay on trails.",
+        "Never collect lizards."
+      ],
+      "es": [
+        "Apoya el Parque Nacional Volcán Tenorio.",
+        "Camina solo por los senderos.",
+        "Nunca recolectes lagartijas."
+      ]
+    },
+    "funFact": {
+      "en": "It's named after the volcano that is its only home.",
+      "es": "Lleva el nombre del volcán que es su único hogar."
+    },
+    "wiki": "Anolis_tenorioensis"
+  },
+  {
+    "id": "slender-anole",
+    "group": "reptile",
+    "emoji": "🦎",
+    "scientific": "Anolis limifrons",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Slender Anole",
+      "es": "Anolis delgado"
+    },
+    "summary": {
+      "en": "A small, skinny brown lizard with long legs. It's one of the most common lizards in lowland forests.",
+      "es": "Una lagartija café, pequeña y delgada, de patas largas. Es una de las más comunes de los bosques bajos."
+    },
+    "where": {
+      "en": "Lowland forests and gardens on the Caribbean side and northern plains.",
+      "es": "Bosques bajos y jardines del Caribe y las llanuras del norte."
+    },
+    "threats": {
+      "en": "It isn't in danger.",
+      "es": "No está en peligro."
+    },
+    "help": {
+      "en": [
+        "Keep cats indoors.",
+        "Avoid pesticides: lizards eat insects for free.",
+        "Leave plants and shrubs in gardens."
+      ],
+      "es": [
+        "Mantén a los gatos dentro.",
+        "Evita los plaguicidas: las lagartijas comen insectos gratis.",
+        "Deja plantas y arbustos en los jardines."
+      ]
+    },
+    "funFact": {
+      "en": "Its throat fan is small and white with a yellow spot, perfect for signaling in the shade.",
+      "es": "Su abanico de la garganta es pequeño y blanco con una mancha amarilla, perfecto para hacer señas en la sombra."
+    },
+    "wiki": "Anolis_limifrons"
+  },
+  {
+    "id": "golfo-dulce-anole",
+    "group": "reptile",
+    "emoji": "🦎",
+    "scientific": "Anolis polylepis",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Golfo Dulce Anole",
+      "es": "Anolis del golfo Dulce"
+    },
+    "summary": {
+      "en": "A brown anole that lives almost only in southern Costa Rica. Males flash a bright orange throat fan.",
+      "es": "Un anolis café que vive casi solo en el sur de Costa Rica. Los machos muestran un abanico anaranjado brillante en la garganta."
+    },
+    "where": {
+      "en": "Forests, gardens and farms of the South Pacific, like Osa, Golfito and Quepos.",
+      "es": "Bosques, jardines y fincas del Pacífico Sur, como Osa, Golfito y Quepos."
+    },
+    "threats": {
+      "en": "It isn't in danger. It's very common in its area.",
+      "es": "No está en peligro. Es muy común en su zona."
+    },
+    "help": {
+      "en": [
+        "Keep cats indoors.",
+        "Plant native shrubs.",
+        "Watch males show off their orange fans."
+      ],
+      "es": [
+        "Mantén a los gatos dentro.",
+        "Siembra arbustos nativos.",
+        "Observa a los machos presumir sus abanicos anaranjados."
+      ]
+    },
+    "funFact": {
+      "en": "It lives almost nowhere else in the world besides the Golfo Dulce area of Costa Rica and western Panama.",
+      "es": "Casi no vive en ningún otro lugar del mundo fuera de la zona del golfo Dulce y el oeste de Panamá."
+    },
+    "wiki": "Anolis_polylepis"
+  },
+  {
+    "id": "pug-nosed-anole",
+    "group": "reptile",
+    "emoji": "🦎",
+    "scientific": "Anolis capito",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Pug-nosed Anole",
+      "es": "Anolis cabezón"
+    },
+    "summary": {
+      "en": "A mossy-green-and-brown lizard with a short, blunt nose. It sits head-down on tree trunks, blending with lichens.",
+      "es": "Una lagartija verde musgo y café, de nariz corta y chata. Se sienta de cabeza en los troncos, camuflada con los líquenes."
+    },
+    "where": {
+      "en": "Wet forests on the Caribbean side and South Pacific, from the lowlands to the foothills.",
+      "es": "Bosques húmedos del Caribe y el Pacífico Sur, desde las tierras bajas hasta las faldas de montaña."
+    },
+    "threats": {
+      "en": "It isn't in danger, but it needs forest with big trees.",
+      "es": "No está en peligro, pero necesita bosque con árboles grandes."
+    },
+    "help": {
+      "en": [
+        "Protect forests.",
+        "Look carefully at tree trunks on walks.",
+        "Never collect lizards."
+      ],
+      "es": [
+        "Protege los bosques.",
+        "Mira con cuidado los troncos en tus caminatas.",
+        "Nunca recolectes lagartijas."
+      ]
+    },
+    "funFact": {
+      "en": "If you get too close, it often hides by sliding around to the other side of the tree trunk.",
+      "es": "Si te acercas demasiado, a menudo se esconde dando la vuelta al otro lado del tronco."
+    },
+    "wiki": "Anolis_capito"
+  },
+  {
+    "id": "delicate-ameiva",
+    "group": "reptile",
+    "emoji": "🦎",
+    "scientific": "Holcosus leptophrys",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Delicate Ameiva",
+      "es": "Ameiva delicada"
+    },
+    "summary": {
+      "en": "A fast ground lizard with a striped back and a long tail. It's always busy, flicking its tongue to find insects.",
+      "es": "Una lagartija rápida del suelo, con la espalda rayada y la cola larga. Siempre anda ocupada, sacando la lengua para encontrar insectos."
+    },
+    "where": {
+      "en": "Sunny spots in forests of the South Pacific, like Osa and Manuel Antonio.",
+      "es": "Sitios soleados de los bosques del Pacífico Sur, como Osa y Manuel Antonio."
+    },
+    "threats": {
+      "en": "It isn't in danger.",
+      "es": "No está en peligro."
+    },
+    "help": {
+      "en": [
+        "Keep cats away from forests.",
+        "Never feed lizards human food.",
+        "Watch it hunt quietly from a distance."
+      ],
+      "es": [
+        "Mantén a los gatos lejos de los bosques.",
+        "Nunca alimentes a las lagartijas con comida humana.",
+        "Obsérvala cazar en silencio y desde lejos."
+      ]
+    },
+    "funFact": {
+      "en": "Ameivas must warm up in the sun before they can run fast, so they're most active on sunny mornings.",
+      "es": "Las ameivas tienen que calentarse al sol antes de poder correr rápido, así que se mueven más en mañanas soleadas."
+    },
+    "wiki": "Holcosus_leptophrys"
+  },
+  {
+    "id": "bird-eating-snake",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Phrynonax poecilonotus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Bird-eating Snake",
+      "es": "Mica pajarera"
+    },
+    "summary": {
+      "en": "A big, fast, harmless snake that climbs trees to raid bird nests. When bothered, it puffs up its neck to look scary.",
+      "es": "Una serpiente grande, rápida e inofensiva que trepa árboles para asaltar nidos de aves. Si la molestan, infla el cuello para dar miedo."
+    },
+    "where": {
+      "en": "Lowland and foothill forests on both sides of the country.",
+      "es": "Bosques de tierras bajas y faldas de montaña en ambos lados del país."
+    },
+    "threats": {
+      "en": "It isn't in danger, but people kill it out of fear.",
+      "es": "No está en peligro, pero la gente la mata por miedo."
+    },
+    "help": {
+      "en": [
+        "Never kill snakes: give them space and they'll leave.",
+        "Learn which snakes are venomous from a trusted guide.",
+        "Protect forests."
+      ],
+      "es": [
+        "Nunca mates serpientes: dales espacio y se irán.",
+        "Aprende cuáles serpientes son venenosas con una guía confiable.",
+        "Protege los bosques."
+      ]
+    },
+    "funFact": {
+      "en": "Young ones look very different from adults: they're often banded, and change color as they grow.",
+      "es": "Las jóvenes se ven muy distintas a las adultas: suelen tener bandas y cambian de color al crecer."
+    },
+    "wiki": "Phrynonax_poecilonotus"
+  },
+  {
+    "id": "stream-anole",
+    "group": "reptile",
+    "emoji": "🦎",
+    "scientific": "Anolis oxylophus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Stream Anole",
+      "es": "Anolis de quebrada"
+    },
+    "summary": {
+      "en": "A brown lizard with a pale stripe on its side that lives on rocks by streams. When scared, it dives into the water!",
+      "es": "Una lagartija café con una raya clara en el costado que vive en las piedras de las quebradas. ¡Cuando se asusta, se tira al agua!"
+    },
+    "where": {
+      "en": "Rocky forest streams on the Caribbean side, from the lowlands to the foothills.",
+      "es": "Quebradas rocosas del bosque en el lado caribe, desde las tierras bajas hasta las faldas de montaña."
+    },
+    "threats": {
+      "en": "It isn't in danger, but it needs clean streams.",
+      "es": "No está en peligro, pero necesita quebradas limpias."
+    },
+    "help": {
+      "en": [
+        "Keep streams clean.",
+        "Protect trees along streams.",
+        "Never collect lizards."
+      ],
+      "es": [
+        "Mantén las quebradas limpias.",
+        "Protege los árboles a la orilla de las quebradas.",
+        "Nunca recolectes lagartijas."
+      ]
+    },
+    "funFact": {
+      "en": "It can stay underwater for a while, breathing from a little air bubble it makes over its nose.",
+      "es": "Puede quedarse bajo el agua un rato, respirando de una burbujita de aire que se forma sobre su nariz."
+    },
+    "wiki": "Anolis_oxylophus"
+  },
+  {
+    "id": "yellow-spotted-night-lizard",
+    "group": "reptile",
+    "emoji": "🦎",
+    "scientific": "Lepidophyma flavimaculatum",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Yellow-spotted Night Lizard",
+      "es": "Lagartija nocturna de puntos amarillos"
+    },
+    "summary": {
+      "en": "A dark lizard covered in little yellow spots that hides in rotten logs and comes out at night.",
+      "es": "Una lagartija oscura cubierta de puntitos amarillos que se esconde en troncos podridos y sale de noche."
+    },
+    "where": {
+      "en": "Wet forests on the Caribbean side and northern plains.",
+      "es": "Bosques húmedos del Caribe y las llanuras del norte."
+    },
+    "threats": {
+      "en": "It isn't in danger, but it needs fallen logs in forests.",
+      "es": "No está en peligro, pero necesita troncos caídos en los bosques."
+    },
+    "help": {
+      "en": [
+        "Leave fallen logs in forests.",
+        "Put logs back after looking under them.",
+        "Never collect lizards."
+      ],
+      "es": [
+        "Deja los troncos caídos en los bosques.",
+        "Devuelve los troncos después de mirar debajo.",
+        "Nunca recolectes lagartijas."
+      ]
+    },
+    "funFact": {
+      "en": "In some places, all of them are females that have babies without males!",
+      "es": "¡En algunos lugares, todas son hembras que tienen crías sin machos!"
+    },
+    "wiki": "Yellow-spotted_tropical_night_lizard"
+  },
+  {
+    "id": "copper-anole",
+    "group": "reptile",
+    "emoji": "🦎",
+    "scientific": "Anolis cupreus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Copper Anole",
+      "es": "Anolis cobrizo"
+    },
+    "summary": {
+      "en": "A brown anole of the dry forest. Males have a big pink-and-orange throat fan they flash from tree trunks.",
+      "es": "Un anolis café del bosque seco. Los machos tienen un abanico rosado y anaranjado grande que muestran desde los troncos."
+    },
+    "where": {
+      "en": "Dry forests and gardens of Guanacaste, the North Pacific and the Central Valley.",
+      "es": "Bosques secos y jardines de Guanacaste, el Pacífico Norte y el Valle Central."
+    },
+    "threats": {
+      "en": "It isn't in danger.",
+      "es": "No está en peligro."
+    },
+    "help": {
+      "en": [
+        "Keep cats indoors.",
+        "Plant native trees.",
+        "Avoid pesticides."
+      ],
+      "es": [
+        "Mantén a los gatos dentro.",
+        "Siembra árboles nativos.",
+        "Evita los plaguicidas."
+      ]
+    },
+    "funFact": {
+      "en": "In the dry season it gets darker and less active, saving energy until the rains return.",
+      "es": "En la época seca se pone más oscuro y menos activo, ahorrando energía hasta que vuelvan las lluvias."
+    },
+    "wiki": "Anolis_cupreus"
+  },
+  {
+    "id": "southern-rose-bellied-lizard",
+    "group": "reptile",
+    "emoji": "🦎",
+    "scientific": "Sceloporus olloporus",
+    "status": "NE",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Southern Rose-bellied Lizard",
+      "es": "Lagartija espinosa de panza rosada"
+    },
+    "summary": {
+      "en": "A spiny lizard that loves to sunbathe on rocks and posts. Males show off blue and pink patches on their bellies.",
+      "es": "Una lagartija espinosa a la que le encanta asolearse en piedras y postes. Los machos presumen manchas azules y rosadas en la panza."
+    },
+    "where": {
+      "en": "Dry, sunny areas of Guanacaste and the North Pacific.",
+      "es": "Zonas secas y soleadas de Guanacaste y el Pacífico Norte."
+    },
+    "threats": {
+      "en": "Scientists recently split it from a similar species, so it hasn't been assessed yet. It's common.",
+      "es": "Los científicos la separaron hace poco de una especie parecida, así que todavía no ha sido evaluada. Es común."
+    },
+    "help": {
+      "en": [
+        "Leave rocks and old fence posts where lizards bask.",
+        "Keep cats indoors.",
+        "Avoid pesticides."
+      ],
+      "es": [
+        "Deja las piedras y postes viejos donde se asolean las lagartijas.",
+        "Mantén a los gatos dentro.",
+        "Evita los plaguicidas."
+      ]
+    },
+    "funFact": {
+      "en": "Males do push-ups to show off to females and warn other males!",
+      "es": "¡Los machos hacen 'lagartijas' (flexiones) para presumir a las hembras y advertir a otros machos!"
+    },
+    "wiki": "Sceloporus_olloporus"
+  },
+  {
+    "id": "rhombic-cat-eyed-snake",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Leptodeira rhombifera",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Rhombic Cat-eyed Snake",
+      "es": "Culebra ojo de gato rómbica"
+    },
+    "summary": {
+      "en": "A slender snake with diamond-shaped blotches and big eyes with slit pupils like a cat. It hunts frogs and frog eggs at night.",
+      "es": "Una serpiente delgada con manchas en forma de rombo y ojos grandes con pupilas de rendija como un gato. Caza ranas y sus huevos de noche."
+    },
+    "where": {
+      "en": "Dry and moist lowlands of Guanacaste and the North Pacific.",
+      "es": "Tierras bajas secas y húmedas de Guanacaste y el Pacífico Norte."
+    },
+    "threats": {
+      "en": "It isn't in danger, but people kill it out of fear.",
+      "es": "No está en peligro, pero la gente la mata por miedo."
+    },
+    "help": {
+      "en": [
+        "Never kill snakes.",
+        "Watch from a distance and let it go its way.",
+        "Protect wetlands where frogs breed."
+      ],
+      "es": [
+        "Nunca mates serpientes.",
+        "Obsérvala desde lejos y déjala seguir su camino.",
+        "Protege los humedales donde se reproducen las ranas."
+      ]
+    },
+    "funFact": {
+      "en": "It has a mild venom for frogs, but it's not dangerous to people.",
+      "es": "Tiene un veneno suave para las ranas, pero no es peligrosa para las personas."
+    },
+    "wiki": "Leptodeira_rhombifera"
+  },
+  {
+    "id": "ghost-anole",
+    "group": "reptile",
+    "emoji": "🦎",
+    "scientific": "Anolis lemurinus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Ghost Anole",
+      "es": "Anolis fantasma"
+    },
+    "summary": {
+      "en": "A gray-brown anole with dark marks around its eyes that make it look spooky. It rests on trunks in shady forest.",
+      "es": "Un anolis café grisáceo con marcas oscuras alrededor de los ojos que lo hacen ver misterioso. Descansa en troncos del bosque sombreado."
+    },
+    "where": {
+      "en": "Wet lowland forests on the Caribbean side and northern plains.",
+      "es": "Bosques húmedos de tierras bajas del Caribe y las llanuras del norte."
+    },
+    "threats": {
+      "en": "It isn't in danger, but it needs shady forest.",
+      "es": "No está en peligro, pero necesita bosque sombreado."
+    },
+    "help": {
+      "en": [
+        "Protect forests.",
+        "Look for it on night walks sleeping on leaves.",
+        "Never collect lizards."
+      ],
+      "es": [
+        "Protege los bosques.",
+        "Búscalo en caminatas nocturnas durmiendo en las hojas.",
+        "Nunca recolectes lagartijas."
+      ]
+    },
+    "funFact": {
+      "en": "At night anoles sleep on the tips of leaves, so any shaking warns them a predator is coming.",
+      "es": "De noche los anolis duermen en la punta de las hojas, así cualquier movimiento les avisa que viene un depredador."
+    },
+    "wiki": "Anolis_lemurinus"
+  },
+  {
+    "id": "annulated-tree-boa",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Corallus annulatus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Annulated Tree Boa",
+      "es": "Boa arborícola anillada"
+    },
+    "summary": {
+      "en": "A slender tree boa with rings on its body and heat-sensing pits on its lips that help it find warm prey in the dark.",
+      "es": "Una boa de árbol delgada con anillos en el cuerpo y fosetas en los labios que detectan calor y le ayudan a encontrar presas en la oscuridad."
+    },
+    "where": {
+      "en": "Wet lowland forests on the Caribbean side, like Tortuguero and Cahuita.",
+      "es": "Bosques húmedos de tierras bajas del Caribe, como Tortuguero y Cahuita."
+    },
+    "threats": {
+      "en": "It isn't in danger, but it's rarely seen and needs forest.",
+      "es": "No está en peligro, pero casi no se ve y necesita bosque."
+    },
+    "help": {
+      "en": [
+        "Never kill snakes: boas aren't venomous.",
+        "Protect Caribbean forests.",
+        "Don't buy wild snakes as pets."
+      ],
+      "es": [
+        "Nunca mates serpientes: las boas no son venenosas.",
+        "Protege los bosques del Caribe.",
+        "No compres serpientes silvestres como mascotas."
+      ]
+    },
+    "funFact": {
+      "en": "It sleeps coiled on branches during the day and hangs down to catch bats and birds at night.",
+      "es": "Duerme enrollada en las ramas de día y se cuelga para atrapar murciélagos y aves de noche."
+    },
+    "wiki": "Corallus_annulatus"
+  },
+  {
+    "id": "red-coffee-snake",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Ninia sebae",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Red Coffee Snake",
+      "es": "Culebra de cafetal roja"
+    },
+    "summary": {
+      "en": "A small, harmless snake with a red back, a black head and a pale collar. It lives under leaves and eats slugs and worms.",
+      "es": "Una culebrita inofensiva con la espalda roja, la cabeza negra y un collar claro. Vive bajo las hojas y come babosas y lombrices."
+    },
+    "where": {
+      "en": "Gardens, coffee farms and forests in the North Pacific and Central Valley.",
+      "es": "Jardines, cafetales y bosques del Pacífico Norte y el Valle Central."
+    },
+    "threats": {
+      "en": "It isn't in danger, but people often kill it because it looks a bit like a coral snake.",
+      "es": "No está en peligro, pero la gente a menudo la mata porque se parece un poco a una coral."
+    },
+    "help": {
+      "en": [
+        "Never kill small snakes in gardens.",
+        "Leave leaf litter for them to hide in.",
+        "Ask an adult to help identify snakes from a distance."
+      ],
+      "es": [
+        "Nunca mates las culebritas del jardín.",
+        "Deja hojarasca para que se escondan.",
+        "Pide a un adulto que te ayude a identificar serpientes desde lejos."
+      ]
+    },
+    "funFact": {
+      "en": "It helps gardeners by eating slugs that munch on plants.",
+      "es": "Ayuda a los jardineros comiéndose las babosas que se comen las plantas."
+    },
+    "wiki": "Ninia_sebae"
+  },
+  {
+    "id": "spotted-coffee-snake",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Ninia maculata",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Spotted Coffee Snake",
+      "es": "Culebra de cafetal manchada"
+    },
+    "summary": {
+      "en": "A tiny, harmless snake with dark spots or bands. It's common in coffee farms and gardens, hiding under leaves.",
+      "es": "Una culebrita diminuta e inofensiva con manchas o bandas oscuras. Es común en cafetales y jardines, escondida bajo las hojas."
+    },
+    "where": {
+      "en": "Coffee farms, gardens and forests in the Central Valley and middle mountains.",
+      "es": "Cafetales, jardines y bosques del Valle Central y las montañas medias."
+    },
+    "threats": {
+      "en": "It isn't in danger, but many are killed by people who think all snakes are dangerous.",
+      "es": "No está en peligro, pero muchas mueren a manos de gente que cree que todas las serpientes son peligrosas."
+    },
+    "help": {
+      "en": [
+        "Leave it alone: it's harmless and eats garden pests.",
+        "Keep leaf litter in gardens.",
+        "Teach friends that most snakes are harmless."
+      ],
+      "es": [
+        "Déjala tranquila: es inofensiva y come plagas del jardín.",
+        "Conserva la hojarasca en los jardines.",
+        "Enséñales a tus amigos que la mayoría de las serpientes son inofensivas."
+      ]
+    },
+    "funFact": {
+      "en": "Its Spanish name 'cafetalera' comes from how often coffee pickers find it.",
+      "es": "Le dicen 'cafetalera' porque los recolectores de café la encuentran muy seguido."
+    },
+    "wiki": "Ninia_maculata"
+  },
+  {
+    "id": "brown-forest-skink",
+    "group": "reptile",
+    "emoji": "🦎",
+    "scientific": "Scincella cherriei",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Brown Forest Skink",
+      "es": "Eslizón pardo"
+    },
+    "summary": {
+      "en": "A small, shiny brown lizard with short legs that slides through leaf litter like a little snake.",
+      "es": "Una lagartija pequeña, café y brillante, de patas cortas, que se desliza por la hojarasca como una culebrita."
+    },
+    "where": {
+      "en": "Forest floors from the lowlands to the middle mountains, on both sides of the country.",
+      "es": "Suelos de bosque desde las tierras bajas hasta las montañas medias, en ambos lados del país."
+    },
+    "threats": {
+      "en": "It isn't in danger.",
+      "es": "No está en peligro."
+    },
+    "help": {
+      "en": [
+        "Leave leaf litter in forests and gardens.",
+        "Never grab a lizard by its tail: it can break off.",
+        "Keep cats indoors."
+      ],
+      "es": [
+        "Deja la hojarasca en bosques y jardines.",
+        "Nunca agarres una lagartija por la cola: se le puede caer.",
+        "Mantén a los gatos dentro."
+      ]
+    },
+    "funFact": {
+      "en": "Its scales are so smooth and shiny that it looks polished.",
+      "es": "Sus escamas son tan lisas y brillantes que parece pulida."
+    },
+    "wiki": "Scincella_cherriei"
+  },
+  {
+    "id": "central-american-lyre-snake",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Trimorphodon quadruplex",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Central American Lyre Snake",
+      "es": "Culebra lira"
+    },
+    "summary": {
+      "en": "A night snake with a lyre-shaped mark on its head and cat-like eyes. It climbs rocks and walls hunting lizards.",
+      "es": "Una serpiente nocturna con una marca en forma de lira en la cabeza y ojos como de gato. Trepa piedras y paredes cazando lagartijas."
+    },
+    "where": {
+      "en": "Dry forests and rocky areas of Guanacaste and the North Pacific.",
+      "es": "Bosques secos y zonas rocosas de Guanacaste y el Pacífico Norte."
+    },
+    "threats": {
+      "en": "It isn't in danger, but people kill it out of fear.",
+      "es": "No está en peligro, pero la gente la mata por miedo."
+    },
+    "help": {
+      "en": [
+        "Never handle snakes: give them space.",
+        "Never kill snakes.",
+        "Learn the dangerous snakes with a guide."
+      ],
+      "es": [
+        "Nunca manipules serpientes: dales espacio.",
+        "Nunca mates serpientes.",
+        "Aprende a reconocer las serpientes peligrosas con un guía."
+      ]
+    },
+    "funFact": {
+      "en": "It has small fangs at the back of its mouth with mild venom for lizards; it's not considered dangerous to people.",
+      "es": "Tiene colmillos pequeños al fondo de la boca con un veneno suave para lagartijas; no se considera peligrosa para las personas."
+    },
+    "wiki": "Trimorphodon_quadruplex"
+  },
+  {
+    "id": "mosquito-coral-snake",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Micrurus mosquitensis",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Mosquito Coral Snake",
+      "es": "Coral costarricense"
+    },
+    "summary": {
+      "en": "A VENOMOUS snake with red, yellow and black rings. It's shy and calm, but its bite is very dangerous. Never touch it!",
+      "es": "Una serpiente VENENOSA con anillos rojos, amarillos y negros. Es tímida y tranquila, pero su mordida es muy peligrosa. ¡Nunca la toques!"
+    },
+    "where": {
+      "en": "Forests, farms and gardens of the Caribbean side and the Central Valley.",
+      "es": "Bosques, fincas y jardines del Caribe y el Valle Central."
+    },
+    "threats": {
+      "en": "It isn't in danger, but people kill it. Remember: it only bites if someone grabs or steps on it.",
+      "es": "No está en peligro, pero la gente la mata. Recuerda: solo muerde si alguien la agarra o la pisa."
+    },
+    "help": {
+      "en": [
+        "NEVER touch a snake with colored rings: back away slowly.",
+        "Tell an adult and keep pets away.",
+        "In an emergency, call 9-1-1."
+      ],
+      "es": [
+        "NUNCA toques una serpiente con anillos de colores: aléjate despacio.",
+        "Avísale a un adulto y mantén lejos a las mascotas.",
+        "En una emergencia, llama al 9-1-1."
+      ]
+    },
+    "funFact": {
+      "en": "Coral snakes spend most of their time hidden under leaves and logs, hunting other snakes.",
+      "es": "Las corales pasan casi todo el tiempo escondidas bajo hojas y troncos, cazando otras serpientes."
+    },
+    "wiki": "Micrurus_mosquitensis"
+  },
+  {
+    "id": "common-tree-boa",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Corallus ruschenbergerii",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Central American Tree Boa",
+      "es": "Boa de árbol"
+    },
+    "summary": {
+      "en": "A slender tree boa with a big head and heat-sensing pits on its lips. It hangs from branches at night to catch prey.",
+      "es": "Una boa de árbol delgada con la cabeza grande y fosetas en los labios que detectan el calor. Se cuelga de las ramas de noche para cazar."
+    },
+    "where": {
+      "en": "Mangroves, swamps and forests of the South Pacific, often near water.",
+      "es": "Manglares, pantanos y bosques del Pacífico Sur, a menudo cerca del agua."
+    },
+    "threats": {
+      "en": "It isn't in danger, but people kill it out of fear. It isn't venomous.",
+      "es": "No está en peligro, pero la gente la mata por miedo. No es venenosa."
+    },
+    "help": {
+      "en": [
+        "Never kill snakes.",
+        "Protect mangroves.",
+        "Watch it from a boat at a respectful distance."
+      ],
+      "es": [
+        "Nunca mates serpientes.",
+        "Protege los manglares.",
+        "Obsérvala desde un bote a una distancia respetuosa."
+      ]
+    },
+    "funFact": {
+      "en": "Boas don't use venom: they hold prey tightly with their coils.",
+      "es": "Las boas no usan veneno: sujetan a sus presas apretándolas con sus anillos."
+    },
+    "wiki": "Corallus_ruschenbergerii"
+  },
+  {
+    "id": "decorated-graceful-brown-snake",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Rhadinaea decorata",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Adorned Graceful Brown Snake",
+      "es": "Culebra café adornada"
+    },
+    "summary": {
+      "en": "A small, shiny brown snake with thin stripes and a pale spot behind each eye. It's harmless and hunts frogs and salamanders.",
+      "es": "Una culebrita café brillante con rayas finas y una mancha clara detrás de cada ojo. Es inofensiva y caza ranas y salamandras."
+    },
+    "where": {
+      "en": "Wet forests on the Caribbean side and South Pacific, among leaf litter.",
+      "es": "Bosques húmedos del Caribe y el Pacífico Sur, entre la hojarasca."
+    },
+    "threats": {
+      "en": "It isn't in danger, but it needs forest leaf litter.",
+      "es": "No está en peligro, pero necesita la hojarasca del bosque."
+    },
+    "help": {
+      "en": [
+        "Leave leaf litter on forest floors.",
+        "Never kill small snakes.",
+        "Watch your step on trails."
+      ],
+      "es": [
+        "Deja la hojarasca en el suelo del bosque.",
+        "Nunca mates culebritas.",
+        "Fíjate dónde pisas en los senderos."
+      ]
+    },
+    "funFact": {
+      "en": "It's so quick and smooth that it seems to vanish into the leaves.",
+      "es": "Es tan rápida y lisa que parece desaparecer entre las hojas."
+    },
+    "wiki": "Rhadinaea_decorata"
+  },
+  {
+    "id": "rainbow-ameiva",
+    "group": "reptile",
+    "emoji": "🦎",
+    "scientific": "Holcosus undulatus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Rainbow Ameiva",
+      "es": "Ameiva arcoíris"
+    },
+    "summary": {
+      "en": "A ground lizard with shiny green, blue and brown colors and bars on its sides. Males look like a little rainbow!",
+      "es": "¡Una lagartija del suelo con colores brillantes verdes, azules y cafés y barras en los costados. Los machos parecen un pequeño arcoíris!"
+    },
+    "where": {
+      "en": "Sunny spots in forests and gardens of the North and Central Pacific.",
+      "es": "Sitios soleados de bosques y jardines del Pacífico Norte y Central."
+    },
+    "threats": {
+      "en": "It isn't in danger.",
+      "es": "No está en peligro."
+    },
+    "help": {
+      "en": [
+        "Keep cats indoors.",
+        "Leave sunny clearings with leaf litter.",
+        "Never feed lizards."
+      ],
+      "es": [
+        "Mantén a los gatos dentro.",
+        "Deja claros soleados con hojarasca.",
+        "Nunca alimentes a las lagartijas."
+      ]
+    },
+    "funFact": {
+      "en": "It digs in the leaf litter with its front feet like a little dog looking for bugs.",
+      "es": "Escarba en la hojarasca con las patas delanteras como un perrito buscando bichos."
+    },
+    "wiki": "Holcosus_undulatus"
+  },
+  {
+    "id": "blackbelly-racerunner",
+    "group": "reptile",
+    "emoji": "🦎",
+    "scientific": "Aspidoscelis deppii",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Blackbelly Racerunner",
+      "es": "Chisbala"
+    },
+    "summary": {
+      "en": "A super-fast striped lizard with a black belly that dashes across hot, sandy ground.",
+      "es": "Una lagartija rayada superrápida, de panza negra, que corre por el suelo arenoso y caliente."
+    },
+    "where": {
+      "en": "Beaches, dry forests and open sandy areas of Guanacaste and the North Pacific.",
+      "es": "Playas, bosques secos y áreas abiertas y arenosas de Guanacaste y el Pacífico Norte."
+    },
+    "threats": {
+      "en": "It isn't in danger.",
+      "es": "No está en peligro."
+    },
+    "help": {
+      "en": [
+        "Keep beaches free of trash.",
+        "Keep cats indoors.",
+        "Watch where you step on sunny paths."
+      ],
+      "es": [
+        "Mantén las playas sin basura.",
+        "Mantén a los gatos dentro.",
+        "Fíjate dónde pisas en senderos soleados."
+      ]
+    },
+    "funFact": {
+      "en": "It loves heat: it's most active at midday, when most other lizards hide in the shade.",
+      "es": "Le encanta el calor: anda más activa al mediodía, cuando la mayoría de las lagartijas se esconden en la sombra."
+    },
+    "wiki": "Aspidoscelis_deppii"
+  },
+  {
+    "id": "salmon-bellied-racer",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Mastigodryas melanolomus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Salmon-bellied Racer",
+      "es": "Lagartijera común"
+    },
+    "summary": {
+      "en": "A fast, harmless brown snake with a pinkish-orange belly. It hunts lizards in the daytime.",
+      "es": "Una serpiente café, rápida e inofensiva, con la panza rosada anaranjada. Caza lagartijas de día."
+    },
+    "where": {
+      "en": "Forest edges, farms and gardens on both sides of the country.",
+      "es": "Bordes de bosque, fincas y jardines en ambos lados del país."
+    },
+    "threats": {
+      "en": "It isn't in danger, but people kill it out of fear.",
+      "es": "No está en peligro, pero la gente la mata por miedo."
+    },
+    "help": {
+      "en": [
+        "Never kill snakes.",
+        "Give it space: it will race away.",
+        "Keep garden plants natural."
+      ],
+      "es": [
+        "Nunca mates serpientes.",
+        "Dale espacio: se irá corriendo.",
+        "Mantén naturales las plantas del jardín."
+      ]
+    },
+    "funFact": {
+      "en": "Its Spanish name 'lagartijera' means 'lizard-catcher'.",
+      "es": "Le dicen 'lagartijera' porque es cazadora de lagartijas."
+    },
+    "wiki": "Mastigodryas_melanolomus"
+  },
+  {
+    "id": "western-tree-snake",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Imantodes inornatus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Western Blunt-headed Tree Snake",
+      "es": "Bejuquillo"
+    },
+    "summary": {
+      "en": "A super thin tree snake with a big head and huge eyes. It stretches across gaps between branches like a vine.",
+      "es": "Una serpiente de árbol delgadísima, de cabeza grande y ojos enormes. Se estira entre las ramas como un bejuco."
+    },
+    "where": {
+      "en": "Wet forests from the lowlands to the foothills, on both sides of the country.",
+      "es": "Bosques húmedos desde las tierras bajas hasta las faldas de montaña, en ambos lados del país."
+    },
+    "threats": {
+      "en": "It isn't in danger, but people kill it out of fear. It's harmless.",
+      "es": "No está en peligro, pero la gente la mata por miedo. Es inofensiva."
+    },
+    "help": {
+      "en": [
+        "Never kill snakes.",
+        "Look for it on night walks hunting frogs.",
+        "Protect forests."
+      ],
+      "es": [
+        "Nunca mates serpientes.",
+        "Búscala en caminatas nocturnas cazando ranas.",
+        "Protege los bosques."
+      ]
+    },
+    "funFact": {
+      "en": "It can stretch out half its body into the air without falling, like a stiff rope.",
+      "es": "Puede estirar la mitad de su cuerpo en el aire sin caerse, como una cuerda tiesa."
+    },
+    "wiki": "Imantodes_inornatus"
+  },
+  {
+    "id": "stejnegers-snail-sucker",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Sibon longifrenis",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Stejneger's Snail Sucker",
+      "es": "Caracolera de Stejneger"
+    },
+    "summary": {
+      "en": "A thin, harmless tree snake with big eyes and lichen-colored blotches. It slurps snails out of their shells.",
+      "es": "Una serpiente de árbol delgada e inofensiva, de ojos grandes y manchas color liquen. Saca a los caracoles de sus conchas."
+    },
+    "where": {
+      "en": "Wet forests on the Caribbean side, from the lowlands to the foothills.",
+      "es": "Bosques húmedos del Caribe, desde las tierras bajas hasta las faldas de montaña."
+    },
+    "threats": {
+      "en": "It isn't in danger.",
+      "es": "No está en peligro."
+    },
+    "help": {
+      "en": [
+        "Never kill snakes.",
+        "Avoid snail poison.",
+        "Protect forests."
+      ],
+      "es": [
+        "Nunca mates serpientes.",
+        "Evita el veneno para caracoles.",
+        "Protege los bosques."
+      ]
+    },
+    "funFact": {
+      "en": "Its greenish blotches make it look like a mossy branch.",
+      "es": "Sus manchas verdosas la hacen parecer una rama con musgo."
+    },
+    "wiki": "Sibon_longifrenis"
+  },
+  {
+    "id": "allens-coral-snake",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Micrurus alleni",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Allen's Coral Snake",
+      "es": "Coral de Allen"
+    },
+    "summary": {
+      "en": "A VENOMOUS coral snake with wide red and black rings and thin yellow ones. It's shy, but very dangerous. Never touch it!",
+      "es": "Una coral VENENOSA con anillos anchos rojos y negros, y finos amarillos. Es tímida, pero muy peligrosa. ¡Nunca la toques!"
+    },
+    "where": {
+      "en": "Wet lowland forests on the Caribbean side and northern plains, often near streams.",
+      "es": "Bosques húmedos de tierras bajas del Caribe y las llanuras del norte, a menudo cerca de quebradas."
+    },
+    "threats": {
+      "en": "It isn't in danger. It only bites if someone grabs or steps on it.",
+      "es": "No está en peligro. Solo muerde si alguien la agarra o la pisa."
+    },
+    "help": {
+      "en": [
+        "NEVER touch a snake with colored rings: back away slowly.",
+        "Wear boots and use a flashlight on night walks.",
+        "In an emergency, call 9-1-1."
+      ],
+      "es": [
+        "NUNCA toques una serpiente con anillos de colores: aléjate despacio.",
+        "Usa botas y linterna en caminatas nocturnas.",
+        "En una emergencia, llama al 9-1-1."
+      ]
+    },
+    "funFact": {
+      "en": "It sometimes eats swamp eels and other long, slippery animals.",
+      "es": "A veces come anguilas de pantano y otros animales largos y resbalosos."
+    },
+    "wiki": "Micrurus_alleni"
+  },
+  {
+    "id": "golden-toad",
+    "group": "amphibian",
+    "emoji": "🐸",
+    "scientific": "Incilius periglenes",
+    "status": "EX",
+    "checked": "2026-11-21",
+    "needsCheck": false,
+    "name": {
+      "en": "Golden Toad",
+      "es": "Sapo Dorado"
+    },
+    "summary": {
+      "en": "A tiny toad that lived only in the Monteverde cloud forest. Males were a brilliant golden orange. It was last seen in 1989.",
+      "es": "Un sapito que vivía solo en el bosque nuboso de Monteverde. Los machos eran de un naranja dorado brillante. Se vio por última vez en 1989."
+    },
+    "where": {
+      "en": "A small area of cloud forest in Monteverde, and nowhere else on Earth.",
+      "es": "Una pequeña zona de bosque nuboso en Monteverde, y en ningún otro lugar del mundo."
+    },
+    "threats": {
+      "en": "Scientists think unusual weather and a fungus disease that attacks frogs and toads worked together to wipe it out.",
+      "es": "Los científicos creen que un clima inusual y una enfermedad por hongos que ataca a ranas y sapos se combinaron y acabaron con él."
+    },
+    "help": {
+      "en": [
+        "Its story helps us protect the frogs that are still here.",
+        "Clean your boots between hikes in different forests.",
+        "Never move frogs from one place to another."
+      ],
+      "es": [
+        "Su historia nos ayuda a proteger a las ranas que todavía están aquí.",
+        "Limpia tus botas entre caminatas en bosques diferentes.",
+        "Nunca cambies ranas de un lugar a otro."
+      ]
+    },
+    "funFact": {
+      "en": "Males and females looked totally different: females were dark with bright red spots.",
+      "es": "Los machos y las hembras se veían totalmente distintos: las hembras eran oscuras con manchas rojas brillantes."
+    },
+    "wiki": "Golden_toad",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98915580/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/98915580/large.jpeg",
+      "author": "Zac Peterson",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/98915580",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
+  },
+  {
     "id": "variable-harlequin-toad",
     "group": "amphibian",
     "emoji": "🐸",
@@ -10235,6 +15653,1728 @@ window.ANIMALS = [
       "cardOk": true,
       "inCostaRica": true
     }
+  },
+  {
+    "id": "spiny-headed-tree-frog",
+    "group": "amphibian",
+    "emoji": "🐸",
+    "scientific": "Triprion spinosus",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Spiny-headed Tree Frog",
+      "es": "Rana coronada"
+    },
+    "summary": {
+      "en": "A brown tree frog with a flat, bony head edged with little spikes, like a crown. It hides inside tree holes and bromeliads.",
+      "es": "Una rana café de árbol con la cabeza plana y huesuda, bordeada de puntitas como una corona. Se esconde dentro de huecos de árboles y bromelias."
+    },
+    "where": {
+      "en": "Wet forests on the Caribbean slope, from the lowlands to the foothills, like Sarapiquí and Tapantí.",
+      "es": "Bosques húmedos de la vertiente caribe, desde las tierras bajas hasta las faldas de montaña, como Sarapiquí y Tapantí."
+    },
+    "threats": {
+      "en": "It needs old trees with water-filled holes. Forest loss and the chytrid fungus disease are dangers.",
+      "es": "Necesita árboles viejos con huecos llenos de agua. La pérdida de bosque y la enfermedad del hongo quitridio son peligros."
+    },
+    "help": {
+      "en": [
+        "Protect old forest with big trees.",
+        "Never collect frogs from the wild.",
+        "Clean your boots between forests to avoid spreading frog diseases."
+      ],
+      "es": [
+        "Protege el bosque viejo con árboles grandes.",
+        "Nunca saques ranas de la naturaleza.",
+        "Limpia tus botas entre un bosque y otro para no regar enfermedades de ranas."
+      ]
+    },
+    "funFact": {
+      "en": "It plugs the entrance of its hiding hole with its bony head, like a door!",
+      "es": "¡Tapa la entrada de su escondite con su cabeza huesuda, como si fuera una puerta!"
+    },
+    "wiki": "Triprion_spinosus"
+  },
+  {
+    "id": "central-american-water-frog",
+    "group": "amphibian",
+    "emoji": "🐸",
+    "scientific": "Lithobates macroglossa",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Central American Leopard Frog",
+      "es": "Rana leopardo centroamericana"
+    },
+    "summary": {
+      "en": "A green or brown frog with dark leopard-like spots and long legs. It's a great jumper that lives around ponds and marshes.",
+      "es": "Una rana verde o café, con manchas oscuras como de leopardo y patas largas. Es una gran saltadora que vive en lagunas y pantanos."
+    },
+    "where": {
+      "en": "Ponds, marshes and slow streams in open areas, especially in the northwest and the Central Valley.",
+      "es": "Lagunas, pantanos y quebradas lentas en áreas abiertas, sobre todo en el noroeste y el Valle Central."
+    },
+    "threats": {
+      "en": "Wetlands are drained and polluted, and frog diseases have hit leopard frogs hard.",
+      "es": "Los humedales se drenan y contaminan, y las enfermedades de ranas han golpeado fuerte a las ranas leopardo."
+    },
+    "help": {
+      "en": [
+        "Protect ponds and marshes, even small ones.",
+        "Don't use pesticides near water.",
+        "Never move frogs or tadpoles from one pond to another."
+      ],
+      "es": [
+        "Protege las lagunas y los pantanos, aunque sean pequeños.",
+        "No uses plaguicidas cerca del agua.",
+        "Nunca muevas ranas o renacuajos de una laguna a otra."
+      ]
+    },
+    "funFact": {
+      "en": "A leopard frog can jump more than 10 times its own body length in one leap.",
+      "es": "Una rana leopardo puede saltar más de 10 veces el largo de su cuerpo de un solo brinco."
+    },
+    "wiki": "Lithobates_macroglossa"
+  },
+  {
+    "id": "tapir-valley-tree-frog",
+    "group": "amphibian",
+    "emoji": "🐸",
+    "scientific": "Tlalocohyla celeste",
+    "status": "CR",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Tapir Valley Tree Frog",
+      "es": "Rana del Valle del Tapir"
+    },
+    "summary": {
+      "en": "A tiny tree frog with sky-blue thighs, discovered only in 2016. It lives in just one swamp in the whole world!",
+      "es": "¡Una ranita de árbol con los muslos celestes, descubierta apenas en 2016. Vive en un solo pantano en todo el mundo!"
+    },
+    "where": {
+      "en": "Only in the swamps of the Tapir Valley Nature Reserve, near Bijagua and the Tenorio Volcano.",
+      "es": "Solo en los pantanos de la Reserva Natural Valle del Tapir, cerca de Bijagua y el volcán Tenorio."
+    },
+    "threats": {
+      "en": "Living in one small place means one disaster, like draining the swamp or a disease, could wipe it out.",
+      "es": "Vivir en un solo lugar pequeño significa que un desastre, como drenar el pantano o una enfermedad, podría acabar con ella."
+    },
+    "help": {
+      "en": [
+        "Support private reserves that protect wetlands.",
+        "Never collect frogs.",
+        "Visit reserves with a guide and stay on trails."
+      ],
+      "es": [
+        "Apoya las reservas privadas que protegen humedales.",
+        "Nunca recolectes ranas.",
+        "Visita las reservas con un guía y camina solo por los senderos."
+      ]
+    },
+    "funFact": {
+      "en": "Its scientific name 'celeste' means sky-blue in Spanish, for the color on its legs.",
+      "es": "Su nombre científico 'celeste' viene del color de sus patas."
+    },
+    "wiki": "Tlalocohyla_celeste"
+  },
+  {
+    "id": "robust-climbing-salamander",
+    "group": "amphibian",
+    "emoji": "🦎",
+    "scientific": "Bolitoglossa robusta",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Robust Climbing Salamander",
+      "es": "Salamandra robusta"
+    },
+    "summary": {
+      "en": "A big black salamander, often with a yellow or orange band at the base of its tail. It catches insects by shooting out its sticky tongue.",
+      "es": "Una salamandra negra y grande, a menudo con una banda amarilla o anaranjada en la base de la cola. Atrapa insectos disparando su lengua pegajosa."
+    },
+    "where": {
+      "en": "Cloud and mountain forests of the volcanoes and the Talamanca range, like Poás, Barva and Tapantí.",
+      "es": "Bosques nubosos y de montaña de los volcanes y la cordillera de Talamanca, como Poás, Barva y Tapantí."
+    },
+    "threats": {
+      "en": "Mountain forest loss and climate change, which dries out the cool, wet places it needs.",
+      "es": "La pérdida de bosque de montaña y el cambio climático, que seca los lugares frescos y húmedos que necesita."
+    },
+    "help": {
+      "en": [
+        "Never lift salamanders: salt and creams on our hands hurt their skin.",
+        "Put logs and stones back exactly as you found them.",
+        "Protect cloud forests."
+      ],
+      "es": [
+        "Nunca agarres salamandras: la sal y las cremas de nuestras manos dañan su piel.",
+        "Devuelve los troncos y piedras exactamente como estaban.",
+        "Protege los bosques nubosos."
+      ]
+    },
+    "funFact": {
+      "en": "Like many salamanders here, it has no lungs: it breathes through its moist skin.",
+      "es": "Como muchas salamandras de aquí, no tiene pulmones: respira a través de su piel húmeda."
+    },
+    "wiki": "Bolitoglossa_robusta"
+  },
+  {
+    "id": "savages-worm-salamander",
+    "group": "amphibian",
+    "emoji": "🪱",
+    "scientific": "Oedipina savagei",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Savage's Worm Salamander",
+      "es": "Salamandra lombriz de Savage"
+    },
+    "summary": {
+      "en": "A very long, thin salamander with tiny legs. It looks like a shiny earthworm and wiggles through soil and leaf litter.",
+      "es": "Una salamandra larguísima y delgada, con patitas diminutas. Parece una lombriz brillante y se mueve entre la tierra y las hojas."
+    },
+    "where": {
+      "en": "Wet forests in southern Costa Rica, in the hills near the Panama border.",
+      "es": "Bosques húmedos del sur de Costa Rica, en los cerros cerca de la frontera con Panamá."
+    },
+    "threats": {
+      "en": "It lives in a small area, and forests there have been cut for farms.",
+      "es": "Vive en un área pequeña, y allí se han talado bosques para cultivos."
+    },
+    "help": {
+      "en": [
+        "Protect forest in the south of the country.",
+        "Put logs back after looking under them.",
+        "Never collect salamanders."
+      ],
+      "es": [
+        "Protege el bosque del sur del país.",
+        "Devuelve los troncos después de mirar debajo.",
+        "Nunca recolectes salamandras."
+      ]
+    },
+    "funFact": {
+      "en": "Worm salamanders can drop the tip of their tail to escape a predator, and grow it back.",
+      "es": "Las salamandras lombriz pueden soltar la punta de la cola para escapar de un depredador, y les vuelve a crecer."
+    },
+    "wiki": "Oedipina_savagei"
+  },
+  {
+    "id": "los-diamantes-worm-salamander",
+    "group": "amphibian",
+    "emoji": "🪱",
+    "scientific": "Oedipina carablanca",
+    "status": "EN",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Los Diamantes Worm Salamander",
+      "es": "Salamandra lombriz carablanca"
+    },
+    "summary": {
+      "en": "A slender black worm salamander with a white face, found only in Costa Rica's Caribbean lowlands.",
+      "es": "Una salamandra lombriz negra y delgada, con la cara blanca, que solo vive en las tierras bajas del Caribe de Costa Rica."
+    },
+    "where": {
+      "en": "Only in a few lowland forests of the Caribbean, around Guápiles, Siquirres and Limón.",
+      "es": "Solo en unos pocos bosques de tierras bajas del Caribe, alrededor de Guápiles, Siquirres y Limón."
+    },
+    "threats": {
+      "en": "Most of its lowland forest has been turned into banana and pineapple farms.",
+      "es": "La mayor parte de su bosque de tierras bajas se ha convertido en bananales y piñeras."
+    },
+    "help": {
+      "en": [
+        "Protect the last forest patches in the Caribbean lowlands.",
+        "Support farms that keep forest along rivers.",
+        "Never collect salamanders."
+      ],
+      "es": [
+        "Protege los últimos parches de bosque en las tierras bajas del Caribe.",
+        "Apoya fincas que conservan bosque a la orilla de los ríos.",
+        "Nunca recolectes salamandras."
+      ]
+    },
+    "funFact": {
+      "en": "'Carablanca' means 'white face' in Spanish, which is how scientists named it.",
+      "es": "Los científicos la llamaron 'carablanca' por el color de su cara."
+    },
+    "wiki": "Oedipina_carablanca"
+  },
+  {
+    "id": "alvarados-salamander",
+    "group": "amphibian",
+    "emoji": "🦎",
+    "scientific": "Bolitoglossa alvaradoi",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Alvarado's Salamander",
+      "es": "Salamandra de Alvarado"
+    },
+    "summary": {
+      "en": "A rare climbing salamander found only in Costa Rica, living in mossy plants high in the trees.",
+      "es": "Una salamandra trepadora rara que solo vive en Costa Rica, en plantas con musgo en lo alto de los árboles."
+    },
+    "where": {
+      "en": "Wet forests on the Caribbean slope of the Talamanca range, like near Moravia de Chirripó.",
+      "es": "Bosques húmedos de la vertiente caribe de la cordillera de Talamanca, como cerca de Moravia de Chirripó."
+    },
+    "threats": {
+      "en": "It is known from very few places, and forest loss and climate change threaten them.",
+      "es": "Se conoce de muy pocos lugares, y la pérdida de bosque y el cambio climático los amenazan."
+    },
+    "help": {
+      "en": [
+        "Protect forests in the Talamanca range.",
+        "Never collect salamanders.",
+        "Share photos of salamanders on iNaturalist to help scientists."
+      ],
+      "es": [
+        "Protege los bosques de la cordillera de Talamanca.",
+        "Nunca recolectes salamandras.",
+        "Comparte fotos de salamandras en iNaturalist para ayudar a los científicos."
+      ]
+    },
+    "funFact": {
+      "en": "It spends most of its life in bromeliads and moss up in the trees, so it's very hard to find.",
+      "es": "Pasa casi toda su vida en bromelias y musgo en los árboles, así que es muy difícil de encontrar."
+    },
+    "wiki": "Bolitoglossa_alvaradoi"
+  },
+  {
+    "id": "montane-dirt-frog",
+    "group": "amphibian",
+    "emoji": "🐸",
+    "scientific": "Craugastor aenigmaticus",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Montane Dirt Frog",
+      "es": "Rana de tierra montana"
+    },
+    "summary": {
+      "en": "A small brown frog that lives in the leaf litter of high mountain forests. Its eggs hatch straight into tiny froglets, with no tadpoles.",
+      "es": "Una rana café pequeña que vive entre la hojarasca de los bosques de montaña altos. Sus huevos eclosionan directo en ranitas, sin renacuajos."
+    },
+    "where": {
+      "en": "High forests of the Talamanca range, like near Chirripó and La Amistad.",
+      "es": "Bosques altos de la cordillera de Talamanca, como cerca del Chirripó y La Amistad."
+    },
+    "threats": {
+      "en": "Climate change and frog diseases in the mountains.",
+      "es": "El cambio climático y las enfermedades de ranas en las montañas."
+    },
+    "help": {
+      "en": [
+        "Clean boots between hiking trips.",
+        "Stay on trails in mountain parks.",
+        "Never collect frogs."
+      ],
+      "es": [
+        "Limpia tus botas entre una caminata y otra.",
+        "Camina solo por los senderos de los parques de montaña.",
+        "Nunca recolectes ranas."
+      ]
+    },
+    "funFact": {
+      "en": "Its scientific name 'aenigmaticus' means mysterious, because scientists knew so little about it.",
+      "es": "Su nombre científico 'aenigmaticus' significa misteriosa, porque los científicos sabían muy poco de ella."
+    },
+    "wiki": "Craugastor_aenigmaticus"
+  },
+  {
+    "id": "cerro-utyum-toad",
+    "group": "amphibian",
+    "emoji": "🐸",
+    "scientific": "Incilius epioticus",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Cerro Utyum Toad",
+      "es": "Sapo ratón"
+    },
+    "summary": {
+      "en": "A small, rarely seen toad of the misty mountain forests in the Talamanca range.",
+      "es": "Un sapo pequeño y casi nunca visto de los bosques de montaña nubosos de la cordillera de Talamanca."
+    },
+    "where": {
+      "en": "Cloud forests on the Caribbean slope of the Talamanca range, near the Panama border.",
+      "es": "Bosques nubosos de la vertiente caribe de la cordillera de Talamanca, cerca de la frontera con Panamá."
+    },
+    "threats": {
+      "en": "It lives in a small area, and frog diseases and climate change have hurt mountain toads.",
+      "es": "Vive en un área pequeña, y las enfermedades de ranas y el cambio climático han afectado a los sapos de montaña."
+    },
+    "help": {
+      "en": [
+        "Protect La Amistad International Park.",
+        "Never collect toads.",
+        "Report sightings to scientists through iNaturalist."
+      ],
+      "es": [
+        "Protege el Parque Internacional La Amistad.",
+        "Nunca recolectes sapos.",
+        "Reporta tus avistamientos a los científicos en iNaturalist."
+      ]
+    },
+    "funFact": {
+      "en": "Its local name, 'sapo ratón', means 'mouse toad'.",
+      "es": "Su nombre local, 'sapo ratón', le viene de lo pequeñito que es."
+    },
+    "wiki": "Incilius_epioticus"
+  },
+  {
+    "id": "dwarf-climbing-salamander",
+    "group": "amphibian",
+    "emoji": "🦎",
+    "scientific": "Bolitoglossa minutula",
+    "status": "EN",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Dwarf Climbing Salamander",
+      "es": "Salamandra enana"
+    },
+    "summary": {
+      "en": "One of the smallest salamanders, only a few centimeters long. It lives in moss on high mountain trees.",
+      "es": "Una de las salamandras más pequeñas, de solo unos pocos centímetros. Vive en el musgo de los árboles de montaña altos."
+    },
+    "where": {
+      "en": "High cloud forests of the Talamanca range near the Panama border.",
+      "es": "Bosques nubosos altos de la cordillera de Talamanca cerca de la frontera con Panamá."
+    },
+    "threats": {
+      "en": "Its tiny mountain home is threatened by forest loss and a warmer, drier climate.",
+      "es": "Su pequeño hogar de montaña está amenazado por la pérdida de bosque y un clima más cálido y seco."
+    },
+    "help": {
+      "en": [
+        "Protect high mountain forests.",
+        "Never pull moss off trees.",
+        "Never collect salamanders."
+      ],
+      "es": [
+        "Protege los bosques altos de montaña.",
+        "Nunca arranques el musgo de los árboles.",
+        "Nunca recolectes salamandras."
+      ]
+    },
+    "funFact": {
+      "en": "It's so small it could curl up on a coin.",
+      "es": "Es tan pequeña que podría enrollarse sobre una moneda."
+    },
+    "wiki": "Bolitoglossa_minutula"
+  },
+  {
+    "id": "quarry-worm-salamander",
+    "group": "amphibian",
+    "emoji": "🪱",
+    "scientific": "Oedipina poelzi",
+    "status": "EN",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Quarry Worm Salamander",
+      "es": "Salamandra lombriz de Poelz"
+    },
+    "summary": {
+      "en": "A dark, slender worm salamander found only in Costa Rica's mountain forests, often under moss and logs near streams.",
+      "es": "Una salamandra lombriz oscura y delgada que solo vive en bosques de montaña de Costa Rica, a menudo bajo musgo y troncos cerca de quebradas."
+    },
+    "where": {
+      "en": "Mountain forests of the Central Volcanic range and Talamanca, on the Caribbean side.",
+      "es": "Bosques de montaña de la cordillera Volcánica Central y Talamanca, en el lado caribe."
+    },
+    "threats": {
+      "en": "Forest loss and changes in rain and temperature in the mountains.",
+      "es": "La pérdida de bosque y los cambios de lluvia y temperatura en las montañas."
+    },
+    "help": {
+      "en": [
+        "Protect forests along mountain streams.",
+        "Put logs and stones back as you found them.",
+        "Never collect salamanders."
+      ],
+      "es": [
+        "Protege los bosques a la orilla de las quebradas de montaña.",
+        "Devuelve troncos y piedras como estaban.",
+        "Nunca recolectes salamandras."
+      ]
+    },
+    "funFact": {
+      "en": "Its English name comes from a quarry where one of the first ones was found.",
+      "es": "Su nombre en inglés viene de una cantera donde se encontró una de las primeras."
+    },
+    "wiki": "Oedipina_poelzi"
+  },
+  {
+    "id": "zeteks-tree-frog",
+    "group": "amphibian",
+    "emoji": "🐸",
+    "scientific": "Isthmohyla zeteki",
+    "status": "VU",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Zetek's Tree Frog",
+      "es": "Rana de Zetek"
+    },
+    "summary": {
+      "en": "A small mountain tree frog that lays its eggs in the water held inside bromeliads up in the trees.",
+      "es": "Una ranita de montaña que pone sus huevos en el agua que guardan las bromelias en lo alto de los árboles."
+    },
+    "where": {
+      "en": "Cloud forests of the Central Volcanic range and Talamanca.",
+      "es": "Bosques nubosos de la cordillera Volcánica Central y Talamanca."
+    },
+    "threats": {
+      "en": "Frog diseases and the loss of cloud forest and bromeliads.",
+      "es": "Las enfermedades de ranas y la pérdida del bosque nuboso y las bromelias."
+    },
+    "help": {
+      "en": [
+        "Never take bromeliads from forests.",
+        "Protect cloud forests.",
+        "Never collect frogs."
+      ],
+      "es": [
+        "Nunca saques bromelias del bosque.",
+        "Protege los bosques nubosos.",
+        "Nunca recolectes ranas."
+      ]
+    },
+    "funFact": {
+      "en": "Its tadpoles grow up in tiny 'swimming pools' inside bromeliad leaves.",
+      "es": "Sus renacuajos crecen en pequeñas 'piscinas' dentro de las hojas de las bromelias."
+    },
+    "wiki": "Isthmohyla_zeteki"
+  },
+  {
+    "id": "cerro-pando-worm-salamander",
+    "group": "amphibian",
+    "emoji": "🪱",
+    "scientific": "Oedipina grandis",
+    "status": "EN",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Cerro Pando Worm Salamander",
+      "es": "Salamandra lombriz grande"
+    },
+    "summary": {
+      "en": "One of the largest worm salamanders, long and thin with tiny legs, living in wet mountain forests.",
+      "es": "Una de las salamandras lombriz más grandes, larga y delgada con patitas diminutas, que vive en bosques húmedos de montaña."
+    },
+    "where": {
+      "en": "Mountain forests of the Talamanca range, near the Panama border.",
+      "es": "Bosques de montaña de la cordillera de Talamanca, cerca de la frontera con Panamá."
+    },
+    "threats": {
+      "en": "It lives in a small area where forests are being cut.",
+      "es": "Vive en un área pequeña donde se talan bosques."
+    },
+    "help": {
+      "en": [
+        "Protect La Amistad and its neighboring forests.",
+        "Never collect salamanders.",
+        "Report sightings on iNaturalist."
+      ],
+      "es": [
+        "Protege La Amistad y los bosques vecinos.",
+        "Nunca recolectes salamandras.",
+        "Reporta avistamientos en iNaturalist."
+      ]
+    },
+    "funFact": {
+      "en": "Its scientific name 'grandis' means big, because it's bigger than its worm salamander cousins.",
+      "es": "Su nombre científico 'grandis' significa grande, porque es más grande que sus primas salamandras lombriz."
+    },
+    "wiki": "Oedipina_grandis"
+  },
+  {
+    "id": "costa-rica-worm-salamander",
+    "group": "amphibian",
+    "emoji": "🪱",
+    "scientific": "Oedipina cyclocauda",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Costa Rica Worm Salamander",
+      "es": "Salamandra lombriz costarricense"
+    },
+    "summary": {
+      "en": "A slim, shiny black salamander that looks like an earthworm. It hides in leaf litter and rotten logs in lowland forests.",
+      "es": "Una salamandra delgada, negra y brillante, que parece una lombriz. Se esconde en la hojarasca y troncos podridos de los bosques bajos."
+    },
+    "where": {
+      "en": "Wet lowland forests and plantations on the Caribbean side.",
+      "es": "Bosques húmedos de tierras bajas y plantaciones del lado caribe."
+    },
+    "threats": {
+      "en": "Forest loss in the Caribbean lowlands.",
+      "es": "La pérdida de bosque en las tierras bajas del Caribe."
+    },
+    "help": {
+      "en": [
+        "Leave fallen logs in forests and gardens.",
+        "Avoid pesticides.",
+        "Never collect salamanders."
+      ],
+      "es": [
+        "Deja los troncos caídos en bosques y jardines.",
+        "Evita los plaguicidas.",
+        "Nunca recolectes salamandras."
+      ]
+    },
+    "funFact": {
+      "en": "'Cyclocauda' means 'round tail': its tail is long and round like a worm's body.",
+      "es": "'Cyclocauda' significa 'cola redonda': su cola es larga y redonda como el cuerpo de una lombriz."
+    },
+    "wiki": "Oedipina_cyclocauda"
+  },
+  {
+    "id": "rio-indio-salamander",
+    "group": "amphibian",
+    "emoji": "🦎",
+    "scientific": "Bolitoglossa indio",
+    "status": "EN",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Río Indio Salamander",
+      "es": "Salamandra del río Indio"
+    },
+    "summary": {
+      "en": "A small salamander of lowland rainforest, first found along the Río Indio in Nicaragua, right next to Costa Rica.",
+      "es": "Una salamandra pequeña del bosque lluvioso bajo, encontrada primero a lo largo del río Indio en Nicaragua, justo al lado de Costa Rica."
+    },
+    "where": {
+      "en": "Lowland rainforests near the Nicaraguan border, in the northern Caribbean.",
+      "es": "Bosques lluviosos bajos cerca de la frontera con Nicaragua, en el Caribe norte."
+    },
+    "threats": {
+      "en": "It lives in a small area where forests are being cleared.",
+      "es": "Vive en un área pequeña donde se están talando bosques."
+    },
+    "help": {
+      "en": [
+        "Support the Maquenque and Barra del Colorado protected areas.",
+        "Never collect salamanders.",
+        "Share sightings with scientists."
+      ],
+      "es": [
+        "Apoya las áreas protegidas de Maquenque y Barra del Colorado.",
+        "Nunca recolectes salamandras.",
+        "Comparte tus avistamientos con los científicos."
+      ]
+    },
+    "funFact": {
+      "en": "Its whole known world fits in a small corner of forest across two countries.",
+      "es": "Todo su mundo conocido cabe en un rinconcito de bosque entre dos países."
+    },
+    "wiki": "Bolitoglossa_indio"
+  },
+  {
+    "id": "cordillera-talamanca-salamander",
+    "group": "amphibian",
+    "emoji": "🦎",
+    "scientific": "Bolitoglossa sooyorum",
+    "status": "EN",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Cordillera Talamanca Salamander",
+      "es": "Salamandra de Talamanca"
+    },
+    "summary": {
+      "en": "A dark salamander with big, webbed feet that lives in the cold high forests of the Talamanca mountains.",
+      "es": "Una salamandra oscura de patas grandes y palmeadas que vive en los bosques fríos y altos de las montañas de Talamanca."
+    },
+    "where": {
+      "en": "High forests and páramo edges of the Talamanca range, like the Cerro de la Muerte area.",
+      "es": "Bosques altos y bordes de páramo de la cordillera de Talamanca, como la zona del Cerro de la Muerte."
+    },
+    "threats": {
+      "en": "As the climate warms, its cold mountaintop home gets smaller.",
+      "es": "Conforme el clima se calienta, su frío hogar en la cima de las montañas se hace más pequeño."
+    },
+    "help": {
+      "en": [
+        "Protect high mountain parks like Los Quetzales.",
+        "Put logs back after looking under them.",
+        "Never collect salamanders."
+      ],
+      "es": [
+        "Protege parques de montaña alta como Los Quetzales.",
+        "Devuelve los troncos después de mirar debajo.",
+        "Nunca recolectes salamandras."
+      ]
+    },
+    "funFact": {
+      "en": "Its wide feet work like snowshoes, helping it hold on to wet moss and logs.",
+      "es": "Sus patas anchas funcionan como raquetas de nieve y le ayudan a agarrarse del musgo y los troncos mojados."
+    },
+    "wiki": "Bolitoglossa_sooyorum"
+  },
+  {
+    "id": "giant-toad",
+    "group": "amphibian",
+    "emoji": "🐸",
+    "scientific": "Rhinella horribilis",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Giant Toad",
+      "es": "Sapo grande"
+    },
+    "summary": {
+      "en": "A huge brown toad with bumpy skin and big glands behind its eyes that make poison. It comes out at night to eat insects.",
+      "es": "Un sapo café enorme, de piel con verrugas y glándulas grandes detrás de los ojos que producen veneno. Sale de noche a comer insectos."
+    },
+    "where": {
+      "en": "Almost everywhere below the high mountains: gardens, roads, farms and towns.",
+      "es": "Casi en todas partes por debajo de las montañas altas: jardines, calles, fincas y pueblos."
+    },
+    "threats": {
+      "en": "It isn't in danger, but many are run over on roads at night.",
+      "es": "No está en peligro, pero muchos son atropellados en las calles de noche."
+    },
+    "help": {
+      "en": [
+        "Keep dogs from biting toads: the poison can make them very sick.",
+        "Wash your hands if you touch one.",
+        "Drive carefully on rainy nights."
+      ],
+      "es": [
+        "No dejes que los perros muerdan sapos: el veneno los puede enfermar mucho.",
+        "Lávate las manos si tocas uno.",
+        "Maneja con cuidado en noches lluviosas."
+      ]
+    },
+    "funFact": {
+      "en": "It's the cane toad's Central American cousin: the same kind of toad that became a pest when people took it to Australia.",
+      "es": "Es el primo centroamericano del sapo de caña, el sapo que se volvió plaga cuando lo llevaron a Australia."
+    },
+    "wiki": "Rhinella_horribilis"
+  },
+  {
+    "id": "green-and-black-poison-frog",
+    "group": "amphibian",
+    "emoji": "🐸",
+    "scientific": "Dendrobates auratus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Green-and-black Poison Frog",
+      "es": "Rana venenosa verdinegra"
+    },
+    "summary": {
+      "en": "A small shiny frog with bright green and black swirls. Its colors warn predators: don't eat me, I'm toxic!",
+      "es": "Una ranita brillante con remolinos verde brillante y negro. Sus colores avisan a los depredadores: ¡no me comas, soy tóxica!"
+    },
+    "where": {
+      "en": "Wet lowland forests on the Caribbean side and the South Pacific, like Cahuita, Tortuguero and Osa.",
+      "es": "Bosques húmedos de tierras bajas del Caribe y el Pacífico Sur, como Cahuita, Tortuguero y Osa."
+    },
+    "threats": {
+      "en": "It isn't in danger, but it's collected for the pet trade and loses forest in some places.",
+      "es": "No está en peligro, pero la recolectan para venderla como mascota y pierde bosque en algunos lugares."
+    },
+    "help": {
+      "en": [
+        "Never touch or collect poison frogs.",
+        "Don't buy wild frogs as pets.",
+        "Protect lowland forests."
+      ],
+      "es": [
+        "Nunca toques ni recolectes ranas venenosas.",
+        "No compres ranas silvestres como mascotas.",
+        "Protege los bosques de tierras bajas."
+      ]
+    },
+    "funFact": {
+      "en": "The dad carries the tadpoles on his back to little pools of water in tree holes.",
+      "es": "El papá carga los renacuajos en la espalda hasta pocitas de agua en huecos de árboles."
+    },
+    "wiki": "Green_and_black_poison_dart_frog"
+  },
+  {
+    "id": "savages-thin-toed-frog",
+    "group": "amphibian",
+    "emoji": "🐸",
+    "scientific": "Leptodactylus savagei",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Savage's Thin-toed Frog",
+      "es": "Rana ternero"
+    },
+    "summary": {
+      "en": "A huge brown frog with strong legs, one of the biggest in Costa Rica. Its loud 'whoop' call can be heard far away at night.",
+      "es": "Una rana café enorme, de patas fuertes, una de las más grandes de Costa Rica. Su fuerte llamada se oye desde lejos de noche."
+    },
+    "where": {
+      "en": "Lowland forests, farms and gardens on both sides of the country.",
+      "es": "Bosques de tierras bajas, fincas y jardines en ambos lados del país."
+    },
+    "threats": {
+      "en": "It isn't in danger, but it's hunted for its meaty legs in some places.",
+      "es": "No está en peligro, pero en algunos lugares la cazan por sus patas carnosas."
+    },
+    "help": {
+      "en": [
+        "Never hunt frogs.",
+        "Keep ponds and streams clean.",
+        "Drive carefully on rainy nights."
+      ],
+      "es": [
+        "Nunca caces ranas.",
+        "Mantén limpias las lagunas y quebradas.",
+        "Maneja con cuidado en noches lluviosas."
+      ]
+    },
+    "funFact": {
+      "en": "The mom guards a nest of foam full of eggs and tadpoles, and fights off snakes that come too close.",
+      "es": "La mamá cuida un nido de espuma lleno de huevos y renacuajos, y pelea contra las serpientes que se acercan."
+    },
+    "wiki": "Leptodactylus_savagei"
+  },
+  {
+    "id": "masked-tree-frog",
+    "group": "amphibian",
+    "emoji": "🐸",
+    "scientific": "Smilisca phaeota",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Masked Tree Frog",
+      "es": "Rana enmascarada"
+    },
+    "summary": {
+      "en": "A tan or greenish tree frog with a dark band from its nose through its eye, like a bandit's mask.",
+      "es": "Una rana de árbol color crema o verdosa con una banda oscura de la nariz al ojo, como el antifaz de un bandido."
+    },
+    "where": {
+      "en": "Wet lowland forests, gardens and farms on the Caribbean side and the South Pacific.",
+      "es": "Bosques húmedos de tierras bajas, jardines y fincas del Caribe y el Pacífico Sur."
+    },
+    "threats": {
+      "en": "It isn't in danger. It even breeds in puddles and ditches.",
+      "es": "No está en peligro. Incluso se reproduce en charcos y zanjas."
+    },
+    "help": {
+      "en": [
+        "Leave some puddles and ponds without chemicals.",
+        "Avoid pesticides.",
+        "Watch frogs at night with a red light."
+      ],
+      "es": [
+        "Deja algunos charcos y lagunitas sin químicos.",
+        "Evita los plaguicidas.",
+        "Observa las ranas de noche con una luz roja."
+      ]
+    },
+    "funFact": {
+      "en": "After a heavy rain, males gather and call together in a noisy frog chorus.",
+      "es": "Después de un aguacero, los machos se juntan y cantan en un bullicioso coro de ranas."
+    },
+    "wiki": "Smilisca_phaeota"
+  },
+  {
+    "id": "warszewitschs-frog",
+    "group": "amphibian",
+    "emoji": "🐸",
+    "scientific": "Lithobates warszewitschii",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Brilliant Forest Frog",
+      "es": "Rana brillante"
+    },
+    "summary": {
+      "en": "A brown frog with a gold stripe on its side and bright yellow spots on its back legs that flash when it jumps.",
+      "es": "Una rana café con una raya dorada en el costado y manchas amarillas brillantes en las patas traseras, que destellan al saltar."
+    },
+    "where": {
+      "en": "Forest streams from the lowlands to the middle mountains, on both sides of the country.",
+      "es": "Quebradas del bosque desde las tierras bajas hasta las montañas medias, en ambos lados del país."
+    },
+    "threats": {
+      "en": "It disappeared from some mountain areas because of frog disease, but it's still common in many places.",
+      "es": "Desapareció de algunas zonas de montaña por enfermedades de ranas, pero todavía es común en muchos lugares."
+    },
+    "help": {
+      "en": [
+        "Keep forest streams clean and shady.",
+        "Clean boots between forests.",
+        "Never collect frogs."
+      ],
+      "es": [
+        "Mantén las quebradas del bosque limpias y con sombra.",
+        "Limpia tus botas entre bosques.",
+        "Nunca recolectes ranas."
+      ]
+    },
+    "funFact": {
+      "en": "The sudden flash of yellow when it jumps may startle a predator for just long enough to escape.",
+      "es": "El destello amarillo repentino al saltar puede asustar a un depredador justo lo suficiente para escapar."
+    },
+    "wiki": "Lithobates_warszewitschii"
+  },
+  {
+    "id": "fitzingers-rain-frog",
+    "group": "amphibian",
+    "emoji": "🐸",
+    "scientific": "Craugastor fitzingeri",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Fitzinger's Rain Frog",
+      "es": "Rana de lluvia común"
+    },
+    "summary": {
+      "en": "A small brown frog of the forest floor. Its eggs hatch directly into tiny frogs, so it doesn't need ponds.",
+      "es": "Una ranita café del suelo del bosque. Sus huevos eclosionan directamente en ranitas, así que no necesita lagunas."
+    },
+    "where": {
+      "en": "Lowland and foothill forests, plantations and gardens on both coasts.",
+      "es": "Bosques de tierras bajas y faldas de montaña, plantaciones y jardines en ambas costas."
+    },
+    "threats": {
+      "en": "It isn't in danger. It's one of the most common frogs in lowland forests.",
+      "es": "No está en peligro. Es una de las ranas más comunes de los bosques bajos."
+    },
+    "help": {
+      "en": [
+        "Leave leaf litter in gardens.",
+        "Avoid pesticides.",
+        "Watch where you step on forest trails."
+      ],
+      "es": [
+        "Deja la hojarasca en los jardines.",
+        "Evita los plaguicidas.",
+        "Fíjate dónde pisas en los senderos del bosque."
+      ]
+    },
+    "funFact": {
+      "en": "Many have a thin pale line down the middle of their back, like a racing stripe.",
+      "es": "Muchas tienen una línea clara y fina por el medio de la espalda, como una raya de carrera."
+    },
+    "wiki": "Craugastor_fitzingeri"
+  },
+  {
+    "id": "leaf-litter-toad",
+    "group": "amphibian",
+    "emoji": "🐸",
+    "scientific": "Rhaebo haematiticus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Leaf Litter Toad",
+      "es": "Sapo de hojarasca"
+    },
+    "summary": {
+      "en": "A smooth, flat toad that looks exactly like a dead leaf, with a sharp line along its side like the edge of a leaf.",
+      "es": "Un sapo liso y aplanado que parece exactamente una hoja seca, con una línea marcada en el costado como el borde de una hoja."
+    },
+    "where": {
+      "en": "The floor of wet forests, often near streams, on the Caribbean side and in the south.",
+      "es": "El suelo de los bosques húmedos, a menudo cerca de quebradas, en el Caribe y el sur."
+    },
+    "threats": {
+      "en": "It isn't in danger, but it needs forests with streams.",
+      "es": "No está en peligro, pero necesita bosques con quebradas."
+    },
+    "help": {
+      "en": [
+        "Protect forest streams.",
+        "Watch your step on trails.",
+        "Never collect toads."
+      ],
+      "es": [
+        "Protege las quebradas del bosque.",
+        "Fíjate dónde pisas en los senderos.",
+        "Nunca recolectes sapos."
+      ]
+    },
+    "funFact": {
+      "en": "Its camouflage is so good that people usually notice it only when the 'leaf' hops away.",
+      "es": "Su camuflaje es tan bueno que la gente solo lo nota cuando la 'hoja' sale brincando."
+    },
+    "wiki": "Rhaebo_haematiticus"
+  },
+  {
+    "id": "hourglass-tree-frog",
+    "group": "amphibian",
+    "emoji": "🐸",
+    "scientific": "Dendropsophus ebraccatus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Hourglass Tree Frog",
+      "es": "Rana reloj de arena"
+    },
+    "summary": {
+      "en": "A tiny yellow frog with a brown hourglass shape on its back. It lays its eggs on leaves hanging over ponds.",
+      "es": "Una ranita amarilla con una figura café de reloj de arena en la espalda. Pone sus huevos en hojas que cuelgan sobre las lagunas."
+    },
+    "where": {
+      "en": "Ponds and marshes in lowland forests and farms on both coasts.",
+      "es": "Lagunas y pantanos en bosques bajos y fincas de ambas costas."
+    },
+    "threats": {
+      "en": "It isn't in danger. It needs ponds with plants around them.",
+      "es": "No está en peligro. Necesita lagunas con plantas alrededor."
+    },
+    "help": {
+      "en": [
+        "Keep plants around ponds.",
+        "Don't put fish in natural ponds: they eat tadpoles.",
+        "Avoid pesticides near water."
+      ],
+      "es": [
+        "Conserva las plantas alrededor de las lagunas.",
+        "No pongas peces en lagunas naturales: se comen los renacuajos.",
+        "Evita los plaguicidas cerca del agua."
+      ]
+    },
+    "funFact": {
+      "en": "It can switch where it lays eggs: on leaves when it's wet enough, or in the water when it's dry.",
+      "es": "Puede cambiar dónde pone sus huevos: en hojas cuando hay suficiente humedad, o en el agua cuando está seco."
+    },
+    "wiki": "Hourglass_treefrog"
+  },
+  {
+    "id": "olive-snouted-tree-frog",
+    "group": "amphibian",
+    "emoji": "🐸",
+    "scientific": "Scinax elaeochroa",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Olive Snouted Tree Frog",
+      "es": "Rana hocicuda oliva"
+    },
+    "summary": {
+      "en": "A yellowish-olive tree frog with a pointy snout. It often hides in bathrooms and houses near the forest!",
+      "es": "¡Una rana de árbol verde oliva amarillenta, de hocico puntiagudo. A menudo se esconde en baños y casas cerca del bosque!"
+    },
+    "where": {
+      "en": "Wet lowlands on the Caribbean side and South Pacific, around forests, farms and buildings.",
+      "es": "Tierras bajas húmedas del Caribe y el Pacífico Sur, alrededor de bosques, fincas y edificios."
+    },
+    "threats": {
+      "en": "It isn't in danger.",
+      "es": "No está en peligro."
+    },
+    "help": {
+      "en": [
+        "If one gets into your house, gently move it outside with a cup.",
+        "Avoid pesticides.",
+        "Keep ponds clean."
+      ],
+      "es": [
+        "Si una se mete a tu casa, sácala con cuidado usando un vaso.",
+        "Evita los plaguicidas.",
+        "Mantén las lagunas limpias."
+      ]
+    },
+    "funFact": {
+      "en": "It can change from yellowish by night to greenish-brown by day.",
+      "es": "Puede cambiar de amarillenta de noche a café verdoso de día."
+    },
+    "wiki": "Scinax_elaeochroa"
+  },
+  {
+    "id": "rosenbergs-gladiator-frog",
+    "group": "amphibian",
+    "emoji": "🐸",
+    "scientific": "Boana rosenbergi",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Rosenberg's Gladiator Frog",
+      "es": "Rana gladiadora"
+    },
+    "summary": {
+      "en": "A big brown tree frog. Males build little mud 'swimming pools' at the edge of streams for their eggs, and fight to defend them.",
+      "es": "Una rana de árbol café y grande. Los machos construyen 'piscinitas' de barro a la orilla de las quebradas para sus huevos, y pelean para defenderlas."
+    },
+    "where": {
+      "en": "Streams and swamps in the South Pacific lowlands, like around Osa and Golfito.",
+      "es": "Quebradas y pantanos de las tierras bajas del Pacífico Sur, como en Osa y Golfito."
+    },
+    "threats": {
+      "en": "It isn't in danger, but it needs muddy stream banks.",
+      "es": "No está en peligro, pero necesita orillas de quebradas con barro."
+    },
+    "help": {
+      "en": [
+        "Keep stream banks natural.",
+        "Never collect frogs.",
+        "Watch frogs at night quietly."
+      ],
+      "es": [
+        "Mantén naturales las orillas de las quebradas.",
+        "Nunca recolectes ranas.",
+        "Observa las ranas de noche en silencio."
+      ]
+    },
+    "funFact": {
+      "en": "Males have a sharp spine on each thumb that they use like a sword when fighting, which is why they're called gladiators.",
+      "es": "Los machos tienen una espina en cada pulgar que usan como espada cuando pelean; por eso les dicen gladiadores."
+    },
+    "wiki": "Rosenberg's_treefrog"
+  },
+  {
+    "id": "drab-tree-frog",
+    "group": "amphibian",
+    "emoji": "🐸",
+    "scientific": "Smilisca sordida",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Drab Tree Frog",
+      "es": "Rana arborícola parda"
+    },
+    "summary": {
+      "en": "A gray-brown tree frog with blue spots on its sides. It lives along rocky streams and calls with short chirps.",
+      "es": "Una rana de árbol gris café con manchas azules en los costados. Vive a lo largo de quebradas rocosas y canta con chirridos cortos."
+    },
+    "where": {
+      "en": "Streams and rivers from the lowlands to the middle mountains, on both sides of the country.",
+      "es": "Quebradas y ríos desde las tierras bajas hasta las montañas medias, en ambos lados del país."
+    },
+    "threats": {
+      "en": "It isn't in danger, but polluted rivers hurt it.",
+      "es": "No está en peligro, pero los ríos contaminados la afectan."
+    },
+    "help": {
+      "en": [
+        "Keep rivers clean.",
+        "Protect trees along streams.",
+        "Never collect frogs."
+      ],
+      "es": [
+        "Mantén los ríos limpios.",
+        "Protege los árboles a la orilla de las quebradas.",
+        "Nunca recolectes ranas."
+      ]
+    },
+    "funFact": {
+      "en": "Its name 'sordida' means dull, but the blue spots hidden on its sides are a nice surprise.",
+      "es": "Su nombre 'sordida' significa apagada, pero las manchas azules escondidas en sus costados son una linda sorpresa."
+    },
+    "wiki": "Smilisca_sordida"
+  },
+  {
+    "id": "emerald-glass-frog",
+    "group": "amphibian",
+    "emoji": "🐸",
+    "scientific": "Espadarana prosoblepon",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Emerald Glass Frog",
+      "es": "Rana de vidrio esmeralda"
+    },
+    "summary": {
+      "en": "A bright green frog with see-through skin on its belly, so you can see its heart beating! It lives on leaves over streams.",
+      "es": "¡Una rana verde brillante con la piel de la panza transparente, así que se le ve el corazón latir! Vive en hojas sobre las quebradas."
+    },
+    "where": {
+      "en": "Forest streams from the lowlands to the middle mountains, on both sides of the country.",
+      "es": "Quebradas de bosque desde las tierras bajas hasta las montañas medias, en ambos lados del país."
+    },
+    "threats": {
+      "en": "It isn't in danger, but it needs clean, shady streams.",
+      "es": "No está en peligro, pero necesita quebradas limpias y con sombra."
+    },
+    "help": {
+      "en": [
+        "Protect forest along streams.",
+        "Keep rivers clean.",
+        "Never collect frogs."
+      ],
+      "es": [
+        "Protege el bosque a la orilla de las quebradas.",
+        "Mantén los ríos limpios.",
+        "Nunca recolectes ranas."
+      ]
+    },
+    "funFact": {
+      "en": "Males wrestle upside-down on leaves to defend their spot, and have a little spine on each arm.",
+      "es": "Los machos luchan de cabeza en las hojas para defender su lugar, y tienen una espinita en cada brazo."
+    },
+    "wiki": "Espadarana_prosoblepon"
+  },
+  {
+    "id": "pygmy-rain-frog",
+    "group": "amphibian",
+    "emoji": "🐸",
+    "scientific": "Pristimantis ridens",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Pygmy Rain Frog",
+      "es": "Ranita de lluvia pigmea"
+    },
+    "summary": {
+      "en": "A teeny-tiny frog, smaller than your fingernail, that calls with a high 'tink' from leaves in the forest.",
+      "es": "Una ranita diminuta, más pequeña que tu uña, que canta con un agudo 'tin' desde las hojas del bosque."
+    },
+    "where": {
+      "en": "Wet lowland and foothill forests on the Caribbean side and the South Pacific.",
+      "es": "Bosques húmedos de tierras bajas y faldas de montaña del Caribe y el Pacífico Sur."
+    },
+    "threats": {
+      "en": "It isn't in danger, but it needs forest.",
+      "es": "No está en peligro, pero necesita bosque."
+    },
+    "help": {
+      "en": [
+        "Protect forests.",
+        "Look closely at leaves on night walks.",
+        "Never collect frogs."
+      ],
+      "es": [
+        "Protege los bosques.",
+        "Mira de cerca las hojas en caminatas nocturnas.",
+        "Nunca recolectes ranas."
+      ]
+    },
+    "funFact": {
+      "en": "Its eggs hatch into froglets so small they could sit on a grain of rice.",
+      "es": "Sus huevos se convierten en ranitas tan pequeñas que cabrían sobre un grano de arroz."
+    },
+    "wiki": "Pristimantis_ridens"
+  },
+  {
+    "id": "milk-frog",
+    "group": "amphibian",
+    "emoji": "🐸",
+    "scientific": "Trachycephalus macrotis",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Milk Frog",
+      "es": "Rana lechera"
+    },
+    "summary": {
+      "en": "A big tree frog with brown bands and gold eyes with a black cross. If grabbed, it oozes sticky white 'milk' from its skin.",
+      "es": "Una rana de árbol grande con bandas cafés y ojos dorados con una cruz negra. Si la agarran, suelta una 'leche' blanca y pegajosa de su piel."
+    },
+    "where": {
+      "en": "Lowland forests and farms, especially on the Caribbean side and South Pacific.",
+      "es": "Bosques bajos y fincas, sobre todo en el Caribe y el Pacífico Sur."
+    },
+    "threats": {
+      "en": "It isn't in danger.",
+      "es": "No está en peligro."
+    },
+    "help": {
+      "en": [
+        "Don't handle milk frogs: the 'milk' can sting your eyes.",
+        "Wash your hands after touching any frog.",
+        "Never collect frogs."
+      ],
+      "es": [
+        "No manipules ranas lecheras: la 'leche' puede arderte en los ojos.",
+        "Lávate las manos después de tocar cualquier rana.",
+        "Nunca recolectes ranas."
+      ]
+    },
+    "funFact": {
+      "en": "The sticky milk can glue a predator's mouth shut for a moment, giving the frog time to escape.",
+      "es": "La leche pegajosa puede pegar la boca de un depredador por un momento, dándole tiempo a la rana para escapar."
+    },
+    "wiki": "Trachycephalus_macrotis"
+  },
+  {
+    "id": "canal-zone-tree-frog",
+    "group": "amphibian",
+    "emoji": "🐸",
+    "scientific": "Boana rufitela",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Red-webbed Tree Frog",
+      "es": "Rana de membranas rojas"
+    },
+    "summary": {
+      "en": "A bright green tree frog with red webbing between its toes. It lives in swamps of the Caribbean lowlands.",
+      "es": "Una rana de árbol verde brillante con membranas rojas entre los dedos. Vive en pantanos de las tierras bajas del Caribe."
+    },
+    "where": {
+      "en": "Swamps and ponds in the Caribbean lowlands and northern plains, like Tortuguero.",
+      "es": "Pantanos y lagunas de las tierras bajas del Caribe y las llanuras del norte, como Tortuguero."
+    },
+    "threats": {
+      "en": "It isn't in danger, but swamps are drained for farms.",
+      "es": "No está en peligro, pero los pantanos se drenan para cultivos."
+    },
+    "help": {
+      "en": [
+        "Protect swamps and wetlands.",
+        "Avoid pesticides near water.",
+        "Never collect frogs."
+      ],
+      "es": [
+        "Protege los pantanos y humedales.",
+        "Evita los plaguicidas cerca del agua.",
+        "Nunca recolectes ranas."
+      ]
+    },
+    "funFact": {
+      "en": "Its English name 'Canal Zone' comes from the Panama Canal, where it was first studied.",
+      "es": "Su otro nombre en inglés, 'Canal Zone', viene del Canal de Panamá, donde se estudió por primera vez."
+    },
+    "wiki": "Boana_rufitela"
+  },
+  {
+    "id": "common-tink-frog",
+    "group": "amphibian",
+    "emoji": "🐸",
+    "scientific": "Diasporus diastema",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Common Tink Frog",
+      "es": "Rana campanita"
+    },
+    "summary": {
+      "en": "A tiny frog you hear much more than you see. Its 'tink! tink!' sounds like drops falling into a glass.",
+      "es": "Una ranita que se oye mucho más de lo que se ve. Su '¡tin! ¡tin!' suena como gotas cayendo en un vaso."
+    },
+    "where": {
+      "en": "Wet forests and gardens from the lowlands to the mountains, on both sides of the country.",
+      "es": "Bosques húmedos y jardines desde las tierras bajas hasta las montañas, en ambos lados del país."
+    },
+    "threats": {
+      "en": "It isn't in danger.",
+      "es": "No está en peligro."
+    },
+    "help": {
+      "en": [
+        "Keep bromeliads and leafy plants in gardens.",
+        "Avoid pesticides.",
+        "Listen for it on rainy nights."
+      ],
+      "es": [
+        "Conserva bromelias y plantas frondosas en los jardines.",
+        "Evita los plaguicidas.",
+        "Escúchala en noches lluviosas."
+      ]
+    },
+    "funFact": {
+      "en": "It's the tiny bell-like sound of the forest night that many visitors think is a bird or an insect.",
+      "es": "Es el sonidito de campana de la noche en el bosque que muchos visitantes creen que es un ave o un insecto."
+    },
+    "wiki": "Diasporus_diastema"
+  },
+  {
+    "id": "tungara-frog",
+    "group": "amphibian",
+    "emoji": "🐸",
+    "scientific": "Engystomops pustulosus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Túngara Frog",
+      "es": "Rana túngara"
+    },
+    "summary": {
+      "en": "A small, warty frog whose call sounds like a laser 'pew' followed by 'chuck' sounds. It whips up foam nests in puddles.",
+      "es": "Una ranita con verrugas cuyo canto suena como un rayo láser 'piu' seguido de 'chuc'. Bate nidos de espuma en los charcos."
+    },
+    "where": {
+      "en": "Puddles, ditches and ponds in the lowlands, especially in Guanacaste and the Pacific.",
+      "es": "Charcos, zanjas y lagunitas de las tierras bajas, sobre todo en Guanacaste y el Pacífico."
+    },
+    "threats": {
+      "en": "It isn't in danger. It even breeds in tire tracks!",
+      "es": "No está en peligro. ¡Incluso se reproduce en las huellas de las llantas!"
+    },
+    "help": {
+      "en": [
+        "Leave rain puddles alone in the rainy season.",
+        "Avoid pesticides.",
+        "Listen for its chorus after rain."
+      ],
+      "es": [
+        "Deja tranquilos los charcos de lluvia en el invierno.",
+        "Evita los plaguicidas.",
+        "Escucha su coro después de la lluvia."
+      ]
+    },
+    "funFact": {
+      "en": "Adding 'chucks' to its call attracts more females, but also frog-eating bats that listen for it!",
+      "es": "Agregar 'chucs' a su canto atrae a más hembras, pero también a los murciélagos que comen ranas y lo escuchan."
+    },
+    "wiki": "Túngara_frog"
+  },
+  {
+    "id": "mosquito-coast-tree-frog",
+    "group": "amphibian",
+    "emoji": "🐸",
+    "scientific": "Smilisca manisorum",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Mosquito Coast Tree Frog",
+      "es": "Rana arborícola de la Mosquitia"
+    },
+    "summary": {
+      "en": "A brown tree frog with a dark mask, very much like the masked tree frog. It's common around houses and gardens.",
+      "es": "Una rana de árbol café con un antifaz oscuro, muy parecida a la rana enmascarada. Es común alrededor de casas y jardines."
+    },
+    "where": {
+      "en": "Lowlands of the Caribbean coast and northern plains.",
+      "es": "Tierras bajas de la costa caribe y las llanuras del norte."
+    },
+    "threats": {
+      "en": "It isn't in danger.",
+      "es": "No está en peligro."
+    },
+    "help": {
+      "en": [
+        "Keep garden ponds free of chemicals.",
+        "Avoid pesticides.",
+        "Watch frogs gently at night."
+      ],
+      "es": [
+        "Mantén los estanques del jardín sin químicos.",
+        "Evita los plaguicidas.",
+        "Observa las ranas con cuidado de noche."
+      ]
+    },
+    "funFact": {
+      "en": "Scientists separated it from its look-alike cousin, the Mexican tree frog, only in recent years.",
+      "es": "Los científicos la separaron de su prima parecida, la rana arborícola mexicana, apenas en los últimos años."
+    },
+    "wiki": "Smilisca_manisorum"
+  },
+  {
+    "id": "atlantic-broad-headed-rain-frog",
+    "group": "amphibian",
+    "emoji": "🐸",
+    "scientific": "Craugastor megacephalus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Atlantic Broad-headed Rain Frog",
+      "es": "Rana cabezona"
+    },
+    "summary": {
+      "en": "A brown forest-floor frog with a big wide head. It blends in perfectly with dead leaves.",
+      "es": "Una rana café del suelo del bosque con una cabeza grande y ancha. Se camufla perfecto con las hojas secas."
+    },
+    "where": {
+      "en": "Wet forests on the Caribbean side, from the lowlands to the foothills.",
+      "es": "Bosques húmedos del lado caribe, desde las tierras bajas hasta las faldas de montaña."
+    },
+    "threats": {
+      "en": "It isn't in danger, but it needs leaf litter in forests.",
+      "es": "No está en peligro, pero necesita hojarasca en los bosques."
+    },
+    "help": {
+      "en": [
+        "Leave dead leaves on forest floors and gardens.",
+        "Watch your step on trails.",
+        "Never collect frogs."
+      ],
+      "es": [
+        "Deja las hojas secas en el suelo de bosques y jardines.",
+        "Fíjate dónde pisas en los senderos.",
+        "Nunca recolectes ranas."
+      ]
+    },
+    "funFact": {
+      "en": "Like other rain frogs, it skips the tadpole stage: tiny frogs hatch right out of the eggs.",
+      "es": "Como otras ranas de lluvia, se salta la etapa de renacuajo: ranitas salen directo de los huevos."
+    },
+    "wiki": "Craugastor_megacephalus"
+  },
+  {
+    "id": "vaillants-frog",
+    "group": "amphibian",
+    "emoji": "🐸",
+    "scientific": "Lithobates vaillanti",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Vaillant's Frog",
+      "es": "Rana de Vaillant"
+    },
+    "summary": {
+      "en": "A big green-and-brown frog that floats in ponds with just its eyes above the water, waiting for prey.",
+      "es": "Una rana grande verde y café que flota en las lagunas con solo los ojos fuera del agua, esperando su presa."
+    },
+    "where": {
+      "en": "Ponds, swamps and slow rivers in the lowlands on both coasts, like Tortuguero and Caño Negro.",
+      "es": "Lagunas, pantanos y ríos lentos de las tierras bajas en ambas costas, como Tortuguero y Caño Negro."
+    },
+    "threats": {
+      "en": "It isn't in danger, but it needs clean ponds and swamps.",
+      "es": "No está en peligro, pero necesita lagunas y pantanos limpios."
+    },
+    "help": {
+      "en": [
+        "Keep wetlands clean.",
+        "Don't throw trash in ponds.",
+        "Never collect frogs."
+      ],
+      "es": [
+        "Mantén los humedales limpios.",
+        "No tires basura en las lagunas.",
+        "Nunca recolectes ranas."
+      ]
+    },
+    "funFact": {
+      "en": "It's big enough to eat small fish, other frogs and even baby birds that fall in the water.",
+      "es": "Es tan grande que come peces pequeños, otras ranas y hasta pichones que caen al agua."
+    },
+    "wiki": "Vaillant's_frog"
+  },
+  {
+    "id": "yellow-tree-frog",
+    "group": "amphibian",
+    "emoji": "🐸",
+    "scientific": "Dendropsophus microcephalus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Yellow Tree Frog",
+      "es": "Ranita amarilla"
+    },
+    "summary": {
+      "en": "A tiny yellow tree frog with a small head. Males call with a fast 'creek-eek-eek' from grass around ponds.",
+      "es": "Una ranita de árbol amarilla con la cabeza pequeña. Los machos cantan un rápido 'criic-iic-iic' desde el zacate alrededor de las lagunas."
+    },
+    "where": {
+      "en": "Ponds, marshes and flooded pastures in the lowlands on both sides of the country.",
+      "es": "Lagunas, pantanos y potreros inundados de las tierras bajas en ambos lados del país."
+    },
+    "threats": {
+      "en": "It isn't in danger. It even lives in pastures and farm ponds.",
+      "es": "No está en peligro. Incluso vive en potreros y lagunas de fincas."
+    },
+    "help": {
+      "en": [
+        "Keep farm ponds free of chemicals.",
+        "Leave grass around ponds.",
+        "Listen for it on rainy nights."
+      ],
+      "es": [
+        "Mantén las lagunas de las fincas sin químicos.",
+        "Deja el zacate alrededor de las lagunas.",
+        "Escúchala en noches lluviosas."
+      ]
+    },
+    "funFact": {
+      "en": "By day it's yellowish-tan, and at night it turns bright yellow.",
+      "es": "De día es café amarillento, y de noche se vuelve amarillo brillante."
+    },
+    "wiki": "Dendropsophus_microcephalus"
+  },
+  {
+    "id": "mexican-tree-frog",
+    "group": "amphibian",
+    "emoji": "🐸",
+    "scientific": "Smilisca baudinii",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Mexican Tree Frog",
+      "es": "Rana arborícola mexicana"
+    },
+    "summary": {
+      "en": "A big tree frog with a dark mask and spots, very common in dry areas. It can even live in towns.",
+      "es": "Una rana de árbol grande con antifaz oscuro y manchas, muy común en zonas secas. Puede vivir hasta en los pueblos."
+    },
+    "where": {
+      "en": "Dry and wet lowlands of the Pacific, especially Guanacaste, and the Central Valley.",
+      "es": "Tierras bajas secas y húmedas del Pacífico, sobre todo Guanacaste, y el Valle Central."
+    },
+    "threats": {
+      "en": "It isn't in danger.",
+      "es": "No está en peligro."
+    },
+    "help": {
+      "en": [
+        "Keep garden water clean.",
+        "Avoid pesticides.",
+        "Let frogs live in your garden: they eat mosquitoes and bugs."
+      ],
+      "es": [
+        "Mantén limpia el agua del jardín.",
+        "Evita los plaguicidas.",
+        "Deja que las ranas vivan en tu jardín: comen zancudos y bichos."
+      ]
+    },
+    "funFact": {
+      "en": "In the dry season it hides in tree holes and covers itself in slime to keep from drying out.",
+      "es": "En la época seca se esconde en huecos de árboles y se cubre de baba para no secarse."
+    },
+    "wiki": "Smilisca_baudinii"
+  },
+  {
+    "id": "boulengers-snouted-tree-frog",
+    "group": "amphibian",
+    "emoji": "🐸",
+    "scientific": "Scinax boulengeri",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Boulenger's Snouted Tree Frog",
+      "es": "Rana hocicuda de Boulenger"
+    },
+    "summary": {
+      "en": "A mottled brown tree frog with a long pointy snout. It looks like tree bark when it rests on a trunk.",
+      "es": "Una rana de árbol café manchada con el hocico largo y puntiagudo. Parece corteza cuando descansa en un tronco."
+    },
+    "where": {
+      "en": "Lowland forests and swamps on the Caribbean side and the South Pacific.",
+      "es": "Bosques bajos y pantanos del Caribe y el Pacífico Sur."
+    },
+    "threats": {
+      "en": "It isn't in danger.",
+      "es": "No está en peligro."
+    },
+    "help": {
+      "en": [
+        "Protect lowland swamps.",
+        "Avoid pesticides.",
+        "Never collect frogs."
+      ],
+      "es": [
+        "Protege los pantanos de tierras bajas.",
+        "Evita los plaguicidas.",
+        "Nunca recolectes ranas."
+      ]
+    },
+    "funFact": {
+      "en": "Its call sounds like a quick snore: 'snrrk, snrrk'.",
+      "es": "Su canto suena como un ronquido rápido: 'snrrk, snrrk'."
+    },
+    "wiki": "Scinax_boulengeri"
+  },
+  {
+    "id": "stejnegers-rain-frog",
+    "group": "amphibian",
+    "emoji": "🐸",
+    "scientific": "Craugastor stejnegerianus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Stejneger's Rain Frog",
+      "es": "Ranita de Stejneger"
+    },
+    "summary": {
+      "en": "A tiny brown frog of the Pacific forest floor. It hops among dry leaves and is very hard to spot.",
+      "es": "Una ranita café del suelo del bosque del Pacífico. Brinca entre las hojas secas y es muy difícil de ver."
+    },
+    "where": {
+      "en": "Forests on the Pacific slope, from Guanacaste to the South Pacific.",
+      "es": "Bosques de la vertiente pacífica, desde Guanacaste hasta el Pacífico Sur."
+    },
+    "threats": {
+      "en": "It isn't in danger.",
+      "es": "No está en peligro."
+    },
+    "help": {
+      "en": [
+        "Leave leaf litter in forests and gardens.",
+        "Watch your step on trails.",
+        "Never collect frogs."
+      ],
+      "es": [
+        "Deja la hojarasca en bosques y jardines.",
+        "Fíjate dónde pisas en los senderos.",
+        "Nunca recolectes ranas."
+      ]
+    },
+    "funFact": {
+      "en": "It lays its eggs on land, and the froglets hatch already shaped like tiny frogs.",
+      "es": "Pone sus huevos en tierra, y las crías nacen ya con forma de ranitas."
+    },
+    "wiki": "Craugastor_stejnegerianus"
+  },
+  {
+    "id": "wet-forest-toad",
+    "group": "amphibian",
+    "emoji": "🐸",
+    "scientific": "Incilius melanochlorus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Wet Forest Toad",
+      "es": "Sapo de bosque húmedo"
+    },
+    "summary": {
+      "en": "A dark brown toad with sharp ridges on its head. It walks slowly on the forest floor at night.",
+      "es": "Un sapo café oscuro con crestas marcadas en la cabeza. Camina despacio por el suelo del bosque de noche."
+    },
+    "where": {
+      "en": "Wet forests on the Caribbean slope, from the lowlands to the middle mountains.",
+      "es": "Bosques húmedos de la vertiente caribe, desde las tierras bajas hasta las montañas medias."
+    },
+    "threats": {
+      "en": "It isn't in danger, but it needs wet forest.",
+      "es": "No está en peligro, pero necesita bosque húmedo."
+    },
+    "help": {
+      "en": [
+        "Protect wet forests.",
+        "Keep dogs away from toads.",
+        "Never collect toads."
+      ],
+      "es": [
+        "Protege los bosques húmedos.",
+        "Mantén a los perros lejos de los sapos.",
+        "Nunca recolectes sapos."
+      ]
+    },
+    "funFact": {
+      "en": "It lives only in Costa Rica and nearby areas of Nicaragua and Panama.",
+      "es": "Vive solo en Costa Rica y zonas cercanas de Nicaragua y Panamá."
+    },
+    "wiki": "Incilius_melanochlorus"
   },
   {
     "id": "reventazon-shadowdamsel",
@@ -15402,7146 +22542,6 @@ window.ANIMALS = [
       "cardOk": true,
       "inCostaRica": true
     }
-  },
-  {
-    "id": "galapagos-fur-seal",
-    "group": "mammal",
-    "emoji": "🦭",
-    "scientific": "Arctocephalus galapagoensis",
-    "status": "EN",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Galápagos Fur Seal",
-      "es": "Lobo fino de Galápagos"
-    },
-    "summary": {
-      "en": "The smallest fur seal in the world. It lives on the Galápagos Islands, but once in a while a tired young seal swims all the way to Costa Rica's Pacific beaches.",
-      "es": "El lobo fino más pequeño del mundo. Vive en las islas Galápagos, pero de vez en cuando un lobito joven y cansado nada hasta las playas del Pacífico de Costa Rica."
-    },
-    "where": {
-      "en": "A rare visitor to the Pacific coast and Isla del Coco. Its home is the Galápagos Islands of Ecuador.",
-      "es": "Un visitante raro de la costa pacífica y la Isla del Coco. Su hogar son las islas Galápagos, en Ecuador."
-    },
-    "threats": {
-      "en": "El Niño years warm the ocean and leave less fish to eat, so many pups starve. Fishing nets, plastic and dogs on beaches also hurt them.",
-      "es": "Los años de El Niño calientan el mar y dejan menos peces para comer, así que muchas crías pasan hambre. Las redes de pesca, el plástico y los perros en las playas también les hacen daño."
-    },
-    "help": {
-      "en": [
-        "If you see a seal resting on a beach, stay far away and keep dogs on a leash.",
-        "Call SINAC or MINAE so experts can check on it.",
-        "Never take plastic to the beach that could end up in the sea."
-      ],
-      "es": [
-        "Si ves un lobo marino descansando en la playa, mantente lejos y mantén a los perros con correa.",
-        "Llama al SINAC o al MINAE para que expertos lo revisen.",
-        "No lleves a la playa plásticos que puedan terminar en el mar."
-      ]
-    },
-    "funFact": {
-      "en": "Fur seals have tiny ear flaps, unlike true seals, and can walk on land by turning their back flippers forward.",
-      "es": "Los lobos finos tienen orejitas pequeñas, a diferencia de las focas verdaderas, y pueden caminar en tierra girando sus aletas traseras hacia adelante."
-    },
-    "wiki": "Galápagos_fur_seal"
-  },
-  {
-    "id": "common-raccoon",
-    "group": "mammal",
-    "emoji": "🦝",
-    "scientific": "Procyon lotor",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Common Raccoon",
-      "es": "Mapache"
-    },
-    "summary": {
-      "en": "A clever masked mammal with a ringed tail and nimble front paws that feel food almost like hands.",
-      "es": "Un mamífero astuto con antifaz, cola de anillos y patas delanteras muy hábiles que tocan la comida casi como manos."
-    },
-    "where": {
-      "en": "All over Costa Rica: beaches, mangroves, rivers, farms and towns, especially in the lowlands.",
-      "es": "En todo Costa Rica: playas, manglares, ríos, fincas y pueblos, sobre todo en las tierras bajas."
-    },
-    "threats": {
-      "en": "It isn't in danger, but raccoons that eat human food get sick, fight, and get hit by cars.",
-      "es": "No está en peligro, pero los mapaches que comen comida humana se enferman, pelean y son atropellados."
-    },
-    "help": {
-      "en": [
-        "Never feed raccoons, even at the beach or in a hotel.",
-        "Close trash cans tightly.",
-        "Drive slowly near beaches and rivers at night."
-      ],
-      "es": [
-        "Nunca alimentes a los mapaches, ni en la playa ni en un hotel.",
-        "Cierra bien los basureros.",
-        "Maneja despacio cerca de playas y ríos de noche."
-      ]
-    },
-    "funFact": {
-      "en": "Raccoons often dip their food in water. Scientists think wet paws help them feel the food better.",
-      "es": "Los mapaches a menudo mojan la comida en agua. Los científicos creen que las patas mojadas les ayudan a sentirla mejor."
-    },
-    "wiki": "Raccoon"
-  },
-  {
-    "id": "proboscis-bat",
-    "group": "mammal",
-    "emoji": "🦇",
-    "scientific": "Rhynchonycteris naso",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Proboscis Bat",
-      "es": "Murciélago narigón"
-    },
-    "summary": {
-      "en": "A tiny bat with a long pointy nose. In the daytime, small groups rest in a neat line on tree trunks over rivers.",
-      "es": "Un murciélago diminuto con una nariz larga y puntiaguda. De día, grupitos descansan en fila sobre troncos encima de los ríos."
-    },
-    "where": {
-      "en": "Rivers, canals and lagoons in the lowlands, like Tortuguero, Caño Negro and the Sarapiquí River.",
-      "es": "Ríos, canales y lagunas de las tierras bajas, como Tortuguero, Caño Negro y el río Sarapiquí."
-    },
-    "threats": {
-      "en": "It's common, but it needs riverside trees. Cutting forest along rivers and polluting the water hurts it.",
-      "es": "Es común, pero necesita árboles a la orilla de los ríos. Cortar el bosque ribereño y contaminar el agua lo afecta."
-    },
-    "help": {
-      "en": [
-        "On a boat tour, look but don't touch the bats on the trunks.",
-        "Keep the trees along rivers standing.",
-        "Never throw trash in rivers."
-      ],
-      "es": [
-        "En un tour en bote, míralos pero no toques los murciélagos de los troncos.",
-        "Protege los árboles a la orilla de los ríos.",
-        "Nunca tires basura a los ríos."
-      ]
-    },
-    "funFact": {
-      "en": "Their fur is gray and mottled like lichen, so a line of them on a tree looks like part of the bark.",
-      "es": "Su pelaje es gris y manchado como líquenes, así que una fila de ellos en un tronco parece parte de la corteza."
-    },
-    "wiki": "Proboscis_bat"
-  },
-  {
-    "id": "red-tailed-squirrel",
-    "group": "mammal",
-    "emoji": "🐿️",
-    "scientific": "Sciurus granatensis",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Red-tailed Squirrel",
-      "es": "Ardilla de cola roja"
-    },
-    "summary": {
-      "en": "A lively tree squirrel with a bushy reddish tail. It cracks hard palm nuts with its strong teeth.",
-      "es": "Una ardilla de árbol muy activa, con una cola esponjada rojiza. Rompe nueces duras de palma con sus fuertes dientes."
-    },
-    "where": {
-      "en": "Forests, gardens and parks in much of the country, from the lowlands up into the mountains.",
-      "es": "Bosques, jardines y parques en gran parte del país, desde las tierras bajas hasta las montañas."
-    },
-    "threats": {
-      "en": "It's common. Losing forest and being fed by people are the main problems.",
-      "es": "Es común. La pérdida de bosque y que la gente la alimente son los principales problemas."
-    },
-    "help": {
-      "en": [
-        "Don't feed squirrels: human food makes them sick.",
-        "Plant native fruit and nut trees.",
-        "Keep cats indoors."
-      ],
-      "es": [
-        "No alimentes a las ardillas: la comida humana las enferma.",
-        "Siembra árboles nativos de frutas y semillas.",
-        "Mantén a los gatos dentro de la casa."
-      ]
-    },
-    "funFact": {
-      "en": "Squirrels bury seeds and forget some of them, which helps plant new trees in the forest.",
-      "es": "Las ardillas entierran semillas y olvidan algunas, lo que ayuda a sembrar árboles nuevos en el bosque."
-    },
-    "wiki": "Red-tailed_squirrel"
-  },
-  {
-    "id": "common-opossum",
-    "group": "mammal",
-    "emoji": "🐾",
-    "scientific": "Didelphis marsupialis",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Common Opossum",
-      "es": "Zorro pelón"
-    },
-    "summary": {
-      "en": "A marsupial, like a kangaroo: the babies grow in their mom's pouch. Later they ride on her back.",
-      "es": "Un marsupial, como el canguro: las crías crecen en la bolsa de su mamá. Después viajan en su espalda."
-    },
-    "where": {
-      "en": "Almost everywhere: forests, farms, gardens and even cities, all over Costa Rica.",
-      "es": "Casi en todas partes: bosques, fincas, jardines y hasta ciudades, en todo Costa Rica."
-    },
-    "threats": {
-      "en": "It's common, but many are hit by cars or killed by people who think they're dangerous. They're harmless and helpful.",
-      "es": "Es común, pero muchos son atropellados o matados por gente que cree que son peligrosos. Son inofensivos y útiles."
-    },
-    "help": {
-      "en": [
-        "If you see one, leave it alone: it will go away by itself.",
-        "Drive slowly at night.",
-        "Tell your family that zorros pelones eat insects, snails and even snakes."
-      ],
-      "es": [
-        "Si ves uno, déjalo tranquilo: se irá solo.",
-        "Maneja despacio de noche.",
-        "Cuéntale a tu familia que los zorros pelones comen insectos, caracoles y hasta serpientes."
-      ]
-    },
-    "funFact": {
-      "en": "Opossums are the only marsupials in Costa Rica, and they have 50 teeth, more than any other land mammal here.",
-      "es": "Los zorros pelones y sus parientes son los únicos marsupiales de Costa Rica, y tienen 50 dientes, más que cualquier otro mamífero terrestre de aquí."
-    },
-    "wiki": "Common_opossum"
-  },
-  {
-    "id": "derbys-woolly-opossum",
-    "group": "mammal",
-    "emoji": "🐾",
-    "scientific": "Caluromys derbianus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Derby's Woolly Opossum",
-      "es": "Zorro de balsa"
-    },
-    "summary": {
-      "en": "A soft, woolly opossum that lives up in the trees and loves fruit and flower nectar. It comes out only at night.",
-      "es": "Un zorrillo de pelo suave y lanudo que vive en los árboles y ama las frutas y el néctar de las flores. Solo sale de noche."
-    },
-    "where": {
-      "en": "Forests from the lowlands to the middle mountains, on both the Caribbean and Pacific sides.",
-      "es": "Bosques desde las tierras bajas hasta las montañas medias, en el Caribe y en el Pacífico."
-    },
-    "threats": {
-      "en": "It's still common, but it needs connected treetops. Cutting forest and power lines are dangers.",
-      "es": "Todavía es común, pero necesita copas de árboles conectadas. La tala de bosques y los cables eléctricos son peligros."
-    },
-    "help": {
-      "en": [
-        "Support wildlife bridges over roads.",
-        "Plant native flowering trees like balsa.",
-        "Keep cats and dogs inside at night."
-      ],
-      "es": [
-        "Apoya los puentes para fauna sobre las carreteras.",
-        "Siembra árboles nativos con flores, como la balsa.",
-        "Mantén a gatos y perros dentro de noche."
-      ]
-    },
-    "funFact": {
-      "en": "Its Spanish name comes from the balsa tree: it visits balsa flowers at night to drink their nectar, helping pollinate them.",
-      "es": "Su nombre viene del árbol de balsa: visita sus flores de noche para tomar néctar y así ayuda a polinizarlas."
-    },
-    "wiki": "Derby's_woolly_opossum"
-  },
-  {
-    "id": "greater-sac-winged-bat",
-    "group": "mammal",
-    "emoji": "🦇",
-    "scientific": "Saccopteryx bilineata",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Greater Sac-winged Bat",
-      "es": "Murciélago rayado mayor"
-    },
-    "summary": {
-      "en": "A black bat with two wavy white stripes on its back. Males have little pockets on their wings that hold a special perfume.",
-      "es": "Un murciélago negro con dos rayas blancas onduladas en la espalda. Los machos tienen bolsitas en las alas donde guardan un perfume especial."
-    },
-    "where": {
-      "en": "Lowland forests on both coasts. It often roosts on big tree trunks and on the walls of buildings.",
-      "es": "Bosques de tierras bajas en ambas costas. A menudo descansa en troncos grandes y en paredes de edificios."
-    },
-    "threats": {
-      "en": "It's common. Cutting big old trees takes away its resting places.",
-      "es": "Es común. Cortar árboles grandes y viejos le quita sus lugares de descanso."
-    },
-    "help": {
-      "en": [
-        "Leave bats roosting on walls in peace: they eat lots of insects.",
-        "Protect big old trees.",
-        "Never knock bats down or touch them."
-      ],
-      "es": [
-        "Deja en paz a los murciélagos que descansan en paredes: comen muchos insectos.",
-        "Protege los árboles grandes y viejos.",
-        "Nunca bajes ni toques a los murciélagos."
-      ]
-    },
-    "funFact": {
-      "en": "Baby sac-winged bats practice 'babbling' like human babies, mixing sounds as they learn to sing like adults.",
-      "es": "Las crías de este murciélago practican 'balbuceos' como los bebés humanos, mezclando sonidos mientras aprenden a cantar como adultos."
-    },
-    "wiki": "Greater_sac-winged_bat"
-  },
-  {
-    "id": "coyote",
-    "group": "mammal",
-    "emoji": "🐺",
-    "scientific": "Canis latrans",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Coyote",
-      "es": "Coyote"
-    },
-    "summary": {
-      "en": "A wild relative of dogs, with big ears and a bushy tail. It howls and yips, especially at night.",
-      "es": "Un pariente salvaje de los perros, con orejas grandes y cola esponjada. Aúlla y ladra, sobre todo de noche."
-    },
-    "where": {
-      "en": "Open areas, farms and dry forest, especially in Guanacaste, the Central Valley and the highlands. It has spread south as forests were cleared.",
-      "es": "Áreas abiertas, fincas y bosque seco, sobre todo en Guanacaste, el Valle Central y las tierras altas. Se ha extendido hacia el sur conforme se talaron bosques."
-    },
-    "threats": {
-      "en": "It isn't in danger. Coyotes are sometimes hunted because people worry about chickens or calves.",
-      "es": "No está en peligro. A veces los cazan porque la gente se preocupa por sus gallinas o terneros."
-    },
-    "help": {
-      "en": [
-        "Keep chickens in a closed coop at night.",
-        "Never feed coyotes.",
-        "Don't leave pet food outside."
-      ],
-      "es": [
-        "Guarda las gallinas en un gallinero cerrado de noche.",
-        "Nunca alimentes a los coyotes.",
-        "No dejes comida de mascotas afuera."
-      ]
-    },
-    "funFact": {
-      "en": "Coyotes arrived in Costa Rica only in the last century. Now they live in almost every part of the country.",
-      "es": "Los coyotes llegaron a Costa Rica apenas el siglo pasado. Ahora viven en casi todo el país."
-    },
-    "wiki": "Coyote"
-  },
-  {
-    "id": "northern-ghost-bat",
-    "group": "mammal",
-    "emoji": "🦇",
-    "scientific": "Diclidurus albus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Northern Ghost Bat",
-      "es": "Murciélago blanco norteño"
-    },
-    "summary": {
-      "en": "A completely white bat, like a little ghost! It hunts insects high in the sky at night.",
-      "es": "¡Un murciélago completamente blanco, como un fantasmita! Caza insectos muy alto en el cielo de noche."
-    },
-    "where": {
-      "en": "Lowland forests and coconut palms, mostly on the Pacific and Caribbean coasts. It often hides under palm leaves.",
-      "es": "Bosques de tierras bajas y palmas de coco, sobre todo en las costas pacífica y caribeña. Se esconde debajo de las hojas de palma."
-    },
-    "threats": {
-      "en": "It's widespread but rarely seen. Cutting palms and forest takes away its hiding places.",
-      "es": "Está muy repartido, pero casi nunca se ve. Cortar palmas y bosques le quita sus escondites."
-    },
-    "help": {
-      "en": [
-        "Leave palm trees with dry leaves where bats might rest.",
-        "Turn off extra lights at night so insects and bats stay natural.",
-        "Never touch a bat, even if it's on the ground."
-      ],
-      "es": [
-        "Deja palmas con hojas secas donde los murciélagos puedan descansar.",
-        "Apaga luces extras de noche para que insectos y murciélagos vivan de forma natural.",
-        "Nunca toques un murciélago, aunque esté en el suelo."
-      ]
-    },
-    "funFact": {
-      "en": "It is one of the very few white bats in the world. Another one, the Honduran white bat, also lives in Costa Rica!",
-      "es": "Es uno de los poquísimos murciélagos blancos del mundo. ¡Otro, el murciélago blanco hondureño, también vive en Costa Rica!"
-    },
-    "wiki": "Northern_ghost_bat"
-  },
-  {
-    "id": "gray-fox",
-    "group": "mammal",
-    "emoji": "🦊",
-    "scientific": "Urocyon cinereoargenteus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Gray Fox",
-      "es": "Zorra gris"
-    },
-    "summary": {
-      "en": "A gray fox with red on its neck and legs. It is one of the only foxes in the world that can climb trees.",
-      "es": "Una zorra gris con tonos rojizos en el cuello y las patas. Es de los pocos zorros del mundo que pueden trepar árboles."
-    },
-    "where": {
-      "en": "Dry forests of Guanacaste, open areas and the highlands, including the volcanoes of the Central Valley.",
-      "es": "Bosques secos de Guanacaste, áreas abiertas y tierras altas, incluidos los volcanes del Valle Central."
-    },
-    "threats": {
-      "en": "It isn't in danger, but cars, dogs and diseases from dogs hurt it.",
-      "es": "No está en peligro, pero los carros, los perros y las enfermedades de perros le hacen daño."
-    },
-    "help": {
-      "en": [
-        "Vaccinate your dogs so they don't pass on diseases.",
-        "Keep dogs from chasing wildlife.",
-        "Drive slowly on rural roads."
-      ],
-      "es": [
-        "Vacuna a tus perros para que no contagien enfermedades.",
-        "No dejes que los perros persigan fauna silvestre.",
-        "Maneja despacio en caminos rurales."
-      ]
-    },
-    "funFact": {
-      "en": "Gray foxes climb using their sharp, curved claws and can jump from branch to branch.",
-      "es": "Las zorras grises trepan usando sus garras curvas y afiladas, y pueden saltar de rama en rama."
-    },
-    "wiki": "Gray_fox"
-  },
-  {
-    "id": "central-american-tapeti",
-    "group": "mammal",
-    "emoji": "🐇",
-    "scientific": "Sylvilagus gabbi",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Central American Tapeti",
-      "es": "Conejo de monte"
-    },
-    "summary": {
-      "en": "A small wild rabbit with short ears and a dark coat. It hides in thick plants by day and comes out at dusk.",
-      "es": "Un conejo silvestre pequeño, de orejas cortas y pelaje oscuro. Se esconde en la vegetación de día y sale al atardecer."
-    },
-    "where": {
-      "en": "Forest edges, clearings and pastures in the lowlands and mountains, especially on the Caribbean side.",
-      "es": "Bordes de bosque, claros y potreros de tierras bajas y montañas, sobre todo en el lado caribeño."
-    },
-    "threats": {
-      "en": "It's still common, but hunting and dogs reduce it in some places.",
-      "es": "Todavía es común, pero la cacería y los perros lo reducen en algunos lugares."
-    },
-    "help": {
-      "en": [
-        "Don't hunt wild rabbits.",
-        "Keep dogs from roaming in the forest.",
-        "Leave some wild bushes at the edges of farms."
-      ],
-      "es": [
-        "No caces conejos silvestres.",
-        "No dejes a los perros sueltos en el bosque.",
-        "Deja algunos matorrales silvestres en los bordes de las fincas."
-      ]
-    },
-    "funFact": {
-      "en": "Until 2017 scientists thought it was the same species as a South American rabbit. DNA showed it is its own species.",
-      "es": "Hasta 2017 los científicos creían que era la misma especie que un conejo sudamericano. El ADN mostró que es una especie propia."
-    },
-    "wiki": "Central_American_tapeti"
-  },
-  {
-    "id": "striped-hog-nosed-skunk",
-    "group": "mammal",
-    "emoji": "🦨",
-    "scientific": "Conepatus semistriatus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Striped Hog-nosed Skunk",
-      "es": "Zorrillo de espalda blanca"
-    },
-    "summary": {
-      "en": "A skunk with a bare, pig-like nose it uses to dig for beetles and grubs. Two white stripes warn: don't bother me!",
-      "es": "Un zorrillo con una nariz pelada como de cerdo, que usa para escarbar escarabajos y larvas. Dos rayas blancas avisan: ¡no me molestes!"
-    },
-    "where": {
-      "en": "Dry forests and open areas, mostly in Guanacaste and the Pacific side.",
-      "es": "Bosques secos y áreas abiertas, sobre todo en Guanacaste y el lado pacífico."
-    },
-    "threats": {
-      "en": "It isn't in danger. Cars and dogs are its biggest problems.",
-      "es": "No está en peligro. Los carros y los perros son sus mayores problemas."
-    },
-    "help": {
-      "en": [
-        "If you meet a skunk, back away slowly and quietly.",
-        "Keep dogs inside at night.",
-        "Drive slowly in the countryside after dark."
-      ],
-      "es": [
-        "Si te encuentras un zorrillo, aléjate despacio y en silencio.",
-        "Mantén a los perros dentro de noche.",
-        "Maneja despacio en el campo después de oscurecer."
-      ]
-    },
-    "funFact": {
-      "en": "Before spraying, a skunk stamps its feet and raises its tail as a last warning.",
-      "es": "Antes de rociar, el zorrillo patea el suelo y levanta la cola como último aviso."
-    },
-    "wiki": "Striped_hog-nosed_skunk"
-  },
-  {
-    "id": "pacific-tent-making-bat",
-    "group": "mammal",
-    "emoji": "🦇",
-    "scientific": "Uroderma convexum",
-    "status": "NE",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Pacific Tent-making Bat",
-      "es": "Murciélago toldero del Pacífico"
-    },
-    "summary": {
-      "en": "A fruit bat that builds its own tent! It bites along a big leaf so the leaf folds down like a roof.",
-      "es": "¡Un murciélago frutero que construye su propia carpa! Muerde una hoja grande para que se doble como un techo."
-    },
-    "where": {
-      "en": "Forests and gardens on the Pacific side of Costa Rica, wherever there are palms, bananas and fig trees.",
-      "es": "Bosques y jardines del lado pacífico de Costa Rica, donde haya palmas, bananos e higuerones."
-    },
-    "threats": {
-      "en": "Scientists separated it from its Caribbean cousin only recently, so it hasn't been assessed yet. Forest loss is its main danger.",
-      "es": "Los científicos lo separaron de su primo caribeño hace poco, así que todavía no ha sido evaluado. La pérdida de bosque es su mayor peligro."
-    },
-    "help": {
-      "en": [
-        "Leave big leaves and palms in gardens.",
-        "Plant native fig trees.",
-        "Never disturb bats sleeping under leaves."
-      ],
-      "es": [
-        "Deja hojas grandes y palmas en los jardines.",
-        "Siembra higuerones nativos.",
-        "Nunca molestes a los murciélagos que duermen bajo las hojas."
-      ]
-    },
-    "funFact": {
-      "en": "Fruit bats like this one spread seeds of hundreds of plants, helping forests grow back.",
-      "es": "Los murciélagos fruteros como este riegan semillas de cientos de plantas y ayudan a que los bosques vuelvan a crecer."
-    },
-    "wiki": "Uroderma_convexum"
-  },
-  {
-    "id": "sumichrasts-vesper-rat",
-    "group": "mammal",
-    "emoji": "🐭",
-    "scientific": "Nyctomys sumichrasti",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Sumichrast's Vesper Rat",
-      "es": "Rata vespertina"
-    },
-    "summary": {
-      "en": "A cute reddish rat with big dark eyes that lives in the trees and comes out at night.",
-      "es": "Una ratita rojiza y bonita, de ojos grandes y oscuros, que vive en los árboles y sale de noche."
-    },
-    "where": {
-      "en": "Forests from the lowlands to the mountains, often in vines and tangles of branches.",
-      "es": "Bosques desde las tierras bajas hasta las montañas, a menudo entre bejucos y ramas enredadas."
-    },
-    "threats": {
-      "en": "It's widespread. Like many forest animals, it loses its home when forests are cleared.",
-      "es": "Está muy repartida. Como muchos animales del bosque, pierde su hogar cuando se talan los bosques."
-    },
-    "help": {
-      "en": [
-        "Don't use rat poison outdoors: it kills wild animals and the owls that eat them.",
-        "Keep cats inside.",
-        "Protect forest patches near your home."
-      ],
-      "es": [
-        "No uses veneno para ratas afuera: mata animales silvestres y a los búhos que se los comen.",
-        "Mantén a los gatos dentro.",
-        "Protege los parches de bosque cerca de tu casa."
-      ]
-    },
-    "funFact": {
-      "en": "'Vesper' means evening: these rats wake up at sunset, just like their name says.",
-      "es": "'Vespertina' significa de la tarde: estas ratas despiertan al atardecer, como dice su nombre."
-    },
-    "wiki": "Sumichrast's_vesper_rat"
-  },
-  {
-    "id": "northern-olingo",
-    "group": "mammal",
-    "emoji": "🐾",
-    "scientific": "Bassaricyon gabbii",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Northern Olingo",
-      "es": "Olingo"
-    },
-    "summary": {
-      "en": "A raccoon relative with a long fluffy tail that lives high in the trees, eating fruit and nectar at night.",
-      "es": "Un pariente del mapache con una cola larga y esponjada, que vive en lo alto de los árboles comiendo frutas y néctar de noche."
-    },
-    "where": {
-      "en": "Wet forests in the middle mountains, like Monteverde and the slopes of the Talamanca range.",
-      "es": "Bosques húmedos de las montañas medias, como Monteverde y las laderas de la cordillera de Talamanca."
-    },
-    "threats": {
-      "en": "It isn't in danger now, but it needs big connected forests.",
-      "es": "Ahora no está en peligro, pero necesita bosques grandes y conectados."
-    },
-    "help": {
-      "en": [
-        "Support projects that connect forests.",
-        "On night walks, use a red light and don't shine it in its eyes for long.",
-        "Plant native fruit trees."
-      ],
-      "es": [
-        "Apoya proyectos que conectan bosques.",
-        "En caminatas nocturnas, usa luz roja y no la apuntes mucho tiempo a sus ojos.",
-        "Siembra árboles frutales nativos."
-      ]
-    },
-    "funFact": {
-      "en": "People often confuse olingos with kinkajous. The olingo has a bushy tail that can't grab branches.",
-      "es": "La gente a menudo confunde al olingo con la martilla. El olingo tiene la cola esponjada y no puede agarrarse con ella."
-    },
-    "wiki": "Northern_olingo"
-  },
-  {
-    "id": "spixs-disk-winged-bat",
-    "group": "mammal",
-    "emoji": "🦇",
-    "scientific": "Thyroptera tricolor",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Spix's Disk-winged Bat",
-      "es": "Murciélago de ventosas"
-    },
-    "summary": {
-      "en": "A tiny bat with suction cups on its thumbs and feet! It sleeps inside young rolled-up leaves, head up.",
-      "es": "¡Un murciélago chiquitito con ventosas en los pulgares y las patas! Duerme dentro de hojas jóvenes enrolladas, con la cabeza hacia arriba."
-    },
-    "where": {
-      "en": "Lowland rainforests, especially on the Caribbean side and the Osa Peninsula, where there are heliconias and wild bananas.",
-      "es": "Bosques lluviosos de tierras bajas, sobre todo en el Caribe y la península de Osa, donde hay heliconias y platanillas."
-    },
-    "threats": {
-      "en": "It's widespread, but it needs forest with lots of large rolled leaves to sleep in.",
-      "es": "Está muy repartido, pero necesita bosque con muchas hojas grandes enrolladas para dormir."
-    },
-    "help": {
-      "en": [
-        "Leave heliconia and platanilla plants in gardens near forest.",
-        "Don't open rolled leaves on forest walks.",
-        "Protect lowland rainforest."
-      ],
-      "es": [
-        "Deja heliconias y platanillas en jardines cerca del bosque.",
-        "No abras las hojas enrolladas en las caminatas.",
-        "Protege el bosque lluvioso de tierras bajas."
-      ]
-    },
-    "funFact": {
-      "en": "Rolled leaves open up in a day or two, so these bats move to a new 'bedroom' almost every day.",
-      "es": "Las hojas enrolladas se abren en uno o dos días, así que estos murciélagos se mudan a un nuevo 'cuarto' casi a diario."
-    },
-    "wiki": "Spix's_disk-winged_bat"
-  },
-  {
-    "id": "central-american-dwarf-squirrel",
-    "group": "mammal",
-    "emoji": "🐿️",
-    "scientific": "Microsciurus alfari",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Central American Dwarf Squirrel",
-      "es": "Ardilla enana"
-    },
-    "summary": {
-      "en": "One of the smallest squirrels in the world. It zips up tree trunks looking for insects and seeds.",
-      "es": "Una de las ardillas más pequeñas del mundo. Sube rapidísimo por los troncos buscando insectos y semillas."
-    },
-    "where": {
-      "en": "Wet forests on the Caribbean slope and in the southern Pacific, from the lowlands to the middle mountains.",
-      "es": "Bosques húmedos de la vertiente caribe y el Pacífico sur, desde las tierras bajas hasta las montañas medias."
-    },
-    "threats": {
-      "en": "It's common in good forest, but it disappears where forests are cut.",
-      "es": "Es común en buen bosque, pero desaparece donde se tala."
-    },
-    "help": {
-      "en": [
-        "Protect forest along rivers and hills.",
-        "Keep cats indoors.",
-        "Look for it quietly on tree trunks: no need to chase it."
-      ],
-      "es": [
-        "Protege el bosque a lo largo de ríos y cerros.",
-        "Mantén a los gatos dentro.",
-        "Búscala en silencio en los troncos: no hace falta perseguirla."
-      ]
-    },
-    "funFact": {
-      "en": "It's only about the size of a mouse plus its tail, and it moves in quick jerky hops like a wind-up toy.",
-      "es": "Es más o menos del tamaño de un ratón más su cola, y se mueve a saltitos rápidos como un juguete de cuerda."
-    },
-    "wiki": "Central_American_dwarf_squirrel"
-  },
-  {
-    "id": "honduran-cottontail",
-    "group": "mammal",
-    "emoji": "🐇",
-    "scientific": "Sylvilagus hondurensis",
-    "status": "NE",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Honduran Cottontail",
-      "es": "Conejo serrano"
-    },
-    "summary": {
-      "en": "A wild rabbit with a fluffy white tail. It flashes its tail as it runs, which may confuse predators.",
-      "es": "Un conejo silvestre con una cola blanca y esponjada. La muestra cuando corre, lo que puede confundir a los depredadores."
-    },
-    "where": {
-      "en": "Dry forest, pastures and open areas, especially in Guanacaste and the northwest.",
-      "es": "Bosque seco, potreros y áreas abiertas, sobre todo en Guanacaste y el noroeste."
-    },
-    "threats": {
-      "en": "Scientists recently treated it as its own species, so it hasn't been assessed yet. Hunting and fires can hurt it.",
-      "es": "Los científicos lo consideran especie propia desde hace poco, así que todavía no ha sido evaluado. La cacería y los incendios le pueden hacer daño."
-    },
-    "help": {
-      "en": [
-        "Don't hunt wild rabbits.",
-        "Never start fires in dry season.",
-        "Keep dogs from chasing wildlife."
-      ],
-      "es": [
-        "No caces conejos silvestres.",
-        "Nunca hagas quemas en la época seca.",
-        "No dejes que los perros persigan a la fauna."
-      ]
-    },
-    "funFact": {
-      "en": "'Cottontail' comes from its round white tail, which looks like a cotton ball.",
-      "es": "En inglés se llama 'cola de algodón' por su colita blanca y redonda, que parece una bola de algodón."
-    },
-    "wiki": "Sylvilagus_hondurensis"
-  },
-  {
-    "id": "jamaican-fruit-bat",
-    "group": "mammal",
-    "emoji": "🦇",
-    "scientific": "Artibeus jamaicensis",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Jamaican Fruit Bat",
-      "es": "Murciélago frutero"
-    },
-    "summary": {
-      "en": "A big-eyed bat with a leaf-shaped nose and faint white stripes on its face. It loves figs.",
-      "es": "Un murciélago de ojos grandes, con nariz en forma de hoja y rayitas blancas en la cara. Le encantan los higos."
-    },
-    "where": {
-      "en": "Almost everywhere in the lowlands: forests, farms, gardens and towns with fruit trees.",
-      "es": "Casi en todas las tierras bajas: bosques, fincas, jardines y pueblos con árboles frutales."
-    },
-    "threats": {
-      "en": "It's very common. Some people harm fruit bats by mistake, confusing them with vampire bats.",
-      "es": "Es muy común. Algunas personas los dañan por error, confundiéndolos con murciélagos vampiros."
-    },
-    "help": {
-      "en": [
-        "Remember: most bats are friendly and help plants and farmers.",
-        "Plant native fig and fruit trees.",
-        "Never knock bats from their roosts."
-      ],
-      "es": [
-        "Recuerda: la mayoría de los murciélagos son amigables y ayudan a las plantas y a los agricultores.",
-        "Siembra higuerones y árboles frutales nativos.",
-        "Nunca saques a los murciélagos de sus refugios."
-      ]
-    },
-    "funFact": {
-      "en": "A fruit bat carries a fig to a safe tree to eat it, dropping seeds that can grow into new trees far away.",
-      "es": "Un murciélago frutero lleva un higo a un árbol seguro para comérselo, y deja caer semillas que pueden crecer lejos."
-    },
-    "wiki": "Jamaican_fruit_bat"
-  },
-  {
-    "id": "dark-four-eyed-opossum",
-    "group": "mammal",
-    "emoji": "🐾",
-    "scientific": "Philander melanurus",
-    "status": "NE",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Dark Four-eyed Opossum",
-      "es": "Zorro de cuatro ojos"
-    },
-    "summary": {
-      "en": "A gray opossum with a white spot above each eye, so it looks like it has four eyes!",
-      "es": "¡Un zorro gris con una mancha blanca sobre cada ojo, así que parece que tiene cuatro ojos!"
-    },
-    "where": {
-      "en": "Wet forests near streams on the Caribbean side and in the south, from the lowlands to the middle mountains.",
-      "es": "Bosques húmedos cerca de quebradas en el lado caribe y el sur, desde las tierras bajas hasta las montañas medias."
-    },
-    "threats": {
-      "en": "Scientists recently split it from a similar opossum, so it hasn't been assessed yet. It loses home when forests are cut.",
-      "es": "Los científicos lo separaron hace poco de un zorro parecido, así que todavía no ha sido evaluado. Pierde su hogar cuando se talan los bosques."
-    },
-    "help": {
-      "en": [
-        "Protect forest along streams.",
-        "Leave it alone if you see one: it may hiss but it's harmless.",
-        "Drive slowly at night."
-      ],
-      "es": [
-        "Protege el bosque a la orilla de las quebradas.",
-        "Déjalo tranquilo si lo ves: puede bufar, pero es inofensivo.",
-        "Maneja despacio de noche."
-      ]
-    },
-    "funFact": {
-      "en": "The fake 'eyes' may make it look awake and alert even when it's looking away.",
-      "es": "Los 'ojos' falsos pueden hacerlo ver despierto y alerta aunque esté mirando hacia otro lado."
-    },
-    "wiki": "Dark_four-eyed_opossum"
-  },
-  {
-    "id": "great-fruit-eating-bat",
-    "group": "mammal",
-    "emoji": "🦇",
-    "scientific": "Artibeus lituratus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Great Fruit-eating Bat",
-      "es": "Murciélago frutero grande"
-    },
-    "summary": {
-      "en": "One of the biggest fruit bats in Costa Rica, with bold white stripes on its face.",
-      "es": "Uno de los murciélagos fruteros más grandes de Costa Rica, con rayas blancas bien marcadas en la cara."
-    },
-    "where": {
-      "en": "Forests, parks and cities across the country, even in San José, wherever there are fruit trees.",
-      "es": "Bosques, parques y ciudades en todo el país, incluso en San José, donde haya árboles frutales."
-    },
-    "threats": {
-      "en": "It's common and adapts well to cities. People sometimes harm bats out of fear.",
-      "es": "Es común y se adapta bien a las ciudades. A veces la gente daña a los murciélagos por miedo."
-    },
-    "help": {
-      "en": [
-        "Share what you know: fruit bats are helpers, not pests.",
-        "Plant native fruit trees in parks.",
-        "Never touch a bat with bare hands."
-      ],
-      "es": [
-        "Comparte lo que sabes: los murciélagos fruteros son ayudantes, no plagas.",
-        "Siembra árboles frutales nativos en los parques.",
-        "Nunca toques un murciélago con las manos."
-      ]
-    },
-    "funFact": {
-      "en": "Some of these bats roost under big leaves or in palms right in city parks, and most people never notice.",
-      "es": "Algunos de estos murciélagos duermen bajo hojas grandes o en palmas de parques en plena ciudad, y casi nadie lo nota."
-    },
-    "wiki": "Great_fruit-eating_bat"
-  },
-  {
-    "id": "common-vampire-bat",
-    "group": "mammal",
-    "emoji": "🦇",
-    "scientific": "Desmodus rotundus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Common Vampire Bat",
-      "es": "Murciélago vampiro"
-    },
-    "summary": {
-      "en": "A real vampire! It drinks a small amount of blood, mostly from cows and horses, while they sleep. It walks and even runs on the ground.",
-      "es": "¡Un vampiro de verdad! Toma un poquito de sangre, sobre todo de vacas y caballos, mientras duermen. Camina y hasta corre por el suelo."
-    },
-    "where": {
-      "en": "Across Costa Rica, especially where there is cattle. It rests in caves, hollow trees and old buildings.",
-      "es": "En todo Costa Rica, sobre todo donde hay ganado. Descansa en cuevas, árboles huecos y edificios viejos."
-    },
-    "threats": {
-      "en": "It's common because cattle give it easy food. People sometimes destroy whole bat caves trying to get rid of vampires, killing helpful bats too.",
-      "es": "Es común porque el ganado le da comida fácil. A veces la gente destruye cuevas enteras para eliminar vampiros, y mueren también murciélagos útiles."
-    },
-    "help": {
-      "en": [
-        "Farmers can ask the SENASA animal health service for safe help with vampire bats.",
-        "Never burn or block bat caves.",
-        "Don't touch any bat with bare hands."
-      ],
-      "es": [
-        "Los ganaderos pueden pedir ayuda segura al SENASA con los murciélagos vampiros.",
-        "Nunca quemes ni tapes cuevas de murciélagos.",
-        "No toques ningún murciélago con las manos."
-      ]
-    },
-    "funFact": {
-      "en": "Vampire bats share food: a well-fed bat will give some to a hungry friend in its colony.",
-      "es": "Los murciélagos vampiros comparten comida: uno bien alimentado le da un poco a un amigo hambriento de su colonia."
-    },
-    "wiki": "Common_vampire_bat"
-  },
-  {
-    "id": "greater-grison",
-    "group": "mammal",
-    "emoji": "🦡",
-    "scientific": "Galictis vittata",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Greater Grison",
-      "es": "Grisón"
-    },
-    "summary": {
-      "en": "A long, low weasel relative with a gray back and a black face and belly. It hunts fast and fearlessly in the daytime.",
-      "es": "Un pariente de la comadreja, largo y bajito, con la espalda gris y la cara y la panza negras. Caza rápido y sin miedo de día."
-    },
-    "where": {
-      "en": "Lowland forests and riverbanks on both coasts. It's seen only now and then.",
-      "es": "Bosques de tierras bajas y orillas de ríos en ambas costas. Se ve solo de vez en cuando."
-    },
-    "threats": {
-      "en": "It's widespread but uncommon. Losing forests and rivers, and dogs, are dangers.",
-      "es": "Está muy repartido, pero es poco común. La pérdida de bosques y ríos, y los perros, son peligros."
-    },
-    "help": {
-      "en": [
-        "Keep forests along rivers.",
-        "Report sightings to iNaturalist so scientists learn more.",
-        "Keep dogs from roaming in forests."
-      ],
-      "es": [
-        "Conserva los bosques a la orilla de los ríos.",
-        "Reporta tus avistamientos en iNaturalist para que los científicos aprendan más.",
-        "No dejes a los perros sueltos en el bosque."
-      ]
-    },
-    "funFact": {
-      "en": "Grisons often travel in pairs or family groups, running one after another like a little train.",
-      "es": "Los grisones suelen andar en parejas o en familia, corriendo uno detrás del otro como un trencito."
-    },
-    "wiki": "Greater_grison"
-  },
-  {
-    "id": "hooded-skunk",
-    "group": "mammal",
-    "emoji": "🦨",
-    "scientific": "Mephitis macroura",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Hooded Skunk",
-      "es": "Zorrillo listado"
-    },
-    "summary": {
-      "en": "A black-and-white skunk with a very long fluffy tail and a ruff of fur on its neck, like a hood.",
-      "es": "Un zorrillo blanco y negro con una cola larguísima y esponjada, y un collar de pelo en el cuello, como una capucha."
-    },
-    "where": {
-      "en": "Dry forest and farmland in Guanacaste and the northwest.",
-      "es": "Bosque seco y zonas de cultivo en Guanacaste y el noroeste."
-    },
-    "threats": {
-      "en": "It isn't in danger. Cars and dogs are its main problems.",
-      "es": "No está en peligro. Los carros y los perros son sus principales problemas."
-    },
-    "help": {
-      "en": [
-        "Give skunks space: they only spray when scared.",
-        "Drive carefully at night.",
-        "Don't leave pet food outside."
-      ],
-      "es": [
-        "Dales espacio a los zorrillos: solo rocían cuando se asustan.",
-        "Maneja con cuidado de noche.",
-        "No dejes comida de mascotas afuera."
-      ]
-    },
-    "funFact": {
-      "en": "Its scientific name Mephitis means 'bad smell' in Latin.",
-      "es": "Su nombre científico Mephitis significa 'mal olor' en latín."
-    },
-    "wiki": "Hooded_skunk"
-  },
-  {
-    "id": "mexican-mouse-opossum",
-    "group": "mammal",
-    "emoji": "🐭",
-    "scientific": "Marmosa mexicana",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Mexican Mouse Opossum",
-      "es": "Zorricí"
-    },
-    "summary": {
-      "en": "A tiny opossum the size of a mouse, with a dark mask around its eyes. It climbs with its grabbing tail.",
-      "es": "Un zorro chiquitito del tamaño de un ratón, con un antifaz oscuro alrededor de los ojos. Trepa usando su cola prensil."
-    },
-    "where": {
-      "en": "Forests and plantations from the lowlands to the mountains, on both sides of the country.",
-      "es": "Bosques y plantaciones desde las tierras bajas hasta las montañas, en ambos lados del país."
-    },
-    "threats": {
-      "en": "It's common, but cats and rat poison kill many.",
-      "es": "Es común, pero los gatos y el veneno para ratas matan a muchos."
-    },
-    "help": {
-      "en": [
-        "Keep cats indoors.",
-        "Don't use rat poison outdoors.",
-        "Leave some messy plants and vines in your garden."
-      ],
-      "es": [
-        "Mantén a los gatos dentro.",
-        "No uses veneno para ratas afuera.",
-        "Deja algunas plantas y bejucos silvestres en tu jardín."
-      ]
-    },
-    "funFact": {
-      "en": "Unlike the bigger opossums, mouse opossum moms don't have a full pouch: the babies just hang on to her belly.",
-      "es": "A diferencia de los zorros grandes, la mamá zorricí no tiene una bolsa completa: las crías se agarran de su panza."
-    },
-    "wiki": "Mexican_mouse_opossum"
-  },
-  {
-    "id": "thomass-shaggy-bat",
-    "group": "mammal",
-    "emoji": "🦇",
-    "scientific": "Centronycteris centralis",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Thomas's Shaggy Bat",
-      "es": "Murciélago greñudo"
-    },
-    "summary": {
-      "en": "A small bat with long, messy, golden-brown fur, like it just woke up! It hunts insects slowly along forest trails.",
-      "es": "¡Un murciélago pequeño con pelo largo, despeinado y café dorado, como si se acabara de despertar! Caza insectos despacio por los senderos del bosque."
-    },
-    "where": {
-      "en": "Lowland and middle-elevation forests, mostly on the Caribbean side and in the south Pacific.",
-      "es": "Bosques de tierras bajas y medias, sobre todo en el lado caribe y el Pacífico sur."
-    },
-    "threats": {
-      "en": "It's rarely seen and little is known about it. Forest loss is the main danger.",
-      "es": "Casi nunca se ve y se sabe poco de él. La pérdida de bosque es el principal peligro."
-    },
-    "help": {
-      "en": [
-        "Protect old forest.",
-        "Share photos of unusual bats on iNaturalist to help scientists.",
-        "Never touch bats."
-      ],
-      "es": [
-        "Protege el bosque viejo.",
-        "Comparte fotos de murciélagos raros en iNaturalist para ayudar a los científicos.",
-        "Nunca toques murciélagos."
-      ]
-    },
-    "funFact": {
-      "en": "It starts hunting before it's fully dark, so lucky hikers sometimes see it fluttering at sunset.",
-      "es": "Empieza a cazar antes de que oscurezca del todo, así que los caminantes con suerte a veces lo ven revoloteando al atardecer."
-    },
-    "wiki": "Thomas's_shaggy_bat"
-  },
-  {
-    "id": "crested-guan",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Penelope purpurascens",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Crested Guan",
-      "es": "Pava crestada"
-    },
-    "summary": {
-      "en": "A big dark forest bird, almost like a turkey, with a bright red throat flap. It walks along branches eating fruit.",
-      "es": "Un ave grande y oscura del bosque, casi como un pavo, con una papada roja brillante. Camina por las ramas comiendo frutas."
-    },
-    "where": {
-      "en": "Forests from the lowlands to the middle mountains on both sides of the country, especially in parks like Corcovado and Carara.",
-      "es": "Bosques desde las tierras bajas hasta las montañas medias en ambos lados del país, sobre todo en parques como Corcovado y Carara."
-    },
-    "threats": {
-      "en": "Hunting and forest loss. Where people hunt, guans disappear quickly, so they live mostly in protected areas.",
-      "es": "La cacería y la pérdida de bosque. Donde se caza, las pavas desaparecen rápido, así que viven sobre todo en áreas protegidas."
-    },
-    "help": {
-      "en": [
-        "Never hunt or buy wild birds or their meat.",
-        "Visit and support national parks.",
-        "Plant native fruit trees."
-      ],
-      "es": [
-        "Nunca caces ni compres aves silvestres o su carne.",
-        "Visita y apoya los parques nacionales.",
-        "Siembra árboles frutales nativos."
-      ]
-    },
-    "funFact": {
-      "en": "Before dawn, males make a loud drumming sound with their wings as they fly between trees.",
-      "es": "Antes del amanecer, los machos hacen un sonido fuerte de tambor con las alas al volar entre los árboles."
-    },
-    "wiki": "Crested_guan"
-  },
-  {
-    "id": "orange-fronted-parakeet",
-    "group": "bird",
-    "emoji": "🦜",
-    "scientific": "Eupsittula canicularis",
-    "status": "VU",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Orange-fronted Parakeet",
-      "es": "Perico frentinaranja"
-    },
-    "summary": {
-      "en": "A noisy green parakeet with an orange forehead and blue on its head. Flocks zoom over the dry forest screeching.",
-      "es": "Un perico verde y bullicioso, con la frente anaranjada y azul en la cabeza. Las bandadas pasan volando por el bosque seco chillando."
-    },
-    "where": {
-      "en": "Dry forest and farms of Guanacaste and the North Pacific, and the drier parts of the Central Valley.",
-      "es": "Bosque seco y fincas de Guanacaste y el Pacífico Norte, y las partes más secas del Valle Central."
-    },
-    "threats": {
-      "en": "Many chicks are taken from nests to be sold as pets, and dry forest has been cut. That's why it's now vulnerable.",
-      "es": "Muchos pichones son sacados de los nidos para venderlos como mascotas, y se ha talado el bosque seco. Por eso ahora es vulnerable."
-    },
-    "help": {
-      "en": [
-        "Never buy a wild parrot or parakeet as a pet.",
-        "Report anyone selling wild birds to SINAC (1192).",
-        "Protect old trees and termite nests where they nest."
-      ],
-      "es": [
-        "Nunca compres un loro o perico silvestre como mascota.",
-        "Denuncia la venta de aves silvestres al SINAC (1192).",
-        "Protege los árboles viejos y los comejenes donde anidan."
-      ]
-    },
-    "funFact": {
-      "en": "It often digs its nest inside a termite nest in a tree. The termites just seal off their part!",
-      "es": "A menudo excava su nido dentro de un comején en un árbol. ¡Las termitas simplemente sellan su parte!"
-    },
-    "wiki": "Orange-fronted_parakeet"
-  },
-  {
-    "id": "ruddy-turnstone",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Arenaria interpres",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Ruddy Turnstone",
-      "es": "Vuelvepiedras"
-    },
-    "summary": {
-      "en": "A chunky shorebird with orange legs that flips over stones, shells and seaweed with its beak to find food.",
-      "es": "Un ave playera regordeta, de patas anaranjadas, que voltea piedras, conchas y algas con el pico para buscar comida."
-    },
-    "where": {
-      "en": "Rocky beaches and shores on both coasts, from about August to May. It nests in the Arctic.",
-      "es": "Playas rocosas y costas en ambos litorales, más o menos de agosto a mayo. Anida en el Ártico."
-    },
-    "threats": {
-      "en": "It flies thousands of kilometers each year, and the beaches where it rests and eats are being lost or disturbed.",
-      "es": "Vuela miles de kilómetros cada año, y las playas donde descansa y come se están perdiendo o se ven perturbadas."
-    },
-    "help": {
-      "en": [
-        "On the beach, walk around flocks of shorebirds instead of through them.",
-        "Keep dogs on a leash at the beach.",
-        "Pick up trash on the shore."
-      ],
-      "es": [
-        "En la playa, rodea las bandadas de aves playeras en vez de pasar por en medio.",
-        "Mantén a los perros con correa en la playa.",
-        "Recoge la basura de la costa."
-      ]
-    },
-    "funFact": {
-      "en": "Its name says it all: it 'turns stones' looking for little crabs and worms hiding underneath.",
-      "es": "Su nombre lo dice todo: 'vuelve piedras' buscando cangrejitos y gusanos escondidos debajo."
-    },
-    "wiki": "Ruddy_turnstone"
-  },
-  {
-    "id": "least-sandpiper",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Calidris minutilla",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Least Sandpiper",
-      "es": "Playero diminuto"
-    },
-    "summary": {
-      "en": "The smallest shorebird in the world, about the size of a sparrow, with yellowish legs. It pecks quickly in the mud.",
-      "es": "El ave playera más pequeña del mundo, del tamaño de un gorrión, con patas amarillentas. Picotea rápido en el lodo."
-    },
-    "where": {
-      "en": "Mudflats, mangroves, salt ponds and riverbanks on both coasts, mostly from August to May.",
-      "es": "Lodazales, manglares, salinas y orillas de ríos en ambas costas, sobre todo de agosto a mayo."
-    },
-    "threats": {
-      "en": "Its numbers are dropping because wetlands where it stops to rest are drained or polluted.",
-      "es": "Sus números están bajando porque los humedales donde se detiene a descansar se secan o contaminan."
-    },
-    "help": {
-      "en": [
-        "Protect mangroves and mudflats.",
-        "Don't chase flocks of shorebirds: they need every bit of energy for their long trip.",
-        "Join a shorebird count with a local birding club."
-      ],
-      "es": [
-        "Protege los manglares y los lodazales.",
-        "No persigas bandadas de aves playeras: necesitan toda su energía para su largo viaje.",
-        "Participa en un conteo de aves playeras con un club de observación."
-      ]
-    },
-    "funFact": {
-      "en": "It weighs about as much as two tablespoons of water, yet it flies between the Arctic and Costa Rica every year.",
-      "es": "Pesa más o menos lo que dos cucharadas de agua, y aun así vuela entre el Ártico y Costa Rica cada año."
-    },
-    "wiki": "Least_sandpiper"
-  },
-  {
-    "id": "black-bellied-plover",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Pluvialis squatarola",
-    "status": "VU",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Black-bellied Plover",
-      "es": "Chorlo gris"
-    },
-    "summary": {
-      "en": "A large plover with a short beak and big eyes. In the Arctic summer it has a black belly, but in Costa Rica it is mostly gray.",
-      "es": "Un chorlo grande, de pico corto y ojos grandes. En el verano del Ártico tiene la panza negra, pero en Costa Rica es casi todo gris."
-    },
-    "where": {
-      "en": "Beaches, mudflats and river mouths on both coasts, mainly from August to May.",
-      "es": "Playas, lodazales y desembocaduras de ríos en ambas costas, sobre todo de agosto a mayo."
-    },
-    "threats": {
-      "en": "Its population has fallen in recent years because of lost and disturbed coastal wetlands along its migration.",
-      "es": "Su población ha bajado en los últimos años por la pérdida y perturbación de humedales costeros a lo largo de su migración."
-    },
-    "help": {
-      "en": [
-        "Give shorebirds space on beaches and mudflats.",
-        "Keep dogs leashed on the beach.",
-        "Support protection of the Gulf of Nicoya and other wetlands."
-      ],
-      "es": [
-        "Dales espacio a las aves playeras en playas y lodazales.",
-        "Mantén a los perros con correa en la playa.",
-        "Apoya la protección del golfo de Nicoya y otros humedales."
-      ]
-    },
-    "funFact": {
-      "en": "Its sad three-note whistle, 'pee-oo-ee', is one of the classic sounds of beaches in the dry season.",
-      "es": "Su silbido triste de tres notas, 'pi-u-i', es uno de los sonidos clásicos de las playas en la época seca."
-    },
-    "wiki": "Grey_plover"
-  },
-  {
-    "id": "white-throated-shrike-tanager",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Lanio leucothorax",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "White-throated Shrike-Tanager",
-      "es": "Tangara gorgiblanca"
-    },
-    "summary": {
-      "en": "A yellow-and-black tanager with a hooked beak. It is the 'lookout' of mixed bird flocks, giving loud alarm calls.",
-      "es": "Una tangara amarilla y negra con el pico ganchudo. Es la 'vigilante' de las bandadas mixtas y da fuertes llamadas de alarma."
-    },
-    "where": {
-      "en": "Wet lowland and foothill forests on the Caribbean slope, like Sarapiquí and Braulio Carrillo.",
-      "es": "Bosques húmedos de tierras bajas y faldas de montaña en la vertiente caribe, como Sarapiquí y Braulio Carrillo."
-    },
-    "threats": {
-      "en": "It needs big, old forests and disappears where forests are broken into small pieces.",
-      "es": "Necesita bosques grandes y viejos, y desaparece donde los bosques se cortan en pedacitos."
-    },
-    "help": {
-      "en": [
-        "Support protected areas and biological corridors.",
-        "Choose ecolodges that protect their forest.",
-        "Report sightings on eBird or iNaturalist."
-      ],
-      "es": [
-        "Apoya las áreas protegidas y los corredores biológicos.",
-        "Escoge albergues que protegen su bosque.",
-        "Reporta tus avistamientos en eBird o iNaturalist."
-      ]
-    },
-    "funFact": {
-      "en": "Its hooked beak helps it grab big insects that other birds in the flock scare out of the leaves.",
-      "es": "Su pico ganchudo le ayuda a atrapar insectos grandes que otras aves de la bandada espantan de entre las hojas."
-    },
-    "wiki": "White-throated_shrike-tanager"
-  },
-  {
-    "id": "eastern-meadowlark",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Sturnella magna",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Eastern Meadowlark",
-      "es": "Zacatero común"
-    },
-    "summary": {
-      "en": "A bird of open fields with a bright yellow chest and a black V like a necklace. It sings sweet whistles from fence posts.",
-      "es": "Un ave de campo abierto con el pecho amarillo brillante y una V negra como un collar. Canta silbidos dulces desde los postes de las cercas."
-    },
-    "where": {
-      "en": "Pastures and grasslands in the highlands and Guanacaste, like around Cartago and the Central Valley.",
-      "es": "Potreros y pastizales en las tierras altas y Guanacaste, como alrededor de Cartago y el Valle Central."
-    },
-    "threats": {
-      "en": "Its numbers are falling across the Americas because grasslands are plowed, mowed or turned into cities.",
-      "es": "Sus números bajan en todo el continente porque los pastizales se aran, chapean o se convierten en ciudades."
-    },
-    "help": {
-      "en": [
-        "Leave some tall grass unmowed during nesting season.",
-        "Avoid pesticides that kill the insects it eats.",
-        "Keep cats indoors."
-      ],
-      "es": [
-        "Deja un poco de zacate alto sin chapear en la época de anidación.",
-        "Evita los plaguicidas que matan los insectos que come.",
-        "Mantén a los gatos dentro."
-      ]
-    },
-    "funFact": {
-      "en": "It isn't really a lark: it's a cousin of orioles and grackles.",
-      "es": "No es una alondra de verdad: es primo de los bolseros y los zanates."
-    },
-    "wiki": "Eastern_meadowlark"
-  },
-  {
-    "id": "greater-yellowlegs",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Tringa melanoleuca",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Greater Yellowlegs",
-      "es": "Patiamarillo mayor"
-    },
-    "summary": {
-      "en": "A tall gray shorebird with long bright yellow legs. It runs through shallow water chasing small fish.",
-      "es": "Un ave playera alta y gris, con patas largas de amarillo brillante. Corre por el agua bajita persiguiendo pececitos."
-    },
-    "where": {
-      "en": "Mangroves, lagoons, rice fields and river mouths on both coasts, mostly from August to May.",
-      "es": "Manglares, lagunas, arrozales y desembocaduras en ambas costas, sobre todo de agosto a mayo."
-    },
-    "threats": {
-      "en": "Wetland loss along its migration route, and hunting in some countries it passes through.",
-      "es": "La pérdida de humedales en su ruta migratoria y la cacería en algunos países por donde pasa."
-    },
-    "help": {
-      "en": [
-        "Protect wetlands like Palo Verde and Caño Negro.",
-        "Don't disturb shorebirds that are feeding.",
-        "Learn which birds visit Costa Rica each year and share it."
-      ],
-      "es": [
-        "Protege humedales como Palo Verde y Caño Negro.",
-        "No molestes a las aves playeras que están comiendo.",
-        "Aprende qué aves visitan Costa Rica cada año y compártelo."
-      ]
-    },
-    "funFact": {
-      "en": "When scared, it shouts a loud 'tew-tew-tew' that warns every other bird on the beach.",
-      "es": "Cuando se asusta, grita un fuerte 'tiu-tiu-tiu' que avisa a todas las demás aves de la playa."
-    },
-    "wiki": "Greater_yellowlegs"
-  },
-  {
-    "id": "reddish-egret",
-    "group": "bird",
-    "emoji": "🦩",
-    "scientific": "Egretta rufescens",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Reddish Egret",
-      "es": "Garceta rojiza"
-    },
-    "summary": {
-      "en": "A heron with a shaggy reddish neck that 'dances' in shallow water, running, spinning and spreading its wings to catch fish.",
-      "es": "Una garza con el cuello rojizo y despeinado que 'baila' en el agua bajita, corriendo, girando y abriendo las alas para atrapar peces."
-    },
-    "where": {
-      "en": "A rare visitor to mangroves, salt ponds and lagoons on the Pacific coast, especially in Guanacaste and the Gulf of Nicoya.",
-      "es": "Un visitante raro de manglares, salinas y lagunas de la costa pacífica, sobre todo en Guanacaste y el golfo de Nicoya."
-    },
-    "threats": {
-      "en": "In the past it was hunted for its feathers. Today coastal wetland loss is the biggest problem.",
-      "es": "En el pasado la cazaban por sus plumas. Hoy el mayor problema es la pérdida de humedales costeros."
-    },
-    "help": {
-      "en": [
-        "Protect mangroves and salt marshes.",
-        "Watch herons from a distance.",
-        "Never buy feather decorations from wild birds."
-      ],
-      "es": [
-        "Protege los manglares y las salinas.",
-        "Observa las garzas desde lejos.",
-        "Nunca compres adornos con plumas de aves silvestres."
-      ]
-    },
-    "funFact": {
-      "en": "Some reddish egrets are all white! Scientists call this the 'white form'.",
-      "es": "¡Algunas garcetas rojizas son completamente blancas! Los científicos le llaman la 'forma blanca'."
-    },
-    "wiki": "Reddish_egret"
-  },
-  {
-    "id": "cabaniss-ground-sparrow",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Melozone cabanisi",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Cabanis's Ground-Sparrow",
-      "es": "Pinzón cafetalero"
-    },
-    "summary": {
-      "en": "A sparrow found only in Costa Rica! It has a chestnut head, a white throat and black spots on its chest, and hops among coffee bushes.",
-      "es": "¡Un pinzón que solo existe en Costa Rica! Tiene la cabeza castaña, la garganta blanca y manchas negras en el pecho, y brinca entre los cafetales."
-    },
-    "where": {
-      "en": "Only in the Central Valley and nearby hills: coffee farms, hedges and bushy gardens around San José, Heredia, Alajuela and Cartago.",
-      "es": "Solo en el Valle Central y cerros cercanos: cafetales, cercas vivas y jardines con arbustos alrededor de San José, Heredia, Alajuela y Cartago."
-    },
-    "threats": {
-      "en": "Cities are growing over its coffee farms and bushes, and pet cats hunt it.",
-      "es": "Las ciudades crecen sobre sus cafetales y matorrales, y los gatos domésticos lo cazan."
-    },
-    "help": {
-      "en": [
-        "Keep bushy hedges and native shrubs in gardens.",
-        "Keep cats indoors.",
-        "Support shade-grown coffee farms."
-      ],
-      "es": [
-        "Conserva cercas vivas y arbustos nativos en los jardines.",
-        "Mantén a los gatos dentro.",
-        "Apoya los cafetales con sombra."
-      ]
-    },
-    "funFact": {
-      "en": "Its Spanish name means 'coffee-farm finch', because that's where people see it most.",
-      "es": "Se llama 'cafetalero' porque es en los cafetales donde más se ve."
-    },
-    "wiki": "Cabanis's_ground_sparrow"
-  },
-  {
-    "id": "blue-and-gold-tanager",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Bangsia arcaei",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Blue-and-gold Tanager",
-      "es": "Tangara azul y oro"
-    },
-    "summary": {
-      "en": "A dark blue tanager with a bright golden-yellow belly and red eyes. It lives in misty, mossy forests.",
-      "es": "Una tangara azul oscuro con la panza amarillo dorado brillante y los ojos rojos. Vive en bosques nubosos llenos de musgo."
-    },
-    "where": {
-      "en": "Very wet foothill and cloud forests on the Caribbean slope, like Braulio Carrillo, Rara Avis and the Talamanca foothills.",
-      "es": "Bosques muy húmedos de faldas de montaña y nubosos en la vertiente caribe, como Braulio Carrillo, Rara Avis y las faldas de Talamanca."
-    },
-    "threats": {
-      "en": "It lives only in a narrow band of mountain forest in Costa Rica and Panama, so cutting that forest hurts it a lot.",
-      "es": "Vive solo en una franja angosta de bosque de montaña en Costa Rica y Panamá, así que talar ese bosque le hace mucho daño."
-    },
-    "help": {
-      "en": [
-        "Support Braulio Carrillo and other mountain parks.",
-        "Choose lodges that protect forest.",
-        "Report sightings on eBird."
-      ],
-      "es": [
-        "Apoya Braulio Carrillo y otros parques de montaña.",
-        "Escoge albergues que protegen el bosque.",
-        "Reporta tus avistamientos en eBird."
-      ]
-    },
-    "funFact": {
-      "en": "It is found only in Costa Rica and Panama, nowhere else on Earth.",
-      "es": "Solo se encuentra en Costa Rica y Panamá, en ningún otro lugar del mundo."
-    },
-    "wiki": "Blue-and-gold_tanager"
-  },
-  {
-    "id": "elegant-tern",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Thalasseus elegans",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Elegant Tern",
-      "es": "Pagaza elegante"
-    },
-    "summary": {
-      "en": "A white seabird with a black shaggy crest and a long orange beak. It dives headfirst into the sea to catch fish.",
-      "es": "Un ave marina blanca con un copete negro despeinado y un pico largo anaranjado. Se lanza de cabeza al mar para pescar."
-    },
-    "where": {
-      "en": "The Pacific coast, mostly outside its nesting season, from about July to April.",
-      "es": "La costa pacífica, sobre todo fuera de su época de anidación, más o menos de julio a abril."
-    },
-    "threats": {
-      "en": "Almost all of them nest on one tiny island in Mexico, so a single disaster or warm-water year can hurt the whole species.",
-      "es": "Casi todas anidan en una islita de México, así que un solo desastre o un año de agua caliente puede afectar a toda la especie."
-    },
-    "help": {
-      "en": [
-        "Give resting terns space on beaches.",
-        "Never leave fishing line on the shore.",
-        "Eat seafood from responsible fisheries."
-      ],
-      "es": [
-        "Dales espacio a las pagazas que descansan en la playa.",
-        "Nunca dejes línea de pesca en la costa.",
-        "Consume mariscos de pesca responsable."
-      ]
-    },
-    "funFact": {
-      "en": "Up to 9 out of 10 elegant terns in the world nest on Isla Rasa, an island smaller than a big farm.",
-      "es": "Hasta 9 de cada 10 pagazas elegantes del mundo anidan en Isla Rasa, una isla más pequeña que una finca grande."
-    },
-    "wiki": "Elegant_tern"
-  },
-  {
-    "id": "lesser-yellowlegs",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Tringa flavipes",
-    "status": "VU",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Lesser Yellowlegs",
-      "es": "Patiamarillo menor"
-    },
-    "summary": {
-      "en": "A slim gray shorebird with yellow legs and a thin straight beak, smaller than its cousin the greater yellowlegs.",
-      "es": "Un ave playera delgada y gris, con patas amarillas y pico fino y recto, más pequeña que su prima el patiamarillo mayor."
-    },
-    "where": {
-      "en": "Wetlands, rice fields and coasts across the lowlands, mostly from August to May.",
-      "es": "Humedales, arrozales y costas de las tierras bajas, sobre todo de agosto a mayo."
-    },
-    "threats": {
-      "en": "Its numbers have dropped sharply because of wetland loss and hunting in some places along its route.",
-      "es": "Sus números han bajado mucho por la pérdida de humedales y la cacería en algunos lugares de su ruta."
-    },
-    "help": {
-      "en": [
-        "Protect wetlands and rice-field edges.",
-        "Don't disturb feeding shorebirds.",
-        "Share what you learn about migrating birds."
-      ],
-      "es": [
-        "Protege los humedales y los bordes de los arrozales.",
-        "No molestes a las aves playeras que comen.",
-        "Comparte lo que aprendas sobre las aves migratorias."
-      ]
-    },
-    "funFact": {
-      "en": "Some lesser yellowlegs fly over the open ocean for days without stopping during migration.",
-      "es": "Algunos patiamarillos menores vuelan sobre el mar abierto durante días sin parar en su migración."
-    },
-    "wiki": "Lesser_yellowlegs"
-  },
-  {
-    "id": "killdeer",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Charadrius vociferus",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Killdeer",
-      "es": "Chorlo tildío"
-    },
-    "summary": {
-      "en": "A plover with two black bands across its chest. It shouts its own name: 'kill-deer! kill-deer!'",
-      "es": "Un chorlo con dos bandas negras en el pecho. Grita su propio nombre en inglés: '¡kil-dir, kil-dir!'"
-    },
-    "where": {
-      "en": "Fields, pastures, rice farms and even soccer fields in the Central Valley and lowlands, mostly from October to April.",
-      "es": "Campos, potreros, arrozales y hasta plazas de fútbol en el Valle Central y las tierras bajas, sobre todo de octubre a abril."
-    },
-    "threats": {
-      "en": "Its numbers have been falling, possibly because of pesticides and loss of open wet fields.",
-      "es": "Sus números han bajado, posiblemente por los plaguicidas y la pérdida de campos abiertos y húmedos."
-    },
-    "help": {
-      "en": [
-        "Avoid pesticides in fields and gardens.",
-        "Watch where you walk in open fields: its eggs look like pebbles.",
-        "Keep dogs from chasing birds."
-      ],
-      "es": [
-        "Evita los plaguicidas en campos y jardines.",
-        "Fíjate dónde pisas en campos abiertos: sus huevos parecen piedritas.",
-        "No dejes que los perros persigan aves."
-      ]
-    },
-    "funFact": {
-      "en": "To protect its nest, it pretends to have a broken wing and leads danger away. Then it flies off perfectly fine!",
-      "es": "Para proteger su nido, finge tener un ala rota y aleja el peligro. ¡Luego se va volando perfectamente!"
-    },
-    "wiki": "Killdeer"
-  },
-  {
-    "id": "streak-crowned-antvireo",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Dysithamnus striaticeps",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Streak-crowned Antvireo",
-      "es": "Batarito pechirrayado"
-    },
-    "summary": {
-      "en": "A small, plump forest bird with a streaky head and chest. It searches leaves slowly for insects.",
-      "es": "Un ave pequeña y gordita del bosque, con la cabeza y el pecho rayados. Busca insectos despacio entre las hojas."
-    },
-    "where": {
-      "en": "Wet lowland and foothill forests on the Caribbean side, like Sarapiquí and the northern plains.",
-      "es": "Bosques húmedos de tierras bajas y faldas de montaña del Caribe, como Sarapiquí y las llanuras del norte."
-    },
-    "threats": {
-      "en": "It needs the shady understory of mature forest and disappears when forests are cut or broken up.",
-      "es": "Necesita el sotobosque sombreado del bosque maduro y desaparece cuando el bosque se tala o se fragmenta."
-    },
-    "help": {
-      "en": [
-        "Support biological corridors that connect forests.",
-        "Stay on trails so the forest floor stays healthy.",
-        "Report sightings on eBird."
-      ],
-      "es": [
-        "Apoya los corredores biológicos que conectan bosques.",
-        "Camina solo por los senderos para cuidar el suelo del bosque.",
-        "Reporta tus avistamientos en eBird."
-      ]
-    },
-    "funFact": {
-      "en": "It lives only from Honduras to Costa Rica, so our forests are a big part of its whole world.",
-      "es": "Vive solo de Honduras a Costa Rica, así que nuestros bosques son gran parte de todo su mundo."
-    },
-    "wiki": "Streak-crowned_antvireo"
-  },
-  {
-    "id": "short-billed-dowitcher",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Limnodromus griseus",
-    "status": "VU",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Short-billed Dowitcher",
-      "es": "Costurero piquicorto"
-    },
-    "summary": {
-      "en": "A stocky shorebird with a very long beak that pokes up and down in the mud like a sewing machine.",
-      "es": "Un ave playera robusta con un pico larguísimo que sube y baja en el lodo como una máquina de coser."
-    },
-    "where": {
-      "en": "Mudflats and mangroves, especially in the Gulf of Nicoya and on the Pacific coast, from August to May.",
-      "es": "Lodazales y manglares, sobre todo en el golfo de Nicoya y la costa pacífica, de agosto a mayo."
-    },
-    "threats": {
-      "en": "Its numbers have dropped a lot, mostly because of lost coastal wetlands where it stops to eat.",
-      "es": "Sus números han bajado mucho, sobre todo por la pérdida de humedales costeros donde se detiene a comer."
-    },
-    "help": {
-      "en": [
-        "Protect mudflats and mangroves.",
-        "Don't walk dogs through flocks of shorebirds.",
-        "Join World Shorebird Day counts."
-      ],
-      "es": [
-        "Protege lodazales y manglares.",
-        "No pasees perros entre bandadas de aves playeras.",
-        "Participa en los conteos del Día Mundial de las Aves Playeras."
-      ]
-    },
-    "funFact": {
-      "en": "Its Spanish name 'costurero' means 'sewer', because its beak goes up and down like a sewing needle.",
-      "es": "Se llama 'costurero' porque su pico sube y baja como una aguja de coser."
-    },
-    "wiki": "Short-billed_dowitcher"
-  },
-  {
-    "id": "semipalmated-sandpiper",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Calidris pusilla",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Semipalmated Sandpiper",
-      "es": "Playero semipalmeado"
-    },
-    "summary": {
-      "en": "A tiny gray shorebird with black legs. Its toes are partly webbed, like it's wearing half a flipper.",
-      "es": "Un ave playera chiquita y gris, de patas negras. Sus dedos están medio unidos por membranas, como si tuviera media aleta."
-    },
-    "where": {
-      "en": "Beaches and mudflats on both coasts, mostly during migration from August to May.",
-      "es": "Playas y lodazales en ambas costas, sobre todo durante la migración de agosto a mayo."
-    },
-    "threats": {
-      "en": "It has declined because of hunting in some countries and loss of wetlands along its migration.",
-      "es": "Ha disminuido por la cacería en algunos países y la pérdida de humedales en su ruta migratoria."
-    },
-    "help": {
-      "en": [
-        "Walk around flocks of small shorebirds.",
-        "Keep beaches clean.",
-        "Support protection of coastal wetlands."
-      ],
-      "es": [
-        "Rodea las bandadas de aves playeras pequeñas.",
-        "Mantén las playas limpias.",
-        "Apoya la protección de los humedales costeros."
-      ]
-    },
-    "funFact": {
-      "en": "'Semipalmated' means 'half-webbed': the small webs help it walk on soft mud without sinking.",
-      "es": "'Semipalmeado' significa 'medio palmeado': las membranitas le ayudan a caminar en el lodo sin hundirse."
-    },
-    "wiki": "Semipalmated_sandpiper"
-  },
-  {
-    "id": "tawny-chested-flycatcher",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Aphanotriccus capitalis",
-    "status": "VU",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Tawny-chested Flycatcher",
-      "es": "Mosquerito pechileonado"
-    },
-    "summary": {
-      "en": "A small olive bird with a tawny-orange chest and a gray head that catches insects in quick sallies from low branches.",
-      "es": "Un pajarito verde oliva con el pecho anaranjado leonado y la cabeza gris que atrapa insectos con vuelos cortos desde ramas bajas."
-    },
-    "where": {
-      "en": "Wet forest edges and old second growth on the Caribbean slope and northern plains.",
-      "es": "Bordes de bosque húmedo y charrales viejos en la vertiente caribe y las llanuras del norte."
-    },
-    "threats": {
-      "en": "It lives only in Nicaragua and Costa Rica, and much of its forest has been cleared.",
-      "es": "Vive solo en Nicaragua y Costa Rica, y gran parte de su bosque ha sido talado."
-    },
-    "help": {
-      "en": [
-        "Protect forest along streams on farms.",
-        "Support reforestation in the northern plains.",
-        "Report sightings on eBird."
-      ],
-      "es": [
-        "Protege el bosque a la orilla de las quebradas en las fincas.",
-        "Apoya la reforestación en las llanuras del norte.",
-        "Reporta tus avistamientos en eBird."
-      ]
-    },
-    "funFact": {
-      "en": "Almost its whole world is in northern Costa Rica and southern Nicaragua.",
-      "es": "Casi todo su mundo está en el norte de Costa Rica y el sur de Nicaragua."
-    },
-    "wiki": "Tawny-chested_flycatcher"
-  },
-  {
-    "id": "marbled-godwit",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Limosa fedoa",
-    "status": "VU",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Marbled Godwit",
-      "es": "Picopando canelo"
-    },
-    "summary": {
-      "en": "A big cinnamon shorebird with a very long beak that curves slightly up and is pink at the base.",
-      "es": "Un ave playera grande y canela, con un pico larguísimo un poco curvado hacia arriba y rosado en la base."
-    },
-    "where": {
-      "en": "Mudflats and beaches on the Pacific coast, especially the Gulf of Nicoya, mostly from August to April.",
-      "es": "Lodazales y playas de la costa pacífica, sobre todo el golfo de Nicoya, principalmente de agosto a abril."
-    },
-    "threats": {
-      "en": "Its prairie nesting grounds in North America have been turned into farms, and its winter beaches are disturbed.",
-      "es": "Sus praderas de anidación en Norteamérica se han convertido en cultivos, y las playas donde pasa el invierno se perturban."
-    },
-    "help": {
-      "en": [
-        "Give shorebirds space on mudflats.",
-        "Keep dogs leashed on beaches.",
-        "Support protection of the Gulf of Nicoya."
-      ],
-      "es": [
-        "Dales espacio a las aves playeras en los lodazales.",
-        "Mantén a los perros con correa en la playa.",
-        "Apoya la protección del golfo de Nicoya."
-      ]
-    },
-    "funFact": {
-      "en": "Its beak can be as long as a pencil, perfect for reaching worms deep in the mud.",
-      "es": "Su pico puede ser tan largo como un lápiz, perfecto para alcanzar gusanos en lo profundo del lodo."
-    },
-    "wiki": "Marbled_godwit"
-  },
-  {
-    "id": "nightingale-wren",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Microcerculus philomela",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Nightingale Wren",
-      "es": "Soterrey ruiseñor"
-    },
-    "summary": {
-      "en": "A tiny brown wren that walks on the dark forest floor bobbing its tail. Its song is a slow series of single whistles.",
-      "es": "Un soterrey café chiquito que camina por el suelo oscuro del bosque moviendo la cola. Su canto es una serie lenta de silbidos sueltos."
-    },
-    "where": {
-      "en": "Wet forests on the Caribbean slope and northern plains, mostly in the foothills.",
-      "es": "Bosques húmedos de la vertiente caribe y las llanuras del norte, sobre todo en las faldas de las montañas."
-    },
-    "threats": {
-      "en": "It needs dark, old forest floor and disappears when forests are cut or opened up.",
-      "es": "Necesita el suelo oscuro del bosque viejo y desaparece cuando el bosque se tala o se abre."
-    },
-    "help": {
-      "en": [
-        "Protect old forest.",
-        "Stay quiet on trails to hear its song.",
-        "Support biological corridors."
-      ],
-      "es": [
-        "Protege el bosque viejo.",
-        "Quédate en silencio en los senderos para oír su canto.",
-        "Apoya los corredores biológicos."
-      ]
-    },
-    "funFact": {
-      "en": "Each note of its song is a different pitch, like someone slowly testing piano keys in the forest.",
-      "es": "Cada nota de su canto tiene un tono distinto, como alguien probando teclas de piano despacio en el bosque."
-    },
-    "wiki": "Northern_nightingale-wren"
-  },
-  {
-    "id": "stilt-sandpiper",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Calidris himantopus",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Stilt Sandpiper",
-      "es": "Playero zancón"
-    },
-    "summary": {
-      "en": "A shorebird with long greenish legs and a long, slightly drooping beak. It feeds in deeper water than most sandpipers.",
-      "es": "Un ave playera de patas largas verdosas y pico largo, un poco caído. Come en agua más honda que la mayoría de los playeros."
-    },
-    "where": {
-      "en": "Lagoons, salt ponds and rice fields, especially in Guanacaste and the Gulf of Nicoya, during migration.",
-      "es": "Lagunas, salinas y arrozales, sobre todo en Guanacaste y el golfo de Nicoya, durante la migración."
-    },
-    "threats": {
-      "en": "Loss of wetlands along its long migration between the Arctic and South America.",
-      "es": "La pérdida de humedales a lo largo de su larga migración entre el Ártico y Sudamérica."
-    },
-    "help": {
-      "en": [
-        "Protect wetlands and lagoons.",
-        "Don't disturb feeding shorebirds.",
-        "Support salt-pond and rice farms that are friendly to birds."
-      ],
-      "es": [
-        "Protege humedales y lagunas.",
-        "No molestes a las aves playeras que comen.",
-        "Apoya salinas y arrozales amigables con las aves."
-      ]
-    },
-    "funFact": {
-      "en": "It feeds with its head underwater, poking the mud fast, like it's snorkeling!",
-      "es": "¡Come con la cabeza bajo el agua, picoteando el lodo rápido, como si estuviera buceando!"
-    },
-    "wiki": "Stilt_sandpiper"
-  },
-  {
-    "id": "black-swift",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Cypseloides niger",
-    "status": "VU",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Black Swift",
-      "es": "Vencejo negro"
-    },
-    "summary": {
-      "en": "A dark swift that spends almost its whole life flying. It nests behind waterfalls, on wet cliffs.",
-      "es": "Un vencejo oscuro que pasa casi toda su vida volando. Anida detrás de cataratas, en paredes de roca mojadas."
-    },
-    "where": {
-      "en": "Seen flying high over the mountains of the Central Valley and Talamanca, sometimes in flocks with other swifts.",
-      "es": "Se ve volando alto sobre las montañas del Valle Central y Talamanca, a veces en bandadas con otros vencejos."
-    },
-    "threats": {
-      "en": "Its numbers are falling, possibly because there are fewer flying insects and waterfalls change with climate.",
-      "es": "Sus números bajan, quizás porque hay menos insectos voladores y las cataratas cambian con el clima."
-    },
-    "help": {
-      "en": [
-        "Never disturb nests near waterfalls.",
-        "Avoid pesticides that kill flying insects.",
-        "Look up on cloudy days: swifts fly low before rain."
-      ],
-      "es": [
-        "Nunca molestes nidos cerca de las cataratas.",
-        "Evita los plaguicidas que matan insectos voladores.",
-        "Mira hacia arriba en días nublados: los vencejos vuelan bajo antes de la lluvia."
-      ]
-    },
-    "funFact": {
-      "en": "It lays just one egg a year, often in a spot where waterfall spray keeps the nest wet and cool.",
-      "es": "Pone un solo huevo al año, a menudo en un sitio donde la brisa de la catarata mantiene el nido húmedo y fresco."
-    },
-    "wiki": "American_black_swift"
-  },
-  {
-    "id": "white-crowned-pigeon",
-    "group": "bird",
-    "emoji": "🕊️",
-    "scientific": "Patagioenas leucocephala",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "White-crowned Pigeon",
-      "es": "Paloma coroniblanca"
-    },
-    "summary": {
-      "en": "A dark slate-gray pigeon with a bright white cap. It is a Caribbean island bird that rarely visits Costa Rica.",
-      "es": "Una paloma gris oscuro con un gorro blanco brillante. Es un ave de las islas del Caribe que visita Costa Rica muy pocas veces."
-    },
-    "where": {
-      "en": "A rare visitor to the southern Caribbean coast, around Cahuita and Puerto Viejo, and nearby islands.",
-      "es": "Un visitante raro de la costa sur del Caribe, alrededor de Cahuita y Puerto Viejo, y de islas cercanas."
-    },
-    "threats": {
-      "en": "Hunting and the loss of mangroves and island forests where it nests.",
-      "es": "La cacería y la pérdida de manglares y bosques de islas donde anida."
-    },
-    "help": {
-      "en": [
-        "Protect Caribbean mangroves.",
-        "Never hunt pigeons in natural areas.",
-        "Report rare birds on eBird with a photo."
-      ],
-      "es": [
-        "Protege los manglares del Caribe.",
-        "Nunca caces palomas en áreas naturales.",
-        "Reporta aves raras en eBird con una foto."
-      ]
-    },
-    "funFact": {
-      "en": "It eats poisonwood fruits that would make people sick, and spreads their seeds around the islands.",
-      "es": "Come frutos de un árbol venenoso que enfermarían a las personas, y riega sus semillas por las islas."
-    },
-    "wiki": "White-crowned_pigeon"
-  },
-  {
-    "id": "slaty-breasted-tinamou",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Crypturellus boucardi",
-    "status": "VU",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Slaty-breasted Tinamou",
-      "es": "Yerre"
-    },
-    "summary": {
-      "en": "A round, almost tailless forest bird that walks quietly on the ground. You hear its low, sad whistle more than you see it.",
-      "es": "Un ave redonda, casi sin cola, que camina en silencio por el suelo del bosque. Se oye su silbido grave y triste más de lo que se ve."
-    },
-    "where": {
-      "en": "Wet lowland forests in the north Caribbean, like Sarapiquí and the northern plains.",
-      "es": "Bosques húmedos de tierras bajas del Caribe norte, como Sarapiquí y las llanuras del norte."
-    },
-    "threats": {
-      "en": "Hunting and forest loss. Tinamous are shy and need big patches of forest.",
-      "es": "La cacería y la pérdida de bosque. Los tinamúes son tímidos y necesitan parches grandes de bosque."
-    },
-    "help": {
-      "en": [
-        "Never hunt tinamous.",
-        "Protect large forests in the northern plains.",
-        "Walk quietly on trails to hear it."
-      ],
-      "es": [
-        "Nunca caces tinamúes.",
-        "Protege los bosques grandes de las llanuras del norte.",
-        "Camina en silencio por los senderos para oírlo."
-      ]
-    },
-    "funFact": {
-      "en": "In tinamous, the dad sits on the eggs and raises the chicks by himself.",
-      "es": "En los tinamúes, el papá empolla los huevos y cría a los pollitos él solo."
-    },
-    "wiki": "Slaty-breasted_tinamou"
-  },
-  {
-    "id": "chuck-wills-widow",
-    "group": "bird",
-    "emoji": "🦉",
-    "scientific": "Antrostomus carolinensis",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Chuck-will's-widow",
-      "es": "Chotacabras de Carolina"
-    },
-    "summary": {
-      "en": "A big nightjar with brown, bark-like feathers and a huge mouth for catching moths at night. It visits Costa Rica in winter.",
-      "es": "Un chotacabras grande, de plumas cafés como corteza y una boca enorme para atrapar polillas de noche. Visita Costa Rica en invierno."
-    },
-    "where": {
-      "en": "Forest edges and woodlands, mostly in the north and on the Pacific side, from about October to April.",
-      "es": "Bordes de bosque y arboledas, sobre todo en el norte y el lado pacífico, más o menos de octubre a abril."
-    },
-    "threats": {
-      "en": "Fewer big insects and lost forest edges, plus many are hit by cars while resting on roads at night.",
-      "es": "Menos insectos grandes y pérdida de bordes de bosque; además, muchos son atropellados al descansar en las calles de noche."
-    },
-    "help": {
-      "en": [
-        "Drive slowly on rural roads at night.",
-        "Turn off extra lights that trap moths.",
-        "Avoid pesticides."
-      ],
-      "es": [
-        "Maneja despacio en caminos rurales de noche.",
-        "Apaga luces extras que atrapan polillas.",
-        "Evita los plaguicidas."
-      ]
-    },
-    "funFact": {
-      "en": "Its name is how its call sounds: 'chuck-will's-WI-dow!'",
-      "es": "Su nombre en inglés imita su canto: '¡chak-wils-UI-dou!'"
-    },
-    "wiki": "Chuck-will's-widow"
-  },
-  {
-    "id": "inca-tern",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Larosterna inca",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Inca Tern",
-      "es": "Gaviotín inca"
-    },
-    "summary": {
-      "en": "A dark gray tern with a red beak and long white curly 'mustaches'! It belongs to the cold seas of Peru and Chile.",
-      "es": "¡Un gaviotín gris oscuro con el pico rojo y largos 'bigotes' blancos y rizados! Es de los mares fríos de Perú y Chile."
-    },
-    "where": {
-      "en": "A very rare visitor to the Pacific coast, usually after El Niño years push it north.",
-      "es": "Un visitante rarísimo de la costa pacífica, por lo general después de años de El Niño que lo empujan al norte."
-    },
-    "threats": {
-      "en": "Overfishing of anchovies, its main food, and disturbance of the coastal cliffs where it nests.",
-      "es": "La sobrepesca de anchovetas, su alimento principal, y la perturbación de los acantilados donde anida."
-    },
-    "help": {
-      "en": [
-        "Eat seafood from responsible fisheries.",
-        "Report rare birds with photos on eBird.",
-        "Keep beaches clean."
-      ],
-      "es": [
-        "Consume mariscos de pesca responsable.",
-        "Reporta aves raras con fotos en eBird.",
-        "Mantén las playas limpias."
-      ]
-    },
-    "funFact": {
-      "en": "Both males and females have the fancy white mustache, and a longer mustache may mean a healthier bird.",
-      "es": "Machos y hembras tienen el elegante bigote blanco, y un bigote más largo puede indicar un ave más sana."
-    },
-    "wiki": "Inca_tern"
-  },
-  {
-    "id": "blackpoll-warbler",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Setophaga striata",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Blackpoll Warbler",
-      "es": "Reinita rayada"
-    },
-    "summary": {
-      "en": "A tiny striped warbler that makes one of the longest migrations of any songbird, flying nonstop over the ocean.",
-      "es": "Una reinita rayada chiquita que hace una de las migraciones más largas de cualquier pájaro cantor, volando sin parar sobre el mar."
-    },
-    "where": {
-      "en": "A rare migrant, mostly on the Caribbean coast in October and in spring, on its way to and from South America.",
-      "es": "Un migrante raro, sobre todo en la costa caribe en octubre y en primavera, de camino hacia o desde Sudamérica."
-    },
-    "threats": {
-      "en": "Its numbers have dropped a lot. Forest loss, windows and fewer insects are some of the reasons.",
-      "es": "Sus números han bajado mucho. La pérdida de bosques, las ventanas y la escasez de insectos son algunas razones."
-    },
-    "help": {
-      "en": [
-        "Put stickers on big windows so birds don't crash.",
-        "Turn off outside lights at night during migration.",
-        "Keep trees in towns and gardens."
-      ],
-      "es": [
-        "Pon calcomanías en las ventanas grandes para que las aves no choquen.",
-        "Apaga las luces de afuera de noche durante la migración.",
-        "Conserva árboles en pueblos y jardines."
-      ]
-    },
-    "funFact": {
-      "en": "It can fly about three days without stopping over the Atlantic Ocean, from North America to South America.",
-      "es": "Puede volar unos tres días sin parar sobre el océano Atlántico, de Norteamérica a Sudamérica."
-    },
-    "wiki": "Blackpoll_warbler"
-  },
-  {
-    "id": "long-billed-dowitcher",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Limnodromus scolopaceus",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Long-billed Dowitcher",
-      "es": "Costurero piquilargo"
-    },
-    "summary": {
-      "en": "A chunky shorebird with an extra-long beak, very similar to its cousin the short-billed dowitcher. It prefers fresh water.",
-      "es": "Un ave playera robusta con el pico larguísimo, muy parecida a su primo el costurero piquicorto. Prefiere el agua dulce."
-    },
-    "where": {
-      "en": "Freshwater marshes, lagoons and rice fields in Guanacaste and the northern lowlands, during the dry season.",
-      "es": "Pantanos de agua dulce, lagunas y arrozales de Guanacaste y las tierras bajas del norte, durante la época seca."
-    },
-    "threats": {
-      "en": "Freshwater wetlands where it rests are being drained for farms and towns.",
-      "es": "Los humedales de agua dulce donde descansa se drenan para cultivos y pueblos."
-    },
-    "help": {
-      "en": [
-        "Protect wetlands like Palo Verde and Caño Negro.",
-        "Don't disturb feeding flocks.",
-        "Learn to tell the two dowitchers apart by their calls."
-      ],
-      "es": [
-        "Protege humedales como Palo Verde y Caño Negro.",
-        "No molestes a las bandadas que comen.",
-        "Aprende a distinguir a los dos costureros por sus llamadas."
-      ]
-    },
-    "funFact": {
-      "en": "The two dowitchers look almost the same. Birders often tell them apart only by their calls.",
-      "es": "Los dos costureros se ven casi iguales. Los pajareros a menudo solo los distinguen por sus llamadas."
-    },
-    "wiki": "Long-billed_dowitcher"
-  },
-  {
-    "id": "heermanns-gull",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Larus heermanni",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Heermann's Gull",
-      "es": "Gaviota plomiza"
-    },
-    "summary": {
-      "en": "A dark gray gull with a bright red beak and a white head in breeding season. It visits Costa Rica only rarely.",
-      "es": "Una gaviota gris oscuro con el pico rojo brillante y la cabeza blanca en época de cría. Visita Costa Rica muy pocas veces."
-    },
-    "where": {
-      "en": "A rare visitor to Pacific beaches, mostly in Guanacaste.",
-      "es": "Un visitante raro de las playas del Pacífico, sobre todo en Guanacaste."
-    },
-    "threats": {
-      "en": "Almost all of them nest on one small island in Mexico, so problems there affect the whole species.",
-      "es": "Casi todas anidan en una islita de México, así que los problemas allí afectan a toda la especie."
-    },
-    "help": {
-      "en": [
-        "Never feed gulls.",
-        "Keep beaches free of trash and fishing line.",
-        "Report rare gulls on eBird with photos."
-      ],
-      "es": [
-        "Nunca alimentes a las gaviotas.",
-        "Mantén las playas libres de basura y línea de pesca.",
-        "Reporta gaviotas raras en eBird con fotos."
-      ]
-    },
-    "funFact": {
-      "en": "It sometimes steals fish right out of the beaks of pelicans!",
-      "es": "¡A veces les roba los peces del pico a los pelícanos!"
-    },
-    "wiki": "Heermann's_gull"
-  },
-  {
-    "id": "black-eared-wood-quail",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Odontophorus melanotis",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Black-eared Wood-Quail",
-      "es": "Codorniz orejinegra"
-    },
-    "summary": {
-      "en": "A chestnut quail with a black face that lives in groups on the forest floor. Groups sing together in a loud duet at dawn.",
-      "es": "Una codorniz castaña con la cara negra que vive en grupos en el suelo del bosque. Los grupos cantan juntos un fuerte dueto al amanecer."
-    },
-    "where": {
-      "en": "Wet forests on the Caribbean slope and northern plains, from the lowlands to the foothills.",
-      "es": "Bosques húmedos de la vertiente caribe y las llanuras del norte, desde las tierras bajas hasta las faldas de montaña."
-    },
-    "threats": {
-      "en": "Hunting and forest loss. It is shy and almost never leaves the forest.",
-      "es": "La cacería y la pérdida de bosque. Es tímida y casi nunca sale del bosque."
-    },
-    "help": {
-      "en": [
-        "Never hunt wood-quail.",
-        "Keep dogs out of forests.",
-        "Protect large forests."
-      ],
-      "es": [
-        "Nunca caces codornices de montaña.",
-        "No dejes entrar perros al bosque.",
-        "Protege los bosques grandes."
-      ]
-    },
-    "funFact": {
-      "en": "In its duet, one bird starts the song and another finishes it so perfectly that it sounds like one bird.",
-      "es": "En su dueto, un ave empieza el canto y otra lo termina tan perfectamente que parece una sola."
-    },
-    "wiki": "Black-eared_wood_quail"
-  },
-  {
-    "id": "buff-breasted-sandpiper",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Calidris subruficollis",
-    "status": "VU",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Buff-breasted Sandpiper",
-      "es": "Playero canelo"
-    },
-    "summary": {
-      "en": "A golden-buff sandpiper with a small dove-like head. Unlike most shorebirds, it prefers short grass, not water.",
-      "es": "Un playero de color dorado ante con la cabeza pequeña como de paloma. A diferencia de la mayoría de las aves playeras, prefiere el zacate corto, no el agua."
-    },
-    "where": {
-      "en": "A rare migrant on short grass, like airfields, golf courses and pastures, mostly in September and October.",
-      "es": "Un migrante raro en zacate corto, como aeropuertos, campos de golf y potreros, sobre todo en setiembre y octubre."
-    },
-    "threats": {
-      "en": "It lost much of its grassland stopovers in the Americas, and pesticides reduce its insect food.",
-      "es": "Perdió gran parte de sus pastizales de descanso en América, y los plaguicidas reducen los insectos que come."
-    },
-    "help": {
-      "en": [
-        "Avoid pesticides on lawns and fields.",
-        "Report rare sandpipers on eBird.",
-        "Keep dogs from chasing birds on fields."
-      ],
-      "es": [
-        "Evita los plaguicidas en zacates y campos.",
-        "Reporta playeros raros en eBird.",
-        "No dejes que los perros persigan aves en los campos."
-      ]
-    },
-    "funFact": {
-      "en": "Males show off by raising one wing to flash its white underside, like waving hello.",
-      "es": "Los machos presumen levantando un ala para mostrar su parte blanca de abajo, como saludando."
-    },
-    "wiki": "Buff-breasted_sandpiper"
-  },
-  {
-    "id": "ruddy-foliage-gleaner",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Clibanornis rubiginosus",
-    "status": "VU",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Ruddy Foliage-gleaner",
-      "es": "Hojarasquero rojizo"
-    },
-    "summary": {
-      "en": "A rusty-brown bird that hops low in thick forest, tossing leaves to find insects. It is very shy.",
-      "es": "Un ave café rojiza que brinca bajito en el bosque espeso, tirando hojas para buscar insectos. Es muy tímida."
-    },
-    "where": {
-      "en": "Wet foothill and mountain forests, like the Talamanca range and the Caribbean slope of the volcanoes.",
-      "es": "Bosques húmedos de faldas y montañas, como la cordillera de Talamanca y la vertiente caribe de los volcanes."
-    },
-    "threats": {
-      "en": "It lives in dense forest understory, which disappears when forests are cleared or thinned.",
-      "es": "Vive en el sotobosque espeso, que desaparece cuando los bosques se talan o se ralean."
-    },
-    "help": {
-      "en": [
-        "Protect mountain forests.",
-        "Stay on trails.",
-        "Report sightings on eBird."
-      ],
-      "es": [
-        "Protege los bosques de montaña.",
-        "Camina solo por los senderos.",
-        "Reporta tus avistamientos en eBird."
-      ]
-    },
-    "funFact": {
-      "en": "It's heard much more than seen: listen for a sharp nasal call from deep in the tangles.",
-      "es": "Se oye mucho más de lo que se ve: escucha una llamada nasal aguda desde lo profundo del enredo."
-    },
-    "wiki": "Ruddy_foliage-gleaner"
-  },
-  {
-    "id": "sooty-shearwater",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Ardenna grisea",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Sooty Shearwater",
-      "es": "Pardela gris"
-    },
-    "summary": {
-      "en": "A dark seabird with long narrow wings that glides low over the waves. It travels around the whole Pacific Ocean.",
-      "es": "Un ave marina oscura de alas largas y angostas que planea bajito sobre las olas. Recorre todo el océano Pacífico."
-    },
-    "where": {
-      "en": "Far out at sea off the Pacific coast, seen from boats, mostly during migration.",
-      "es": "Mar adentro frente a la costa pacífica, se ve desde lanchas, sobre todo durante la migración."
-    },
-    "threats": {
-      "en": "Fishing nets and hooks, overfishing and changes in ocean temperature.",
-      "es": "Las redes y anzuelos de pesca, la sobrepesca y los cambios en la temperatura del mar."
-    },
-    "help": {
-      "en": [
-        "Support fishing methods that don't catch seabirds.",
-        "Never leave fishing line in the sea.",
-        "Use less plastic: seabirds mistake it for food."
-      ],
-      "es": [
-        "Apoya métodos de pesca que no atrapan aves marinas.",
-        "Nunca dejes línea de pesca en el mar.",
-        "Usa menos plástico: las aves marinas lo confunden con comida."
-      ]
-    },
-    "funFact": {
-      "en": "Some fly about 64,000 km in a year, one of the longest migrations of any animal.",
-      "es": "Algunas vuelan unos 64 000 km en un año, una de las migraciones más largas de cualquier animal."
-    },
-    "wiki": "Sooty_shearwater"
-  },
-  {
-    "id": "red-knot",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Calidris canutus",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Red Knot",
-      "es": "Playero rojizo"
-    },
-    "summary": {
-      "en": "A chunky sandpiper that turns brick-red in spring. It is one of the champion long-distance flyers of the bird world.",
-      "es": "Un playero regordete que se pone rojo ladrillo en primavera. Es uno de los campeones de vuelos largos del mundo de las aves."
-    },
-    "where": {
-      "en": "A rare migrant on Pacific and Caribbean beaches and mudflats.",
-      "es": "Un migrante raro en playas y lodazales del Pacífico y el Caribe."
-    },
-    "threats": {
-      "en": "Fewer food stops along its route, like horseshoe crab eggs in North America, have made its numbers drop.",
-      "es": "Menos sitios de comida en su ruta, como los huevos de cangrejo herradura en Norteamérica, han hecho bajar sus números."
-    },
-    "help": {
-      "en": [
-        "Give shorebirds space on beaches.",
-        "Keep beaches clean.",
-        "Support protection of coastal wetlands."
-      ],
-      "es": [
-        "Dales espacio a las aves playeras en la playa.",
-        "Mantén las playas limpias.",
-        "Apoya la protección de los humedales costeros."
-      ]
-    },
-    "funFact": {
-      "en": "Some red knots fly about 15,000 km each way between the Arctic and the tip of South America.",
-      "es": "Algunos playeros rojizos vuelan unos 15 000 km de ida entre el Ártico y la punta de Sudamérica."
-    },
-    "wiki": "Red_knot"
-  },
-  {
-    "id": "chimney-swift",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Chaetura pelagica",
-    "status": "VU",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Chimney Swift",
-      "es": "Vencejo de chimenea"
-    },
-    "summary": {
-      "en": "A small dark swift shaped like a flying cigar. It passes over Costa Rica on its way between North and South America.",
-      "es": "Un vencejo pequeño y oscuro con forma de puro volador. Pasa por Costa Rica en su viaje entre Norte y Sudamérica."
-    },
-    "where": {
-      "en": "Seen flying overhead during migration, mostly over the Caribbean side in spring and fall.",
-      "es": "Se ve volando en lo alto durante la migración, sobre todo en el lado caribe en primavera y otoño."
-    },
-    "threats": {
-      "en": "Old chimneys where it nests are being capped or torn down, and there are fewer flying insects.",
-      "es": "Las chimeneas viejas donde anida se tapan o se demuelen, y hay menos insectos voladores."
-    },
-    "help": {
-      "en": [
-        "Avoid pesticides that kill flying insects.",
-        "Leave hollow trees standing.",
-        "Look up in migration season and count swifts."
-      ],
-      "es": [
-        "Evita los plaguicidas que matan insectos voladores.",
-        "Deja en pie los árboles huecos.",
-        "Mira hacia arriba en temporada de migración y cuenta vencejos."
-      ]
-    },
-    "funFact": {
-      "en": "It can't perch like other birds: it clings to walls with its tiny feet and stiff tail feathers.",
-      "es": "No puede posarse como otras aves: se agarra de las paredes con sus patitas y las plumas tiesas de la cola."
-    },
-    "wiki": "Chimney_swift"
-  },
-  {
-    "id": "white-rumped-sandpiper",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Calidris fuscicollis",
-    "status": "VU",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "White-rumped Sandpiper",
-      "es": "Playero lomiblanco"
-    },
-    "summary": {
-      "en": "A small sandpiper with long wings that shows a white patch on its back when it flies.",
-      "es": "Un playero pequeño de alas largas que muestra una mancha blanca en la espalda cuando vuela."
-    },
-    "where": {
-      "en": "A rare migrant on beaches, lagoons and rice fields, mostly in spring.",
-      "es": "Un migrante raro en playas, lagunas y arrozales, sobre todo en primavera."
-    },
-    "threats": {
-      "en": "Wetland loss along its very long migration from the Arctic to the far south of South America.",
-      "es": "La pérdida de humedales en su larguísima migración del Ártico al extremo sur de Sudamérica."
-    },
-    "help": {
-      "en": [
-        "Protect wetlands and beaches.",
-        "Don't chase shorebirds.",
-        "Report rare migrants on eBird."
-      ],
-      "es": [
-        "Protege humedales y playas.",
-        "No persigas aves playeras.",
-        "Reporta migrantes raros en eBird."
-      ]
-    },
-    "funFact": {
-      "en": "Its wings stick out past its tail when it stands, a clue birders use to identify it.",
-      "es": "Sus alas sobresalen más allá de la cola cuando está parado, una pista que usan los pajareros para identificarlo."
-    },
-    "wiki": "White-rumped_sandpiper"
-  },
-  {
-    "id": "tawny-faced-quail",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Rhynchortyx cinctus",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Tawny-faced Quail",
-      "es": "Codorniz carirrufa"
-    },
-    "summary": {
-      "en": "A small, secretive quail with an orange-brown face that lives on the floor of wet forests.",
-      "es": "Una codorniz pequeña y escondida, con la cara café anaranjado, que vive en el suelo de los bosques húmedos."
-    },
-    "where": {
-      "en": "Wet lowland forests of the Caribbean side and northern plains. It is very rarely seen.",
-      "es": "Bosques húmedos de tierras bajas del Caribe y las llanuras del norte. Se ve muy pocas veces."
-    },
-    "threats": {
-      "en": "Forest loss and hunting. It needs undisturbed forest floor.",
-      "es": "La pérdida de bosque y la cacería. Necesita suelo de bosque sin perturbar."
-    },
-    "help": {
-      "en": [
-        "Protect lowland rainforest.",
-        "Keep dogs out of forests.",
-        "Stay on trails."
-      ],
-      "es": [
-        "Protege el bosque lluvioso de tierras bajas.",
-        "No dejes entrar perros al bosque.",
-        "Camina solo por los senderos."
-      ]
-    },
-    "funFact": {
-      "en": "It's the only species in its group of birds: it has no close relatives anywhere.",
-      "es": "Es la única especie de su grupo de aves: no tiene parientes cercanos en ningún lugar."
-    },
-    "wiki": "Tawny-faced_quail"
-  },
-  {
-    "id": "tahiti-petrel",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Pseudobulweria rostrata",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Tahiti Petrel",
-      "es": "Petrel de Tahití"
-    },
-    "summary": {
-      "en": "A large dark seabird with a white belly that nests on Pacific islands and wanders across the ocean.",
-      "es": "Un ave marina grande y oscura, con la panza blanca, que anida en islas del Pacífico y recorre el océano."
-    },
-    "where": {
-      "en": "Far offshore in the Pacific, sometimes seen from boats near Isla del Coco.",
-      "es": "Mar adentro en el Pacífico, a veces se ve desde lanchas cerca de la Isla del Coco."
-    },
-    "threats": {
-      "en": "Rats and cats on islands eat eggs and chicks, and lights confuse young birds.",
-      "es": "Las ratas y los gatos en las islas se comen los huevos y los pichones, y las luces confunden a las aves jóvenes."
-    },
-    "help": {
-      "en": [
-        "Support projects that remove rats from seabird islands.",
-        "Use less plastic.",
-        "Report seabirds seen from boats on eBird."
-      ],
-      "es": [
-        "Apoya proyectos que eliminan ratas de islas con aves marinas.",
-        "Usa menos plástico.",
-        "Reporta aves marinas vistas desde lanchas en eBird."
-      ]
-    },
-    "funFact": {
-      "en": "Petrels have tube-shaped nostrils that help them smell food from far away over the sea.",
-      "es": "Los petreles tienen las narices en forma de tubo, que les ayudan a oler comida desde lejos en el mar."
-    },
-    "wiki": "Tahiti_petrel"
-  },
-  {
-    "id": "gray-bellied-hawk",
-    "group": "bird",
-    "emoji": "🦅",
-    "scientific": "Accipiter poliogaster",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Gray-bellied Hawk",
-      "es": "Gavilán pechigrís"
-    },
-    "summary": {
-      "en": "A rare forest hawk with a dark cap and a pale gray belly. It hunts birds inside the forest.",
-      "es": "Un gavilán raro del bosque con el gorro oscuro y la panza gris pálido. Caza aves dentro del bosque."
-    },
-    "where": {
-      "en": "A very rare visitor to lowland forests of the south and Caribbean. Most live in South America.",
-      "es": "Un visitante rarísimo de los bosques de tierras bajas del sur y el Caribe. La mayoría vive en Sudamérica."
-    },
-    "threats": {
-      "en": "Forest loss in the Amazon and other South American forests.",
-      "es": "La pérdida de bosque en la Amazonía y otros bosques de Sudamérica."
-    },
-    "help": {
-      "en": [
-        "Protect large forests.",
-        "Report rare hawks with photos on eBird.",
-        "Never shoot birds of prey."
-      ],
-      "es": [
-        "Protege los bosques grandes.",
-        "Reporta gavilanes raros con fotos en eBird.",
-        "Nunca le dispares a las aves rapaces."
-      ]
-    },
-    "funFact": {
-      "en": "Its young look completely different from adults, with a pattern like the much bigger ornate hawk-eagle.",
-      "es": "Sus jóvenes se ven totalmente distintos a los adultos, con un patrón parecido al del águila crestada, mucho más grande."
-    },
-    "wiki": "Grey-bellied_hawk"
-  },
-  {
-    "id": "bobolink",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Dolichonyx oryzivorus",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Bobolink",
-      "es": "Tordo arrocero"
-    },
-    "summary": {
-      "en": "A sparrow-like blackbird that migrates through Costa Rica. In spring the males turn black and white with a yellow neck.",
-      "es": "Un tordo parecido a un gorrión que migra por Costa Rica. En primavera los machos se ponen blanco y negro con la nuca amarilla."
-    },
-    "where": {
-      "en": "A rare migrant in grassy and rice fields, mostly on the Caribbean side, in fall and spring.",
-      "es": "Un migrante raro en zacatales y arrozales, sobre todo en el lado caribe, en otoño y primavera."
-    },
-    "threats": {
-      "en": "Hayfields where it nests are mowed during nesting, and it's sometimes poisoned as a rice pest in South America.",
-      "es": "Los campos de heno donde anida se chapean en plena anidación, y en Sudamérica a veces lo envenenan como plaga del arroz."
-    },
-    "help": {
-      "en": [
-        "Avoid pesticides on farms.",
-        "Leave some grassy areas unmowed.",
-        "Report migrants on eBird."
-      ],
-      "es": [
-        "Evita los plaguicidas en las fincas.",
-        "Deja algunas áreas de zacate sin chapear.",
-        "Reporta migrantes en eBird."
-      ]
-    },
-    "funFact": {
-      "en": "It flies about 20,000 km round trip each year between North America and Argentina.",
-      "es": "Vuela unos 20 000 km de ida y vuelta cada año entre Norteamérica y Argentina."
-    },
-    "wiki": "Bobolink"
-  },
-  {
-    "id": "hudsonian-godwit",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Limosa haemastica",
-    "status": "VU",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Hudsonian Godwit",
-      "es": "Picopando ornamentado"
-    },
-    "summary": {
-      "en": "A large shorebird with a long upturned beak. It makes one of the longest nonstop flights of any bird.",
-      "es": "Un ave playera grande con un pico largo y respingado. Hace uno de los vuelos sin parar más largos de cualquier ave."
-    },
-    "where": {
-      "en": "A rare migrant on beaches and lagoons, passing between the Arctic and southern South America.",
-      "es": "Un migrante raro en playas y lagunas, de paso entre el Ártico y el sur de Sudamérica."
-    },
-    "threats": {
-      "en": "Climate change in the Arctic and lost stopover wetlands along its route.",
-      "es": "El cambio climático en el Ártico y la pérdida de humedales de descanso en su ruta."
-    },
-    "help": {
-      "en": [
-        "Protect coastal wetlands.",
-        "Give resting shorebirds space.",
-        "Report rare migrants on eBird."
-      ],
-      "es": [
-        "Protege los humedales costeros.",
-        "Dales espacio a las aves playeras que descansan.",
-        "Reporta migrantes raros en eBird."
-      ]
-    },
-    "funFact": {
-      "en": "Some fly more than 10,000 km without stopping to rest or eat.",
-      "es": "Algunos vuelan más de 10 000 km sin parar a descansar ni comer."
-    },
-    "wiki": "Hudsonian_godwit"
-  },
-  {
-    "id": "spectacled-petrel",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Procellaria conspicillata",
-    "status": "VU",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Spectacled Petrel",
-      "es": "Petrel de anteojos"
-    },
-    "summary": {
-      "en": "A big dark seabird with a white ring around its face, like glasses. It nests on just one island in the South Atlantic.",
-      "es": "Un ave marina grande y oscura con un anillo blanco en la cara, como anteojos. Anida en una sola isla del Atlántico Sur."
-    },
-    "where": {
-      "en": "An extremely rare wanderer that has been seen at sea off Costa Rica.",
-      "es": "Un viajero rarísimo que se ha visto en el mar frente a Costa Rica."
-    },
-    "threats": {
-      "en": "Fishing hooks catch and drown many of them.",
-      "es": "Los anzuelos de pesca atrapan y ahogan a muchos."
-    },
-    "help": {
-      "en": [
-        "Support seabird-safe fishing.",
-        "Use less plastic.",
-        "Report rare seabirds with photos."
-      ],
-      "es": [
-        "Apoya la pesca segura para aves marinas.",
-        "Usa menos plástico.",
-        "Reporta aves marinas raras con fotos."
-      ]
-    },
-    "funFact": {
-      "en": "Its whole population nests on Inaccessible Island, a tiny island with a perfect name for a hidden bird home.",
-      "es": "Toda su población anida en la isla Inaccesible, un nombre perfecto para un hogar escondido de aves."
-    },
-    "wiki": "Spectacled_petrel"
-  },
-  {
-    "id": "eastern-whip-poor-will",
-    "group": "bird",
-    "emoji": "🦉",
-    "scientific": "Antrostomus vociferus",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Eastern Whip-poor-will",
-      "es": "Chotacabras cuerporruín"
-    },
-    "summary": {
-      "en": "A nightjar so well camouflaged it looks like a pile of dead leaves. It catches moths at night with a wide mouth.",
-      "es": "Un chotacabras tan bien camuflado que parece un montón de hojas secas. Atrapa polillas de noche con su boca ancha."
-    },
-    "where": {
-      "en": "A rare winter visitor to forests in the north and Pacific side.",
-      "es": "Un visitante raro de invierno en bosques del norte y el lado pacífico."
-    },
-    "threats": {
-      "en": "There are fewer moths and big insects, and its forest homes are shrinking.",
-      "es": "Hay menos polillas e insectos grandes, y sus bosques se están reduciendo."
-    },
-    "help": {
-      "en": [
-        "Turn off outdoor lights you don't need.",
-        "Avoid pesticides.",
-        "Drive slowly at night on country roads."
-      ],
-      "es": [
-        "Apaga las luces de afuera que no necesites.",
-        "Evita los plaguicidas.",
-        "Maneja despacio de noche en caminos rurales."
-      ]
-    },
-    "funFact": {
-      "en": "Its name copies its song: 'whip-poor-WILL', which it can repeat hundreds of times without stopping.",
-      "es": "Su nombre en inglés imita su canto: 'güip-pur-UIL', que puede repetir cientos de veces sin parar."
-    },
-    "wiki": "Eastern_whip-poor-will"
-  },
-  {
-    "id": "piping-plover",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Charadrius melodus",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Piping Plover",
-      "es": "Chorlo silbador"
-    },
-    "summary": {
-      "en": "A tiny pale plover, the color of dry sand, with orange legs. It has only been seen in Costa Rica a few times.",
-      "es": "Un chorlo pequeñito y pálido, del color de la arena seca, con patas anaranjadas. Se ha visto en Costa Rica solo unas pocas veces."
-    },
-    "where": {
-      "en": "An extremely rare visitor to beaches. It normally spends winter on beaches of the USA and the Caribbean.",
-      "es": "Un visitante rarísimo de las playas. Normalmente pasa el invierno en playas de Estados Unidos y el Caribe."
-    },
-    "threats": {
-      "en": "People, dogs and cars on beaches disturb its nests, and many beaches have been built on.",
-      "es": "La gente, los perros y los carros en las playas molestan sus nidos, y se ha construido en muchas playas."
-    },
-    "help": {
-      "en": [
-        "Never drive on beaches.",
-        "Keep dogs leashed on the sand.",
-        "Report rare plovers with photos on eBird."
-      ],
-      "es": [
-        "Nunca manejes por la playa.",
-        "Mantén a los perros con correa en la arena.",
-        "Reporta chorlos raros con fotos en eBird."
-      ]
-    },
-    "funFact": {
-      "en": "Its name comes from its soft, piping whistle, which sounds a bit like a flute.",
-      "es": "Su nombre viene de su silbido suave, que suena un poco como una flauta."
-    },
-    "wiki": "Piping_plover"
-  },
-  {
-    "id": "markhams-storm-petrel",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Hydrobates markhami",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Markham's Storm-Petrel",
-      "es": "Paíño de Markham"
-    },
-    "summary": {
-      "en": "A small, all-dark seabird that flutters low over the waves picking tiny food from the water.",
-      "es": "Un ave marina pequeña y completamente oscura que revolotea sobre las olas recogiendo comida diminuta del agua."
-    },
-    "where": {
-      "en": "Far out at sea in the Pacific, a rare visitor that nests in the deserts of Peru and Chile.",
-      "es": "Mar adentro en el Pacífico, un visitante raro que anida en los desiertos de Perú y Chile."
-    },
-    "threats": {
-      "en": "Bright city lights near its desert nests confuse young birds, which crash and can't reach the sea.",
-      "es": "Las luces brillantes de las ciudades cerca de sus nidos en el desierto confunden a los jóvenes, que caen y no logran llegar al mar."
-    },
-    "help": {
-      "en": [
-        "Use warm, shielded outdoor lights.",
-        "Use less plastic.",
-        "Report seabirds seen from boats."
-      ],
-      "es": [
-        "Usa luces de afuera cálidas y con pantalla.",
-        "Usa menos plástico.",
-        "Reporta aves marinas vistas desde lanchas."
-      ]
-    },
-    "funFact": {
-      "en": "It nests in cracks in salt crusts in one of the driest deserts on Earth, then flies to sea to eat.",
-      "es": "Anida en grietas de costras de sal en uno de los desiertos más secos del planeta, y luego vuela al mar a comer."
-    },
-    "wiki": "Markham's_storm_petrel"
-  },
-  {
-    "id": "leachs-storm-petrel",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Hydrobates leucorhous",
-    "status": "VU",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Leach's Storm-Petrel",
-      "es": "Paíño de Leach"
-    },
-    "summary": {
-      "en": "A small dark seabird with a white patch above its tail that bounces over the waves like a bat.",
-      "es": "Un ave marina pequeña y oscura con una mancha blanca encima de la cola, que rebota sobre las olas como un murciélago."
-    },
-    "where": {
-      "en": "Far offshore in the Pacific, a rare visitor seen from boats.",
-      "es": "Mar adentro en el Pacífico, un visitante raro que se ve desde lanchas."
-    },
-    "threats": {
-      "en": "Its numbers have fallen at its biggest nesting islands, from predators, lights and changes in the ocean.",
-      "es": "Sus números han bajado en sus islas de anidación más grandes por depredadores, luces y cambios en el mar."
-    },
-    "help": {
-      "en": [
-        "Support seabird island protection.",
-        "Use less plastic.",
-        "Report seabirds seen from boats on eBird."
-      ],
-      "es": [
-        "Apoya la protección de islas con aves marinas.",
-        "Usa menos plástico.",
-        "Reporta aves marinas vistas desde lanchas en eBird."
-      ]
-    },
-    "funFact": {
-      "en": "It visits its burrow only at night, and it finds it in the dark by smell.",
-      "es": "Visita su madriguera solo de noche, y la encuentra en la oscuridad por el olfato."
-    },
-    "wiki": "Leach's_storm_petrel"
-  },
-  {
-    "id": "passerinis-tanager",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Ramphocelus passerinii",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Passerini's Tanager",
-      "es": "Sargento"
-    },
-    "summary": {
-      "en": "The male is velvet black with a bright scarlet back and a silver-blue beak. The female is olive and orange.",
-      "es": "El macho es negro aterciopelado con la espalda roja brillante y el pico azul plateado. La hembra es oliva y anaranjada."
-    },
-    "where": {
-      "en": "Gardens, farms, forest edges and riverbanks of the Caribbean lowlands and northern plains, up into the foothills.",
-      "es": "Jardines, fincas, bordes de bosque y orillas de ríos de las tierras bajas del Caribe y las llanuras del norte, hasta las faldas de montaña."
-    },
-    "threats": {
-      "en": "It isn't in danger. It's one of the most common birds around homes on the Caribbean side.",
-      "es": "No está en peligro. Es una de las aves más comunes alrededor de las casas en el Caribe."
-    },
-    "help": {
-      "en": [
-        "Plant native shrubs with berries.",
-        "Keep cats indoors.",
-        "Avoid pesticides in gardens."
-      ],
-      "es": [
-        "Siembra arbustos nativos con frutitos.",
-        "Mantén a los gatos dentro.",
-        "Evita los plaguicidas en el jardín."
-      ]
-    },
-    "funFact": {
-      "en": "On the Pacific side lives a very similar bird, Cherrie's tanager. The females have different colors, so that's how you tell them apart.",
-      "es": "En el Pacífico vive un ave muy parecida, el sargento de Cherrie. Las hembras tienen colores distintos, y así se diferencian."
-    },
-    "wiki": "Passerini's_tanager"
-  },
-  {
-    "id": "great-kiskadee",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Pitangus sulphuratus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Great Kiskadee",
-      "es": "Cristo fue"
-    },
-    "summary": {
-      "en": "A loud bird with a bright yellow belly and a black-and-white striped head. It shouts 'Cris-to-fue!' all day long.",
-      "es": "Un ave bulliciosa con la panza amarillo brillante y la cabeza con rayas blancas y negras. Grita '¡Cris-to-fue!' todo el día."
-    },
-    "where": {
-      "en": "Everywhere in the lowlands and the Central Valley: towns, parks, farms and riversides.",
-      "es": "En todas las tierras bajas y el Valle Central: pueblos, parques, fincas y orillas de ríos."
-    },
-    "threats": {
-      "en": "It isn't in danger. It does very well near people.",
-      "es": "No está en peligro. Le va muy bien cerca de la gente."
-    },
-    "help": {
-      "en": [
-        "Keep some trees in your yard for nesting.",
-        "Never use sticky traps or poisons outdoors.",
-        "Learn its call and teach it to friends."
-      ],
-      "es": [
-        "Conserva algunos árboles en tu patio para que aniden.",
-        "Nunca uses trampas pegajosas ni venenos afuera.",
-        "Aprende su canto y enséñaselo a tus amigos."
-      ]
-    },
-    "funFact": {
-      "en": "It eats almost anything: insects, fruit, lizards, and it even dives into water to catch small fish like a kingfisher.",
-      "es": "Come casi de todo: insectos, frutas, lagartijas, y hasta se lanza al agua a pescar pececitos como un martín pescador."
-    },
-    "wiki": "Great_kiskadee"
-  },
-  {
-    "id": "great-tailed-grackle",
-    "group": "bird",
-    "emoji": "🐦‍⬛",
-    "scientific": "Quiscalus mexicanus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Great-tailed Grackle",
-      "es": "Zanate"
-    },
-    "summary": {
-      "en": "A shiny black bird with yellow eyes and a long tail shaped like a boat's keel. Females are brown and smaller.",
-      "es": "Un ave negra y brillante, de ojos amarillos y cola larga en forma de quilla de barco. Las hembras son cafés y más pequeñas."
-    },
-    "where": {
-      "en": "Towns, parks and farms across the country, especially in the Central Valley and Guanacaste.",
-      "es": "Pueblos, parques y fincas en todo el país, sobre todo en el Valle Central y Guanacaste."
-    },
-    "threats": {
-      "en": "It isn't in danger at all. It has spread a lot as cities have grown.",
-      "es": "No está en peligro para nada. Se ha extendido mucho conforme crecieron las ciudades."
-    },
-    "help": {
-      "en": [
-        "Don't leave food scraps or trash open.",
-        "Watch its funny displays from a distance.",
-        "Keep parks green with native trees."
-      ],
-      "es": [
-        "No dejes restos de comida ni basura destapada.",
-        "Observa sus divertidas exhibiciones desde lejos.",
-        "Mantén los parques verdes con árboles nativos."
-      ]
-    },
-    "funFact": {
-      "en": "Males puff up, point their beaks to the sky and make squeaky, rattling sounds like a rusty gate to impress females.",
-      "es": "Los machos se esponjan, apuntan el pico al cielo y hacen chillidos y matracas como un portón oxidado para impresionar a las hembras."
-    },
-    "wiki": "Great-tailed_grackle"
-  },
-  {
-    "id": "black-vulture",
-    "group": "bird",
-    "emoji": "🦅",
-    "scientific": "Coragyps atratus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Black Vulture",
-      "es": "Zopilote negro"
-    },
-    "summary": {
-      "en": "A big black bird with a bare gray head. It soars in groups looking for dead animals to eat, cleaning up nature.",
-      "es": "Un ave grande y negra con la cabeza pelada y gris. Planea en grupos buscando animales muertos para comer, limpiando la naturaleza."
-    },
-    "where": {
-      "en": "All over Costa Rica, from beaches to mountains, often around towns, farms and garbage dumps.",
-      "es": "En todo Costa Rica, desde las playas hasta las montañas, a menudo cerca de pueblos, fincas y botaderos."
-    },
-    "threats": {
-      "en": "It isn't in danger, but some die from poison put out for other animals.",
-      "es": "No está en peligro, pero algunos mueren por venenos puestos para otros animales."
-    },
-    "help": {
-      "en": [
-        "Never use poison baits.",
-        "Remember: vultures stop diseases from spreading by eating dead animals.",
-        "Watch them soar on warm mornings."
-      ],
-      "es": [
-        "Nunca uses cebos envenenados.",
-        "Recuerda: los zopilotes evitan que se propaguen enfermedades al comerse animales muertos.",
-        "Obsérvalos planear en las mañanas calientes."
-      ]
-    },
-    "funFact": {
-      "en": "Its stomach acid is so strong it can kill germs that would make other animals very sick.",
-      "es": "El ácido de su estómago es tan fuerte que mata gérmenes que enfermarían mucho a otros animales."
-    },
-    "wiki": "Black_vulture"
-  },
-  {
-    "id": "rufous-tailed-hummingbird",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Amazilia tzacatl",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Rufous-tailed Hummingbird",
-      "es": "Colibrí colirrufo"
-    },
-    "summary": {
-      "en": "A shiny green hummingbird with a reddish-brown tail and a red beak with a black tip. It's the hummingbird you'll see most often.",
-      "es": "Un colibrí verde brillante con la cola café rojiza y el pico rojo con la punta negra. Es el colibrí que más vas a ver."
-    },
-    "where": {
-      "en": "Gardens, parks, farms and forest edges almost everywhere below the high mountains.",
-      "es": "Jardines, parques, fincas y bordes de bosque casi en todas partes por debajo de las montañas altas."
-    },
-    "threats": {
-      "en": "It isn't in danger. Pesticides on flowers can hurt it.",
-      "es": "No está en peligro. Los plaguicidas en las flores le pueden hacer daño."
-    },
-    "help": {
-      "en": [
-        "Plant native flowers like heliconias and porterweed.",
-        "Avoid pesticides in your garden.",
-        "If you use a feeder, clean it every few days."
-      ],
-      "es": [
-        "Siembra flores nativas como heliconias y rabo de gato.",
-        "Evita los plaguicidas en tu jardín.",
-        "Si usas un bebedero, límpialo cada pocos días."
-      ]
-    },
-    "funFact": {
-      "en": "It's tiny but bossy: it chases other hummingbirds, and even big bees, away from 'its' flowers.",
-      "es": "Es chiquito pero mandón: persigue a otros colibríes, y hasta a abejas grandes, para alejarlos de 'sus' flores."
-    },
-    "wiki": "Rufous-tailed_hummingbird"
-  },
-  {
-    "id": "blue-gray-tanager",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Thraupis episcopus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Blue-gray Tanager",
-      "es": "Viudita"
-    },
-    "summary": {
-      "en": "A soft blue-gray bird with brighter blue wings. It loves bananas and papayas at bird feeders.",
-      "es": "Un ave de color azul grisáceo suave con las alas de un azul más intenso. Le encantan los bananos y las papayas en los comederos."
-    },
-    "where": {
-      "en": "Gardens, parks, farms and towns almost everywhere below the high mountains.",
-      "es": "Jardines, parques, fincas y pueblos casi en todas partes por debajo de las montañas altas."
-    },
-    "threats": {
-      "en": "It isn't in danger. It's one of the most common birds in Costa Rican gardens.",
-      "es": "No está en peligro. Es una de las aves más comunes de los jardines de Costa Rica."
-    },
-    "help": {
-      "en": [
-        "Offer a little ripe fruit on a clean feeder.",
-        "Plant native fruiting trees.",
-        "Keep cats indoors."
-      ],
-      "es": [
-        "Ofrece un poco de fruta madura en un comedero limpio.",
-        "Siembra árboles frutales nativos.",
-        "Mantén a los gatos dentro."
-      ]
-    },
-    "funFact": {
-      "en": "It often builds its nest in palms, banana plants and even on buildings, right next to people.",
-      "es": "Suele hacer su nido en palmas, matas de banano y hasta en edificios, justo al lado de la gente."
-    },
-    "wiki": "Blue-grey_tanager"
-  },
-  {
-    "id": "lessons-motmot",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Momotus lessonii",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Lesson's Motmot",
-      "es": "Bobo"
-    },
-    "summary": {
-      "en": "A green bird with a turquoise crown and a long tail with two 'rackets' at the tip, which it swings like a clock pendulum.",
-      "es": "Un ave verde con la corona turquesa y una cola larga con dos 'raquetas' en la punta, que mueve como el péndulo de un reloj."
-    },
-    "where": {
-      "en": "Forests, coffee farms and shady gardens, especially in the Central Valley and the Pacific side.",
-      "es": "Bosques, cafetales y jardines con sombra, sobre todo en el Valle Central y el lado pacífico."
-    },
-    "threats": {
-      "en": "It isn't in danger, but it needs earth banks to dig its nest tunnels.",
-      "es": "No está en peligro, pero necesita taludes de tierra para excavar sus túneles de nido."
-    },
-    "help": {
-      "en": [
-        "Leave dirt banks and ravines with plants.",
-        "Keep shade trees in coffee farms.",
-        "Keep cats indoors."
-      ],
-      "es": [
-        "Conserva los taludes y barrancos con plantas.",
-        "Mantén árboles de sombra en los cafetales.",
-        "Mantén a los gatos dentro."
-      ]
-    },
-    "funFact": {
-      "en": "Its call is a soft 'hoot-hoot', and its Spanish name 'bobo' means silly, because it sits still and lets people come close.",
-      "es": "Su canto es un suave 'hu-hu', y le dicen 'bobo' porque se queda quieto y deja que la gente se acerque."
-    },
-    "wiki": "Lesson's_motmot"
-  },
-  {
-    "id": "tropical-kingbird",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Tyrannus melancholicus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Tropical Kingbird",
-      "es": "Tirano tropical"
-    },
-    "summary": {
-      "en": "A gray-headed bird with a yellow belly that sits on wires and flies out to snap up insects in the air.",
-      "es": "Un ave de cabeza gris y panza amarilla que se posa en los cables y sale volando a atrapar insectos en el aire."
-    },
-    "where": {
-      "en": "Open areas everywhere: towns, pastures, beaches and roadsides, all over the country.",
-      "es": "Áreas abiertas en todas partes: pueblos, potreros, playas y orillas de caminos, en todo el país."
-    },
-    "threats": {
-      "en": "It isn't in danger. It does well in open places made by people.",
-      "es": "No está en peligro. Le va bien en lugares abiertos hechos por la gente."
-    },
-    "help": {
-      "en": [
-        "Avoid pesticides that kill flying insects.",
-        "Keep some trees in pastures and towns.",
-        "Watch it hunt from a power line."
-      ],
-      "es": [
-        "Evita los plaguicidas que matan insectos voladores.",
-        "Conserva algunos árboles en potreros y pueblos.",
-        "Obsérvalo cazar desde un cable eléctrico."
-      ]
-    },
-    "funFact": {
-      "en": "It is brave: it will chase hawks and vultures that get too close to its nest.",
-      "es": "Es valiente: persigue a gavilanes y zopilotes que se acercan demasiado a su nido."
-    },
-    "wiki": "Tropical_kingbird"
-  },
-  {
-    "id": "green-crowned-brilliant",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Heliodoxa jacula",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Green-crowned Brilliant",
-      "es": "Brillante frentiverde"
-    },
-    "summary": {
-      "en": "A large, sparkling green hummingbird. Males have a small violet spot on the throat that shines in the light.",
-      "es": "Un colibrí grande y verde brillante. Los machos tienen una manchita violeta en la garganta que brilla con la luz."
-    },
-    "where": {
-      "en": "Cloud and mountain forests, like Monteverde, the volcanoes of the Central Valley and the Talamanca foothills.",
-      "es": "Bosques nubosos y de montaña, como Monteverde, los volcanes del Valle Central y las faldas de Talamanca."
-    },
-    "threats": {
-      "en": "It isn't in danger, but it needs mountain forests with flowers.",
-      "es": "No está en peligro, pero necesita bosques de montaña con flores."
-    },
-    "help": {
-      "en": [
-        "Protect cloud forests.",
-        "Plant native mountain flowers.",
-        "Support lodges that keep forest around their gardens."
-      ],
-      "es": [
-        "Protege los bosques nubosos.",
-        "Siembra flores nativas de montaña.",
-        "Apoya los albergues que conservan bosque alrededor de sus jardines."
-      ]
-    },
-    "funFact": {
-      "en": "Unlike most hummingbirds, it often lands on a flower to drink instead of hovering.",
-      "es": "A diferencia de la mayoría de los colibríes, a menudo se posa en la flor para beber en vez de quedarse en el aire."
-    },
-    "wiki": "Green-crowned_brilliant"
-  },
-  {
-    "id": "lesser-violetear",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Colibri cyanotus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Lesser Violetear",
-      "es": "Colibrí orejivioláceo"
-    },
-    "summary": {
-      "en": "A green hummingbird with a shiny violet patch by each ear. It sings a squeaky song over and over from a high branch.",
-      "es": "Un colibrí verde con una mancha violeta brillante junto a cada oreja. Canta una canción chillona una y otra vez desde una rama alta."
-    },
-    "where": {
-      "en": "Mountain gardens, pastures and forest edges, like Monteverde, Poás, Irazú and San Gerardo de Dota.",
-      "es": "Jardines de montaña, potreros y bordes de bosque, como Monteverde, Poás, Irazú y San Gerardo de Dota."
-    },
-    "threats": {
-      "en": "It isn't in danger. It's common in the mountains, as long as there are flowers.",
-      "es": "No está en peligro. Es común en las montañas, siempre que haya flores."
-    },
-    "help": {
-      "en": [
-        "Plant native mountain flowers.",
-        "Clean hummingbird feeders often.",
-        "Protect forest edges in the highlands."
-      ],
-      "es": [
-        "Siembra flores nativas de montaña.",
-        "Limpia a menudo los bebederos de colibríes.",
-        "Protege los bordes de bosque en las tierras altas."
-      ]
-    },
-    "funFact": {
-      "en": "Males sing for hours from the same perch, which can make them easy to find.",
-      "es": "Los machos cantan durante horas desde la misma rama, lo que los hace fáciles de encontrar."
-    },
-    "wiki": "Lesser_violetear"
-  },
-  {
-    "id": "collared-aracari",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Pteroglossus torquatus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Collared Aracari",
-      "es": "Cusingo"
-    },
-    "summary": {
-      "en": "A small toucan with a yellow belly, a red band and a big striped beak. Groups hop through the treetops eating fruit.",
-      "es": "Un tucán pequeño con la panza amarilla, una banda roja y un pico grande rayado. Los grupos brincan por las copas comiendo frutas."
-    },
-    "where": {
-      "en": "Lowland forests and farms with tall trees on the Caribbean side and northern plains, and some parts of the Pacific.",
-      "es": "Bosques de tierras bajas y fincas con árboles altos en el Caribe y las llanuras del norte, y algunas partes del Pacífico."
-    },
-    "threats": {
-      "en": "It isn't in danger, but it needs big trees with holes for nesting.",
-      "es": "No está en peligro, pero necesita árboles grandes con huecos para anidar."
-    },
-    "help": {
-      "en": [
-        "Keep big old trees on farms.",
-        "Never buy wild birds as pets.",
-        "Plant native fruit trees."
-      ],
-      "es": [
-        "Conserva los árboles grandes y viejos en las fincas.",
-        "Nunca compres aves silvestres como mascotas.",
-        "Siembra árboles frutales nativos."
-      ]
-    },
-    "funFact": {
-      "en": "Up to six aracaris sleep together in one tree hole, folding their tails over their backs to fit!",
-      "es": "¡Hasta seis cusingos duermen juntos en un hueco de árbol, doblando la cola sobre la espalda para caber!"
-    },
-    "wiki": "Collared_aracari"
-  },
-  {
-    "id": "little-blue-heron",
-    "group": "bird",
-    "emoji": "🦩",
-    "scientific": "Egretta caerulea",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Little Blue Heron",
-      "es": "Garceta azul"
-    },
-    "summary": {
-      "en": "A slate-blue heron that walks slowly in shallow water to catch fish. Young ones are completely white!",
-      "es": "Una garza azul pizarra que camina despacio por el agua bajita para pescar. ¡Las jóvenes son completamente blancas!"
-    },
-    "where": {
-      "en": "Mangroves, rivers, rice fields and lagoons all along both coasts and the lowlands.",
-      "es": "Manglares, ríos, arrozales y lagunas a lo largo de ambas costas y las tierras bajas."
-    },
-    "threats": {
-      "en": "It isn't in danger, but it needs clean wetlands.",
-      "es": "No está en peligro, pero necesita humedales limpios."
-    },
-    "help": {
-      "en": [
-        "Protect mangroves and wetlands.",
-        "Never throw trash in rivers.",
-        "Watch herons quietly from a distance."
-      ],
-      "es": [
-        "Protege los manglares y humedales.",
-        "Nunca tires basura a los ríos.",
-        "Observa las garzas en silencio y desde lejos."
-      ]
-    },
-    "funFact": {
-      "en": "White young herons can feed among snowy egrets, and scientists think the disguise helps them catch more fish.",
-      "es": "Las garzas jóvenes blancas pueden comer junto a las garcetas nivosas, y los científicos creen que ese disfraz les ayuda a pescar más."
-    },
-    "wiki": "Little_blue_heron"
-  },
-  {
-    "id": "green-heron",
-    "group": "bird",
-    "emoji": "🦩",
-    "scientific": "Butorides virescens",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Green Heron",
-      "es": "Garcilla verde"
-    },
-    "summary": {
-      "en": "A small, hunched heron with a chestnut neck and greenish back. It waits very still at the water's edge, then strikes fast.",
-      "es": "Una garza pequeña y encorvada, con el cuello castaño y la espalda verdosa. Espera muy quieta a la orilla del agua y luego ataca rapidísimo."
-    },
-    "where": {
-      "en": "Rivers, ponds, mangroves and canals almost everywhere in the lowlands and the Central Valley.",
-      "es": "Ríos, lagunas, manglares y canales casi en todas las tierras bajas y el Valle Central."
-    },
-    "threats": {
-      "en": "It isn't in danger. Water pollution is the main problem.",
-      "es": "No está en peligro. La contaminación del agua es el principal problema."
-    },
-    "help": {
-      "en": [
-        "Keep rivers and ponds clean.",
-        "Don't throw fishing line in the water.",
-        "Protect plants along riverbanks."
-      ],
-      "es": [
-        "Mantén limpios los ríos y las lagunas.",
-        "No tires línea de pesca al agua.",
-        "Protege las plantas a la orilla de los ríos."
-      ]
-    },
-    "funFact": {
-      "en": "It's one of the few birds that uses tools: it drops bits of bread or insects on the water as bait to attract fish!",
-      "es": "Es de las pocas aves que usan herramientas: ¡deja caer pedacitos de pan o insectos en el agua como carnada para atraer peces!"
-    },
-    "wiki": "Green_heron"
-  },
-  {
-    "id": "red-legged-honeycreeper",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Cyanerpes cyaneus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Red-legged Honeycreeper",
-      "es": "Mielero patirrojo"
-    },
-    "summary": {
-      "en": "The male is bright blue and black with a turquoise cap and bright red legs. It drinks nectar and eats fruit.",
-      "es": "El macho es azul brillante y negro, con un gorro turquesa y patas rojas brillantes. Toma néctar y come frutas."
-    },
-    "where": {
-      "en": "Forest edges, gardens and farms in the lowlands and foothills of both coasts.",
-      "es": "Bordes de bosque, jardines y fincas de las tierras bajas y faldas de montaña de ambas costas."
-    },
-    "threats": {
-      "en": "It isn't in danger, but it's sometimes caught and sold as a cage bird.",
-      "es": "No está en peligro, pero a veces lo atrapan y venden como ave de jaula."
-    },
-    "help": {
-      "en": [
-        "Never buy wild birds in cages.",
-        "Plant flowering native trees.",
-        "Offer fruit on a clean feeder."
-      ],
-      "es": [
-        "Nunca compres aves silvestres en jaulas.",
-        "Siembra árboles nativos con flores.",
-        "Ofrece fruta en un comedero limpio."
-      ]
-    },
-    "funFact": {
-      "en": "After nesting, males lose their blue colors and turn greenish like females for a few months.",
-      "es": "Después de anidar, los machos pierden su azul y se vuelven verdosos como las hembras por unos meses."
-    },
-    "wiki": "Red-legged_honeycreeper"
-  },
-  {
-    "id": "rufous-collared-sparrow",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Zonotrichia capensis",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Rufous-collared Sparrow",
-      "es": "Comemaíz"
-    },
-    "summary": {
-      "en": "A sparrow with a little crest, a striped head and a rusty collar. It sings a sweet whistle on rooftops and lawns.",
-      "es": "Un pinzón con un copetito, la cabeza rayada y un collar rojizo. Canta un silbido dulce en techos y zacates."
-    },
-    "where": {
-      "en": "Towns, gardens, farms and pastures in the Central Valley and the mountains.",
-      "es": "Pueblos, jardines, fincas y potreros del Valle Central y las montañas."
-    },
-    "threats": {
-      "en": "It isn't in danger. It's one of the most familiar birds in Costa Rican cities.",
-      "es": "No está en peligro. Es una de las aves más conocidas en las ciudades de Costa Rica."
-    },
-    "help": {
-      "en": [
-        "Keep cats indoors.",
-        "Leave some seed-bearing grass and plants.",
-        "Avoid pesticides on lawns."
-      ],
-      "es": [
-        "Mantén a los gatos dentro.",
-        "Deja algunos zacates y plantas con semillas.",
-        "Evita los plaguicidas en el zacate."
-      ]
-    },
-    "funFact": {
-      "en": "Its song is so common that many Ticos hear it every morning without knowing which bird it is.",
-      "es": "Su canto es tan común que muchos ticos lo oyen cada mañana sin saber qué ave es."
-    },
-    "wiki": "Rufous-collared_sparrow"
-  },
-  {
-    "id": "white-throated-magpie-jay",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Cyanocorax formosus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "White-throated Magpie-Jay",
-      "es": "Urraca"
-    },
-    "summary": {
-      "en": "A big, noisy blue-and-white jay with a long tail and a curly crest. Groups explore everything, including picnics!",
-      "es": "Una urraca grande y bulliciosa, azul y blanca, con la cola larga y un copete rizado. ¡Los grupos exploran todo, hasta los picnics!"
-    },
-    "where": {
-      "en": "Dry forest, farms and beach towns of Guanacaste and the North Pacific.",
-      "es": "Bosque seco, fincas y pueblos de playa de Guanacaste y el Pacífico Norte."
-    },
-    "threats": {
-      "en": "It isn't in danger. People feeding it human food can make it sick.",
-      "es": "No está en peligro. Darle comida humana la puede enfermar."
-    },
-    "help": {
-      "en": [
-        "Don't feed magpie-jays snacks.",
-        "Keep food covered at picnics.",
-        "Protect trees in beach towns."
-      ],
-      "es": [
-        "No les des boquitas a las urracas.",
-        "Mantén la comida tapada en los paseos.",
-        "Protege los árboles de los pueblos de playa."
-      ]
-    },
-    "funFact": {
-      "en": "Young magpie-jays from earlier years help their parents feed the new chicks.",
-      "es": "Las urracas jóvenes de años anteriores ayudan a sus papás a alimentar a los nuevos pichones."
-    },
-    "wiki": "White-throated_magpie-jay"
-  },
-  {
-    "id": "summer-tanager",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Piranga rubra",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Summer Tanager",
-      "es": "Cardenal veranero"
-    },
-    "summary": {
-      "en": "The male is completely rosy red. It visits Costa Rica from North America for the winter and loves to eat wasps and bees.",
-      "es": "El macho es completamente rojo rosado. Visita Costa Rica desde Norteamérica en invierno y le encanta comer avispas y abejas."
-    },
-    "where": {
-      "en": "Gardens, parks, coffee farms and forests across the country, from about September to April.",
-      "es": "Jardines, parques, cafetales y bosques en todo el país, más o menos de setiembre a abril."
-    },
-    "threats": {
-      "en": "It isn't in danger, but migrant birds face many dangers on their long trips.",
-      "es": "No está en peligro, pero las aves migratorias enfrentan muchos peligros en sus largos viajes."
-    },
-    "help": {
-      "en": [
-        "Keep trees in towns and gardens.",
-        "Put stickers on big windows.",
-        "Support shade-grown coffee."
-      ],
-      "es": [
-        "Conserva árboles en pueblos y jardines.",
-        "Pon calcomanías en las ventanas grandes.",
-        "Apoya el café de sombra."
-      ]
-    },
-    "funFact": {
-      "en": "It catches wasps in the air and rubs them on a branch to remove the stinger before eating them.",
-      "es": "Atrapa avispas en el aire y las frota en una rama para quitarles el aguijón antes de comérselas."
-    },
-    "wiki": "Summer_tanager"
-  },
-  {
-    "id": "common-black-hawk",
-    "group": "bird",
-    "emoji": "🦅",
-    "scientific": "Buteogallus anthracinus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Common Black Hawk",
-      "es": "Gavilán cangrejero"
-    },
-    "summary": {
-      "en": "A chunky black hawk with yellow legs and a white band on its tail. Its Spanish name means 'crab hawk', because it loves crabs.",
-      "es": "Un gavilán negro y robusto, de patas amarillas y una banda blanca en la cola. Le dicen 'cangrejero' porque le encantan los cangrejos."
-    },
-    "where": {
-      "en": "Mangroves, beaches and rivers on both coasts.",
-      "es": "Manglares, playas y ríos de ambas costas."
-    },
-    "threats": {
-      "en": "It isn't in danger, but it depends on healthy mangroves.",
-      "es": "No está en peligro, pero depende de manglares sanos."
-    },
-    "help": {
-      "en": [
-        "Protect mangroves.",
-        "Never shoot hawks: they keep nature in balance.",
-        "Keep beaches clean."
-      ],
-      "es": [
-        "Protege los manglares.",
-        "Nunca le dispares a los gavilanes: mantienen el equilibrio de la naturaleza.",
-        "Mantén las playas limpias."
-      ]
-    },
-    "funFact": {
-      "en": "It hunts by walking along beaches and mudflats like a chicken, grabbing crabs with its feet.",
-      "es": "Caza caminando por playas y lodazales como una gallina, agarrando cangrejos con las patas."
-    },
-    "wiki": "Common_black_hawk"
-  },
-  {
-    "id": "northern-jacana",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Jacana spinosa",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Northern Jacana",
-      "es": "Gallito de agua"
-    },
-    "summary": {
-      "en": "A chestnut bird with a yellow forehead and huge, long toes that let it walk on floating plants as if walking on water.",
-      "es": "Un ave castaña con la frente amarilla y dedos larguísimos que le permiten caminar sobre plantas flotantes, como si caminara sobre el agua."
-    },
-    "where": {
-      "en": "Marshes, ponds and rivers with floating plants in the lowlands, like Palo Verde, Caño Negro and Tortuguero.",
-      "es": "Pantanos, lagunas y ríos con plantas flotantes en las tierras bajas, como Palo Verde, Caño Negro y Tortuguero."
-    },
-    "threats": {
-      "en": "It isn't in danger, but it needs wetlands.",
-      "es": "No está en peligro, pero necesita humedales."
-    },
-    "help": {
-      "en": [
-        "Protect wetlands and ponds.",
-        "Never throw trash in lagoons.",
-        "Watch them from boats quietly."
-      ],
-      "es": [
-        "Protege los humedales y lagunas.",
-        "Nunca tires basura en las lagunas.",
-        "Obsérvalos en silencio desde los botes."
-      ]
-    },
-    "funFact": {
-      "en": "Jacana dads sit on the eggs and care for the chicks, and can even carry them under their wings!",
-      "es": "¡Los papás gallito de agua empollan los huevos y cuidan a los pollitos, y hasta los cargan bajo las alas!"
-    },
-    "wiki": "Northern_jacana"
-  },
-  {
-    "id": "yellow-headed-caracara",
-    "group": "bird",
-    "emoji": "🦅",
-    "scientific": "Daptrius chimachima",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Yellow-headed Caracara",
-      "es": "Caracara cabecigualdo"
-    },
-    "summary": {
-      "en": "A falcon with a creamy-yellow head and dark wings. It often rides on cows and picks ticks off them!",
-      "es": "¡Un halcón con la cabeza amarillo crema y las alas oscuras. A menudo se monta en las vacas y les quita las garrapatas!"
-    },
-    "where": {
-      "en": "Pastures, farms and roadsides, mostly on the Pacific side and in the south.",
-      "es": "Potreros, fincas y orillas de caminos, sobre todo en el Pacífico y el sur."
-    },
-    "threats": {
-      "en": "It isn't in danger. It's common and has been spreading as forests were turned into pastures.",
-      "es": "No está en peligro. Es común y se ha extendido conforme los bosques se convirtieron en potreros."
-    },
-    "help": {
-      "en": [
-        "Never shoot birds of prey.",
-        "Avoid poison baits on farms.",
-        "Watch it help cattle by eating ticks."
-      ],
-      "es": [
-        "Nunca le dispares a las aves rapaces.",
-        "Evita los cebos envenenados en las fincas.",
-        "Observa cómo ayuda al ganado comiéndole garrapatas."
-      ]
-    },
-    "funFact": {
-      "en": "It arrived in Costa Rica from Panama only in the 1970s and has spread across the country.",
-      "es": "Llegó a Costa Rica desde Panamá apenas en los años setenta y se ha extendido por el país."
-    },
-    "wiki": "Yellow-headed_caracara"
-  },
-  {
-    "id": "gray-headed-chachalaca",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Ortalis cinereiceps",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Gray-headed Chachalaca",
-      "es": "Chachalaca cabecigrís"
-    },
-    "summary": {
-      "en": "A brown, chicken-like bird with a gray head and reddish wings. Groups make a loud racket in the treetops.",
-      "es": "Un ave café, parecida a una gallina, con la cabeza gris y las alas rojizas. Los grupos hacen un escándalo en las copas de los árboles."
-    },
-    "where": {
-      "en": "Forest edges, farms and gardens on the Caribbean side and the South Pacific.",
-      "es": "Bordes de bosque, fincas y jardines en el Caribe y el Pacífico Sur."
-    },
-    "threats": {
-      "en": "It isn't in danger, but it's hunted in some places.",
-      "es": "No está en peligro, pero la cazan en algunos lugares."
-    },
-    "help": {
-      "en": [
-        "Never hunt chachalacas.",
-        "Plant native fruit trees.",
-        "Keep dogs from chasing birds."
-      ],
-      "es": [
-        "Nunca caces chachalacas.",
-        "Siembra árboles frutales nativos.",
-        "No dejes que los perros persigan aves."
-      ]
-    },
-    "funFact": {
-      "en": "Its name sounds like its noisy call: 'cha-cha-LAC-a!'",
-      "es": "Su nombre suena como su llamada bulliciosa: '¡cha-cha-LA-ca!'"
-    },
-    "wiki": "Grey-headed_chachalaca"
-  },
-  {
-    "id": "palm-tanager",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Thraupis palmarum",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Palm Tanager",
-      "es": "Tangara palmera"
-    },
-    "summary": {
-      "en": "A dull olive tanager with black flight feathers. It hangs upside down in palm leaves looking for insects and fruit.",
-      "es": "Una tangara verde oliva opaco, con las plumas de vuelo negras. Se cuelga de cabeza en las hojas de palma buscando insectos y frutas."
-    },
-    "where": {
-      "en": "Gardens, towns and farms with palms in the lowlands and foothills, mostly on the Caribbean side and the South Pacific.",
-      "es": "Jardines, pueblos y fincas con palmas en las tierras bajas y faldas de montaña, sobre todo en el Caribe y el Pacífico Sur."
-    },
-    "threats": {
-      "en": "It isn't in danger. It loves places with palms near people.",
-      "es": "No está en peligro. Le encantan los lugares con palmas cerca de la gente."
-    },
-    "help": {
-      "en": [
-        "Plant native palms.",
-        "Offer fruit on a clean feeder.",
-        "Keep cats indoors."
-      ],
-      "es": [
-        "Siembra palmas nativas.",
-        "Ofrece fruta en un comedero limpio.",
-        "Mantén a los gatos dentro."
-      ]
-    },
-    "funFact": {
-      "en": "It often builds its nest right inside the crown of a palm tree.",
-      "es": "A menudo hace su nido justo dentro de la copa de una palmera."
-    },
-    "wiki": "Palm_tanager"
-  },
-  {
-    "id": "violet-sabrewing",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Campylopterus hemileucurus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Violet Sabrewing",
-      "es": "Ala de sable violáceo"
-    },
-    "summary": {
-      "en": "A huge hummingbird, deep violet with flashing white tail corners. It's the biggest hummingbird in Costa Rica.",
-      "es": "Un colibrí enorme, violeta profundo con las esquinas de la cola blancas. Es el colibrí más grande de Costa Rica."
-    },
-    "where": {
-      "en": "Mountain and cloud forests, like Monteverde and the slopes of the volcanoes, especially near heliconias and wild bananas.",
-      "es": "Bosques de montaña y nubosos, como Monteverde y las laderas de los volcanes, sobre todo cerca de heliconias y platanillas."
-    },
-    "threats": {
-      "en": "It isn't in danger, but it needs forest with lots of flowers.",
-      "es": "No está en peligro, pero necesita bosque con muchas flores."
-    },
-    "help": {
-      "en": [
-        "Plant heliconias and other native flowers.",
-        "Protect cloud forests.",
-        "Clean hummingbird feeders often."
-      ],
-      "es": [
-        "Siembra heliconias y otras flores nativas.",
-        "Protege los bosques nubosos.",
-        "Limpia a menudo los bebederos de colibríes."
-      ]
-    },
-    "funFact": {
-      "en": "Males have thick, bent wing feathers like little sabers, which gave them their name.",
-      "es": "Los machos tienen plumas del ala gruesas y dobladas como pequeños sables, y de ahí viene su nombre."
-    },
-    "wiki": "Violet_sabrewing"
-  },
-  {
-    "id": "spotted-sandpiper",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Actitis macularius",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Spotted Sandpiper",
-      "es": "Alzacolita"
-    },
-    "summary": {
-      "en": "A small shorebird that bobs its tail up and down all the time as it walks along rivers and beaches.",
-      "es": "Un ave playera pequeña que sube y baja la cola todo el tiempo mientras camina por ríos y playas."
-    },
-    "where": {
-      "en": "Rivers, beaches, lakes and even city streams all over the country, mostly from August to May.",
-      "es": "Ríos, playas, lagos y hasta quebradas de la ciudad en todo el país, sobre todo de agosto a mayo."
-    },
-    "threats": {
-      "en": "It isn't in danger. It's one of the most widespread migrant shorebirds.",
-      "es": "No está en peligro. Es una de las aves playeras migratorias más repartidas."
-    },
-    "help": {
-      "en": [
-        "Keep rivers and streams clean.",
-        "Give birds space on the shore.",
-        "Learn which birds come from far away each year."
-      ],
-      "es": [
-        "Mantén limpios los ríos y las quebradas.",
-        "Dales espacio a las aves en la orilla.",
-        "Aprende qué aves vienen de lejos cada año."
-      ]
-    },
-    "funFact": {
-      "en": "Its Spanish name 'alzacolita' means 'little tail-lifter', because of its constant bobbing.",
-      "es": "Le dicen 'alzacolita' porque no deja de subir y bajar la cola."
-    },
-    "wiki": "Spotted_sandpiper"
-  },
-  {
-    "id": "hoffmanns-woodpecker",
-    "group": "bird",
-    "emoji": "🐦",
-    "scientific": "Melanerpes hoffmannii",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Hoffmann's Woodpecker",
-      "es": "Carpintero de Hoffmann"
-    },
-    "summary": {
-      "en": "A woodpecker with a barred black-and-white back, a yellow nape, and a red cap on the males. You often hear it drumming on wood.",
-      "es": "Un carpintero con la espalda barrada de blanco y negro, la nuca amarilla y un gorro rojo en los machos. A menudo se le oye tamboreando en la madera."
-    },
-    "where": {
-      "en": "Gardens, parks, coffee farms and dry forest in the Central Valley and the North Pacific.",
-      "es": "Jardines, parques, cafetales y bosque seco del Valle Central y el Pacífico Norte."
-    },
-    "threats": {
-      "en": "It isn't in danger. It has even spread as forests turned into open areas.",
-      "es": "No está en peligro. Incluso se ha extendido conforme los bosques se volvieron áreas abiertas."
-    },
-    "help": {
-      "en": [
-        "Leave dead trees standing when it's safe: woodpeckers nest in them.",
-        "Plant native trees in towns.",
-        "Keep cats indoors."
-      ],
-      "es": [
-        "Deja en pie los árboles muertos cuando sea seguro: los carpinteros anidan en ellos.",
-        "Siembra árboles nativos en los pueblos.",
-        "Mantén a los gatos dentro."
-      ]
-    },
-    "funFact": {
-      "en": "It lives only from Honduras to Costa Rica, and it's one of the most common woodpeckers in San José.",
-      "es": "Vive solo de Honduras a Costa Rica, y es uno de los carpinteros más comunes de San José."
-    },
-    "wiki": "Hoffmann's_woodpecker"
-  },
-  {
-    "id": "spiny-headed-tree-frog",
-    "group": "amphibian",
-    "emoji": "🐸",
-    "scientific": "Triprion spinosus",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Spiny-headed Tree Frog",
-      "es": "Rana coronada"
-    },
-    "summary": {
-      "en": "A brown tree frog with a flat, bony head edged with little spikes, like a crown. It hides inside tree holes and bromeliads.",
-      "es": "Una rana café de árbol con la cabeza plana y huesuda, bordeada de puntitas como una corona. Se esconde dentro de huecos de árboles y bromelias."
-    },
-    "where": {
-      "en": "Wet forests on the Caribbean slope, from the lowlands to the foothills, like Sarapiquí and Tapantí.",
-      "es": "Bosques húmedos de la vertiente caribe, desde las tierras bajas hasta las faldas de montaña, como Sarapiquí y Tapantí."
-    },
-    "threats": {
-      "en": "It needs old trees with water-filled holes. Forest loss and the chytrid fungus disease are dangers.",
-      "es": "Necesita árboles viejos con huecos llenos de agua. La pérdida de bosque y la enfermedad del hongo quitridio son peligros."
-    },
-    "help": {
-      "en": [
-        "Protect old forest with big trees.",
-        "Never collect frogs from the wild.",
-        "Clean your boots between forests to avoid spreading frog diseases."
-      ],
-      "es": [
-        "Protege el bosque viejo con árboles grandes.",
-        "Nunca saques ranas de la naturaleza.",
-        "Limpia tus botas entre un bosque y otro para no regar enfermedades de ranas."
-      ]
-    },
-    "funFact": {
-      "en": "It plugs the entrance of its hiding hole with its bony head, like a door!",
-      "es": "¡Tapa la entrada de su escondite con su cabeza huesuda, como si fuera una puerta!"
-    },
-    "wiki": "Triprion_spinosus"
-  },
-  {
-    "id": "central-american-water-frog",
-    "group": "amphibian",
-    "emoji": "🐸",
-    "scientific": "Lithobates macroglossa",
-    "status": "VU",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Central American Leopard Frog",
-      "es": "Rana leopardo centroamericana"
-    },
-    "summary": {
-      "en": "A green or brown frog with dark leopard-like spots and long legs. It's a great jumper that lives around ponds and marshes.",
-      "es": "Una rana verde o café, con manchas oscuras como de leopardo y patas largas. Es una gran saltadora que vive en lagunas y pantanos."
-    },
-    "where": {
-      "en": "Ponds, marshes and slow streams in open areas, especially in the northwest and the Central Valley.",
-      "es": "Lagunas, pantanos y quebradas lentas en áreas abiertas, sobre todo en el noroeste y el Valle Central."
-    },
-    "threats": {
-      "en": "Wetlands are drained and polluted, and frog diseases have hit leopard frogs hard.",
-      "es": "Los humedales se drenan y contaminan, y las enfermedades de ranas han golpeado fuerte a las ranas leopardo."
-    },
-    "help": {
-      "en": [
-        "Protect ponds and marshes, even small ones.",
-        "Don't use pesticides near water.",
-        "Never move frogs or tadpoles from one pond to another."
-      ],
-      "es": [
-        "Protege las lagunas y los pantanos, aunque sean pequeños.",
-        "No uses plaguicidas cerca del agua.",
-        "Nunca muevas ranas o renacuajos de una laguna a otra."
-      ]
-    },
-    "funFact": {
-      "en": "A leopard frog can jump more than 10 times its own body length in one leap.",
-      "es": "Una rana leopardo puede saltar más de 10 veces el largo de su cuerpo de un solo brinco."
-    },
-    "wiki": "Lithobates_macroglossa"
-  },
-  {
-    "id": "tapir-valley-tree-frog",
-    "group": "amphibian",
-    "emoji": "🐸",
-    "scientific": "Tlalocohyla celeste",
-    "status": "CR",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Tapir Valley Tree Frog",
-      "es": "Rana del Valle del Tapir"
-    },
-    "summary": {
-      "en": "A tiny tree frog with sky-blue thighs, discovered only in 2016. It lives in just one swamp in the whole world!",
-      "es": "¡Una ranita de árbol con los muslos celestes, descubierta apenas en 2016. Vive en un solo pantano en todo el mundo!"
-    },
-    "where": {
-      "en": "Only in the swamps of the Tapir Valley Nature Reserve, near Bijagua and the Tenorio Volcano.",
-      "es": "Solo en los pantanos de la Reserva Natural Valle del Tapir, cerca de Bijagua y el volcán Tenorio."
-    },
-    "threats": {
-      "en": "Living in one small place means one disaster, like draining the swamp or a disease, could wipe it out.",
-      "es": "Vivir en un solo lugar pequeño significa que un desastre, como drenar el pantano o una enfermedad, podría acabar con ella."
-    },
-    "help": {
-      "en": [
-        "Support private reserves that protect wetlands.",
-        "Never collect frogs.",
-        "Visit reserves with a guide and stay on trails."
-      ],
-      "es": [
-        "Apoya las reservas privadas que protegen humedales.",
-        "Nunca recolectes ranas.",
-        "Visita las reservas con un guía y camina solo por los senderos."
-      ]
-    },
-    "funFact": {
-      "en": "Its scientific name 'celeste' means sky-blue in Spanish, for the color on its legs.",
-      "es": "Su nombre científico 'celeste' viene del color de sus patas."
-    },
-    "wiki": "Tlalocohyla_celeste"
-  },
-  {
-    "id": "robust-climbing-salamander",
-    "group": "amphibian",
-    "emoji": "🦎",
-    "scientific": "Bolitoglossa robusta",
-    "status": "VU",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Robust Climbing Salamander",
-      "es": "Salamandra robusta"
-    },
-    "summary": {
-      "en": "A big black salamander, often with a yellow or orange band at the base of its tail. It catches insects by shooting out its sticky tongue.",
-      "es": "Una salamandra negra y grande, a menudo con una banda amarilla o anaranjada en la base de la cola. Atrapa insectos disparando su lengua pegajosa."
-    },
-    "where": {
-      "en": "Cloud and mountain forests of the volcanoes and the Talamanca range, like Poás, Barva and Tapantí.",
-      "es": "Bosques nubosos y de montaña de los volcanes y la cordillera de Talamanca, como Poás, Barva y Tapantí."
-    },
-    "threats": {
-      "en": "Mountain forest loss and climate change, which dries out the cool, wet places it needs.",
-      "es": "La pérdida de bosque de montaña y el cambio climático, que seca los lugares frescos y húmedos que necesita."
-    },
-    "help": {
-      "en": [
-        "Never lift salamanders: salt and creams on our hands hurt their skin.",
-        "Put logs and stones back exactly as you found them.",
-        "Protect cloud forests."
-      ],
-      "es": [
-        "Nunca agarres salamandras: la sal y las cremas de nuestras manos dañan su piel.",
-        "Devuelve los troncos y piedras exactamente como estaban.",
-        "Protege los bosques nubosos."
-      ]
-    },
-    "funFact": {
-      "en": "Like many salamanders here, it has no lungs: it breathes through its moist skin.",
-      "es": "Como muchas salamandras de aquí, no tiene pulmones: respira a través de su piel húmeda."
-    },
-    "wiki": "Bolitoglossa_robusta"
-  },
-  {
-    "id": "savages-worm-salamander",
-    "group": "amphibian",
-    "emoji": "🪱",
-    "scientific": "Oedipina savagei",
-    "status": "VU",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Savage's Worm Salamander",
-      "es": "Salamandra lombriz de Savage"
-    },
-    "summary": {
-      "en": "A very long, thin salamander with tiny legs. It looks like a shiny earthworm and wiggles through soil and leaf litter.",
-      "es": "Una salamandra larguísima y delgada, con patitas diminutas. Parece una lombriz brillante y se mueve entre la tierra y las hojas."
-    },
-    "where": {
-      "en": "Wet forests in southern Costa Rica, in the hills near the Panama border.",
-      "es": "Bosques húmedos del sur de Costa Rica, en los cerros cerca de la frontera con Panamá."
-    },
-    "threats": {
-      "en": "It lives in a small area, and forests there have been cut for farms.",
-      "es": "Vive en un área pequeña, y allí se han talado bosques para cultivos."
-    },
-    "help": {
-      "en": [
-        "Protect forest in the south of the country.",
-        "Put logs back after looking under them.",
-        "Never collect salamanders."
-      ],
-      "es": [
-        "Protege el bosque del sur del país.",
-        "Devuelve los troncos después de mirar debajo.",
-        "Nunca recolectes salamandras."
-      ]
-    },
-    "funFact": {
-      "en": "Worm salamanders can drop the tip of their tail to escape a predator, and grow it back.",
-      "es": "Las salamandras lombriz pueden soltar la punta de la cola para escapar de un depredador, y les vuelve a crecer."
-    },
-    "wiki": "Oedipina_savagei"
-  },
-  {
-    "id": "los-diamantes-worm-salamander",
-    "group": "amphibian",
-    "emoji": "🪱",
-    "scientific": "Oedipina carablanca",
-    "status": "EN",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Los Diamantes Worm Salamander",
-      "es": "Salamandra lombriz carablanca"
-    },
-    "summary": {
-      "en": "A slender black worm salamander with a white face, found only in Costa Rica's Caribbean lowlands.",
-      "es": "Una salamandra lombriz negra y delgada, con la cara blanca, que solo vive en las tierras bajas del Caribe de Costa Rica."
-    },
-    "where": {
-      "en": "Only in a few lowland forests of the Caribbean, around Guápiles, Siquirres and Limón.",
-      "es": "Solo en unos pocos bosques de tierras bajas del Caribe, alrededor de Guápiles, Siquirres y Limón."
-    },
-    "threats": {
-      "en": "Most of its lowland forest has been turned into banana and pineapple farms.",
-      "es": "La mayor parte de su bosque de tierras bajas se ha convertido en bananales y piñeras."
-    },
-    "help": {
-      "en": [
-        "Protect the last forest patches in the Caribbean lowlands.",
-        "Support farms that keep forest along rivers.",
-        "Never collect salamanders."
-      ],
-      "es": [
-        "Protege los últimos parches de bosque en las tierras bajas del Caribe.",
-        "Apoya fincas que conservan bosque a la orilla de los ríos.",
-        "Nunca recolectes salamandras."
-      ]
-    },
-    "funFact": {
-      "en": "'Carablanca' means 'white face' in Spanish, which is how scientists named it.",
-      "es": "Los científicos la llamaron 'carablanca' por el color de su cara."
-    },
-    "wiki": "Oedipina_carablanca"
-  },
-  {
-    "id": "alvarados-salamander",
-    "group": "amphibian",
-    "emoji": "🦎",
-    "scientific": "Bolitoglossa alvaradoi",
-    "status": "VU",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Alvarado's Salamander",
-      "es": "Salamandra de Alvarado"
-    },
-    "summary": {
-      "en": "A rare climbing salamander found only in Costa Rica, living in mossy plants high in the trees.",
-      "es": "Una salamandra trepadora rara que solo vive en Costa Rica, en plantas con musgo en lo alto de los árboles."
-    },
-    "where": {
-      "en": "Wet forests on the Caribbean slope of the Talamanca range, like near Moravia de Chirripó.",
-      "es": "Bosques húmedos de la vertiente caribe de la cordillera de Talamanca, como cerca de Moravia de Chirripó."
-    },
-    "threats": {
-      "en": "It is known from very few places, and forest loss and climate change threaten them.",
-      "es": "Se conoce de muy pocos lugares, y la pérdida de bosque y el cambio climático los amenazan."
-    },
-    "help": {
-      "en": [
-        "Protect forests in the Talamanca range.",
-        "Never collect salamanders.",
-        "Share photos of salamanders on iNaturalist to help scientists."
-      ],
-      "es": [
-        "Protege los bosques de la cordillera de Talamanca.",
-        "Nunca recolectes salamandras.",
-        "Comparte fotos de salamandras en iNaturalist para ayudar a los científicos."
-      ]
-    },
-    "funFact": {
-      "en": "It spends most of its life in bromeliads and moss up in the trees, so it's very hard to find.",
-      "es": "Pasa casi toda su vida en bromelias y musgo en los árboles, así que es muy difícil de encontrar."
-    },
-    "wiki": "Bolitoglossa_alvaradoi"
-  },
-  {
-    "id": "montane-dirt-frog",
-    "group": "amphibian",
-    "emoji": "🐸",
-    "scientific": "Craugastor aenigmaticus",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Montane Dirt Frog",
-      "es": "Rana de tierra montana"
-    },
-    "summary": {
-      "en": "A small brown frog that lives in the leaf litter of high mountain forests. Its eggs hatch straight into tiny froglets, with no tadpoles.",
-      "es": "Una rana café pequeña que vive entre la hojarasca de los bosques de montaña altos. Sus huevos eclosionan directo en ranitas, sin renacuajos."
-    },
-    "where": {
-      "en": "High forests of the Talamanca range, like near Chirripó and La Amistad.",
-      "es": "Bosques altos de la cordillera de Talamanca, como cerca del Chirripó y La Amistad."
-    },
-    "threats": {
-      "en": "Climate change and frog diseases in the mountains.",
-      "es": "El cambio climático y las enfermedades de ranas en las montañas."
-    },
-    "help": {
-      "en": [
-        "Clean boots between hiking trips.",
-        "Stay on trails in mountain parks.",
-        "Never collect frogs."
-      ],
-      "es": [
-        "Limpia tus botas entre una caminata y otra.",
-        "Camina solo por los senderos de los parques de montaña.",
-        "Nunca recolectes ranas."
-      ]
-    },
-    "funFact": {
-      "en": "Its scientific name 'aenigmaticus' means mysterious, because scientists knew so little about it.",
-      "es": "Su nombre científico 'aenigmaticus' significa misteriosa, porque los científicos sabían muy poco de ella."
-    },
-    "wiki": "Craugastor_aenigmaticus"
-  },
-  {
-    "id": "cerro-utyum-toad",
-    "group": "amphibian",
-    "emoji": "🐸",
-    "scientific": "Incilius epioticus",
-    "status": "VU",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Cerro Utyum Toad",
-      "es": "Sapo ratón"
-    },
-    "summary": {
-      "en": "A small, rarely seen toad of the misty mountain forests in the Talamanca range.",
-      "es": "Un sapo pequeño y casi nunca visto de los bosques de montaña nubosos de la cordillera de Talamanca."
-    },
-    "where": {
-      "en": "Cloud forests on the Caribbean slope of the Talamanca range, near the Panama border.",
-      "es": "Bosques nubosos de la vertiente caribe de la cordillera de Talamanca, cerca de la frontera con Panamá."
-    },
-    "threats": {
-      "en": "It lives in a small area, and frog diseases and climate change have hurt mountain toads.",
-      "es": "Vive en un área pequeña, y las enfermedades de ranas y el cambio climático han afectado a los sapos de montaña."
-    },
-    "help": {
-      "en": [
-        "Protect La Amistad International Park.",
-        "Never collect toads.",
-        "Report sightings to scientists through iNaturalist."
-      ],
-      "es": [
-        "Protege el Parque Internacional La Amistad.",
-        "Nunca recolectes sapos.",
-        "Reporta tus avistamientos a los científicos en iNaturalist."
-      ]
-    },
-    "funFact": {
-      "en": "Its local name, 'sapo ratón', means 'mouse toad'.",
-      "es": "Su nombre local, 'sapo ratón', le viene de lo pequeñito que es."
-    },
-    "wiki": "Incilius_epioticus"
-  },
-  {
-    "id": "dwarf-climbing-salamander",
-    "group": "amphibian",
-    "emoji": "🦎",
-    "scientific": "Bolitoglossa minutula",
-    "status": "EN",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Dwarf Climbing Salamander",
-      "es": "Salamandra enana"
-    },
-    "summary": {
-      "en": "One of the smallest salamanders, only a few centimeters long. It lives in moss on high mountain trees.",
-      "es": "Una de las salamandras más pequeñas, de solo unos pocos centímetros. Vive en el musgo de los árboles de montaña altos."
-    },
-    "where": {
-      "en": "High cloud forests of the Talamanca range near the Panama border.",
-      "es": "Bosques nubosos altos de la cordillera de Talamanca cerca de la frontera con Panamá."
-    },
-    "threats": {
-      "en": "Its tiny mountain home is threatened by forest loss and a warmer, drier climate.",
-      "es": "Su pequeño hogar de montaña está amenazado por la pérdida de bosque y un clima más cálido y seco."
-    },
-    "help": {
-      "en": [
-        "Protect high mountain forests.",
-        "Never pull moss off trees.",
-        "Never collect salamanders."
-      ],
-      "es": [
-        "Protege los bosques altos de montaña.",
-        "Nunca arranques el musgo de los árboles.",
-        "Nunca recolectes salamandras."
-      ]
-    },
-    "funFact": {
-      "en": "It's so small it could curl up on a coin.",
-      "es": "Es tan pequeña que podría enrollarse sobre una moneda."
-    },
-    "wiki": "Bolitoglossa_minutula"
-  },
-  {
-    "id": "quarry-worm-salamander",
-    "group": "amphibian",
-    "emoji": "🪱",
-    "scientific": "Oedipina poelzi",
-    "status": "EN",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Quarry Worm Salamander",
-      "es": "Salamandra lombriz de Poelz"
-    },
-    "summary": {
-      "en": "A dark, slender worm salamander found only in Costa Rica's mountain forests, often under moss and logs near streams.",
-      "es": "Una salamandra lombriz oscura y delgada que solo vive en bosques de montaña de Costa Rica, a menudo bajo musgo y troncos cerca de quebradas."
-    },
-    "where": {
-      "en": "Mountain forests of the Central Volcanic range and Talamanca, on the Caribbean side.",
-      "es": "Bosques de montaña de la cordillera Volcánica Central y Talamanca, en el lado caribe."
-    },
-    "threats": {
-      "en": "Forest loss and changes in rain and temperature in the mountains.",
-      "es": "La pérdida de bosque y los cambios de lluvia y temperatura en las montañas."
-    },
-    "help": {
-      "en": [
-        "Protect forests along mountain streams.",
-        "Put logs and stones back as you found them.",
-        "Never collect salamanders."
-      ],
-      "es": [
-        "Protege los bosques a la orilla de las quebradas de montaña.",
-        "Devuelve troncos y piedras como estaban.",
-        "Nunca recolectes salamandras."
-      ]
-    },
-    "funFact": {
-      "en": "Its English name comes from a quarry where one of the first ones was found.",
-      "es": "Su nombre en inglés viene de una cantera donde se encontró una de las primeras."
-    },
-    "wiki": "Oedipina_poelzi"
-  },
-  {
-    "id": "zeteks-tree-frog",
-    "group": "amphibian",
-    "emoji": "🐸",
-    "scientific": "Isthmohyla zeteki",
-    "status": "VU",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Zetek's Tree Frog",
-      "es": "Rana de Zetek"
-    },
-    "summary": {
-      "en": "A small mountain tree frog that lays its eggs in the water held inside bromeliads up in the trees.",
-      "es": "Una ranita de montaña que pone sus huevos en el agua que guardan las bromelias en lo alto de los árboles."
-    },
-    "where": {
-      "en": "Cloud forests of the Central Volcanic range and Talamanca.",
-      "es": "Bosques nubosos de la cordillera Volcánica Central y Talamanca."
-    },
-    "threats": {
-      "en": "Frog diseases and the loss of cloud forest and bromeliads.",
-      "es": "Las enfermedades de ranas y la pérdida del bosque nuboso y las bromelias."
-    },
-    "help": {
-      "en": [
-        "Never take bromeliads from forests.",
-        "Protect cloud forests.",
-        "Never collect frogs."
-      ],
-      "es": [
-        "Nunca saques bromelias del bosque.",
-        "Protege los bosques nubosos.",
-        "Nunca recolectes ranas."
-      ]
-    },
-    "funFact": {
-      "en": "Its tadpoles grow up in tiny 'swimming pools' inside bromeliad leaves.",
-      "es": "Sus renacuajos crecen en pequeñas 'piscinas' dentro de las hojas de las bromelias."
-    },
-    "wiki": "Isthmohyla_zeteki"
-  },
-  {
-    "id": "cerro-pando-worm-salamander",
-    "group": "amphibian",
-    "emoji": "🪱",
-    "scientific": "Oedipina grandis",
-    "status": "EN",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Cerro Pando Worm Salamander",
-      "es": "Salamandra lombriz grande"
-    },
-    "summary": {
-      "en": "One of the largest worm salamanders, long and thin with tiny legs, living in wet mountain forests.",
-      "es": "Una de las salamandras lombriz más grandes, larga y delgada con patitas diminutas, que vive en bosques húmedos de montaña."
-    },
-    "where": {
-      "en": "Mountain forests of the Talamanca range, near the Panama border.",
-      "es": "Bosques de montaña de la cordillera de Talamanca, cerca de la frontera con Panamá."
-    },
-    "threats": {
-      "en": "It lives in a small area where forests are being cut.",
-      "es": "Vive en un área pequeña donde se talan bosques."
-    },
-    "help": {
-      "en": [
-        "Protect La Amistad and its neighboring forests.",
-        "Never collect salamanders.",
-        "Report sightings on iNaturalist."
-      ],
-      "es": [
-        "Protege La Amistad y los bosques vecinos.",
-        "Nunca recolectes salamandras.",
-        "Reporta avistamientos en iNaturalist."
-      ]
-    },
-    "funFact": {
-      "en": "Its scientific name 'grandis' means big, because it's bigger than its worm salamander cousins.",
-      "es": "Su nombre científico 'grandis' significa grande, porque es más grande que sus primas salamandras lombriz."
-    },
-    "wiki": "Oedipina_grandis"
-  },
-  {
-    "id": "costa-rica-worm-salamander",
-    "group": "amphibian",
-    "emoji": "🪱",
-    "scientific": "Oedipina cyclocauda",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Costa Rica Worm Salamander",
-      "es": "Salamandra lombriz costarricense"
-    },
-    "summary": {
-      "en": "A slim, shiny black salamander that looks like an earthworm. It hides in leaf litter and rotten logs in lowland forests.",
-      "es": "Una salamandra delgada, negra y brillante, que parece una lombriz. Se esconde en la hojarasca y troncos podridos de los bosques bajos."
-    },
-    "where": {
-      "en": "Wet lowland forests and plantations on the Caribbean side.",
-      "es": "Bosques húmedos de tierras bajas y plantaciones del lado caribe."
-    },
-    "threats": {
-      "en": "Forest loss in the Caribbean lowlands.",
-      "es": "La pérdida de bosque en las tierras bajas del Caribe."
-    },
-    "help": {
-      "en": [
-        "Leave fallen logs in forests and gardens.",
-        "Avoid pesticides.",
-        "Never collect salamanders."
-      ],
-      "es": [
-        "Deja los troncos caídos en bosques y jardines.",
-        "Evita los plaguicidas.",
-        "Nunca recolectes salamandras."
-      ]
-    },
-    "funFact": {
-      "en": "'Cyclocauda' means 'round tail': its tail is long and round like a worm's body.",
-      "es": "'Cyclocauda' significa 'cola redonda': su cola es larga y redonda como el cuerpo de una lombriz."
-    },
-    "wiki": "Oedipina_cyclocauda"
-  },
-  {
-    "id": "rio-indio-salamander",
-    "group": "amphibian",
-    "emoji": "🦎",
-    "scientific": "Bolitoglossa indio",
-    "status": "EN",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Río Indio Salamander",
-      "es": "Salamandra del río Indio"
-    },
-    "summary": {
-      "en": "A small salamander of lowland rainforest, first found along the Río Indio in Nicaragua, right next to Costa Rica.",
-      "es": "Una salamandra pequeña del bosque lluvioso bajo, encontrada primero a lo largo del río Indio en Nicaragua, justo al lado de Costa Rica."
-    },
-    "where": {
-      "en": "Lowland rainforests near the Nicaraguan border, in the northern Caribbean.",
-      "es": "Bosques lluviosos bajos cerca de la frontera con Nicaragua, en el Caribe norte."
-    },
-    "threats": {
-      "en": "It lives in a small area where forests are being cleared.",
-      "es": "Vive en un área pequeña donde se están talando bosques."
-    },
-    "help": {
-      "en": [
-        "Support the Maquenque and Barra del Colorado protected areas.",
-        "Never collect salamanders.",
-        "Share sightings with scientists."
-      ],
-      "es": [
-        "Apoya las áreas protegidas de Maquenque y Barra del Colorado.",
-        "Nunca recolectes salamandras.",
-        "Comparte tus avistamientos con los científicos."
-      ]
-    },
-    "funFact": {
-      "en": "Its whole known world fits in a small corner of forest across two countries.",
-      "es": "Todo su mundo conocido cabe en un rinconcito de bosque entre dos países."
-    },
-    "wiki": "Bolitoglossa_indio"
-  },
-  {
-    "id": "cordillera-talamanca-salamander",
-    "group": "amphibian",
-    "emoji": "🦎",
-    "scientific": "Bolitoglossa sooyorum",
-    "status": "EN",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Cordillera Talamanca Salamander",
-      "es": "Salamandra de Talamanca"
-    },
-    "summary": {
-      "en": "A dark salamander with big, webbed feet that lives in the cold high forests of the Talamanca mountains.",
-      "es": "Una salamandra oscura de patas grandes y palmeadas que vive en los bosques fríos y altos de las montañas de Talamanca."
-    },
-    "where": {
-      "en": "High forests and páramo edges of the Talamanca range, like the Cerro de la Muerte area.",
-      "es": "Bosques altos y bordes de páramo de la cordillera de Talamanca, como la zona del Cerro de la Muerte."
-    },
-    "threats": {
-      "en": "As the climate warms, its cold mountaintop home gets smaller.",
-      "es": "Conforme el clima se calienta, su frío hogar en la cima de las montañas se hace más pequeño."
-    },
-    "help": {
-      "en": [
-        "Protect high mountain parks like Los Quetzales.",
-        "Put logs back after looking under them.",
-        "Never collect salamanders."
-      ],
-      "es": [
-        "Protege parques de montaña alta como Los Quetzales.",
-        "Devuelve los troncos después de mirar debajo.",
-        "Nunca recolectes salamandras."
-      ]
-    },
-    "funFact": {
-      "en": "Its wide feet work like snowshoes, helping it hold on to wet moss and logs.",
-      "es": "Sus patas anchas funcionan como raquetas de nieve y le ayudan a agarrarse del musgo y los troncos mojados."
-    },
-    "wiki": "Bolitoglossa_sooyorum"
-  },
-  {
-    "id": "giant-toad",
-    "group": "amphibian",
-    "emoji": "🐸",
-    "scientific": "Rhinella horribilis",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Giant Toad",
-      "es": "Sapo grande"
-    },
-    "summary": {
-      "en": "A huge brown toad with bumpy skin and big glands behind its eyes that make poison. It comes out at night to eat insects.",
-      "es": "Un sapo café enorme, de piel con verrugas y glándulas grandes detrás de los ojos que producen veneno. Sale de noche a comer insectos."
-    },
-    "where": {
-      "en": "Almost everywhere below the high mountains: gardens, roads, farms and towns.",
-      "es": "Casi en todas partes por debajo de las montañas altas: jardines, calles, fincas y pueblos."
-    },
-    "threats": {
-      "en": "It isn't in danger, but many are run over on roads at night.",
-      "es": "No está en peligro, pero muchos son atropellados en las calles de noche."
-    },
-    "help": {
-      "en": [
-        "Keep dogs from biting toads: the poison can make them very sick.",
-        "Wash your hands if you touch one.",
-        "Drive carefully on rainy nights."
-      ],
-      "es": [
-        "No dejes que los perros muerdan sapos: el veneno los puede enfermar mucho.",
-        "Lávate las manos si tocas uno.",
-        "Maneja con cuidado en noches lluviosas."
-      ]
-    },
-    "funFact": {
-      "en": "It's the cane toad's Central American cousin: the same kind of toad that became a pest when people took it to Australia.",
-      "es": "Es el primo centroamericano del sapo de caña, el sapo que se volvió plaga cuando lo llevaron a Australia."
-    },
-    "wiki": "Rhinella_horribilis"
-  },
-  {
-    "id": "green-and-black-poison-frog",
-    "group": "amphibian",
-    "emoji": "🐸",
-    "scientific": "Dendrobates auratus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Green-and-black Poison Frog",
-      "es": "Rana venenosa verdinegra"
-    },
-    "summary": {
-      "en": "A small shiny frog with bright green and black swirls. Its colors warn predators: don't eat me, I'm toxic!",
-      "es": "Una ranita brillante con remolinos verde brillante y negro. Sus colores avisan a los depredadores: ¡no me comas, soy tóxica!"
-    },
-    "where": {
-      "en": "Wet lowland forests on the Caribbean side and the South Pacific, like Cahuita, Tortuguero and Osa.",
-      "es": "Bosques húmedos de tierras bajas del Caribe y el Pacífico Sur, como Cahuita, Tortuguero y Osa."
-    },
-    "threats": {
-      "en": "It isn't in danger, but it's collected for the pet trade and loses forest in some places.",
-      "es": "No está en peligro, pero la recolectan para venderla como mascota y pierde bosque en algunos lugares."
-    },
-    "help": {
-      "en": [
-        "Never touch or collect poison frogs.",
-        "Don't buy wild frogs as pets.",
-        "Protect lowland forests."
-      ],
-      "es": [
-        "Nunca toques ni recolectes ranas venenosas.",
-        "No compres ranas silvestres como mascotas.",
-        "Protege los bosques de tierras bajas."
-      ]
-    },
-    "funFact": {
-      "en": "The dad carries the tadpoles on his back to little pools of water in tree holes.",
-      "es": "El papá carga los renacuajos en la espalda hasta pocitas de agua en huecos de árboles."
-    },
-    "wiki": "Green_and_black_poison_dart_frog"
-  },
-  {
-    "id": "savages-thin-toed-frog",
-    "group": "amphibian",
-    "emoji": "🐸",
-    "scientific": "Leptodactylus savagei",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Savage's Thin-toed Frog",
-      "es": "Rana ternero"
-    },
-    "summary": {
-      "en": "A huge brown frog with strong legs, one of the biggest in Costa Rica. Its loud 'whoop' call can be heard far away at night.",
-      "es": "Una rana café enorme, de patas fuertes, una de las más grandes de Costa Rica. Su fuerte llamada se oye desde lejos de noche."
-    },
-    "where": {
-      "en": "Lowland forests, farms and gardens on both sides of the country.",
-      "es": "Bosques de tierras bajas, fincas y jardines en ambos lados del país."
-    },
-    "threats": {
-      "en": "It isn't in danger, but it's hunted for its meaty legs in some places.",
-      "es": "No está en peligro, pero en algunos lugares la cazan por sus patas carnosas."
-    },
-    "help": {
-      "en": [
-        "Never hunt frogs.",
-        "Keep ponds and streams clean.",
-        "Drive carefully on rainy nights."
-      ],
-      "es": [
-        "Nunca caces ranas.",
-        "Mantén limpias las lagunas y quebradas.",
-        "Maneja con cuidado en noches lluviosas."
-      ]
-    },
-    "funFact": {
-      "en": "The mom guards a nest of foam full of eggs and tadpoles, and fights off snakes that come too close.",
-      "es": "La mamá cuida un nido de espuma lleno de huevos y renacuajos, y pelea contra las serpientes que se acercan."
-    },
-    "wiki": "Leptodactylus_savagei"
-  },
-  {
-    "id": "masked-tree-frog",
-    "group": "amphibian",
-    "emoji": "🐸",
-    "scientific": "Smilisca phaeota",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Masked Tree Frog",
-      "es": "Rana enmascarada"
-    },
-    "summary": {
-      "en": "A tan or greenish tree frog with a dark band from its nose through its eye, like a bandit's mask.",
-      "es": "Una rana de árbol color crema o verdosa con una banda oscura de la nariz al ojo, como el antifaz de un bandido."
-    },
-    "where": {
-      "en": "Wet lowland forests, gardens and farms on the Caribbean side and the South Pacific.",
-      "es": "Bosques húmedos de tierras bajas, jardines y fincas del Caribe y el Pacífico Sur."
-    },
-    "threats": {
-      "en": "It isn't in danger. It even breeds in puddles and ditches.",
-      "es": "No está en peligro. Incluso se reproduce en charcos y zanjas."
-    },
-    "help": {
-      "en": [
-        "Leave some puddles and ponds without chemicals.",
-        "Avoid pesticides.",
-        "Watch frogs at night with a red light."
-      ],
-      "es": [
-        "Deja algunos charcos y lagunitas sin químicos.",
-        "Evita los plaguicidas.",
-        "Observa las ranas de noche con una luz roja."
-      ]
-    },
-    "funFact": {
-      "en": "After a heavy rain, males gather and call together in a noisy frog chorus.",
-      "es": "Después de un aguacero, los machos se juntan y cantan en un bullicioso coro de ranas."
-    },
-    "wiki": "Smilisca_phaeota"
-  },
-  {
-    "id": "warszewitschs-frog",
-    "group": "amphibian",
-    "emoji": "🐸",
-    "scientific": "Lithobates warszewitschii",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Brilliant Forest Frog",
-      "es": "Rana brillante"
-    },
-    "summary": {
-      "en": "A brown frog with a gold stripe on its side and bright yellow spots on its back legs that flash when it jumps.",
-      "es": "Una rana café con una raya dorada en el costado y manchas amarillas brillantes en las patas traseras, que destellan al saltar."
-    },
-    "where": {
-      "en": "Forest streams from the lowlands to the middle mountains, on both sides of the country.",
-      "es": "Quebradas del bosque desde las tierras bajas hasta las montañas medias, en ambos lados del país."
-    },
-    "threats": {
-      "en": "It disappeared from some mountain areas because of frog disease, but it's still common in many places.",
-      "es": "Desapareció de algunas zonas de montaña por enfermedades de ranas, pero todavía es común en muchos lugares."
-    },
-    "help": {
-      "en": [
-        "Keep forest streams clean and shady.",
-        "Clean boots between forests.",
-        "Never collect frogs."
-      ],
-      "es": [
-        "Mantén las quebradas del bosque limpias y con sombra.",
-        "Limpia tus botas entre bosques.",
-        "Nunca recolectes ranas."
-      ]
-    },
-    "funFact": {
-      "en": "The sudden flash of yellow when it jumps may startle a predator for just long enough to escape.",
-      "es": "El destello amarillo repentino al saltar puede asustar a un depredador justo lo suficiente para escapar."
-    },
-    "wiki": "Lithobates_warszewitschii"
-  },
-  {
-    "id": "fitzingers-rain-frog",
-    "group": "amphibian",
-    "emoji": "🐸",
-    "scientific": "Craugastor fitzingeri",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Fitzinger's Rain Frog",
-      "es": "Rana de lluvia común"
-    },
-    "summary": {
-      "en": "A small brown frog of the forest floor. Its eggs hatch directly into tiny frogs, so it doesn't need ponds.",
-      "es": "Una ranita café del suelo del bosque. Sus huevos eclosionan directamente en ranitas, así que no necesita lagunas."
-    },
-    "where": {
-      "en": "Lowland and foothill forests, plantations and gardens on both coasts.",
-      "es": "Bosques de tierras bajas y faldas de montaña, plantaciones y jardines en ambas costas."
-    },
-    "threats": {
-      "en": "It isn't in danger. It's one of the most common frogs in lowland forests.",
-      "es": "No está en peligro. Es una de las ranas más comunes de los bosques bajos."
-    },
-    "help": {
-      "en": [
-        "Leave leaf litter in gardens.",
-        "Avoid pesticides.",
-        "Watch where you step on forest trails."
-      ],
-      "es": [
-        "Deja la hojarasca en los jardines.",
-        "Evita los plaguicidas.",
-        "Fíjate dónde pisas en los senderos del bosque."
-      ]
-    },
-    "funFact": {
-      "en": "Many have a thin pale line down the middle of their back, like a racing stripe.",
-      "es": "Muchas tienen una línea clara y fina por el medio de la espalda, como una raya de carrera."
-    },
-    "wiki": "Craugastor_fitzingeri"
-  },
-  {
-    "id": "leaf-litter-toad",
-    "group": "amphibian",
-    "emoji": "🐸",
-    "scientific": "Rhaebo haematiticus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Leaf Litter Toad",
-      "es": "Sapo de hojarasca"
-    },
-    "summary": {
-      "en": "A smooth, flat toad that looks exactly like a dead leaf, with a sharp line along its side like the edge of a leaf.",
-      "es": "Un sapo liso y aplanado que parece exactamente una hoja seca, con una línea marcada en el costado como el borde de una hoja."
-    },
-    "where": {
-      "en": "The floor of wet forests, often near streams, on the Caribbean side and in the south.",
-      "es": "El suelo de los bosques húmedos, a menudo cerca de quebradas, en el Caribe y el sur."
-    },
-    "threats": {
-      "en": "It isn't in danger, but it needs forests with streams.",
-      "es": "No está en peligro, pero necesita bosques con quebradas."
-    },
-    "help": {
-      "en": [
-        "Protect forest streams.",
-        "Watch your step on trails.",
-        "Never collect toads."
-      ],
-      "es": [
-        "Protege las quebradas del bosque.",
-        "Fíjate dónde pisas en los senderos.",
-        "Nunca recolectes sapos."
-      ]
-    },
-    "funFact": {
-      "en": "Its camouflage is so good that people usually notice it only when the 'leaf' hops away.",
-      "es": "Su camuflaje es tan bueno que la gente solo lo nota cuando la 'hoja' sale brincando."
-    },
-    "wiki": "Rhaebo_haematiticus"
-  },
-  {
-    "id": "hourglass-tree-frog",
-    "group": "amphibian",
-    "emoji": "🐸",
-    "scientific": "Dendropsophus ebraccatus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Hourglass Tree Frog",
-      "es": "Rana reloj de arena"
-    },
-    "summary": {
-      "en": "A tiny yellow frog with a brown hourglass shape on its back. It lays its eggs on leaves hanging over ponds.",
-      "es": "Una ranita amarilla con una figura café de reloj de arena en la espalda. Pone sus huevos en hojas que cuelgan sobre las lagunas."
-    },
-    "where": {
-      "en": "Ponds and marshes in lowland forests and farms on both coasts.",
-      "es": "Lagunas y pantanos en bosques bajos y fincas de ambas costas."
-    },
-    "threats": {
-      "en": "It isn't in danger. It needs ponds with plants around them.",
-      "es": "No está en peligro. Necesita lagunas con plantas alrededor."
-    },
-    "help": {
-      "en": [
-        "Keep plants around ponds.",
-        "Don't put fish in natural ponds: they eat tadpoles.",
-        "Avoid pesticides near water."
-      ],
-      "es": [
-        "Conserva las plantas alrededor de las lagunas.",
-        "No pongas peces en lagunas naturales: se comen los renacuajos.",
-        "Evita los plaguicidas cerca del agua."
-      ]
-    },
-    "funFact": {
-      "en": "It can switch where it lays eggs: on leaves when it's wet enough, or in the water when it's dry.",
-      "es": "Puede cambiar dónde pone sus huevos: en hojas cuando hay suficiente humedad, o en el agua cuando está seco."
-    },
-    "wiki": "Hourglass_treefrog"
-  },
-  {
-    "id": "olive-snouted-tree-frog",
-    "group": "amphibian",
-    "emoji": "🐸",
-    "scientific": "Scinax elaeochroa",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Olive Snouted Tree Frog",
-      "es": "Rana hocicuda oliva"
-    },
-    "summary": {
-      "en": "A yellowish-olive tree frog with a pointy snout. It often hides in bathrooms and houses near the forest!",
-      "es": "¡Una rana de árbol verde oliva amarillenta, de hocico puntiagudo. A menudo se esconde en baños y casas cerca del bosque!"
-    },
-    "where": {
-      "en": "Wet lowlands on the Caribbean side and South Pacific, around forests, farms and buildings.",
-      "es": "Tierras bajas húmedas del Caribe y el Pacífico Sur, alrededor de bosques, fincas y edificios."
-    },
-    "threats": {
-      "en": "It isn't in danger.",
-      "es": "No está en peligro."
-    },
-    "help": {
-      "en": [
-        "If one gets into your house, gently move it outside with a cup.",
-        "Avoid pesticides.",
-        "Keep ponds clean."
-      ],
-      "es": [
-        "Si una se mete a tu casa, sácala con cuidado usando un vaso.",
-        "Evita los plaguicidas.",
-        "Mantén las lagunas limpias."
-      ]
-    },
-    "funFact": {
-      "en": "It can change from yellowish by night to greenish-brown by day.",
-      "es": "Puede cambiar de amarillenta de noche a café verdoso de día."
-    },
-    "wiki": "Scinax_elaeochroa"
-  },
-  {
-    "id": "rosenbergs-gladiator-frog",
-    "group": "amphibian",
-    "emoji": "🐸",
-    "scientific": "Boana rosenbergi",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Rosenberg's Gladiator Frog",
-      "es": "Rana gladiadora"
-    },
-    "summary": {
-      "en": "A big brown tree frog. Males build little mud 'swimming pools' at the edge of streams for their eggs, and fight to defend them.",
-      "es": "Una rana de árbol café y grande. Los machos construyen 'piscinitas' de barro a la orilla de las quebradas para sus huevos, y pelean para defenderlas."
-    },
-    "where": {
-      "en": "Streams and swamps in the South Pacific lowlands, like around Osa and Golfito.",
-      "es": "Quebradas y pantanos de las tierras bajas del Pacífico Sur, como en Osa y Golfito."
-    },
-    "threats": {
-      "en": "It isn't in danger, but it needs muddy stream banks.",
-      "es": "No está en peligro, pero necesita orillas de quebradas con barro."
-    },
-    "help": {
-      "en": [
-        "Keep stream banks natural.",
-        "Never collect frogs.",
-        "Watch frogs at night quietly."
-      ],
-      "es": [
-        "Mantén naturales las orillas de las quebradas.",
-        "Nunca recolectes ranas.",
-        "Observa las ranas de noche en silencio."
-      ]
-    },
-    "funFact": {
-      "en": "Males have a sharp spine on each thumb that they use like a sword when fighting, which is why they're called gladiators.",
-      "es": "Los machos tienen una espina en cada pulgar que usan como espada cuando pelean; por eso les dicen gladiadores."
-    },
-    "wiki": "Rosenberg's_treefrog"
-  },
-  {
-    "id": "drab-tree-frog",
-    "group": "amphibian",
-    "emoji": "🐸",
-    "scientific": "Smilisca sordida",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Drab Tree Frog",
-      "es": "Rana arborícola parda"
-    },
-    "summary": {
-      "en": "A gray-brown tree frog with blue spots on its sides. It lives along rocky streams and calls with short chirps.",
-      "es": "Una rana de árbol gris café con manchas azules en los costados. Vive a lo largo de quebradas rocosas y canta con chirridos cortos."
-    },
-    "where": {
-      "en": "Streams and rivers from the lowlands to the middle mountains, on both sides of the country.",
-      "es": "Quebradas y ríos desde las tierras bajas hasta las montañas medias, en ambos lados del país."
-    },
-    "threats": {
-      "en": "It isn't in danger, but polluted rivers hurt it.",
-      "es": "No está en peligro, pero los ríos contaminados la afectan."
-    },
-    "help": {
-      "en": [
-        "Keep rivers clean.",
-        "Protect trees along streams.",
-        "Never collect frogs."
-      ],
-      "es": [
-        "Mantén los ríos limpios.",
-        "Protege los árboles a la orilla de las quebradas.",
-        "Nunca recolectes ranas."
-      ]
-    },
-    "funFact": {
-      "en": "Its name 'sordida' means dull, but the blue spots hidden on its sides are a nice surprise.",
-      "es": "Su nombre 'sordida' significa apagada, pero las manchas azules escondidas en sus costados son una linda sorpresa."
-    },
-    "wiki": "Smilisca_sordida"
-  },
-  {
-    "id": "emerald-glass-frog",
-    "group": "amphibian",
-    "emoji": "🐸",
-    "scientific": "Espadarana prosoblepon",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Emerald Glass Frog",
-      "es": "Rana de vidrio esmeralda"
-    },
-    "summary": {
-      "en": "A bright green frog with see-through skin on its belly, so you can see its heart beating! It lives on leaves over streams.",
-      "es": "¡Una rana verde brillante con la piel de la panza transparente, así que se le ve el corazón latir! Vive en hojas sobre las quebradas."
-    },
-    "where": {
-      "en": "Forest streams from the lowlands to the middle mountains, on both sides of the country.",
-      "es": "Quebradas de bosque desde las tierras bajas hasta las montañas medias, en ambos lados del país."
-    },
-    "threats": {
-      "en": "It isn't in danger, but it needs clean, shady streams.",
-      "es": "No está en peligro, pero necesita quebradas limpias y con sombra."
-    },
-    "help": {
-      "en": [
-        "Protect forest along streams.",
-        "Keep rivers clean.",
-        "Never collect frogs."
-      ],
-      "es": [
-        "Protege el bosque a la orilla de las quebradas.",
-        "Mantén los ríos limpios.",
-        "Nunca recolectes ranas."
-      ]
-    },
-    "funFact": {
-      "en": "Males wrestle upside-down on leaves to defend their spot, and have a little spine on each arm.",
-      "es": "Los machos luchan de cabeza en las hojas para defender su lugar, y tienen una espinita en cada brazo."
-    },
-    "wiki": "Espadarana_prosoblepon"
-  },
-  {
-    "id": "pygmy-rain-frog",
-    "group": "amphibian",
-    "emoji": "🐸",
-    "scientific": "Pristimantis ridens",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Pygmy Rain Frog",
-      "es": "Ranita de lluvia pigmea"
-    },
-    "summary": {
-      "en": "A teeny-tiny frog, smaller than your fingernail, that calls with a high 'tink' from leaves in the forest.",
-      "es": "Una ranita diminuta, más pequeña que tu uña, que canta con un agudo 'tin' desde las hojas del bosque."
-    },
-    "where": {
-      "en": "Wet lowland and foothill forests on the Caribbean side and the South Pacific.",
-      "es": "Bosques húmedos de tierras bajas y faldas de montaña del Caribe y el Pacífico Sur."
-    },
-    "threats": {
-      "en": "It isn't in danger, but it needs forest.",
-      "es": "No está en peligro, pero necesita bosque."
-    },
-    "help": {
-      "en": [
-        "Protect forests.",
-        "Look closely at leaves on night walks.",
-        "Never collect frogs."
-      ],
-      "es": [
-        "Protege los bosques.",
-        "Mira de cerca las hojas en caminatas nocturnas.",
-        "Nunca recolectes ranas."
-      ]
-    },
-    "funFact": {
-      "en": "Its eggs hatch into froglets so small they could sit on a grain of rice.",
-      "es": "Sus huevos se convierten en ranitas tan pequeñas que cabrían sobre un grano de arroz."
-    },
-    "wiki": "Pristimantis_ridens"
-  },
-  {
-    "id": "milk-frog",
-    "group": "amphibian",
-    "emoji": "🐸",
-    "scientific": "Trachycephalus macrotis",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Milk Frog",
-      "es": "Rana lechera"
-    },
-    "summary": {
-      "en": "A big tree frog with brown bands and gold eyes with a black cross. If grabbed, it oozes sticky white 'milk' from its skin.",
-      "es": "Una rana de árbol grande con bandas cafés y ojos dorados con una cruz negra. Si la agarran, suelta una 'leche' blanca y pegajosa de su piel."
-    },
-    "where": {
-      "en": "Lowland forests and farms, especially on the Caribbean side and South Pacific.",
-      "es": "Bosques bajos y fincas, sobre todo en el Caribe y el Pacífico Sur."
-    },
-    "threats": {
-      "en": "It isn't in danger.",
-      "es": "No está en peligro."
-    },
-    "help": {
-      "en": [
-        "Don't handle milk frogs: the 'milk' can sting your eyes.",
-        "Wash your hands after touching any frog.",
-        "Never collect frogs."
-      ],
-      "es": [
-        "No manipules ranas lecheras: la 'leche' puede arderte en los ojos.",
-        "Lávate las manos después de tocar cualquier rana.",
-        "Nunca recolectes ranas."
-      ]
-    },
-    "funFact": {
-      "en": "The sticky milk can glue a predator's mouth shut for a moment, giving the frog time to escape.",
-      "es": "La leche pegajosa puede pegar la boca de un depredador por un momento, dándole tiempo a la rana para escapar."
-    },
-    "wiki": "Trachycephalus_macrotis"
-  },
-  {
-    "id": "canal-zone-tree-frog",
-    "group": "amphibian",
-    "emoji": "🐸",
-    "scientific": "Boana rufitela",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Red-webbed Tree Frog",
-      "es": "Rana de membranas rojas"
-    },
-    "summary": {
-      "en": "A bright green tree frog with red webbing between its toes. It lives in swamps of the Caribbean lowlands.",
-      "es": "Una rana de árbol verde brillante con membranas rojas entre los dedos. Vive en pantanos de las tierras bajas del Caribe."
-    },
-    "where": {
-      "en": "Swamps and ponds in the Caribbean lowlands and northern plains, like Tortuguero.",
-      "es": "Pantanos y lagunas de las tierras bajas del Caribe y las llanuras del norte, como Tortuguero."
-    },
-    "threats": {
-      "en": "It isn't in danger, but swamps are drained for farms.",
-      "es": "No está en peligro, pero los pantanos se drenan para cultivos."
-    },
-    "help": {
-      "en": [
-        "Protect swamps and wetlands.",
-        "Avoid pesticides near water.",
-        "Never collect frogs."
-      ],
-      "es": [
-        "Protege los pantanos y humedales.",
-        "Evita los plaguicidas cerca del agua.",
-        "Nunca recolectes ranas."
-      ]
-    },
-    "funFact": {
-      "en": "Its English name 'Canal Zone' comes from the Panama Canal, where it was first studied.",
-      "es": "Su otro nombre en inglés, 'Canal Zone', viene del Canal de Panamá, donde se estudió por primera vez."
-    },
-    "wiki": "Boana_rufitela"
-  },
-  {
-    "id": "common-tink-frog",
-    "group": "amphibian",
-    "emoji": "🐸",
-    "scientific": "Diasporus diastema",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Common Tink Frog",
-      "es": "Rana campanita"
-    },
-    "summary": {
-      "en": "A tiny frog you hear much more than you see. Its 'tink! tink!' sounds like drops falling into a glass.",
-      "es": "Una ranita que se oye mucho más de lo que se ve. Su '¡tin! ¡tin!' suena como gotas cayendo en un vaso."
-    },
-    "where": {
-      "en": "Wet forests and gardens from the lowlands to the mountains, on both sides of the country.",
-      "es": "Bosques húmedos y jardines desde las tierras bajas hasta las montañas, en ambos lados del país."
-    },
-    "threats": {
-      "en": "It isn't in danger.",
-      "es": "No está en peligro."
-    },
-    "help": {
-      "en": [
-        "Keep bromeliads and leafy plants in gardens.",
-        "Avoid pesticides.",
-        "Listen for it on rainy nights."
-      ],
-      "es": [
-        "Conserva bromelias y plantas frondosas en los jardines.",
-        "Evita los plaguicidas.",
-        "Escúchala en noches lluviosas."
-      ]
-    },
-    "funFact": {
-      "en": "It's the tiny bell-like sound of the forest night that many visitors think is a bird or an insect.",
-      "es": "Es el sonidito de campana de la noche en el bosque que muchos visitantes creen que es un ave o un insecto."
-    },
-    "wiki": "Diasporus_diastema"
-  },
-  {
-    "id": "tungara-frog",
-    "group": "amphibian",
-    "emoji": "🐸",
-    "scientific": "Engystomops pustulosus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Túngara Frog",
-      "es": "Rana túngara"
-    },
-    "summary": {
-      "en": "A small, warty frog whose call sounds like a laser 'pew' followed by 'chuck' sounds. It whips up foam nests in puddles.",
-      "es": "Una ranita con verrugas cuyo canto suena como un rayo láser 'piu' seguido de 'chuc'. Bate nidos de espuma en los charcos."
-    },
-    "where": {
-      "en": "Puddles, ditches and ponds in the lowlands, especially in Guanacaste and the Pacific.",
-      "es": "Charcos, zanjas y lagunitas de las tierras bajas, sobre todo en Guanacaste y el Pacífico."
-    },
-    "threats": {
-      "en": "It isn't in danger. It even breeds in tire tracks!",
-      "es": "No está en peligro. ¡Incluso se reproduce en las huellas de las llantas!"
-    },
-    "help": {
-      "en": [
-        "Leave rain puddles alone in the rainy season.",
-        "Avoid pesticides.",
-        "Listen for its chorus after rain."
-      ],
-      "es": [
-        "Deja tranquilos los charcos de lluvia en el invierno.",
-        "Evita los plaguicidas.",
-        "Escucha su coro después de la lluvia."
-      ]
-    },
-    "funFact": {
-      "en": "Adding 'chucks' to its call attracts more females, but also frog-eating bats that listen for it!",
-      "es": "Agregar 'chucs' a su canto atrae a más hembras, pero también a los murciélagos que comen ranas y lo escuchan."
-    },
-    "wiki": "Túngara_frog"
-  },
-  {
-    "id": "mosquito-coast-tree-frog",
-    "group": "amphibian",
-    "emoji": "🐸",
-    "scientific": "Smilisca manisorum",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Mosquito Coast Tree Frog",
-      "es": "Rana arborícola de la Mosquitia"
-    },
-    "summary": {
-      "en": "A brown tree frog with a dark mask, very much like the masked tree frog. It's common around houses and gardens.",
-      "es": "Una rana de árbol café con un antifaz oscuro, muy parecida a la rana enmascarada. Es común alrededor de casas y jardines."
-    },
-    "where": {
-      "en": "Lowlands of the Caribbean coast and northern plains.",
-      "es": "Tierras bajas de la costa caribe y las llanuras del norte."
-    },
-    "threats": {
-      "en": "It isn't in danger.",
-      "es": "No está en peligro."
-    },
-    "help": {
-      "en": [
-        "Keep garden ponds free of chemicals.",
-        "Avoid pesticides.",
-        "Watch frogs gently at night."
-      ],
-      "es": [
-        "Mantén los estanques del jardín sin químicos.",
-        "Evita los plaguicidas.",
-        "Observa las ranas con cuidado de noche."
-      ]
-    },
-    "funFact": {
-      "en": "Scientists separated it from its look-alike cousin, the Mexican tree frog, only in recent years.",
-      "es": "Los científicos la separaron de su prima parecida, la rana arborícola mexicana, apenas en los últimos años."
-    },
-    "wiki": "Smilisca_manisorum"
-  },
-  {
-    "id": "atlantic-broad-headed-rain-frog",
-    "group": "amphibian",
-    "emoji": "🐸",
-    "scientific": "Craugastor megacephalus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Atlantic Broad-headed Rain Frog",
-      "es": "Rana cabezona"
-    },
-    "summary": {
-      "en": "A brown forest-floor frog with a big wide head. It blends in perfectly with dead leaves.",
-      "es": "Una rana café del suelo del bosque con una cabeza grande y ancha. Se camufla perfecto con las hojas secas."
-    },
-    "where": {
-      "en": "Wet forests on the Caribbean side, from the lowlands to the foothills.",
-      "es": "Bosques húmedos del lado caribe, desde las tierras bajas hasta las faldas de montaña."
-    },
-    "threats": {
-      "en": "It isn't in danger, but it needs leaf litter in forests.",
-      "es": "No está en peligro, pero necesita hojarasca en los bosques."
-    },
-    "help": {
-      "en": [
-        "Leave dead leaves on forest floors and gardens.",
-        "Watch your step on trails.",
-        "Never collect frogs."
-      ],
-      "es": [
-        "Deja las hojas secas en el suelo de bosques y jardines.",
-        "Fíjate dónde pisas en los senderos.",
-        "Nunca recolectes ranas."
-      ]
-    },
-    "funFact": {
-      "en": "Like other rain frogs, it skips the tadpole stage: tiny frogs hatch right out of the eggs.",
-      "es": "Como otras ranas de lluvia, se salta la etapa de renacuajo: ranitas salen directo de los huevos."
-    },
-    "wiki": "Craugastor_megacephalus"
-  },
-  {
-    "id": "vaillants-frog",
-    "group": "amphibian",
-    "emoji": "🐸",
-    "scientific": "Lithobates vaillanti",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Vaillant's Frog",
-      "es": "Rana de Vaillant"
-    },
-    "summary": {
-      "en": "A big green-and-brown frog that floats in ponds with just its eyes above the water, waiting for prey.",
-      "es": "Una rana grande verde y café que flota en las lagunas con solo los ojos fuera del agua, esperando su presa."
-    },
-    "where": {
-      "en": "Ponds, swamps and slow rivers in the lowlands on both coasts, like Tortuguero and Caño Negro.",
-      "es": "Lagunas, pantanos y ríos lentos de las tierras bajas en ambas costas, como Tortuguero y Caño Negro."
-    },
-    "threats": {
-      "en": "It isn't in danger, but it needs clean ponds and swamps.",
-      "es": "No está en peligro, pero necesita lagunas y pantanos limpios."
-    },
-    "help": {
-      "en": [
-        "Keep wetlands clean.",
-        "Don't throw trash in ponds.",
-        "Never collect frogs."
-      ],
-      "es": [
-        "Mantén los humedales limpios.",
-        "No tires basura en las lagunas.",
-        "Nunca recolectes ranas."
-      ]
-    },
-    "funFact": {
-      "en": "It's big enough to eat small fish, other frogs and even baby birds that fall in the water.",
-      "es": "Es tan grande que come peces pequeños, otras ranas y hasta pichones que caen al agua."
-    },
-    "wiki": "Vaillant's_frog"
-  },
-  {
-    "id": "yellow-tree-frog",
-    "group": "amphibian",
-    "emoji": "🐸",
-    "scientific": "Dendropsophus microcephalus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Yellow Tree Frog",
-      "es": "Ranita amarilla"
-    },
-    "summary": {
-      "en": "A tiny yellow tree frog with a small head. Males call with a fast 'creek-eek-eek' from grass around ponds.",
-      "es": "Una ranita de árbol amarilla con la cabeza pequeña. Los machos cantan un rápido 'criic-iic-iic' desde el zacate alrededor de las lagunas."
-    },
-    "where": {
-      "en": "Ponds, marshes and flooded pastures in the lowlands on both sides of the country.",
-      "es": "Lagunas, pantanos y potreros inundados de las tierras bajas en ambos lados del país."
-    },
-    "threats": {
-      "en": "It isn't in danger. It even lives in pastures and farm ponds.",
-      "es": "No está en peligro. Incluso vive en potreros y lagunas de fincas."
-    },
-    "help": {
-      "en": [
-        "Keep farm ponds free of chemicals.",
-        "Leave grass around ponds.",
-        "Listen for it on rainy nights."
-      ],
-      "es": [
-        "Mantén las lagunas de las fincas sin químicos.",
-        "Deja el zacate alrededor de las lagunas.",
-        "Escúchala en noches lluviosas."
-      ]
-    },
-    "funFact": {
-      "en": "By day it's yellowish-tan, and at night it turns bright yellow.",
-      "es": "De día es café amarillento, y de noche se vuelve amarillo brillante."
-    },
-    "wiki": "Dendropsophus_microcephalus"
-  },
-  {
-    "id": "mexican-tree-frog",
-    "group": "amphibian",
-    "emoji": "🐸",
-    "scientific": "Smilisca baudinii",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Mexican Tree Frog",
-      "es": "Rana arborícola mexicana"
-    },
-    "summary": {
-      "en": "A big tree frog with a dark mask and spots, very common in dry areas. It can even live in towns.",
-      "es": "Una rana de árbol grande con antifaz oscuro y manchas, muy común en zonas secas. Puede vivir hasta en los pueblos."
-    },
-    "where": {
-      "en": "Dry and wet lowlands of the Pacific, especially Guanacaste, and the Central Valley.",
-      "es": "Tierras bajas secas y húmedas del Pacífico, sobre todo Guanacaste, y el Valle Central."
-    },
-    "threats": {
-      "en": "It isn't in danger.",
-      "es": "No está en peligro."
-    },
-    "help": {
-      "en": [
-        "Keep garden water clean.",
-        "Avoid pesticides.",
-        "Let frogs live in your garden: they eat mosquitoes and bugs."
-      ],
-      "es": [
-        "Mantén limpia el agua del jardín.",
-        "Evita los plaguicidas.",
-        "Deja que las ranas vivan en tu jardín: comen zancudos y bichos."
-      ]
-    },
-    "funFact": {
-      "en": "In the dry season it hides in tree holes and covers itself in slime to keep from drying out.",
-      "es": "En la época seca se esconde en huecos de árboles y se cubre de baba para no secarse."
-    },
-    "wiki": "Smilisca_baudinii"
-  },
-  {
-    "id": "boulengers-snouted-tree-frog",
-    "group": "amphibian",
-    "emoji": "🐸",
-    "scientific": "Scinax boulengeri",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Boulenger's Snouted Tree Frog",
-      "es": "Rana hocicuda de Boulenger"
-    },
-    "summary": {
-      "en": "A mottled brown tree frog with a long pointy snout. It looks like tree bark when it rests on a trunk.",
-      "es": "Una rana de árbol café manchada con el hocico largo y puntiagudo. Parece corteza cuando descansa en un tronco."
-    },
-    "where": {
-      "en": "Lowland forests and swamps on the Caribbean side and the South Pacific.",
-      "es": "Bosques bajos y pantanos del Caribe y el Pacífico Sur."
-    },
-    "threats": {
-      "en": "It isn't in danger.",
-      "es": "No está en peligro."
-    },
-    "help": {
-      "en": [
-        "Protect lowland swamps.",
-        "Avoid pesticides.",
-        "Never collect frogs."
-      ],
-      "es": [
-        "Protege los pantanos de tierras bajas.",
-        "Evita los plaguicidas.",
-        "Nunca recolectes ranas."
-      ]
-    },
-    "funFact": {
-      "en": "Its call sounds like a quick snore: 'snrrk, snrrk'.",
-      "es": "Su canto suena como un ronquido rápido: 'snrrk, snrrk'."
-    },
-    "wiki": "Scinax_boulengeri"
-  },
-  {
-    "id": "stejnegers-rain-frog",
-    "group": "amphibian",
-    "emoji": "🐸",
-    "scientific": "Craugastor stejnegerianus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Stejneger's Rain Frog",
-      "es": "Ranita de Stejneger"
-    },
-    "summary": {
-      "en": "A tiny brown frog of the Pacific forest floor. It hops among dry leaves and is very hard to spot.",
-      "es": "Una ranita café del suelo del bosque del Pacífico. Brinca entre las hojas secas y es muy difícil de ver."
-    },
-    "where": {
-      "en": "Forests on the Pacific slope, from Guanacaste to the South Pacific.",
-      "es": "Bosques de la vertiente pacífica, desde Guanacaste hasta el Pacífico Sur."
-    },
-    "threats": {
-      "en": "It isn't in danger.",
-      "es": "No está en peligro."
-    },
-    "help": {
-      "en": [
-        "Leave leaf litter in forests and gardens.",
-        "Watch your step on trails.",
-        "Never collect frogs."
-      ],
-      "es": [
-        "Deja la hojarasca en bosques y jardines.",
-        "Fíjate dónde pisas en los senderos.",
-        "Nunca recolectes ranas."
-      ]
-    },
-    "funFact": {
-      "en": "It lays its eggs on land, and the froglets hatch already shaped like tiny frogs.",
-      "es": "Pone sus huevos en tierra, y las crías nacen ya con forma de ranitas."
-    },
-    "wiki": "Craugastor_stejnegerianus"
-  },
-  {
-    "id": "wet-forest-toad",
-    "group": "amphibian",
-    "emoji": "🐸",
-    "scientific": "Incilius melanochlorus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Wet Forest Toad",
-      "es": "Sapo de bosque húmedo"
-    },
-    "summary": {
-      "en": "A dark brown toad with sharp ridges on its head. It walks slowly on the forest floor at night.",
-      "es": "Un sapo café oscuro con crestas marcadas en la cabeza. Camina despacio por el suelo del bosque de noche."
-    },
-    "where": {
-      "en": "Wet forests on the Caribbean slope, from the lowlands to the middle mountains.",
-      "es": "Bosques húmedos de la vertiente caribe, desde las tierras bajas hasta las montañas medias."
-    },
-    "threats": {
-      "en": "It isn't in danger, but it needs wet forest.",
-      "es": "No está en peligro, pero necesita bosque húmedo."
-    },
-    "help": {
-      "en": [
-        "Protect wet forests.",
-        "Keep dogs away from toads.",
-        "Never collect toads."
-      ],
-      "es": [
-        "Protege los bosques húmedos.",
-        "Mantén a los perros lejos de los sapos.",
-        "Nunca recolectes sapos."
-      ]
-    },
-    "funFact": {
-      "en": "It lives only in Costa Rica and nearby areas of Nicaragua and Panama.",
-      "es": "Vive solo en Costa Rica y zonas cercanas de Nicaragua y Panamá."
-    },
-    "wiki": "Incilius_melanochlorus"
-  },
-  {
-    "id": "south-american-snapping-turtle",
-    "group": "reptile",
-    "emoji": "🐢",
-    "scientific": "Chelydra acutirostris",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "South American Snapping Turtle",
-      "es": "Tortuga lagarto"
-    },
-    "summary": {
-      "en": "A big freshwater turtle with a rough shell, a long tail with ridges, and powerful jaws that snap shut fast.",
-      "es": "Una tortuga grande de agua dulce con el caparazón rugoso, una cola larga con crestas y mandíbulas poderosas que se cierran rapidísimo."
-    },
-    "where": {
-      "en": "Rivers, swamps and lagoons in the Caribbean lowlands and the South Pacific, like Tortuguero and Caño Negro.",
-      "es": "Ríos, pantanos y lagunas de las tierras bajas del Caribe y el Pacífico Sur, como Tortuguero y Caño Negro."
-    },
-    "threats": {
-      "en": "It is hunted for meat and eggs, and many get caught in fishing nets. Wetland loss also hurts it.",
-      "es": "La cazan por su carne y sus huevos, y muchas quedan atrapadas en redes de pesca. La pérdida de humedales también la afecta."
-    },
-    "help": {
-      "en": [
-        "Never buy turtle meat or eggs.",
-        "Keep a safe distance: its bite is very strong.",
-        "Report illegal turtle hunting to SINAC (1192)."
-      ],
-      "es": [
-        "Nunca compres carne ni huevos de tortuga.",
-        "Mantén una distancia segura: su mordida es muy fuerte.",
-        "Denuncia la cacería ilegal de tortugas al SINAC (1192)."
-      ]
-    },
-    "funFact": {
-      "en": "It can't hide its head fully in its shell, so it defends itself by snapping instead.",
-      "es": "No puede esconder bien la cabeza en el caparazón, así que se defiende tirando mordiscos."
-    },
-    "wiki": "South_American_snapping_turtle"
-  },
-  {
-    "id": "taylors-snail-eater",
-    "group": "reptile",
-    "emoji": "🐍",
-    "scientific": "Dipsas tenuissima",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Taylor's Snail-eater",
-      "es": "Caracolera de Taylor"
-    },
-    "summary": {
-      "en": "A very thin, harmless snake with a blunt head and big eyes that hunts snails and slugs at night in the trees.",
-      "es": "Una serpiente delgadísima e inofensiva, de cabeza chata y ojos grandes, que caza caracoles y babosas de noche en los árboles."
-    },
-    "where": {
-      "en": "Wet forests of the South Pacific and Talamanca foothills, near the Panama border.",
-      "es": "Bosques húmedos del Pacífico Sur y las faldas de Talamanca, cerca de la frontera con Panamá."
-    },
-    "threats": {
-      "en": "It lives in a small area, and forests there are being cut.",
-      "es": "Vive en un área pequeña, y allí se están talando bosques."
-    },
-    "help": {
-      "en": [
-        "Never kill snakes: most are harmless.",
-        "Protect forest in the south.",
-        "Avoid snail poison in gardens."
-      ],
-      "es": [
-        "Nunca mates serpientes: la mayoría son inofensivas.",
-        "Protege el bosque del sur.",
-        "Evita el veneno para caracoles en los jardines."
-      ]
-    },
-    "funFact": {
-      "en": "Its jaw is shaped to pull snails right out of their shells.",
-      "es": "Su mandíbula tiene la forma justa para sacar a los caracoles de su concha."
-    },
-    "wiki": "Dipsas_tenuissima"
-  },
-  {
-    "id": "talamanca-earth-snake",
-    "group": "reptile",
-    "emoji": "🐍",
-    "scientific": "Geophis talamancae",
-    "status": "EN",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Talamanca Earth Snake",
-      "es": "Culebra de tierra de Talamanca"
-    },
-    "summary": {
-      "en": "A small, shiny, harmless snake that lives underground in mountain forests, eating worms and insect larvae.",
-      "es": "Una serpiente pequeña, brillante e inofensiva que vive bajo tierra en bosques de montaña, comiendo lombrices y larvas."
-    },
-    "where": {
-      "en": "Mountain forests of the Talamanca range.",
-      "es": "Bosques de montaña de la cordillera de Talamanca."
-    },
-    "threats": {
-      "en": "It lives in a small area, and forest loss changes the soil it needs.",
-      "es": "Vive en un área pequeña, y la pérdida de bosque cambia el suelo que necesita."
-    },
-    "help": {
-      "en": [
-        "Protect mountain forests.",
-        "Never kill snakes you find.",
-        "Put logs and stones back as you found them."
-      ],
-      "es": [
-        "Protege los bosques de montaña.",
-        "Nunca mates las serpientes que encuentres.",
-        "Devuelve troncos y piedras como estaban."
-      ]
-    },
-    "funFact": {
-      "en": "'Geophis' means 'earth snake': it spends almost all its life burrowing.",
-      "es": "'Geophis' significa 'serpiente de tierra': pasa casi toda su vida excavando."
-    },
-    "wiki": "Geophis_talamancae"
-  },
-  {
-    "id": "costa-rican-coffee-snake",
-    "group": "reptile",
-    "emoji": "🐍",
-    "scientific": "Ninia celata",
-    "status": "NT",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Hidden Coffee Snake",
-      "es": "Culebra de café escondida"
-    },
-    "summary": {
-      "en": "A small, harmless snake of mountain forests and coffee farms. When scared, it flattens its neck to look bigger.",
-      "es": "Una serpiente pequeña e inofensiva de bosques de montaña y cafetales. Cuando se asusta, aplana el cuello para verse más grande."
-    },
-    "where": {
-      "en": "Mountain forests and coffee farms of the Talamanca range and southern mountains.",
-      "es": "Bosques de montaña y cafetales de la cordillera de Talamanca y las montañas del sur."
-    },
-    "threats": {
-      "en": "It lives in a small area, and forests there are being cleared.",
-      "es": "Vive en un área pequeña, y allí se están talando bosques."
-    },
-    "help": {
-      "en": [
-        "Never kill small snakes in gardens: they eat slugs and insects.",
-        "Leave leaf litter in coffee farms.",
-        "Protect mountain forests."
-      ],
-      "es": [
-        "Nunca mates las culebritas del jardín: comen babosas e insectos.",
-        "Deja la hojarasca en los cafetales.",
-        "Protege los bosques de montaña."
-      ]
-    },
-    "funFact": {
-      "en": "Its scientific name 'celata' means 'hidden', because it was found only recently.",
-      "es": "Su nombre científico 'celata' significa 'escondida', porque fue descubierta hace poco."
-    },
-    "wiki": "Ninia_celata"
-  },
-  {
-    "id": "lamars-snail-eater",
-    "group": "reptile",
-    "emoji": "🐍",
-    "scientific": "Sibon lamari",
-    "status": "EN",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Lamar's Snail-eater",
-      "es": "Caracolera de Lamar"
-    },
-    "summary": {
-      "en": "A thin, harmless tree snake with big eyes and red-and-white rings, discovered by scientists only in 2007.",
-      "es": "Una serpiente de árbol delgada e inofensiva, de ojos grandes y anillos rojos y blancos, descubierta por científicos apenas en 2007."
-    },
-    "where": {
-      "en": "Wet forests of the Caribbean foothills, near the Panama border.",
-      "es": "Bosques húmedos de las faldas del Caribe, cerca de la frontera con Panamá."
-    },
-    "threats": {
-      "en": "It is known from very few places, and forests there are being cut.",
-      "es": "Se conoce de muy pocos lugares, y allí se están talando bosques."
-    },
-    "help": {
-      "en": [
-        "Protect forests in the southern Caribbean.",
-        "Never kill snakes.",
-        "Share photos of unusual snakes on iNaturalist."
-      ],
-      "es": [
-        "Protege los bosques del Caribe sur.",
-        "Nunca mates serpientes.",
-        "Comparte fotos de serpientes raras en iNaturalist."
-      ]
-    },
-    "funFact": {
-      "en": "Its colors copy the venomous coral snakes, which may keep predators away, but it is harmless.",
-      "es": "Sus colores imitan a las corales venenosas, lo que quizás aleja a los depredadores, pero es inofensiva."
-    },
-    "wiki": "Sibon_lamari"
-  },
-  {
-    "id": "monteverde-anole",
-    "group": "reptile",
-    "emoji": "🦎",
-    "scientific": "Anolis monteverde",
-    "status": "CR",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Monteverde Anole",
-      "es": "Anolis de Monteverde"
-    },
-    "summary": {
-      "en": "A small lizard of the misty cloud forest, found only in Costa Rica. For years it seemed to have disappeared.",
-      "es": "Una lagartija pequeña del bosque nuboso que solo vive en Costa Rica. Durante años pareció haber desaparecido."
-    },
-    "where": {
-      "en": "Only in the cloud forests of the Tilarán mountains, around Monteverde.",
-      "es": "Solo en los bosques nubosos de la cordillera de Tilarán, alrededor de Monteverde."
-    },
-    "threats": {
-      "en": "Climate change brings less mist and warmer days to its tiny mountain home.",
-      "es": "El cambio climático trae menos neblina y días más calientes a su pequeño hogar de montaña."
-    },
-    "help": {
-      "en": [
-        "Support the Monteverde reserves.",
-        "Stay on trails in cloud forests.",
-        "Report sightings to scientists on iNaturalist."
-      ],
-      "es": [
-        "Apoya las reservas de Monteverde.",
-        "Camina solo por los senderos del bosque nuboso.",
-        "Reporta tus avistamientos a los científicos en iNaturalist."
-      ]
-    },
-    "funFact": {
-      "en": "Male anoles flash a colorful throat fan, called a dewlap, to talk to other lizards.",
-      "es": "Los anolis machos muestran un abanico de colores en la garganta para 'hablar' con otras lagartijas."
-    },
-    "wiki": "Anolis_monteverde"
-  },
-  {
-    "id": "tenorio-anole",
-    "group": "reptile",
-    "emoji": "🦎",
-    "scientific": "Anolis tenorioensis",
-    "status": "CR",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Tenorio Anole",
-      "es": "Anolis del Tenorio"
-    },
-    "summary": {
-      "en": "A rare lizard found only on the Tenorio Volcano, in Costa Rica. Very few people have ever seen one.",
-      "es": "Una lagartija rara que solo vive en el volcán Tenorio, en Costa Rica. Muy poca gente ha visto una."
-    },
-    "where": {
-      "en": "Only in the cloud forests of the Tenorio Volcano.",
-      "es": "Solo en los bosques nubosos del volcán Tenorio."
-    },
-    "threats": {
-      "en": "Its whole world is one volcano, so climate change and forest loss there could wipe it out.",
-      "es": "Todo su mundo es un volcán, así que el cambio climático y la pérdida de bosque allí podrían acabar con ella."
-    },
-    "help": {
-      "en": [
-        "Support Tenorio Volcano National Park.",
-        "Stay on trails.",
-        "Never collect lizards."
-      ],
-      "es": [
-        "Apoya el Parque Nacional Volcán Tenorio.",
-        "Camina solo por los senderos.",
-        "Nunca recolectes lagartijas."
-      ]
-    },
-    "funFact": {
-      "en": "It's named after the volcano that is its only home.",
-      "es": "Lleva el nombre del volcán que es su único hogar."
-    },
-    "wiki": "Anolis_tenorioensis"
-  },
-  {
-    "id": "slender-anole",
-    "group": "reptile",
-    "emoji": "🦎",
-    "scientific": "Anolis limifrons",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Slender Anole",
-      "es": "Anolis delgado"
-    },
-    "summary": {
-      "en": "A small, skinny brown lizard with long legs. It's one of the most common lizards in lowland forests.",
-      "es": "Una lagartija café, pequeña y delgada, de patas largas. Es una de las más comunes de los bosques bajos."
-    },
-    "where": {
-      "en": "Lowland forests and gardens on the Caribbean side and northern plains.",
-      "es": "Bosques bajos y jardines del Caribe y las llanuras del norte."
-    },
-    "threats": {
-      "en": "It isn't in danger.",
-      "es": "No está en peligro."
-    },
-    "help": {
-      "en": [
-        "Keep cats indoors.",
-        "Avoid pesticides: lizards eat insects for free.",
-        "Leave plants and shrubs in gardens."
-      ],
-      "es": [
-        "Mantén a los gatos dentro.",
-        "Evita los plaguicidas: las lagartijas comen insectos gratis.",
-        "Deja plantas y arbustos en los jardines."
-      ]
-    },
-    "funFact": {
-      "en": "Its throat fan is small and white with a yellow spot, perfect for signaling in the shade.",
-      "es": "Su abanico de la garganta es pequeño y blanco con una mancha amarilla, perfecto para hacer señas en la sombra."
-    },
-    "wiki": "Anolis_limifrons"
-  },
-  {
-    "id": "golfo-dulce-anole",
-    "group": "reptile",
-    "emoji": "🦎",
-    "scientific": "Anolis polylepis",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Golfo Dulce Anole",
-      "es": "Anolis del golfo Dulce"
-    },
-    "summary": {
-      "en": "A brown anole that lives almost only in southern Costa Rica. Males flash a bright orange throat fan.",
-      "es": "Un anolis café que vive casi solo en el sur de Costa Rica. Los machos muestran un abanico anaranjado brillante en la garganta."
-    },
-    "where": {
-      "en": "Forests, gardens and farms of the South Pacific, like Osa, Golfito and Quepos.",
-      "es": "Bosques, jardines y fincas del Pacífico Sur, como Osa, Golfito y Quepos."
-    },
-    "threats": {
-      "en": "It isn't in danger. It's very common in its area.",
-      "es": "No está en peligro. Es muy común en su zona."
-    },
-    "help": {
-      "en": [
-        "Keep cats indoors.",
-        "Plant native shrubs.",
-        "Watch males show off their orange fans."
-      ],
-      "es": [
-        "Mantén a los gatos dentro.",
-        "Siembra arbustos nativos.",
-        "Observa a los machos presumir sus abanicos anaranjados."
-      ]
-    },
-    "funFact": {
-      "en": "It lives almost nowhere else in the world besides the Golfo Dulce area of Costa Rica and western Panama.",
-      "es": "Casi no vive en ningún otro lugar del mundo fuera de la zona del golfo Dulce y el oeste de Panamá."
-    },
-    "wiki": "Anolis_polylepis"
-  },
-  {
-    "id": "pug-nosed-anole",
-    "group": "reptile",
-    "emoji": "🦎",
-    "scientific": "Anolis capito",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Pug-nosed Anole",
-      "es": "Anolis cabezón"
-    },
-    "summary": {
-      "en": "A mossy-green-and-brown lizard with a short, blunt nose. It sits head-down on tree trunks, blending with lichens.",
-      "es": "Una lagartija verde musgo y café, de nariz corta y chata. Se sienta de cabeza en los troncos, camuflada con los líquenes."
-    },
-    "where": {
-      "en": "Wet forests on the Caribbean side and South Pacific, from the lowlands to the foothills.",
-      "es": "Bosques húmedos del Caribe y el Pacífico Sur, desde las tierras bajas hasta las faldas de montaña."
-    },
-    "threats": {
-      "en": "It isn't in danger, but it needs forest with big trees.",
-      "es": "No está en peligro, pero necesita bosque con árboles grandes."
-    },
-    "help": {
-      "en": [
-        "Protect forests.",
-        "Look carefully at tree trunks on walks.",
-        "Never collect lizards."
-      ],
-      "es": [
-        "Protege los bosques.",
-        "Mira con cuidado los troncos en tus caminatas.",
-        "Nunca recolectes lagartijas."
-      ]
-    },
-    "funFact": {
-      "en": "If you get too close, it often hides by sliding around to the other side of the tree trunk.",
-      "es": "Si te acercas demasiado, a menudo se esconde dando la vuelta al otro lado del tronco."
-    },
-    "wiki": "Anolis_capito"
-  },
-  {
-    "id": "delicate-ameiva",
-    "group": "reptile",
-    "emoji": "🦎",
-    "scientific": "Holcosus leptophrys",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Delicate Ameiva",
-      "es": "Ameiva delicada"
-    },
-    "summary": {
-      "en": "A fast ground lizard with a striped back and a long tail. It's always busy, flicking its tongue to find insects.",
-      "es": "Una lagartija rápida del suelo, con la espalda rayada y la cola larga. Siempre anda ocupada, sacando la lengua para encontrar insectos."
-    },
-    "where": {
-      "en": "Sunny spots in forests of the South Pacific, like Osa and Manuel Antonio.",
-      "es": "Sitios soleados de los bosques del Pacífico Sur, como Osa y Manuel Antonio."
-    },
-    "threats": {
-      "en": "It isn't in danger.",
-      "es": "No está en peligro."
-    },
-    "help": {
-      "en": [
-        "Keep cats away from forests.",
-        "Never feed lizards human food.",
-        "Watch it hunt quietly from a distance."
-      ],
-      "es": [
-        "Mantén a los gatos lejos de los bosques.",
-        "Nunca alimentes a las lagartijas con comida humana.",
-        "Obsérvala cazar en silencio y desde lejos."
-      ]
-    },
-    "funFact": {
-      "en": "Ameivas must warm up in the sun before they can run fast, so they're most active on sunny mornings.",
-      "es": "Las ameivas tienen que calentarse al sol antes de poder correr rápido, así que se mueven más en mañanas soleadas."
-    },
-    "wiki": "Holcosus_leptophrys"
-  },
-  {
-    "id": "bird-eating-snake",
-    "group": "reptile",
-    "emoji": "🐍",
-    "scientific": "Phrynonax poecilonotus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Bird-eating Snake",
-      "es": "Mica pajarera"
-    },
-    "summary": {
-      "en": "A big, fast, harmless snake that climbs trees to raid bird nests. When bothered, it puffs up its neck to look scary.",
-      "es": "Una serpiente grande, rápida e inofensiva que trepa árboles para asaltar nidos de aves. Si la molestan, infla el cuello para dar miedo."
-    },
-    "where": {
-      "en": "Lowland and foothill forests on both sides of the country.",
-      "es": "Bosques de tierras bajas y faldas de montaña en ambos lados del país."
-    },
-    "threats": {
-      "en": "It isn't in danger, but people kill it out of fear.",
-      "es": "No está en peligro, pero la gente la mata por miedo."
-    },
-    "help": {
-      "en": [
-        "Never kill snakes: give them space and they'll leave.",
-        "Learn which snakes are venomous from a trusted guide.",
-        "Protect forests."
-      ],
-      "es": [
-        "Nunca mates serpientes: dales espacio y se irán.",
-        "Aprende cuáles serpientes son venenosas con una guía confiable.",
-        "Protege los bosques."
-      ]
-    },
-    "funFact": {
-      "en": "Young ones look very different from adults: they're often banded, and change color as they grow.",
-      "es": "Las jóvenes se ven muy distintas a las adultas: suelen tener bandas y cambian de color al crecer."
-    },
-    "wiki": "Phrynonax_poecilonotus"
-  },
-  {
-    "id": "stream-anole",
-    "group": "reptile",
-    "emoji": "🦎",
-    "scientific": "Anolis oxylophus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Stream Anole",
-      "es": "Anolis de quebrada"
-    },
-    "summary": {
-      "en": "A brown lizard with a pale stripe on its side that lives on rocks by streams. When scared, it dives into the water!",
-      "es": "Una lagartija café con una raya clara en el costado que vive en las piedras de las quebradas. ¡Cuando se asusta, se tira al agua!"
-    },
-    "where": {
-      "en": "Rocky forest streams on the Caribbean side, from the lowlands to the foothills.",
-      "es": "Quebradas rocosas del bosque en el lado caribe, desde las tierras bajas hasta las faldas de montaña."
-    },
-    "threats": {
-      "en": "It isn't in danger, but it needs clean streams.",
-      "es": "No está en peligro, pero necesita quebradas limpias."
-    },
-    "help": {
-      "en": [
-        "Keep streams clean.",
-        "Protect trees along streams.",
-        "Never collect lizards."
-      ],
-      "es": [
-        "Mantén las quebradas limpias.",
-        "Protege los árboles a la orilla de las quebradas.",
-        "Nunca recolectes lagartijas."
-      ]
-    },
-    "funFact": {
-      "en": "It can stay underwater for a while, breathing from a little air bubble it makes over its nose.",
-      "es": "Puede quedarse bajo el agua un rato, respirando de una burbujita de aire que se forma sobre su nariz."
-    },
-    "wiki": "Anolis_oxylophus"
-  },
-  {
-    "id": "yellow-spotted-night-lizard",
-    "group": "reptile",
-    "emoji": "🦎",
-    "scientific": "Lepidophyma flavimaculatum",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Yellow-spotted Night Lizard",
-      "es": "Lagartija nocturna de puntos amarillos"
-    },
-    "summary": {
-      "en": "A dark lizard covered in little yellow spots that hides in rotten logs and comes out at night.",
-      "es": "Una lagartija oscura cubierta de puntitos amarillos que se esconde en troncos podridos y sale de noche."
-    },
-    "where": {
-      "en": "Wet forests on the Caribbean side and northern plains.",
-      "es": "Bosques húmedos del Caribe y las llanuras del norte."
-    },
-    "threats": {
-      "en": "It isn't in danger, but it needs fallen logs in forests.",
-      "es": "No está en peligro, pero necesita troncos caídos en los bosques."
-    },
-    "help": {
-      "en": [
-        "Leave fallen logs in forests.",
-        "Put logs back after looking under them.",
-        "Never collect lizards."
-      ],
-      "es": [
-        "Deja los troncos caídos en los bosques.",
-        "Devuelve los troncos después de mirar debajo.",
-        "Nunca recolectes lagartijas."
-      ]
-    },
-    "funFact": {
-      "en": "In some places, all of them are females that have babies without males!",
-      "es": "¡En algunos lugares, todas son hembras que tienen crías sin machos!"
-    },
-    "wiki": "Yellow-spotted_tropical_night_lizard"
-  },
-  {
-    "id": "copper-anole",
-    "group": "reptile",
-    "emoji": "🦎",
-    "scientific": "Anolis cupreus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Copper Anole",
-      "es": "Anolis cobrizo"
-    },
-    "summary": {
-      "en": "A brown anole of the dry forest. Males have a big pink-and-orange throat fan they flash from tree trunks.",
-      "es": "Un anolis café del bosque seco. Los machos tienen un abanico rosado y anaranjado grande que muestran desde los troncos."
-    },
-    "where": {
-      "en": "Dry forests and gardens of Guanacaste, the North Pacific and the Central Valley.",
-      "es": "Bosques secos y jardines de Guanacaste, el Pacífico Norte y el Valle Central."
-    },
-    "threats": {
-      "en": "It isn't in danger.",
-      "es": "No está en peligro."
-    },
-    "help": {
-      "en": [
-        "Keep cats indoors.",
-        "Plant native trees.",
-        "Avoid pesticides."
-      ],
-      "es": [
-        "Mantén a los gatos dentro.",
-        "Siembra árboles nativos.",
-        "Evita los plaguicidas."
-      ]
-    },
-    "funFact": {
-      "en": "In the dry season it gets darker and less active, saving energy until the rains return.",
-      "es": "En la época seca se pone más oscuro y menos activo, ahorrando energía hasta que vuelvan las lluvias."
-    },
-    "wiki": "Anolis_cupreus"
-  },
-  {
-    "id": "southern-rose-bellied-lizard",
-    "group": "reptile",
-    "emoji": "🦎",
-    "scientific": "Sceloporus olloporus",
-    "status": "NE",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Southern Rose-bellied Lizard",
-      "es": "Lagartija espinosa de panza rosada"
-    },
-    "summary": {
-      "en": "A spiny lizard that loves to sunbathe on rocks and posts. Males show off blue and pink patches on their bellies.",
-      "es": "Una lagartija espinosa a la que le encanta asolearse en piedras y postes. Los machos presumen manchas azules y rosadas en la panza."
-    },
-    "where": {
-      "en": "Dry, sunny areas of Guanacaste and the North Pacific.",
-      "es": "Zonas secas y soleadas de Guanacaste y el Pacífico Norte."
-    },
-    "threats": {
-      "en": "Scientists recently split it from a similar species, so it hasn't been assessed yet. It's common.",
-      "es": "Los científicos la separaron hace poco de una especie parecida, así que todavía no ha sido evaluada. Es común."
-    },
-    "help": {
-      "en": [
-        "Leave rocks and old fence posts where lizards bask.",
-        "Keep cats indoors.",
-        "Avoid pesticides."
-      ],
-      "es": [
-        "Deja las piedras y postes viejos donde se asolean las lagartijas.",
-        "Mantén a los gatos dentro.",
-        "Evita los plaguicidas."
-      ]
-    },
-    "funFact": {
-      "en": "Males do push-ups to show off to females and warn other males!",
-      "es": "¡Los machos hacen 'lagartijas' (flexiones) para presumir a las hembras y advertir a otros machos!"
-    },
-    "wiki": "Sceloporus_olloporus"
-  },
-  {
-    "id": "rhombic-cat-eyed-snake",
-    "group": "reptile",
-    "emoji": "🐍",
-    "scientific": "Leptodeira rhombifera",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Rhombic Cat-eyed Snake",
-      "es": "Culebra ojo de gato rómbica"
-    },
-    "summary": {
-      "en": "A slender snake with diamond-shaped blotches and big eyes with slit pupils like a cat. It hunts frogs and frog eggs at night.",
-      "es": "Una serpiente delgada con manchas en forma de rombo y ojos grandes con pupilas de rendija como un gato. Caza ranas y sus huevos de noche."
-    },
-    "where": {
-      "en": "Dry and moist lowlands of Guanacaste and the North Pacific.",
-      "es": "Tierras bajas secas y húmedas de Guanacaste y el Pacífico Norte."
-    },
-    "threats": {
-      "en": "It isn't in danger, but people kill it out of fear.",
-      "es": "No está en peligro, pero la gente la mata por miedo."
-    },
-    "help": {
-      "en": [
-        "Never kill snakes.",
-        "Watch from a distance and let it go its way.",
-        "Protect wetlands where frogs breed."
-      ],
-      "es": [
-        "Nunca mates serpientes.",
-        "Obsérvala desde lejos y déjala seguir su camino.",
-        "Protege los humedales donde se reproducen las ranas."
-      ]
-    },
-    "funFact": {
-      "en": "It has a mild venom for frogs, but it's not dangerous to people.",
-      "es": "Tiene un veneno suave para las ranas, pero no es peligrosa para las personas."
-    },
-    "wiki": "Leptodeira_rhombifera"
-  },
-  {
-    "id": "ghost-anole",
-    "group": "reptile",
-    "emoji": "🦎",
-    "scientific": "Anolis lemurinus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Ghost Anole",
-      "es": "Anolis fantasma"
-    },
-    "summary": {
-      "en": "A gray-brown anole with dark marks around its eyes that make it look spooky. It rests on trunks in shady forest.",
-      "es": "Un anolis café grisáceo con marcas oscuras alrededor de los ojos que lo hacen ver misterioso. Descansa en troncos del bosque sombreado."
-    },
-    "where": {
-      "en": "Wet lowland forests on the Caribbean side and northern plains.",
-      "es": "Bosques húmedos de tierras bajas del Caribe y las llanuras del norte."
-    },
-    "threats": {
-      "en": "It isn't in danger, but it needs shady forest.",
-      "es": "No está en peligro, pero necesita bosque sombreado."
-    },
-    "help": {
-      "en": [
-        "Protect forests.",
-        "Look for it on night walks sleeping on leaves.",
-        "Never collect lizards."
-      ],
-      "es": [
-        "Protege los bosques.",
-        "Búscalo en caminatas nocturnas durmiendo en las hojas.",
-        "Nunca recolectes lagartijas."
-      ]
-    },
-    "funFact": {
-      "en": "At night anoles sleep on the tips of leaves, so any shaking warns them a predator is coming.",
-      "es": "De noche los anolis duermen en la punta de las hojas, así cualquier movimiento les avisa que viene un depredador."
-    },
-    "wiki": "Anolis_lemurinus"
-  },
-  {
-    "id": "annulated-tree-boa",
-    "group": "reptile",
-    "emoji": "🐍",
-    "scientific": "Corallus annulatus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Annulated Tree Boa",
-      "es": "Boa arborícola anillada"
-    },
-    "summary": {
-      "en": "A slender tree boa with rings on its body and heat-sensing pits on its lips that help it find warm prey in the dark.",
-      "es": "Una boa de árbol delgada con anillos en el cuerpo y fosetas en los labios que detectan calor y le ayudan a encontrar presas en la oscuridad."
-    },
-    "where": {
-      "en": "Wet lowland forests on the Caribbean side, like Tortuguero and Cahuita.",
-      "es": "Bosques húmedos de tierras bajas del Caribe, como Tortuguero y Cahuita."
-    },
-    "threats": {
-      "en": "It isn't in danger, but it's rarely seen and needs forest.",
-      "es": "No está en peligro, pero casi no se ve y necesita bosque."
-    },
-    "help": {
-      "en": [
-        "Never kill snakes: boas aren't venomous.",
-        "Protect Caribbean forests.",
-        "Don't buy wild snakes as pets."
-      ],
-      "es": [
-        "Nunca mates serpientes: las boas no son venenosas.",
-        "Protege los bosques del Caribe.",
-        "No compres serpientes silvestres como mascotas."
-      ]
-    },
-    "funFact": {
-      "en": "It sleeps coiled on branches during the day and hangs down to catch bats and birds at night.",
-      "es": "Duerme enrollada en las ramas de día y se cuelga para atrapar murciélagos y aves de noche."
-    },
-    "wiki": "Corallus_annulatus"
-  },
-  {
-    "id": "red-coffee-snake",
-    "group": "reptile",
-    "emoji": "🐍",
-    "scientific": "Ninia sebae",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Red Coffee Snake",
-      "es": "Culebra de cafetal roja"
-    },
-    "summary": {
-      "en": "A small, harmless snake with a red back, a black head and a pale collar. It lives under leaves and eats slugs and worms.",
-      "es": "Una culebrita inofensiva con la espalda roja, la cabeza negra y un collar claro. Vive bajo las hojas y come babosas y lombrices."
-    },
-    "where": {
-      "en": "Gardens, coffee farms and forests in the North Pacific and Central Valley.",
-      "es": "Jardines, cafetales y bosques del Pacífico Norte y el Valle Central."
-    },
-    "threats": {
-      "en": "It isn't in danger, but people often kill it because it looks a bit like a coral snake.",
-      "es": "No está en peligro, pero la gente a menudo la mata porque se parece un poco a una coral."
-    },
-    "help": {
-      "en": [
-        "Never kill small snakes in gardens.",
-        "Leave leaf litter for them to hide in.",
-        "Ask an adult to help identify snakes from a distance."
-      ],
-      "es": [
-        "Nunca mates las culebritas del jardín.",
-        "Deja hojarasca para que se escondan.",
-        "Pide a un adulto que te ayude a identificar serpientes desde lejos."
-      ]
-    },
-    "funFact": {
-      "en": "It helps gardeners by eating slugs that munch on plants.",
-      "es": "Ayuda a los jardineros comiéndose las babosas que se comen las plantas."
-    },
-    "wiki": "Ninia_sebae"
-  },
-  {
-    "id": "spotted-coffee-snake",
-    "group": "reptile",
-    "emoji": "🐍",
-    "scientific": "Ninia maculata",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Spotted Coffee Snake",
-      "es": "Culebra de cafetal manchada"
-    },
-    "summary": {
-      "en": "A tiny, harmless snake with dark spots or bands. It's common in coffee farms and gardens, hiding under leaves.",
-      "es": "Una culebrita diminuta e inofensiva con manchas o bandas oscuras. Es común en cafetales y jardines, escondida bajo las hojas."
-    },
-    "where": {
-      "en": "Coffee farms, gardens and forests in the Central Valley and middle mountains.",
-      "es": "Cafetales, jardines y bosques del Valle Central y las montañas medias."
-    },
-    "threats": {
-      "en": "It isn't in danger, but many are killed by people who think all snakes are dangerous.",
-      "es": "No está en peligro, pero muchas mueren a manos de gente que cree que todas las serpientes son peligrosas."
-    },
-    "help": {
-      "en": [
-        "Leave it alone: it's harmless and eats garden pests.",
-        "Keep leaf litter in gardens.",
-        "Teach friends that most snakes are harmless."
-      ],
-      "es": [
-        "Déjala tranquila: es inofensiva y come plagas del jardín.",
-        "Conserva la hojarasca en los jardines.",
-        "Enséñales a tus amigos que la mayoría de las serpientes son inofensivas."
-      ]
-    },
-    "funFact": {
-      "en": "Its Spanish name 'cafetalera' comes from how often coffee pickers find it.",
-      "es": "Le dicen 'cafetalera' porque los recolectores de café la encuentran muy seguido."
-    },
-    "wiki": "Ninia_maculata"
-  },
-  {
-    "id": "brown-forest-skink",
-    "group": "reptile",
-    "emoji": "🦎",
-    "scientific": "Scincella cherriei",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Brown Forest Skink",
-      "es": "Eslizón pardo"
-    },
-    "summary": {
-      "en": "A small, shiny brown lizard with short legs that slides through leaf litter like a little snake.",
-      "es": "Una lagartija pequeña, café y brillante, de patas cortas, que se desliza por la hojarasca como una culebrita."
-    },
-    "where": {
-      "en": "Forest floors from the lowlands to the middle mountains, on both sides of the country.",
-      "es": "Suelos de bosque desde las tierras bajas hasta las montañas medias, en ambos lados del país."
-    },
-    "threats": {
-      "en": "It isn't in danger.",
-      "es": "No está en peligro."
-    },
-    "help": {
-      "en": [
-        "Leave leaf litter in forests and gardens.",
-        "Never grab a lizard by its tail: it can break off.",
-        "Keep cats indoors."
-      ],
-      "es": [
-        "Deja la hojarasca en bosques y jardines.",
-        "Nunca agarres una lagartija por la cola: se le puede caer.",
-        "Mantén a los gatos dentro."
-      ]
-    },
-    "funFact": {
-      "en": "Its scales are so smooth and shiny that it looks polished.",
-      "es": "Sus escamas son tan lisas y brillantes que parece pulida."
-    },
-    "wiki": "Scincella_cherriei"
-  },
-  {
-    "id": "central-american-lyre-snake",
-    "group": "reptile",
-    "emoji": "🐍",
-    "scientific": "Trimorphodon quadruplex",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": true,
-    "name": {
-      "en": "Central American Lyre Snake",
-      "es": "Culebra lira"
-    },
-    "summary": {
-      "en": "A night snake with a lyre-shaped mark on its head and cat-like eyes. It climbs rocks and walls hunting lizards.",
-      "es": "Una serpiente nocturna con una marca en forma de lira en la cabeza y ojos como de gato. Trepa piedras y paredes cazando lagartijas."
-    },
-    "where": {
-      "en": "Dry forests and rocky areas of Guanacaste and the North Pacific.",
-      "es": "Bosques secos y zonas rocosas de Guanacaste y el Pacífico Norte."
-    },
-    "threats": {
-      "en": "It isn't in danger, but people kill it out of fear.",
-      "es": "No está en peligro, pero la gente la mata por miedo."
-    },
-    "help": {
-      "en": [
-        "Never handle snakes: give them space.",
-        "Never kill snakes.",
-        "Learn the dangerous snakes with a guide."
-      ],
-      "es": [
-        "Nunca manipules serpientes: dales espacio.",
-        "Nunca mates serpientes.",
-        "Aprende a reconocer las serpientes peligrosas con un guía."
-      ]
-    },
-    "funFact": {
-      "en": "It has small fangs at the back of its mouth with mild venom for lizards; it's not considered dangerous to people.",
-      "es": "Tiene colmillos pequeños al fondo de la boca con un veneno suave para lagartijas; no se considera peligrosa para las personas."
-    },
-    "wiki": "Trimorphodon_quadruplex"
-  },
-  {
-    "id": "mosquito-coral-snake",
-    "group": "reptile",
-    "emoji": "🐍",
-    "scientific": "Micrurus mosquitensis",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Mosquito Coral Snake",
-      "es": "Coral costarricense"
-    },
-    "summary": {
-      "en": "A VENOMOUS snake with red, yellow and black rings. It's shy and calm, but its bite is very dangerous. Never touch it!",
-      "es": "Una serpiente VENENOSA con anillos rojos, amarillos y negros. Es tímida y tranquila, pero su mordida es muy peligrosa. ¡Nunca la toques!"
-    },
-    "where": {
-      "en": "Forests, farms and gardens of the Caribbean side and the Central Valley.",
-      "es": "Bosques, fincas y jardines del Caribe y el Valle Central."
-    },
-    "threats": {
-      "en": "It isn't in danger, but people kill it. Remember: it only bites if someone grabs or steps on it.",
-      "es": "No está en peligro, pero la gente la mata. Recuerda: solo muerde si alguien la agarra o la pisa."
-    },
-    "help": {
-      "en": [
-        "NEVER touch a snake with colored rings: back away slowly.",
-        "Tell an adult and keep pets away.",
-        "In an emergency, call 9-1-1."
-      ],
-      "es": [
-        "NUNCA toques una serpiente con anillos de colores: aléjate despacio.",
-        "Avísale a un adulto y mantén lejos a las mascotas.",
-        "En una emergencia, llama al 9-1-1."
-      ]
-    },
-    "funFact": {
-      "en": "Coral snakes spend most of their time hidden under leaves and logs, hunting other snakes.",
-      "es": "Las corales pasan casi todo el tiempo escondidas bajo hojas y troncos, cazando otras serpientes."
-    },
-    "wiki": "Micrurus_mosquitensis"
-  },
-  {
-    "id": "common-tree-boa",
-    "group": "reptile",
-    "emoji": "🐍",
-    "scientific": "Corallus ruschenbergerii",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Central American Tree Boa",
-      "es": "Boa de árbol"
-    },
-    "summary": {
-      "en": "A slender tree boa with a big head and heat-sensing pits on its lips. It hangs from branches at night to catch prey.",
-      "es": "Una boa de árbol delgada con la cabeza grande y fosetas en los labios que detectan el calor. Se cuelga de las ramas de noche para cazar."
-    },
-    "where": {
-      "en": "Mangroves, swamps and forests of the South Pacific, often near water.",
-      "es": "Manglares, pantanos y bosques del Pacífico Sur, a menudo cerca del agua."
-    },
-    "threats": {
-      "en": "It isn't in danger, but people kill it out of fear. It isn't venomous.",
-      "es": "No está en peligro, pero la gente la mata por miedo. No es venenosa."
-    },
-    "help": {
-      "en": [
-        "Never kill snakes.",
-        "Protect mangroves.",
-        "Watch it from a boat at a respectful distance."
-      ],
-      "es": [
-        "Nunca mates serpientes.",
-        "Protege los manglares.",
-        "Obsérvala desde un bote a una distancia respetuosa."
-      ]
-    },
-    "funFact": {
-      "en": "Boas don't use venom: they hold prey tightly with their coils.",
-      "es": "Las boas no usan veneno: sujetan a sus presas apretándolas con sus anillos."
-    },
-    "wiki": "Corallus_ruschenbergerii"
-  },
-  {
-    "id": "decorated-graceful-brown-snake",
-    "group": "reptile",
-    "emoji": "🐍",
-    "scientific": "Rhadinaea decorata",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Adorned Graceful Brown Snake",
-      "es": "Culebra café adornada"
-    },
-    "summary": {
-      "en": "A small, shiny brown snake with thin stripes and a pale spot behind each eye. It's harmless and hunts frogs and salamanders.",
-      "es": "Una culebrita café brillante con rayas finas y una mancha clara detrás de cada ojo. Es inofensiva y caza ranas y salamandras."
-    },
-    "where": {
-      "en": "Wet forests on the Caribbean side and South Pacific, among leaf litter.",
-      "es": "Bosques húmedos del Caribe y el Pacífico Sur, entre la hojarasca."
-    },
-    "threats": {
-      "en": "It isn't in danger, but it needs forest leaf litter.",
-      "es": "No está en peligro, pero necesita la hojarasca del bosque."
-    },
-    "help": {
-      "en": [
-        "Leave leaf litter on forest floors.",
-        "Never kill small snakes.",
-        "Watch your step on trails."
-      ],
-      "es": [
-        "Deja la hojarasca en el suelo del bosque.",
-        "Nunca mates culebritas.",
-        "Fíjate dónde pisas en los senderos."
-      ]
-    },
-    "funFact": {
-      "en": "It's so quick and smooth that it seems to vanish into the leaves.",
-      "es": "Es tan rápida y lisa que parece desaparecer entre las hojas."
-    },
-    "wiki": "Rhadinaea_decorata"
-  },
-  {
-    "id": "rainbow-ameiva",
-    "group": "reptile",
-    "emoji": "🦎",
-    "scientific": "Holcosus undulatus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Rainbow Ameiva",
-      "es": "Ameiva arcoíris"
-    },
-    "summary": {
-      "en": "A ground lizard with shiny green, blue and brown colors and bars on its sides. Males look like a little rainbow!",
-      "es": "¡Una lagartija del suelo con colores brillantes verdes, azules y cafés y barras en los costados. Los machos parecen un pequeño arcoíris!"
-    },
-    "where": {
-      "en": "Sunny spots in forests and gardens of the North and Central Pacific.",
-      "es": "Sitios soleados de bosques y jardines del Pacífico Norte y Central."
-    },
-    "threats": {
-      "en": "It isn't in danger.",
-      "es": "No está en peligro."
-    },
-    "help": {
-      "en": [
-        "Keep cats indoors.",
-        "Leave sunny clearings with leaf litter.",
-        "Never feed lizards."
-      ],
-      "es": [
-        "Mantén a los gatos dentro.",
-        "Deja claros soleados con hojarasca.",
-        "Nunca alimentes a las lagartijas."
-      ]
-    },
-    "funFact": {
-      "en": "It digs in the leaf litter with its front feet like a little dog looking for bugs.",
-      "es": "Escarba en la hojarasca con las patas delanteras como un perrito buscando bichos."
-    },
-    "wiki": "Holcosus_undulatus"
-  },
-  {
-    "id": "blackbelly-racerunner",
-    "group": "reptile",
-    "emoji": "🦎",
-    "scientific": "Aspidoscelis deppii",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Blackbelly Racerunner",
-      "es": "Chisbala"
-    },
-    "summary": {
-      "en": "A super-fast striped lizard with a black belly that dashes across hot, sandy ground.",
-      "es": "Una lagartija rayada superrápida, de panza negra, que corre por el suelo arenoso y caliente."
-    },
-    "where": {
-      "en": "Beaches, dry forests and open sandy areas of Guanacaste and the North Pacific.",
-      "es": "Playas, bosques secos y áreas abiertas y arenosas de Guanacaste y el Pacífico Norte."
-    },
-    "threats": {
-      "en": "It isn't in danger.",
-      "es": "No está en peligro."
-    },
-    "help": {
-      "en": [
-        "Keep beaches free of trash.",
-        "Keep cats indoors.",
-        "Watch where you step on sunny paths."
-      ],
-      "es": [
-        "Mantén las playas sin basura.",
-        "Mantén a los gatos dentro.",
-        "Fíjate dónde pisas en senderos soleados."
-      ]
-    },
-    "funFact": {
-      "en": "It loves heat: it's most active at midday, when most other lizards hide in the shade.",
-      "es": "Le encanta el calor: anda más activa al mediodía, cuando la mayoría de las lagartijas se esconden en la sombra."
-    },
-    "wiki": "Aspidoscelis_deppii"
-  },
-  {
-    "id": "salmon-bellied-racer",
-    "group": "reptile",
-    "emoji": "🐍",
-    "scientific": "Mastigodryas melanolomus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Salmon-bellied Racer",
-      "es": "Lagartijera común"
-    },
-    "summary": {
-      "en": "A fast, harmless brown snake with a pinkish-orange belly. It hunts lizards in the daytime.",
-      "es": "Una serpiente café, rápida e inofensiva, con la panza rosada anaranjada. Caza lagartijas de día."
-    },
-    "where": {
-      "en": "Forest edges, farms and gardens on both sides of the country.",
-      "es": "Bordes de bosque, fincas y jardines en ambos lados del país."
-    },
-    "threats": {
-      "en": "It isn't in danger, but people kill it out of fear.",
-      "es": "No está en peligro, pero la gente la mata por miedo."
-    },
-    "help": {
-      "en": [
-        "Never kill snakes.",
-        "Give it space: it will race away.",
-        "Keep garden plants natural."
-      ],
-      "es": [
-        "Nunca mates serpientes.",
-        "Dale espacio: se irá corriendo.",
-        "Mantén naturales las plantas del jardín."
-      ]
-    },
-    "funFact": {
-      "en": "Its Spanish name 'lagartijera' means 'lizard-catcher'.",
-      "es": "Le dicen 'lagartijera' porque es cazadora de lagartijas."
-    },
-    "wiki": "Mastigodryas_melanolomus"
-  },
-  {
-    "id": "western-tree-snake",
-    "group": "reptile",
-    "emoji": "🐍",
-    "scientific": "Imantodes inornatus",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Western Blunt-headed Tree Snake",
-      "es": "Bejuquillo"
-    },
-    "summary": {
-      "en": "A super thin tree snake with a big head and huge eyes. It stretches across gaps between branches like a vine.",
-      "es": "Una serpiente de árbol delgadísima, de cabeza grande y ojos enormes. Se estira entre las ramas como un bejuco."
-    },
-    "where": {
-      "en": "Wet forests from the lowlands to the foothills, on both sides of the country.",
-      "es": "Bosques húmedos desde las tierras bajas hasta las faldas de montaña, en ambos lados del país."
-    },
-    "threats": {
-      "en": "It isn't in danger, but people kill it out of fear. It's harmless.",
-      "es": "No está en peligro, pero la gente la mata por miedo. Es inofensiva."
-    },
-    "help": {
-      "en": [
-        "Never kill snakes.",
-        "Look for it on night walks hunting frogs.",
-        "Protect forests."
-      ],
-      "es": [
-        "Nunca mates serpientes.",
-        "Búscala en caminatas nocturnas cazando ranas.",
-        "Protege los bosques."
-      ]
-    },
-    "funFact": {
-      "en": "It can stretch out half its body into the air without falling, like a stiff rope.",
-      "es": "Puede estirar la mitad de su cuerpo en el aire sin caerse, como una cuerda tiesa."
-    },
-    "wiki": "Imantodes_inornatus"
-  },
-  {
-    "id": "stejnegers-snail-sucker",
-    "group": "reptile",
-    "emoji": "🐍",
-    "scientific": "Sibon longifrenis",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Stejneger's Snail Sucker",
-      "es": "Caracolera de Stejneger"
-    },
-    "summary": {
-      "en": "A thin, harmless tree snake with big eyes and lichen-colored blotches. It slurps snails out of their shells.",
-      "es": "Una serpiente de árbol delgada e inofensiva, de ojos grandes y manchas color liquen. Saca a los caracoles de sus conchas."
-    },
-    "where": {
-      "en": "Wet forests on the Caribbean side, from the lowlands to the foothills.",
-      "es": "Bosques húmedos del Caribe, desde las tierras bajas hasta las faldas de montaña."
-    },
-    "threats": {
-      "en": "It isn't in danger.",
-      "es": "No está en peligro."
-    },
-    "help": {
-      "en": [
-        "Never kill snakes.",
-        "Avoid snail poison.",
-        "Protect forests."
-      ],
-      "es": [
-        "Nunca mates serpientes.",
-        "Evita el veneno para caracoles.",
-        "Protege los bosques."
-      ]
-    },
-    "funFact": {
-      "en": "Its greenish blotches make it look like a mossy branch.",
-      "es": "Sus manchas verdosas la hacen parecer una rama con musgo."
-    },
-    "wiki": "Sibon_longifrenis"
-  },
-  {
-    "id": "allens-coral-snake",
-    "group": "reptile",
-    "emoji": "🐍",
-    "scientific": "Micrurus alleni",
-    "status": "LC",
-    "checked": "2026-12-17",
-    "needsCheck": false,
-    "name": {
-      "en": "Allen's Coral Snake",
-      "es": "Coral de Allen"
-    },
-    "summary": {
-      "en": "A VENOMOUS coral snake with wide red and black rings and thin yellow ones. It's shy, but very dangerous. Never touch it!",
-      "es": "Una coral VENENOSA con anillos anchos rojos y negros, y finos amarillos. Es tímida, pero muy peligrosa. ¡Nunca la toques!"
-    },
-    "where": {
-      "en": "Wet lowland forests on the Caribbean side and northern plains, often near streams.",
-      "es": "Bosques húmedos de tierras bajas del Caribe y las llanuras del norte, a menudo cerca de quebradas."
-    },
-    "threats": {
-      "en": "It isn't in danger. It only bites if someone grabs or steps on it.",
-      "es": "No está en peligro. Solo muerde si alguien la agarra o la pisa."
-    },
-    "help": {
-      "en": [
-        "NEVER touch a snake with colored rings: back away slowly.",
-        "Wear boots and use a flashlight on night walks.",
-        "In an emergency, call 9-1-1."
-      ],
-      "es": [
-        "NUNCA toques una serpiente con anillos de colores: aléjate despacio.",
-        "Usa botas y linterna en caminatas nocturnas.",
-        "En una emergencia, llama al 9-1-1."
-      ]
-    },
-    "funFact": {
-      "en": "It sometimes eats swamp eels and other long, slippery animals.",
-      "es": "A veces come anguilas de pantano y otros animales largos y resbalosos."
-    },
-    "wiki": "Micrurus_alleni"
   },
   {
     "id": "massive-starlet-coral",

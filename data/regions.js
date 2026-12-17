@@ -376,7 +376,7 @@ window.ANIMAL_REGIONS = {
   "giant-cockroach": ["north-pacific","central-pacific","south-pacific","northern-plains","caribbean"],
   "giant-grasshopper": ["north-pacific","central-pacific","south-pacific","northern-plains","caribbean"],
   "dobsonfly": ["north-pacific","central-pacific","south-pacific","northern-plains","caribbean"],
-  // Sea creatures
+  // Water creatures (sea and rivers)
   "scalloped-hammerhead": ["cocos", "south-pacific"],
   "great-hammerhead": ["caribbean", "north-pacific", "south-pacific", "cocos"],
   "oceanic-whitetip": ["cocos"],
