@@ -1,0 +1,450 @@
+{
+"south-american-snapping-turtle": {
+"regions": [
+"caribbean",
+"northern-plains",
+"south-pacific"
+],
+"size": {
+"type": "shell",
+"len": [
+25,
+47
+],
+"wt": [
+5000,
+15000
+],
+"approx": true
+}
+},
+"taylors-snail-eater": {
+"regions": [
+"south-pacific",
+"talamanca"
+],
+"size": {
+"type": "total",
+"len": [
+50,
+80
+],
+"approx": true
+}
+},
+"talamanca-earth-snake": {
+"regions": [
+"talamanca"
+],
+"size": {
+"type": "total",
+"len": [
+20,
+35
+],
+"approx": true
+}
+},
+"costa-rican-coffee-snake": {
+"regions": [
+"talamanca",
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+20,
+35
+],
+"approx": true
+}
+},
+"lamars-snail-eater": {
+"regions": [
+"caribbean",
+"talamanca"
+],
+"size": {
+"type": "total",
+"len": [
+40,
+70
+],
+"approx": true
+}
+},
+"monteverde-anole": {
+"regions": [
+"central-mountains"
+],
+"size": {
+"type": "svl",
+"len": [
+4,
+6
+],
+"approx": true
+}
+},
+"tenorio-anole": {
+"regions": [
+"northern-plains",
+"north-pacific"
+],
+"size": {
+"type": "svl",
+"len": [
+4,
+6
+],
+"approx": true
+}
+},
+"slender-anole": {
+"regions": [
+"caribbean",
+"northern-plains",
+"central-mountains"
+],
+"size": {
+"type": "svl",
+"len": [
+3.5,
+5
+]
+}
+},
+"golfo-dulce-anole": {
+"regions": [
+"south-pacific",
+"central-pacific"
+],
+"size": {
+"type": "svl",
+"len": [
+4,
+6
+]
+}
+},
+"pug-nosed-anole": {
+"regions": [
+"caribbean",
+"northern-plains",
+"south-pacific"
+],
+"size": {
+"type": "svl",
+"len": [
+6,
+9
+]
+}
+},
+"delicate-ameiva": {
+"regions": [
+"south-pacific",
+"central-pacific"
+],
+"size": {
+"type": "svl",
+"len": [
+8,
+12
+]
+}
+},
+"bird-eating-snake": {
+"regions": [
+"caribbean",
+"northern-plains",
+"south-pacific",
+"central-pacific",
+"north-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+150,
+250
+]
+}
+},
+"stream-anole": {
+"regions": [
+"caribbean",
+"northern-plains",
+"talamanca"
+],
+"size": {
+"type": "svl",
+"len": [
+5,
+8
+]
+}
+},
+"yellow-spotted-night-lizard": {
+"regions": [
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "svl",
+"len": [
+7,
+12
+]
+}
+},
+"copper-anole": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"central-mountains"
+],
+"size": {
+"type": "svl",
+"len": [
+4,
+6
+]
+}
+},
+"southern-rose-bellied-lizard": {
+"regions": [
+"north-pacific",
+"central-pacific"
+],
+"size": {
+"type": "svl",
+"len": [
+5,
+7
+]
+}
+},
+"rhombic-cat-eyed-snake": {
+"regions": [
+"north-pacific",
+"central-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+50,
+90
+]
+}
+},
+"ghost-anole": {
+"regions": [
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "svl",
+"len": [
+5,
+8
+]
+}
+},
+"annulated-tree-boa": {
+"regions": [
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+120,
+180
+]
+}
+},
+"red-coffee-snake": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+20,
+40
+]
+}
+},
+"spotted-coffee-snake": {
+"regions": [
+"central-mountains",
+"talamanca",
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+20,
+35
+]
+}
+},
+"brown-forest-skink": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains",
+"central-mountains"
+],
+"size": {
+"type": "svl",
+"len": [
+4,
+6
+]
+}
+},
+"central-american-lyre-snake": {
+"regions": [
+"north-pacific",
+"central-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+60,
+100
+]
+}
+},
+"mosquito-coral-snake": {
+"regions": [
+"caribbean",
+"northern-plains",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+60,
+100
+]
+}
+},
+"common-tree-boa": {
+"regions": [
+"south-pacific",
+"central-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+120,
+200
+]
+}
+},
+"decorated-graceful-brown-snake": {
+"regions": [
+"caribbean",
+"northern-plains",
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+25,
+40
+]
+}
+},
+"rainbow-ameiva": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"central-mountains"
+],
+"size": {
+"type": "svl",
+"len": [
+8,
+12
+]
+}
+},
+"blackbelly-racerunner": {
+"regions": [
+"north-pacific",
+"central-pacific"
+],
+"size": {
+"type": "svl",
+"len": [
+6,
+9
+]
+}
+},
+"salmon-bellied-racer": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+90,
+150
+]
+}
+},
+"western-tree-snake": {
+"regions": [
+"caribbean",
+"northern-plains",
+"south-pacific",
+"central-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+60,
+100
+]
+}
+},
+"stejnegers-snail-sucker": {
+"regions": [
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+40,
+70
+]
+}
+},
+"allens-coral-snake": {
+"regions": [
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+70,
+110
+]
+}
+}
+}

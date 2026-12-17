@@ -21198,5 +21198,1349 @@ window.ANIMALS = [
       "es": "Vive solo en Costa Rica y zonas cercanas de Nicaragua y Panamá."
     },
     "wiki": "Incilius_melanochlorus"
+  },
+  {
+    "id": "south-american-snapping-turtle",
+    "group": "reptile",
+    "emoji": "🐢",
+    "scientific": "Chelydra acutirostris",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "South American Snapping Turtle",
+      "es": "Tortuga lagarto"
+    },
+    "summary": {
+      "en": "A big freshwater turtle with a rough shell, a long tail with ridges, and powerful jaws that snap shut fast.",
+      "es": "Una tortuga grande de agua dulce con el caparazón rugoso, una cola larga con crestas y mandíbulas poderosas que se cierran rapidísimo."
+    },
+    "where": {
+      "en": "Rivers, swamps and lagoons in the Caribbean lowlands and the South Pacific, like Tortuguero and Caño Negro.",
+      "es": "Ríos, pantanos y lagunas de las tierras bajas del Caribe y el Pacífico Sur, como Tortuguero y Caño Negro."
+    },
+    "threats": {
+      "en": "It is hunted for meat and eggs, and many get caught in fishing nets. Wetland loss also hurts it.",
+      "es": "La cazan por su carne y sus huevos, y muchas quedan atrapadas en redes de pesca. La pérdida de humedales también la afecta."
+    },
+    "help": {
+      "en": [
+        "Never buy turtle meat or eggs.",
+        "Keep a safe distance: its bite is very strong.",
+        "Report illegal turtle hunting to SINAC (1192)."
+      ],
+      "es": [
+        "Nunca compres carne ni huevos de tortuga.",
+        "Mantén una distancia segura: su mordida es muy fuerte.",
+        "Denuncia la cacería ilegal de tortugas al SINAC (1192)."
+      ]
+    },
+    "funFact": {
+      "en": "It can't hide its head fully in its shell, so it defends itself by snapping instead.",
+      "es": "No puede esconder bien la cabeza en el caparazón, así que se defiende tirando mordiscos."
+    },
+    "wiki": "South_American_snapping_turtle"
+  },
+  {
+    "id": "taylors-snail-eater",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Dipsas tenuissima",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Taylor's Snail-eater",
+      "es": "Caracolera de Taylor"
+    },
+    "summary": {
+      "en": "A very thin, harmless snake with a blunt head and big eyes that hunts snails and slugs at night in the trees.",
+      "es": "Una serpiente delgadísima e inofensiva, de cabeza chata y ojos grandes, que caza caracoles y babosas de noche en los árboles."
+    },
+    "where": {
+      "en": "Wet forests of the South Pacific and Talamanca foothills, near the Panama border.",
+      "es": "Bosques húmedos del Pacífico Sur y las faldas de Talamanca, cerca de la frontera con Panamá."
+    },
+    "threats": {
+      "en": "It lives in a small area, and forests there are being cut.",
+      "es": "Vive en un área pequeña, y allí se están talando bosques."
+    },
+    "help": {
+      "en": [
+        "Never kill snakes: most are harmless.",
+        "Protect forest in the south.",
+        "Avoid snail poison in gardens."
+      ],
+      "es": [
+        "Nunca mates serpientes: la mayoría son inofensivas.",
+        "Protege el bosque del sur.",
+        "Evita el veneno para caracoles en los jardines."
+      ]
+    },
+    "funFact": {
+      "en": "Its jaw is shaped to pull snails right out of their shells.",
+      "es": "Su mandíbula tiene la forma justa para sacar a los caracoles de su concha."
+    },
+    "wiki": "Dipsas_tenuissima"
+  },
+  {
+    "id": "talamanca-earth-snake",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Geophis talamancae",
+    "status": "EN",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Talamanca Earth Snake",
+      "es": "Culebra de tierra de Talamanca"
+    },
+    "summary": {
+      "en": "A small, shiny, harmless snake that lives underground in mountain forests, eating worms and insect larvae.",
+      "es": "Una serpiente pequeña, brillante e inofensiva que vive bajo tierra en bosques de montaña, comiendo lombrices y larvas."
+    },
+    "where": {
+      "en": "Mountain forests of the Talamanca range.",
+      "es": "Bosques de montaña de la cordillera de Talamanca."
+    },
+    "threats": {
+      "en": "It lives in a small area, and forest loss changes the soil it needs.",
+      "es": "Vive en un área pequeña, y la pérdida de bosque cambia el suelo que necesita."
+    },
+    "help": {
+      "en": [
+        "Protect mountain forests.",
+        "Never kill snakes you find.",
+        "Put logs and stones back as you found them."
+      ],
+      "es": [
+        "Protege los bosques de montaña.",
+        "Nunca mates las serpientes que encuentres.",
+        "Devuelve troncos y piedras como estaban."
+      ]
+    },
+    "funFact": {
+      "en": "'Geophis' means 'earth snake': it spends almost all its life burrowing.",
+      "es": "'Geophis' significa 'serpiente de tierra': pasa casi toda su vida excavando."
+    },
+    "wiki": "Geophis_talamancae"
+  },
+  {
+    "id": "costa-rican-coffee-snake",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Ninia celata",
+    "status": "NT",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Hidden Coffee Snake",
+      "es": "Culebra de café escondida"
+    },
+    "summary": {
+      "en": "A small, harmless snake of mountain forests and coffee farms. When scared, it flattens its neck to look bigger.",
+      "es": "Una serpiente pequeña e inofensiva de bosques de montaña y cafetales. Cuando se asusta, aplana el cuello para verse más grande."
+    },
+    "where": {
+      "en": "Mountain forests and coffee farms of the Talamanca range and southern mountains.",
+      "es": "Bosques de montaña y cafetales de la cordillera de Talamanca y las montañas del sur."
+    },
+    "threats": {
+      "en": "It lives in a small area, and forests there are being cleared.",
+      "es": "Vive en un área pequeña, y allí se están talando bosques."
+    },
+    "help": {
+      "en": [
+        "Never kill small snakes in gardens: they eat slugs and insects.",
+        "Leave leaf litter in coffee farms.",
+        "Protect mountain forests."
+      ],
+      "es": [
+        "Nunca mates las culebritas del jardín: comen babosas e insectos.",
+        "Deja la hojarasca en los cafetales.",
+        "Protege los bosques de montaña."
+      ]
+    },
+    "funFact": {
+      "en": "Its scientific name 'celata' means 'hidden', because it was found only recently.",
+      "es": "Su nombre científico 'celata' significa 'escondida', porque fue descubierta hace poco."
+    },
+    "wiki": "Ninia_celata"
+  },
+  {
+    "id": "lamars-snail-eater",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Sibon lamari",
+    "status": "EN",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Lamar's Snail-eater",
+      "es": "Caracolera de Lamar"
+    },
+    "summary": {
+      "en": "A thin, harmless tree snake with big eyes and red-and-white rings, discovered by scientists only in 2007.",
+      "es": "Una serpiente de árbol delgada e inofensiva, de ojos grandes y anillos rojos y blancos, descubierta por científicos apenas en 2007."
+    },
+    "where": {
+      "en": "Wet forests of the Caribbean foothills, near the Panama border.",
+      "es": "Bosques húmedos de las faldas del Caribe, cerca de la frontera con Panamá."
+    },
+    "threats": {
+      "en": "It is known from very few places, and forests there are being cut.",
+      "es": "Se conoce de muy pocos lugares, y allí se están talando bosques."
+    },
+    "help": {
+      "en": [
+        "Protect forests in the southern Caribbean.",
+        "Never kill snakes.",
+        "Share photos of unusual snakes on iNaturalist."
+      ],
+      "es": [
+        "Protege los bosques del Caribe sur.",
+        "Nunca mates serpientes.",
+        "Comparte fotos de serpientes raras en iNaturalist."
+      ]
+    },
+    "funFact": {
+      "en": "Its colors copy the venomous coral snakes, which may keep predators away, but it is harmless.",
+      "es": "Sus colores imitan a las corales venenosas, lo que quizás aleja a los depredadores, pero es inofensiva."
+    },
+    "wiki": "Sibon_lamari"
+  },
+  {
+    "id": "monteverde-anole",
+    "group": "reptile",
+    "emoji": "🦎",
+    "scientific": "Anolis monteverde",
+    "status": "CR",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Monteverde Anole",
+      "es": "Anolis de Monteverde"
+    },
+    "summary": {
+      "en": "A small lizard of the misty cloud forest, found only in Costa Rica. For years it seemed to have disappeared.",
+      "es": "Una lagartija pequeña del bosque nuboso que solo vive en Costa Rica. Durante años pareció haber desaparecido."
+    },
+    "where": {
+      "en": "Only in the cloud forests of the Tilarán mountains, around Monteverde.",
+      "es": "Solo en los bosques nubosos de la cordillera de Tilarán, alrededor de Monteverde."
+    },
+    "threats": {
+      "en": "Climate change brings less mist and warmer days to its tiny mountain home.",
+      "es": "El cambio climático trae menos neblina y días más calientes a su pequeño hogar de montaña."
+    },
+    "help": {
+      "en": [
+        "Support the Monteverde reserves.",
+        "Stay on trails in cloud forests.",
+        "Report sightings to scientists on iNaturalist."
+      ],
+      "es": [
+        "Apoya las reservas de Monteverde.",
+        "Camina solo por los senderos del bosque nuboso.",
+        "Reporta tus avistamientos a los científicos en iNaturalist."
+      ]
+    },
+    "funFact": {
+      "en": "Male anoles flash a colorful throat fan, called a dewlap, to talk to other lizards.",
+      "es": "Los anolis machos muestran un abanico de colores en la garganta para 'hablar' con otras lagartijas."
+    },
+    "wiki": "Anolis_monteverde"
+  },
+  {
+    "id": "tenorio-anole",
+    "group": "reptile",
+    "emoji": "🦎",
+    "scientific": "Anolis tenorioensis",
+    "status": "CR",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Tenorio Anole",
+      "es": "Anolis del Tenorio"
+    },
+    "summary": {
+      "en": "A rare lizard found only on the Tenorio Volcano, in Costa Rica. Very few people have ever seen one.",
+      "es": "Una lagartija rara que solo vive en el volcán Tenorio, en Costa Rica. Muy poca gente ha visto una."
+    },
+    "where": {
+      "en": "Only in the cloud forests of the Tenorio Volcano.",
+      "es": "Solo en los bosques nubosos del volcán Tenorio."
+    },
+    "threats": {
+      "en": "Its whole world is one volcano, so climate change and forest loss there could wipe it out.",
+      "es": "Todo su mundo es un volcán, así que el cambio climático y la pérdida de bosque allí podrían acabar con ella."
+    },
+    "help": {
+      "en": [
+        "Support Tenorio Volcano National Park.",
+        "Stay on trails.",
+        "Never collect lizards."
+      ],
+      "es": [
+        "Apoya el Parque Nacional Volcán Tenorio.",
+        "Camina solo por los senderos.",
+        "Nunca recolectes lagartijas."
+      ]
+    },
+    "funFact": {
+      "en": "It's named after the volcano that is its only home.",
+      "es": "Lleva el nombre del volcán que es su único hogar."
+    },
+    "wiki": "Anolis_tenorioensis"
+  },
+  {
+    "id": "slender-anole",
+    "group": "reptile",
+    "emoji": "🦎",
+    "scientific": "Anolis limifrons",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Slender Anole",
+      "es": "Anolis delgado"
+    },
+    "summary": {
+      "en": "A small, skinny brown lizard with long legs. It's one of the most common lizards in lowland forests.",
+      "es": "Una lagartija café, pequeña y delgada, de patas largas. Es una de las más comunes de los bosques bajos."
+    },
+    "where": {
+      "en": "Lowland forests and gardens on the Caribbean side and northern plains.",
+      "es": "Bosques bajos y jardines del Caribe y las llanuras del norte."
+    },
+    "threats": {
+      "en": "It isn't in danger.",
+      "es": "No está en peligro."
+    },
+    "help": {
+      "en": [
+        "Keep cats indoors.",
+        "Avoid pesticides: lizards eat insects for free.",
+        "Leave plants and shrubs in gardens."
+      ],
+      "es": [
+        "Mantén a los gatos dentro.",
+        "Evita los plaguicidas: las lagartijas comen insectos gratis.",
+        "Deja plantas y arbustos en los jardines."
+      ]
+    },
+    "funFact": {
+      "en": "Its throat fan is small and white with a yellow spot, perfect for signaling in the shade.",
+      "es": "Su abanico de la garganta es pequeño y blanco con una mancha amarilla, perfecto para hacer señas en la sombra."
+    },
+    "wiki": "Anolis_limifrons"
+  },
+  {
+    "id": "golfo-dulce-anole",
+    "group": "reptile",
+    "emoji": "🦎",
+    "scientific": "Anolis polylepis",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Golfo Dulce Anole",
+      "es": "Anolis del golfo Dulce"
+    },
+    "summary": {
+      "en": "A brown anole that lives almost only in southern Costa Rica. Males flash a bright orange throat fan.",
+      "es": "Un anolis café que vive casi solo en el sur de Costa Rica. Los machos muestran un abanico anaranjado brillante en la garganta."
+    },
+    "where": {
+      "en": "Forests, gardens and farms of the South Pacific, like Osa, Golfito and Quepos.",
+      "es": "Bosques, jardines y fincas del Pacífico Sur, como Osa, Golfito y Quepos."
+    },
+    "threats": {
+      "en": "It isn't in danger. It's very common in its area.",
+      "es": "No está en peligro. Es muy común en su zona."
+    },
+    "help": {
+      "en": [
+        "Keep cats indoors.",
+        "Plant native shrubs.",
+        "Watch males show off their orange fans."
+      ],
+      "es": [
+        "Mantén a los gatos dentro.",
+        "Siembra arbustos nativos.",
+        "Observa a los machos presumir sus abanicos anaranjados."
+      ]
+    },
+    "funFact": {
+      "en": "It lives almost nowhere else in the world besides the Golfo Dulce area of Costa Rica and western Panama.",
+      "es": "Casi no vive en ningún otro lugar del mundo fuera de la zona del golfo Dulce y el oeste de Panamá."
+    },
+    "wiki": "Anolis_polylepis"
+  },
+  {
+    "id": "pug-nosed-anole",
+    "group": "reptile",
+    "emoji": "🦎",
+    "scientific": "Anolis capito",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Pug-nosed Anole",
+      "es": "Anolis cabezón"
+    },
+    "summary": {
+      "en": "A mossy-green-and-brown lizard with a short, blunt nose. It sits head-down on tree trunks, blending with lichens.",
+      "es": "Una lagartija verde musgo y café, de nariz corta y chata. Se sienta de cabeza en los troncos, camuflada con los líquenes."
+    },
+    "where": {
+      "en": "Wet forests on the Caribbean side and South Pacific, from the lowlands to the foothills.",
+      "es": "Bosques húmedos del Caribe y el Pacífico Sur, desde las tierras bajas hasta las faldas de montaña."
+    },
+    "threats": {
+      "en": "It isn't in danger, but it needs forest with big trees.",
+      "es": "No está en peligro, pero necesita bosque con árboles grandes."
+    },
+    "help": {
+      "en": [
+        "Protect forests.",
+        "Look carefully at tree trunks on walks.",
+        "Never collect lizards."
+      ],
+      "es": [
+        "Protege los bosques.",
+        "Mira con cuidado los troncos en tus caminatas.",
+        "Nunca recolectes lagartijas."
+      ]
+    },
+    "funFact": {
+      "en": "If you get too close, it often hides by sliding around to the other side of the tree trunk.",
+      "es": "Si te acercas demasiado, a menudo se esconde dando la vuelta al otro lado del tronco."
+    },
+    "wiki": "Anolis_capito"
+  },
+  {
+    "id": "delicate-ameiva",
+    "group": "reptile",
+    "emoji": "🦎",
+    "scientific": "Holcosus leptophrys",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Delicate Ameiva",
+      "es": "Ameiva delicada"
+    },
+    "summary": {
+      "en": "A fast ground lizard with a striped back and a long tail. It's always busy, flicking its tongue to find insects.",
+      "es": "Una lagartija rápida del suelo, con la espalda rayada y la cola larga. Siempre anda ocupada, sacando la lengua para encontrar insectos."
+    },
+    "where": {
+      "en": "Sunny spots in forests of the South Pacific, like Osa and Manuel Antonio.",
+      "es": "Sitios soleados de los bosques del Pacífico Sur, como Osa y Manuel Antonio."
+    },
+    "threats": {
+      "en": "It isn't in danger.",
+      "es": "No está en peligro."
+    },
+    "help": {
+      "en": [
+        "Keep cats away from forests.",
+        "Never feed lizards human food.",
+        "Watch it hunt quietly from a distance."
+      ],
+      "es": [
+        "Mantén a los gatos lejos de los bosques.",
+        "Nunca alimentes a las lagartijas con comida humana.",
+        "Obsérvala cazar en silencio y desde lejos."
+      ]
+    },
+    "funFact": {
+      "en": "Ameivas must warm up in the sun before they can run fast, so they're most active on sunny mornings.",
+      "es": "Las ameivas tienen que calentarse al sol antes de poder correr rápido, así que se mueven más en mañanas soleadas."
+    },
+    "wiki": "Holcosus_leptophrys"
+  },
+  {
+    "id": "bird-eating-snake",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Phrynonax poecilonotus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Bird-eating Snake",
+      "es": "Mica pajarera"
+    },
+    "summary": {
+      "en": "A big, fast, harmless snake that climbs trees to raid bird nests. When bothered, it puffs up its neck to look scary.",
+      "es": "Una serpiente grande, rápida e inofensiva que trepa árboles para asaltar nidos de aves. Si la molestan, infla el cuello para dar miedo."
+    },
+    "where": {
+      "en": "Lowland and foothill forests on both sides of the country.",
+      "es": "Bosques de tierras bajas y faldas de montaña en ambos lados del país."
+    },
+    "threats": {
+      "en": "It isn't in danger, but people kill it out of fear.",
+      "es": "No está en peligro, pero la gente la mata por miedo."
+    },
+    "help": {
+      "en": [
+        "Never kill snakes: give them space and they'll leave.",
+        "Learn which snakes are venomous from a trusted guide.",
+        "Protect forests."
+      ],
+      "es": [
+        "Nunca mates serpientes: dales espacio y se irán.",
+        "Aprende cuáles serpientes son venenosas con una guía confiable.",
+        "Protege los bosques."
+      ]
+    },
+    "funFact": {
+      "en": "Young ones look very different from adults: they're often banded, and change color as they grow.",
+      "es": "Las jóvenes se ven muy distintas a las adultas: suelen tener bandas y cambian de color al crecer."
+    },
+    "wiki": "Phrynonax_poecilonotus"
+  },
+  {
+    "id": "stream-anole",
+    "group": "reptile",
+    "emoji": "🦎",
+    "scientific": "Anolis oxylophus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Stream Anole",
+      "es": "Anolis de quebrada"
+    },
+    "summary": {
+      "en": "A brown lizard with a pale stripe on its side that lives on rocks by streams. When scared, it dives into the water!",
+      "es": "Una lagartija café con una raya clara en el costado que vive en las piedras de las quebradas. ¡Cuando se asusta, se tira al agua!"
+    },
+    "where": {
+      "en": "Rocky forest streams on the Caribbean side, from the lowlands to the foothills.",
+      "es": "Quebradas rocosas del bosque en el lado caribe, desde las tierras bajas hasta las faldas de montaña."
+    },
+    "threats": {
+      "en": "It isn't in danger, but it needs clean streams.",
+      "es": "No está en peligro, pero necesita quebradas limpias."
+    },
+    "help": {
+      "en": [
+        "Keep streams clean.",
+        "Protect trees along streams.",
+        "Never collect lizards."
+      ],
+      "es": [
+        "Mantén las quebradas limpias.",
+        "Protege los árboles a la orilla de las quebradas.",
+        "Nunca recolectes lagartijas."
+      ]
+    },
+    "funFact": {
+      "en": "It can stay underwater for a while, breathing from a little air bubble it makes over its nose.",
+      "es": "Puede quedarse bajo el agua un rato, respirando de una burbujita de aire que se forma sobre su nariz."
+    },
+    "wiki": "Anolis_oxylophus"
+  },
+  {
+    "id": "yellow-spotted-night-lizard",
+    "group": "reptile",
+    "emoji": "🦎",
+    "scientific": "Lepidophyma flavimaculatum",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Yellow-spotted Night Lizard",
+      "es": "Lagartija nocturna de puntos amarillos"
+    },
+    "summary": {
+      "en": "A dark lizard covered in little yellow spots that hides in rotten logs and comes out at night.",
+      "es": "Una lagartija oscura cubierta de puntitos amarillos que se esconde en troncos podridos y sale de noche."
+    },
+    "where": {
+      "en": "Wet forests on the Caribbean side and northern plains.",
+      "es": "Bosques húmedos del Caribe y las llanuras del norte."
+    },
+    "threats": {
+      "en": "It isn't in danger, but it needs fallen logs in forests.",
+      "es": "No está en peligro, pero necesita troncos caídos en los bosques."
+    },
+    "help": {
+      "en": [
+        "Leave fallen logs in forests.",
+        "Put logs back after looking under them.",
+        "Never collect lizards."
+      ],
+      "es": [
+        "Deja los troncos caídos en los bosques.",
+        "Devuelve los troncos después de mirar debajo.",
+        "Nunca recolectes lagartijas."
+      ]
+    },
+    "funFact": {
+      "en": "In some places, all of them are females that have babies without males!",
+      "es": "¡En algunos lugares, todas son hembras que tienen crías sin machos!"
+    },
+    "wiki": "Yellow-spotted_tropical_night_lizard"
+  },
+  {
+    "id": "copper-anole",
+    "group": "reptile",
+    "emoji": "🦎",
+    "scientific": "Anolis cupreus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Copper Anole",
+      "es": "Anolis cobrizo"
+    },
+    "summary": {
+      "en": "A brown anole of the dry forest. Males have a big pink-and-orange throat fan they flash from tree trunks.",
+      "es": "Un anolis café del bosque seco. Los machos tienen un abanico rosado y anaranjado grande que muestran desde los troncos."
+    },
+    "where": {
+      "en": "Dry forests and gardens of Guanacaste, the North Pacific and the Central Valley.",
+      "es": "Bosques secos y jardines de Guanacaste, el Pacífico Norte y el Valle Central."
+    },
+    "threats": {
+      "en": "It isn't in danger.",
+      "es": "No está en peligro."
+    },
+    "help": {
+      "en": [
+        "Keep cats indoors.",
+        "Plant native trees.",
+        "Avoid pesticides."
+      ],
+      "es": [
+        "Mantén a los gatos dentro.",
+        "Siembra árboles nativos.",
+        "Evita los plaguicidas."
+      ]
+    },
+    "funFact": {
+      "en": "In the dry season it gets darker and less active, saving energy until the rains return.",
+      "es": "En la época seca se pone más oscuro y menos activo, ahorrando energía hasta que vuelvan las lluvias."
+    },
+    "wiki": "Anolis_cupreus"
+  },
+  {
+    "id": "southern-rose-bellied-lizard",
+    "group": "reptile",
+    "emoji": "🦎",
+    "scientific": "Sceloporus olloporus",
+    "status": "NE",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Southern Rose-bellied Lizard",
+      "es": "Lagartija espinosa de panza rosada"
+    },
+    "summary": {
+      "en": "A spiny lizard that loves to sunbathe on rocks and posts. Males show off blue and pink patches on their bellies.",
+      "es": "Una lagartija espinosa a la que le encanta asolearse en piedras y postes. Los machos presumen manchas azules y rosadas en la panza."
+    },
+    "where": {
+      "en": "Dry, sunny areas of Guanacaste and the North Pacific.",
+      "es": "Zonas secas y soleadas de Guanacaste y el Pacífico Norte."
+    },
+    "threats": {
+      "en": "Scientists recently split it from a similar species, so it hasn't been assessed yet. It's common.",
+      "es": "Los científicos la separaron hace poco de una especie parecida, así que todavía no ha sido evaluada. Es común."
+    },
+    "help": {
+      "en": [
+        "Leave rocks and old fence posts where lizards bask.",
+        "Keep cats indoors.",
+        "Avoid pesticides."
+      ],
+      "es": [
+        "Deja las piedras y postes viejos donde se asolean las lagartijas.",
+        "Mantén a los gatos dentro.",
+        "Evita los plaguicidas."
+      ]
+    },
+    "funFact": {
+      "en": "Males do push-ups to show off to females and warn other males!",
+      "es": "¡Los machos hacen 'lagartijas' (flexiones) para presumir a las hembras y advertir a otros machos!"
+    },
+    "wiki": "Sceloporus_olloporus"
+  },
+  {
+    "id": "rhombic-cat-eyed-snake",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Leptodeira rhombifera",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Rhombic Cat-eyed Snake",
+      "es": "Culebra ojo de gato rómbica"
+    },
+    "summary": {
+      "en": "A slender snake with diamond-shaped blotches and big eyes with slit pupils like a cat. It hunts frogs and frog eggs at night.",
+      "es": "Una serpiente delgada con manchas en forma de rombo y ojos grandes con pupilas de rendija como un gato. Caza ranas y sus huevos de noche."
+    },
+    "where": {
+      "en": "Dry and moist lowlands of Guanacaste and the North Pacific.",
+      "es": "Tierras bajas secas y húmedas de Guanacaste y el Pacífico Norte."
+    },
+    "threats": {
+      "en": "It isn't in danger, but people kill it out of fear.",
+      "es": "No está en peligro, pero la gente la mata por miedo."
+    },
+    "help": {
+      "en": [
+        "Never kill snakes.",
+        "Watch from a distance and let it go its way.",
+        "Protect wetlands where frogs breed."
+      ],
+      "es": [
+        "Nunca mates serpientes.",
+        "Obsérvala desde lejos y déjala seguir su camino.",
+        "Protege los humedales donde se reproducen las ranas."
+      ]
+    },
+    "funFact": {
+      "en": "It has a mild venom for frogs, but it's not dangerous to people.",
+      "es": "Tiene un veneno suave para las ranas, pero no es peligrosa para las personas."
+    },
+    "wiki": "Leptodeira_rhombifera"
+  },
+  {
+    "id": "ghost-anole",
+    "group": "reptile",
+    "emoji": "🦎",
+    "scientific": "Anolis lemurinus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Ghost Anole",
+      "es": "Anolis fantasma"
+    },
+    "summary": {
+      "en": "A gray-brown anole with dark marks around its eyes that make it look spooky. It rests on trunks in shady forest.",
+      "es": "Un anolis café grisáceo con marcas oscuras alrededor de los ojos que lo hacen ver misterioso. Descansa en troncos del bosque sombreado."
+    },
+    "where": {
+      "en": "Wet lowland forests on the Caribbean side and northern plains.",
+      "es": "Bosques húmedos de tierras bajas del Caribe y las llanuras del norte."
+    },
+    "threats": {
+      "en": "It isn't in danger, but it needs shady forest.",
+      "es": "No está en peligro, pero necesita bosque sombreado."
+    },
+    "help": {
+      "en": [
+        "Protect forests.",
+        "Look for it on night walks sleeping on leaves.",
+        "Never collect lizards."
+      ],
+      "es": [
+        "Protege los bosques.",
+        "Búscalo en caminatas nocturnas durmiendo en las hojas.",
+        "Nunca recolectes lagartijas."
+      ]
+    },
+    "funFact": {
+      "en": "At night anoles sleep on the tips of leaves, so any shaking warns them a predator is coming.",
+      "es": "De noche los anolis duermen en la punta de las hojas, así cualquier movimiento les avisa que viene un depredador."
+    },
+    "wiki": "Anolis_lemurinus"
+  },
+  {
+    "id": "annulated-tree-boa",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Corallus annulatus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Annulated Tree Boa",
+      "es": "Boa arborícola anillada"
+    },
+    "summary": {
+      "en": "A slender tree boa with rings on its body and heat-sensing pits on its lips that help it find warm prey in the dark.",
+      "es": "Una boa de árbol delgada con anillos en el cuerpo y fosetas en los labios que detectan calor y le ayudan a encontrar presas en la oscuridad."
+    },
+    "where": {
+      "en": "Wet lowland forests on the Caribbean side, like Tortuguero and Cahuita.",
+      "es": "Bosques húmedos de tierras bajas del Caribe, como Tortuguero y Cahuita."
+    },
+    "threats": {
+      "en": "It isn't in danger, but it's rarely seen and needs forest.",
+      "es": "No está en peligro, pero casi no se ve y necesita bosque."
+    },
+    "help": {
+      "en": [
+        "Never kill snakes: boas aren't venomous.",
+        "Protect Caribbean forests.",
+        "Don't buy wild snakes as pets."
+      ],
+      "es": [
+        "Nunca mates serpientes: las boas no son venenosas.",
+        "Protege los bosques del Caribe.",
+        "No compres serpientes silvestres como mascotas."
+      ]
+    },
+    "funFact": {
+      "en": "It sleeps coiled on branches during the day and hangs down to catch bats and birds at night.",
+      "es": "Duerme enrollada en las ramas de día y se cuelga para atrapar murciélagos y aves de noche."
+    },
+    "wiki": "Corallus_annulatus"
+  },
+  {
+    "id": "red-coffee-snake",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Ninia sebae",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Red Coffee Snake",
+      "es": "Culebra de cafetal roja"
+    },
+    "summary": {
+      "en": "A small, harmless snake with a red back, a black head and a pale collar. It lives under leaves and eats slugs and worms.",
+      "es": "Una culebrita inofensiva con la espalda roja, la cabeza negra y un collar claro. Vive bajo las hojas y come babosas y lombrices."
+    },
+    "where": {
+      "en": "Gardens, coffee farms and forests in the North Pacific and Central Valley.",
+      "es": "Jardines, cafetales y bosques del Pacífico Norte y el Valle Central."
+    },
+    "threats": {
+      "en": "It isn't in danger, but people often kill it because it looks a bit like a coral snake.",
+      "es": "No está en peligro, pero la gente a menudo la mata porque se parece un poco a una coral."
+    },
+    "help": {
+      "en": [
+        "Never kill small snakes in gardens.",
+        "Leave leaf litter for them to hide in.",
+        "Ask an adult to help identify snakes from a distance."
+      ],
+      "es": [
+        "Nunca mates las culebritas del jardín.",
+        "Deja hojarasca para que se escondan.",
+        "Pide a un adulto que te ayude a identificar serpientes desde lejos."
+      ]
+    },
+    "funFact": {
+      "en": "It helps gardeners by eating slugs that munch on plants.",
+      "es": "Ayuda a los jardineros comiéndose las babosas que se comen las plantas."
+    },
+    "wiki": "Ninia_sebae"
+  },
+  {
+    "id": "spotted-coffee-snake",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Ninia maculata",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Spotted Coffee Snake",
+      "es": "Culebra de cafetal manchada"
+    },
+    "summary": {
+      "en": "A tiny, harmless snake with dark spots or bands. It's common in coffee farms and gardens, hiding under leaves.",
+      "es": "Una culebrita diminuta e inofensiva con manchas o bandas oscuras. Es común en cafetales y jardines, escondida bajo las hojas."
+    },
+    "where": {
+      "en": "Coffee farms, gardens and forests in the Central Valley and middle mountains.",
+      "es": "Cafetales, jardines y bosques del Valle Central y las montañas medias."
+    },
+    "threats": {
+      "en": "It isn't in danger, but many are killed by people who think all snakes are dangerous.",
+      "es": "No está en peligro, pero muchas mueren a manos de gente que cree que todas las serpientes son peligrosas."
+    },
+    "help": {
+      "en": [
+        "Leave it alone: it's harmless and eats garden pests.",
+        "Keep leaf litter in gardens.",
+        "Teach friends that most snakes are harmless."
+      ],
+      "es": [
+        "Déjala tranquila: es inofensiva y come plagas del jardín.",
+        "Conserva la hojarasca en los jardines.",
+        "Enséñales a tus amigos que la mayoría de las serpientes son inofensivas."
+      ]
+    },
+    "funFact": {
+      "en": "Its Spanish name 'cafetalera' comes from how often coffee pickers find it.",
+      "es": "Le dicen 'cafetalera' porque los recolectores de café la encuentran muy seguido."
+    },
+    "wiki": "Ninia_maculata"
+  },
+  {
+    "id": "brown-forest-skink",
+    "group": "reptile",
+    "emoji": "🦎",
+    "scientific": "Scincella cherriei",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Brown Forest Skink",
+      "es": "Eslizón pardo"
+    },
+    "summary": {
+      "en": "A small, shiny brown lizard with short legs that slides through leaf litter like a little snake.",
+      "es": "Una lagartija pequeña, café y brillante, de patas cortas, que se desliza por la hojarasca como una culebrita."
+    },
+    "where": {
+      "en": "Forest floors from the lowlands to the middle mountains, on both sides of the country.",
+      "es": "Suelos de bosque desde las tierras bajas hasta las montañas medias, en ambos lados del país."
+    },
+    "threats": {
+      "en": "It isn't in danger.",
+      "es": "No está en peligro."
+    },
+    "help": {
+      "en": [
+        "Leave leaf litter in forests and gardens.",
+        "Never grab a lizard by its tail: it can break off.",
+        "Keep cats indoors."
+      ],
+      "es": [
+        "Deja la hojarasca en bosques y jardines.",
+        "Nunca agarres una lagartija por la cola: se le puede caer.",
+        "Mantén a los gatos dentro."
+      ]
+    },
+    "funFact": {
+      "en": "Its scales are so smooth and shiny that it looks polished.",
+      "es": "Sus escamas son tan lisas y brillantes que parece pulida."
+    },
+    "wiki": "Scincella_cherriei"
+  },
+  {
+    "id": "central-american-lyre-snake",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Trimorphodon quadruplex",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": true,
+    "name": {
+      "en": "Central American Lyre Snake",
+      "es": "Culebra lira"
+    },
+    "summary": {
+      "en": "A night snake with a lyre-shaped mark on its head and cat-like eyes. It climbs rocks and walls hunting lizards.",
+      "es": "Una serpiente nocturna con una marca en forma de lira en la cabeza y ojos como de gato. Trepa piedras y paredes cazando lagartijas."
+    },
+    "where": {
+      "en": "Dry forests and rocky areas of Guanacaste and the North Pacific.",
+      "es": "Bosques secos y zonas rocosas de Guanacaste y el Pacífico Norte."
+    },
+    "threats": {
+      "en": "It isn't in danger, but people kill it out of fear.",
+      "es": "No está en peligro, pero la gente la mata por miedo."
+    },
+    "help": {
+      "en": [
+        "Never handle snakes: give them space.",
+        "Never kill snakes.",
+        "Learn the dangerous snakes with a guide."
+      ],
+      "es": [
+        "Nunca manipules serpientes: dales espacio.",
+        "Nunca mates serpientes.",
+        "Aprende a reconocer las serpientes peligrosas con un guía."
+      ]
+    },
+    "funFact": {
+      "en": "It has small fangs at the back of its mouth with mild venom for lizards; it's not considered dangerous to people.",
+      "es": "Tiene colmillos pequeños al fondo de la boca con un veneno suave para lagartijas; no se considera peligrosa para las personas."
+    },
+    "wiki": "Trimorphodon_quadruplex"
+  },
+  {
+    "id": "mosquito-coral-snake",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Micrurus mosquitensis",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Mosquito Coral Snake",
+      "es": "Coral costarricense"
+    },
+    "summary": {
+      "en": "A VENOMOUS snake with red, yellow and black rings. It's shy and calm, but its bite is very dangerous. Never touch it!",
+      "es": "Una serpiente VENENOSA con anillos rojos, amarillos y negros. Es tímida y tranquila, pero su mordida es muy peligrosa. ¡Nunca la toques!"
+    },
+    "where": {
+      "en": "Forests, farms and gardens of the Caribbean side and the Central Valley.",
+      "es": "Bosques, fincas y jardines del Caribe y el Valle Central."
+    },
+    "threats": {
+      "en": "It isn't in danger, but people kill it. Remember: it only bites if someone grabs or steps on it.",
+      "es": "No está en peligro, pero la gente la mata. Recuerda: solo muerde si alguien la agarra o la pisa."
+    },
+    "help": {
+      "en": [
+        "NEVER touch a snake with colored rings: back away slowly.",
+        "Tell an adult and keep pets away.",
+        "In an emergency, call 9-1-1."
+      ],
+      "es": [
+        "NUNCA toques una serpiente con anillos de colores: aléjate despacio.",
+        "Avísale a un adulto y mantén lejos a las mascotas.",
+        "En una emergencia, llama al 9-1-1."
+      ]
+    },
+    "funFact": {
+      "en": "Coral snakes spend most of their time hidden under leaves and logs, hunting other snakes.",
+      "es": "Las corales pasan casi todo el tiempo escondidas bajo hojas y troncos, cazando otras serpientes."
+    },
+    "wiki": "Micrurus_mosquitensis"
+  },
+  {
+    "id": "common-tree-boa",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Corallus ruschenbergerii",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Central American Tree Boa",
+      "es": "Boa de árbol"
+    },
+    "summary": {
+      "en": "A slender tree boa with a big head and heat-sensing pits on its lips. It hangs from branches at night to catch prey.",
+      "es": "Una boa de árbol delgada con la cabeza grande y fosetas en los labios que detectan el calor. Se cuelga de las ramas de noche para cazar."
+    },
+    "where": {
+      "en": "Mangroves, swamps and forests of the South Pacific, often near water.",
+      "es": "Manglares, pantanos y bosques del Pacífico Sur, a menudo cerca del agua."
+    },
+    "threats": {
+      "en": "It isn't in danger, but people kill it out of fear. It isn't venomous.",
+      "es": "No está en peligro, pero la gente la mata por miedo. No es venenosa."
+    },
+    "help": {
+      "en": [
+        "Never kill snakes.",
+        "Protect mangroves.",
+        "Watch it from a boat at a respectful distance."
+      ],
+      "es": [
+        "Nunca mates serpientes.",
+        "Protege los manglares.",
+        "Obsérvala desde un bote a una distancia respetuosa."
+      ]
+    },
+    "funFact": {
+      "en": "Boas don't use venom: they hold prey tightly with their coils.",
+      "es": "Las boas no usan veneno: sujetan a sus presas apretándolas con sus anillos."
+    },
+    "wiki": "Corallus_ruschenbergerii"
+  },
+  {
+    "id": "decorated-graceful-brown-snake",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Rhadinaea decorata",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Adorned Graceful Brown Snake",
+      "es": "Culebra café adornada"
+    },
+    "summary": {
+      "en": "A small, shiny brown snake with thin stripes and a pale spot behind each eye. It's harmless and hunts frogs and salamanders.",
+      "es": "Una culebrita café brillante con rayas finas y una mancha clara detrás de cada ojo. Es inofensiva y caza ranas y salamandras."
+    },
+    "where": {
+      "en": "Wet forests on the Caribbean side and South Pacific, among leaf litter.",
+      "es": "Bosques húmedos del Caribe y el Pacífico Sur, entre la hojarasca."
+    },
+    "threats": {
+      "en": "It isn't in danger, but it needs forest leaf litter.",
+      "es": "No está en peligro, pero necesita la hojarasca del bosque."
+    },
+    "help": {
+      "en": [
+        "Leave leaf litter on forest floors.",
+        "Never kill small snakes.",
+        "Watch your step on trails."
+      ],
+      "es": [
+        "Deja la hojarasca en el suelo del bosque.",
+        "Nunca mates culebritas.",
+        "Fíjate dónde pisas en los senderos."
+      ]
+    },
+    "funFact": {
+      "en": "It's so quick and smooth that it seems to vanish into the leaves.",
+      "es": "Es tan rápida y lisa que parece desaparecer entre las hojas."
+    },
+    "wiki": "Rhadinaea_decorata"
+  },
+  {
+    "id": "rainbow-ameiva",
+    "group": "reptile",
+    "emoji": "🦎",
+    "scientific": "Holcosus undulatus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Rainbow Ameiva",
+      "es": "Ameiva arcoíris"
+    },
+    "summary": {
+      "en": "A ground lizard with shiny green, blue and brown colors and bars on its sides. Males look like a little rainbow!",
+      "es": "¡Una lagartija del suelo con colores brillantes verdes, azules y cafés y barras en los costados. Los machos parecen un pequeño arcoíris!"
+    },
+    "where": {
+      "en": "Sunny spots in forests and gardens of the North and Central Pacific.",
+      "es": "Sitios soleados de bosques y jardines del Pacífico Norte y Central."
+    },
+    "threats": {
+      "en": "It isn't in danger.",
+      "es": "No está en peligro."
+    },
+    "help": {
+      "en": [
+        "Keep cats indoors.",
+        "Leave sunny clearings with leaf litter.",
+        "Never feed lizards."
+      ],
+      "es": [
+        "Mantén a los gatos dentro.",
+        "Deja claros soleados con hojarasca.",
+        "Nunca alimentes a las lagartijas."
+      ]
+    },
+    "funFact": {
+      "en": "It digs in the leaf litter with its front feet like a little dog looking for bugs.",
+      "es": "Escarba en la hojarasca con las patas delanteras como un perrito buscando bichos."
+    },
+    "wiki": "Holcosus_undulatus"
+  },
+  {
+    "id": "blackbelly-racerunner",
+    "group": "reptile",
+    "emoji": "🦎",
+    "scientific": "Aspidoscelis deppii",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Blackbelly Racerunner",
+      "es": "Chisbala"
+    },
+    "summary": {
+      "en": "A super-fast striped lizard with a black belly that dashes across hot, sandy ground.",
+      "es": "Una lagartija rayada superrápida, de panza negra, que corre por el suelo arenoso y caliente."
+    },
+    "where": {
+      "en": "Beaches, dry forests and open sandy areas of Guanacaste and the North Pacific.",
+      "es": "Playas, bosques secos y áreas abiertas y arenosas de Guanacaste y el Pacífico Norte."
+    },
+    "threats": {
+      "en": "It isn't in danger.",
+      "es": "No está en peligro."
+    },
+    "help": {
+      "en": [
+        "Keep beaches free of trash.",
+        "Keep cats indoors.",
+        "Watch where you step on sunny paths."
+      ],
+      "es": [
+        "Mantén las playas sin basura.",
+        "Mantén a los gatos dentro.",
+        "Fíjate dónde pisas en senderos soleados."
+      ]
+    },
+    "funFact": {
+      "en": "It loves heat: it's most active at midday, when most other lizards hide in the shade.",
+      "es": "Le encanta el calor: anda más activa al mediodía, cuando la mayoría de las lagartijas se esconden en la sombra."
+    },
+    "wiki": "Aspidoscelis_deppii"
+  },
+  {
+    "id": "salmon-bellied-racer",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Mastigodryas melanolomus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Salmon-bellied Racer",
+      "es": "Lagartijera común"
+    },
+    "summary": {
+      "en": "A fast, harmless brown snake with a pinkish-orange belly. It hunts lizards in the daytime.",
+      "es": "Una serpiente café, rápida e inofensiva, con la panza rosada anaranjada. Caza lagartijas de día."
+    },
+    "where": {
+      "en": "Forest edges, farms and gardens on both sides of the country.",
+      "es": "Bordes de bosque, fincas y jardines en ambos lados del país."
+    },
+    "threats": {
+      "en": "It isn't in danger, but people kill it out of fear.",
+      "es": "No está en peligro, pero la gente la mata por miedo."
+    },
+    "help": {
+      "en": [
+        "Never kill snakes.",
+        "Give it space: it will race away.",
+        "Keep garden plants natural."
+      ],
+      "es": [
+        "Nunca mates serpientes.",
+        "Dale espacio: se irá corriendo.",
+        "Mantén naturales las plantas del jardín."
+      ]
+    },
+    "funFact": {
+      "en": "Its Spanish name 'lagartijera' means 'lizard-catcher'.",
+      "es": "Le dicen 'lagartijera' porque es cazadora de lagartijas."
+    },
+    "wiki": "Mastigodryas_melanolomus"
+  },
+  {
+    "id": "western-tree-snake",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Imantodes inornatus",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Western Blunt-headed Tree Snake",
+      "es": "Bejuquillo"
+    },
+    "summary": {
+      "en": "A super thin tree snake with a big head and huge eyes. It stretches across gaps between branches like a vine.",
+      "es": "Una serpiente de árbol delgadísima, de cabeza grande y ojos enormes. Se estira entre las ramas como un bejuco."
+    },
+    "where": {
+      "en": "Wet forests from the lowlands to the foothills, on both sides of the country.",
+      "es": "Bosques húmedos desde las tierras bajas hasta las faldas de montaña, en ambos lados del país."
+    },
+    "threats": {
+      "en": "It isn't in danger, but people kill it out of fear. It's harmless.",
+      "es": "No está en peligro, pero la gente la mata por miedo. Es inofensiva."
+    },
+    "help": {
+      "en": [
+        "Never kill snakes.",
+        "Look for it on night walks hunting frogs.",
+        "Protect forests."
+      ],
+      "es": [
+        "Nunca mates serpientes.",
+        "Búscala en caminatas nocturnas cazando ranas.",
+        "Protege los bosques."
+      ]
+    },
+    "funFact": {
+      "en": "It can stretch out half its body into the air without falling, like a stiff rope.",
+      "es": "Puede estirar la mitad de su cuerpo en el aire sin caerse, como una cuerda tiesa."
+    },
+    "wiki": "Imantodes_inornatus"
+  },
+  {
+    "id": "stejnegers-snail-sucker",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Sibon longifrenis",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Stejneger's Snail Sucker",
+      "es": "Caracolera de Stejneger"
+    },
+    "summary": {
+      "en": "A thin, harmless tree snake with big eyes and lichen-colored blotches. It slurps snails out of their shells.",
+      "es": "Una serpiente de árbol delgada e inofensiva, de ojos grandes y manchas color liquen. Saca a los caracoles de sus conchas."
+    },
+    "where": {
+      "en": "Wet forests on the Caribbean side, from the lowlands to the foothills.",
+      "es": "Bosques húmedos del Caribe, desde las tierras bajas hasta las faldas de montaña."
+    },
+    "threats": {
+      "en": "It isn't in danger.",
+      "es": "No está en peligro."
+    },
+    "help": {
+      "en": [
+        "Never kill snakes.",
+        "Avoid snail poison.",
+        "Protect forests."
+      ],
+      "es": [
+        "Nunca mates serpientes.",
+        "Evita el veneno para caracoles.",
+        "Protege los bosques."
+      ]
+    },
+    "funFact": {
+      "en": "Its greenish blotches make it look like a mossy branch.",
+      "es": "Sus manchas verdosas la hacen parecer una rama con musgo."
+    },
+    "wiki": "Sibon_longifrenis"
+  },
+  {
+    "id": "allens-coral-snake",
+    "group": "reptile",
+    "emoji": "🐍",
+    "scientific": "Micrurus alleni",
+    "status": "LC",
+    "checked": "2026-12-17",
+    "needsCheck": false,
+    "name": {
+      "en": "Allen's Coral Snake",
+      "es": "Coral de Allen"
+    },
+    "summary": {
+      "en": "A VENOMOUS coral snake with wide red and black rings and thin yellow ones. It's shy, but very dangerous. Never touch it!",
+      "es": "Una coral VENENOSA con anillos anchos rojos y negros, y finos amarillos. Es tímida, pero muy peligrosa. ¡Nunca la toques!"
+    },
+    "where": {
+      "en": "Wet lowland forests on the Caribbean side and northern plains, often near streams.",
+      "es": "Bosques húmedos de tierras bajas del Caribe y las llanuras del norte, a menudo cerca de quebradas."
+    },
+    "threats": {
+      "en": "It isn't in danger. It only bites if someone grabs or steps on it.",
+      "es": "No está en peligro. Solo muerde si alguien la agarra o la pisa."
+    },
+    "help": {
+      "en": [
+        "NEVER touch a snake with colored rings: back away slowly.",
+        "Wear boots and use a flashlight on night walks.",
+        "In an emergency, call 9-1-1."
+      ],
+      "es": [
+        "NUNCA toques una serpiente con anillos de colores: aléjate despacio.",
+        "Usa botas y linterna en caminatas nocturnas.",
+        "En una emergencia, llama al 9-1-1."
+      ]
+    },
+    "funFact": {
+      "en": "It sometimes eats swamp eels and other long, slippery animals.",
+      "es": "A veces come anguilas de pantano y otros animales largos y resbalosos."
+    },
+    "wiki": "Micrurus_alleni"
   }
 ];
