@@ -13,7 +13,7 @@ window.ANIMALS = [
     "emoji": "🐆",
     "scientific": "Panthera onca",
     "status": "NT",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Jaguar",
@@ -61,7 +61,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "bairds-tapir",
@@ -69,7 +70,7 @@ window.ANIMALS = [
     "emoji": "🐾",
     "scientific": "Tapirus bairdii",
     "status": "EN",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Baird's Tapir",
@@ -113,7 +114,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "spider-monkey",
@@ -121,7 +123,7 @@ window.ANIMALS = [
     "emoji": "🐒",
     "scientific": "Ateles geoffroyi",
     "status": "EN",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Geoffroy's Spider Monkey",
@@ -165,15 +167,16 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "squirrel-monkey",
     "group": "mammal",
     "emoji": "🐒",
     "scientific": "Saimiri oerstedii",
-    "status": "VU",
-    "checked": "2026-11-21",
+    "status": "EN",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Central American Squirrel Monkey",
@@ -217,7 +220,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "caribbean-monk-seal",
@@ -225,7 +229,7 @@ window.ANIMALS = [
     "emoji": "🦭",
     "scientific": "Neomonachus tropicalis",
     "status": "EX",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Caribbean Monk Seal",
@@ -266,7 +270,8 @@ window.ANIMALS = [
       "cardOk": true,
       "source": "Wikimedia Commons",
       "license": "Public domain"
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "mantled-howler",
@@ -274,7 +279,7 @@ window.ANIMALS = [
     "emoji": "🐒",
     "scientific": "Alouatta palliata",
     "status": "VU",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Mantled Howler Monkey",
@@ -318,7 +323,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "white-faced-capuchin",
@@ -326,7 +332,7 @@ window.ANIMALS = [
     "emoji": "🐒",
     "scientific": "Cebus imitator",
     "status": "VU",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "White-faced Capuchin",
@@ -370,7 +376,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "white-lipped-peccary",
@@ -378,7 +385,7 @@ window.ANIMALS = [
     "emoji": "🐗",
     "scientific": "Tayassu pecari",
     "status": "VU",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "White-lipped Peccary",
@@ -422,7 +429,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "oncilla",
@@ -430,7 +438,7 @@ window.ANIMALS = [
     "emoji": "🐈",
     "scientific": "Leopardus tigrinus",
     "status": "VU",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Oncilla",
@@ -478,7 +486,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "west-indian-manatee",
@@ -486,7 +495,7 @@ window.ANIMALS = [
     "emoji": "🌊",
     "scientific": "Trichechus manatus",
     "status": "VU",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "West Indian Manatee",
@@ -530,7 +539,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "giant-anteater",
@@ -538,7 +548,7 @@ window.ANIMALS = [
     "emoji": "🐜",
     "scientific": "Myrmecophaga tridactyla",
     "status": "VU",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Giant Anteater",
@@ -584,7 +594,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "harris-rice-water-rat",
@@ -638,8 +649,8 @@ window.ANIMALS = [
     "group": "mammal",
     "emoji": "🐭",
     "scientific": "Reithrodontomys rodriguezi",
-    "status": "VU",
-    "checked": "2026-11-21",
+    "status": "LC",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Rodriguez's Harvest Mouse",
@@ -671,7 +682,8 @@ window.ANIMALS = [
     },
     "wiki": "Rodríguez's_harvest_mouse",
     "photo": null,
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "dices-cottontail",
@@ -679,7 +691,7 @@ window.ANIMALS = [
     "emoji": "🐇",
     "scientific": "Sylvilagus dicei",
     "status": "VU",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Dice's Cottontail",
@@ -721,15 +733,16 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "talamancan-shrew",
     "group": "mammal",
     "emoji": "🐭",
     "scientific": "Cryptotis gracilis",
-    "status": "VU",
-    "checked": "2026-11-21",
+    "status": "LC",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Talamancan Small-eared Shrew",
@@ -768,15 +781,16 @@ window.ANIMALS = [
       "page": "https://commons.wikimedia.org/wiki/File:Cryptotis_gracilis.jpg",
       "source": "Wikimedia Commons",
       "cardOk": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "van-gelders-bat",
     "group": "mammal",
     "emoji": "🦇",
     "scientific": "Bauerus dubiaquercus",
-    "status": "VU",
-    "checked": "2026-11-21",
+    "status": "NT",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Van Gelder's Bat",
@@ -818,15 +832,16 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "tacarcuna-bat",
     "group": "mammal",
     "emoji": "🦇",
     "scientific": "Lasiurus castaneus",
-    "status": "VU",
-    "checked": "2026-11-21",
+    "status": "DD",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Tacarcuna Bat",
@@ -867,7 +882,8 @@ window.ANIMALS = [
       "page": "https://commons.wikimedia.org/wiki/File:Lasiurus_castaneus.jpg",
       "source": "Wikimedia Commons",
       "cardOk": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "blue-whale",
@@ -875,7 +891,7 @@ window.ANIMALS = [
     "emoji": "🐋",
     "scientific": "Balaenoptera musculus",
     "status": "EN",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Blue Whale",
@@ -919,7 +935,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "sperm-whale",
@@ -927,7 +944,7 @@ window.ANIMALS = [
     "emoji": "🐳",
     "scientific": "Physeter macrocephalus",
     "status": "VU",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Sperm Whale",
@@ -969,7 +986,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "neotropical-otter",
@@ -977,7 +995,7 @@ window.ANIMALS = [
     "emoji": "🦦",
     "scientific": "Lontra longicaudis",
     "status": "NT",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Neotropical Otter",
@@ -1021,7 +1039,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "margay",
@@ -1029,7 +1048,7 @@ window.ANIMALS = [
     "emoji": "🐈",
     "scientific": "Leopardus wiedii",
     "status": "NT",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Margay",
@@ -1073,7 +1092,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "ocelot",
@@ -1081,7 +1101,7 @@ window.ANIMALS = [
     "emoji": "🐆",
     "scientific": "Leopardus pardalis",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Ocelot",
@@ -1125,7 +1145,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "puma",
@@ -1133,7 +1154,7 @@ window.ANIMALS = [
     "emoji": "🐆",
     "scientific": "Puma concolor",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Puma",
@@ -1177,15 +1198,16 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "jaguarundi",
     "group": "mammal",
     "emoji": "🐈",
     "scientific": "Herpailurus yagouaroundi",
-    "status": "LC",
-    "checked": "2026-11-21",
+    "status": "NT",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Jaguarundi",
@@ -1229,7 +1251,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "two-toed-sloth",
@@ -1237,7 +1260,7 @@ window.ANIMALS = [
     "emoji": "🦥",
     "scientific": "Choloepus hoffmanni",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Hoffmann's Two-toed Sloth",
@@ -1281,7 +1304,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "three-toed-sloth",
@@ -1289,7 +1313,7 @@ window.ANIMALS = [
     "emoji": "🦥",
     "scientific": "Bradypus variegatus",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Brown-throated Three-toed Sloth",
@@ -1333,7 +1357,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "northern-tamandua",
@@ -1341,7 +1366,7 @@ window.ANIMALS = [
     "emoji": "🐜",
     "scientific": "Tamandua mexicana",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Northern Tamandua",
@@ -1385,7 +1410,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "silky-anteater",
@@ -1393,7 +1419,7 @@ window.ANIMALS = [
     "emoji": "🐜",
     "scientific": "Cyclopes didactylus",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Silky Anteater",
@@ -1437,7 +1463,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "kinkajou",
@@ -1445,7 +1472,7 @@ window.ANIMALS = [
     "emoji": "🐻",
     "scientific": "Potos flavus",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Kinkajou",
@@ -1489,7 +1516,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "crab-eating-raccoon",
@@ -1497,7 +1525,7 @@ window.ANIMALS = [
     "emoji": "🦝",
     "scientific": "Procyon cancrivorus",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Crab-eating Raccoon",
@@ -1541,7 +1569,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "white-nosed-coati",
@@ -1549,7 +1578,7 @@ window.ANIMALS = [
     "emoji": "🦝",
     "scientific": "Nasua narica",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "White-nosed Coati",
@@ -1593,7 +1622,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "tayra",
@@ -1601,7 +1631,7 @@ window.ANIMALS = [
     "emoji": "🦡",
     "scientific": "Eira barbara",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Tayra",
@@ -1645,7 +1675,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "collared-peccary",
@@ -1653,7 +1684,7 @@ window.ANIMALS = [
     "emoji": "🐗",
     "scientific": "Pecari tajacu",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Collared Peccary",
@@ -1697,7 +1728,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "white-tailed-deer",
@@ -1705,7 +1737,7 @@ window.ANIMALS = [
     "emoji": "🦌",
     "scientific": "Odocoileus virginianus",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "White-tailed Deer",
@@ -1749,7 +1781,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "red-brocket",
@@ -1757,7 +1790,7 @@ window.ANIMALS = [
     "emoji": "🦌",
     "scientific": "Mazama temama",
     "status": "DD",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Central American Red Brocket",
@@ -1801,7 +1834,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "agouti",
@@ -1809,7 +1843,7 @@ window.ANIMALS = [
     "emoji": "🐀",
     "scientific": "Dasyprocta punctata",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Central American Agouti",
@@ -1853,7 +1887,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "lowland-paca",
@@ -1861,7 +1896,7 @@ window.ANIMALS = [
     "emoji": "🐀",
     "scientific": "Cuniculus paca",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Lowland Paca",
@@ -1905,7 +1940,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "hairy-dwarf-porcupine",
@@ -1913,7 +1949,7 @@ window.ANIMALS = [
     "emoji": "🦔",
     "scientific": "Coendou mexicanus",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Mexican Hairy Dwarf Porcupine",
@@ -1957,7 +1993,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "variegated-squirrel",
@@ -1965,7 +2002,7 @@ window.ANIMALS = [
     "emoji": "🐿️",
     "scientific": "Sciurus variegatoides",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Variegated Squirrel",
@@ -2009,7 +2046,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "honduran-white-bat",
@@ -2017,7 +2055,7 @@ window.ANIMALS = [
     "emoji": "🦇",
     "scientific": "Ectophylla alba",
     "status": "NT",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Honduran White Bat",
@@ -2061,7 +2099,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "greater-bulldog-bat",
@@ -2069,7 +2108,7 @@ window.ANIMALS = [
     "emoji": "🦇",
     "scientific": "Noctilio leporinus",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Greater Bulldog Bat",
@@ -2113,7 +2152,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "spectral-bat",
@@ -2121,7 +2161,7 @@ window.ANIMALS = [
     "emoji": "🦇",
     "scientific": "Vampyrum spectrum",
     "status": "NT",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Spectral Bat",
@@ -2165,7 +2205,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "water-opossum",
@@ -2173,7 +2214,7 @@ window.ANIMALS = [
     "emoji": "🐀",
     "scientific": "Chironectes minimus",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Water Opossum",
@@ -2217,7 +2258,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "nine-banded-armadillo",
@@ -2225,7 +2267,7 @@ window.ANIMALS = [
     "emoji": "🐾",
     "scientific": "Dasypus novemcinctus",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Nine-banded Armadillo",
@@ -2269,7 +2311,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "humpback-whale",
@@ -2277,7 +2320,7 @@ window.ANIMALS = [
     "emoji": "🐋",
     "scientific": "Megaptera novaeangliae",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Humpback Whale",
@@ -2321,7 +2364,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "guiana-dolphin",
@@ -2329,7 +2373,7 @@ window.ANIMALS = [
     "emoji": "🐬",
     "scientific": "Sotalia guianensis",
     "status": "NT",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Guiana Dolphin",
@@ -2373,7 +2417,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "bottlenose-dolphin",
@@ -2381,7 +2426,7 @@ window.ANIMALS = [
     "emoji": "🐬",
     "scientific": "Tursiops truncatus",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Bottlenose Dolphin",
@@ -2425,7 +2470,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "galapagos-sea-lion",
@@ -2433,7 +2479,7 @@ window.ANIMALS = [
     "emoji": "🦭",
     "scientific": "Zalophus wollebaeki",
     "status": "EN",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Galápagos Sea Lion",
@@ -2481,7 +2527,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "false-killer-whale",
@@ -2489,7 +2536,7 @@ window.ANIMALS = [
     "emoji": "🐋",
     "scientific": "Pseudorca crassidens",
     "status": "NT",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "False Killer Whale",
@@ -2533,7 +2580,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "spotted-dolphin",
@@ -2541,7 +2589,7 @@ window.ANIMALS = [
     "emoji": "🐬",
     "scientific": "Stenella attenuata",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Pantropical Spotted Dolphin",
@@ -2585,7 +2633,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "galapagos-fur-seal",
@@ -2637,7 +2686,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "common-raccoon",
@@ -2689,7 +2739,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "proboscis-bat",
@@ -2741,7 +2792,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "red-tailed-squirrel",
@@ -2793,7 +2845,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "common-opossum",
@@ -2845,7 +2898,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "derbys-woolly-opossum",
@@ -2897,7 +2951,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "greater-sac-winged-bat",
@@ -2949,7 +3004,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "coyote",
@@ -3001,7 +3057,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "northern-ghost-bat",
@@ -3053,7 +3110,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "gray-fox",
@@ -3105,7 +3163,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "central-american-tapeti",
@@ -3157,7 +3216,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "striped-hog-nosed-skunk",
@@ -3209,7 +3269,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "pacific-tent-making-bat",
@@ -3313,7 +3374,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "northern-olingo",
@@ -3365,7 +3427,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "spixs-disk-winged-bat",
@@ -3417,7 +3480,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "central-american-dwarf-squirrel",
@@ -3469,7 +3533,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "honduran-cottontail",
@@ -3573,7 +3638,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "dark-four-eyed-opossum",
@@ -3677,7 +3743,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "common-vampire-bat",
@@ -3729,7 +3796,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "greater-grison",
@@ -3781,7 +3849,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "hooded-skunk",
@@ -3833,7 +3902,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "mexican-mouse-opossum",
@@ -3885,7 +3955,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "thomass-shaggy-bat",
@@ -3937,7 +4008,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "great-green-macaw",
@@ -3945,7 +4017,7 @@ window.ANIMALS = [
     "emoji": "🦜",
     "scientific": "Ara ambiguus",
     "status": "CR",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Great Green Macaw",
@@ -3989,7 +4061,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "scarlet-macaw",
@@ -3997,7 +4070,7 @@ window.ANIMALS = [
     "emoji": "🦜",
     "scientific": "Ara macao",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Scarlet Macaw",
@@ -4045,7 +4118,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "mangrove-hummingbird",
@@ -4053,7 +4127,7 @@ window.ANIMALS = [
     "emoji": "🐦",
     "scientific": "Amazilia boucardi",
     "status": "EN",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Mangrove Hummingbird",
@@ -4097,7 +4171,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "guanacaste-hummingbird",
@@ -4105,7 +4180,7 @@ window.ANIMALS = [
     "emoji": "🐦",
     "scientific": "Amazilia alfaroana",
     "status": "CR",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Guanacaste Hummingbird",
@@ -4147,7 +4222,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "turquoise-cotinga",
@@ -4155,7 +4231,7 @@ window.ANIMALS = [
     "emoji": "🐦",
     "scientific": "Cotinga ridgwayi",
     "status": "VU",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Turquoise Cotinga",
@@ -4199,15 +4275,16 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "yellow-billed-cotinga",
     "group": "bird",
     "emoji": "🐦",
     "scientific": "Carpodectes antoniae",
-    "status": "EN",
-    "checked": "2026-11-21",
+    "status": "NT",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Yellow-billed Cotinga",
@@ -4251,7 +4328,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "three-wattled-bellbird",
@@ -4259,7 +4337,7 @@ window.ANIMALS = [
     "emoji": "🐦",
     "scientific": "Procnias tricarunculatus",
     "status": "VU",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Three-wattled Bellbird",
@@ -4303,7 +4381,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "bare-necked-umbrellabird",
@@ -4311,7 +4390,7 @@ window.ANIMALS = [
     "emoji": "🐦",
     "scientific": "Cephalopterus glabricollis",
     "status": "EN",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Bare-necked Umbrellabird",
@@ -4355,7 +4434,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "great-curassow",
@@ -4363,7 +4443,7 @@ window.ANIMALS = [
     "emoji": "🐦",
     "scientific": "Crax rubra",
     "status": "VU",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Great Curassow",
@@ -4407,7 +4487,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "harpy-eagle",
@@ -4415,7 +4496,7 @@ window.ANIMALS = [
     "emoji": "🦅",
     "scientific": "Harpia harpyja",
     "status": "VU",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Harpy Eagle",
@@ -4463,15 +4544,16 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "solitary-eagle",
     "group": "bird",
     "emoji": "🦅",
     "scientific": "Buteogallus solitarius",
-    "status": "EN",
-    "checked": "2026-11-21",
+    "status": "NT",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Solitary Eagle",
@@ -4515,15 +4597,16 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "crested-eagle",
     "group": "bird",
     "emoji": "🦅",
     "scientific": "Morphnus guianensis",
-    "status": "VU",
-    "checked": "2026-11-21",
+    "status": "NT",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Crested Eagle",
@@ -4567,7 +4650,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "ornate-hawk-eagle",
@@ -4575,7 +4659,7 @@ window.ANIMALS = [
     "emoji": "🦅",
     "scientific": "Spizaetus ornatus",
     "status": "NT",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Ornate Hawk-Eagle",
@@ -4619,7 +4703,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "yellow-naped-parrot",
@@ -4627,7 +4712,7 @@ window.ANIMALS = [
     "emoji": "🦜",
     "scientific": "Amazona auropalliata",
     "status": "CR",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Yellow-naped Parrot",
@@ -4671,7 +4756,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "black-cheeked-ant-tanager",
@@ -4730,8 +4816,8 @@ window.ANIMALS = [
     "group": "bird",
     "emoji": "🐦",
     "scientific": "Agamia agami",
-    "status": "VU",
-    "checked": "2026-11-21",
+    "status": "NT",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Agami Heron",
@@ -4775,7 +4861,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "galapagos-petrel",
@@ -4783,7 +4870,7 @@ window.ANIMALS = [
     "emoji": "🐦",
     "scientific": "Pterodroma phaeopygia",
     "status": "CR",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Galápagos Petrel",
@@ -4827,7 +4914,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "pink-footed-shearwater",
@@ -4835,7 +4923,7 @@ window.ANIMALS = [
     "emoji": "🐦",
     "scientific": "Ardenna creatopus",
     "status": "VU",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Pink-footed Shearwater",
@@ -4879,15 +4967,16 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "cocos-finch",
     "group": "bird",
     "emoji": "🐦",
     "scientific": "Pinaroloxias inornata",
-    "status": "VU",
-    "checked": "2026-11-21",
+    "status": "LC",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Cocos Finch",
@@ -4931,7 +5020,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "cocos-cuckoo",
@@ -4939,7 +5029,7 @@ window.ANIMALS = [
     "emoji": "🐦",
     "scientific": "Coccyzus ferrugineus",
     "status": "VU",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Cocos Cuckoo",
@@ -4983,7 +5073,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "cocos-flycatcher",
@@ -4991,7 +5082,7 @@ window.ANIMALS = [
     "emoji": "🐦",
     "scientific": "Nesotriccus ridgwayi",
     "status": "VU",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Cocos Flycatcher",
@@ -5035,15 +5126,16 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "yellow-throated-toucan",
     "group": "bird",
     "emoji": "🦜",
     "scientific": "Ramphastos ambiguus",
-    "status": "VU",
-    "checked": "2026-11-21",
+    "status": "LC",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Yellow-throated Toucan",
@@ -5087,7 +5179,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "keel-billed-motmot",
@@ -5095,7 +5188,7 @@ window.ANIMALS = [
     "emoji": "🐦",
     "scientific": "Electron carinatum",
     "status": "VU",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Keel-billed Motmot",
@@ -5139,7 +5232,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "rufous-vented-ground-cuckoo",
@@ -5147,7 +5241,7 @@ window.ANIMALS = [
     "emoji": "🐦",
     "scientific": "Neomorphus geoffroyi",
     "status": "VU",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Rufous-vented Ground-Cuckoo",
@@ -5191,7 +5285,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "red-fronted-parrotlet",
@@ -5199,7 +5294,7 @@ window.ANIMALS = [
     "emoji": "🦜",
     "scientific": "Touit costaricensis",
     "status": "NT",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Red-fronted Parrotlet",
@@ -5243,7 +5338,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "bairds-trogon",
@@ -5251,7 +5347,7 @@ window.ANIMALS = [
     "emoji": "🐦",
     "scientific": "Trogon bairdii",
     "status": "NT",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Baird's Trogon",
@@ -5295,7 +5391,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "resplendent-quetzal",
@@ -5303,7 +5400,7 @@ window.ANIMALS = [
     "emoji": "🐦",
     "scientific": "Pharomachrus mocinno",
     "status": "NT",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Resplendent Quetzal",
@@ -5347,15 +5444,16 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "great-tinamou",
     "group": "bird",
     "emoji": "🐦",
     "scientific": "Tinamus major",
-    "status": "NT",
-    "checked": "2026-11-21",
+    "status": "LC",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Great Tinamou",
@@ -5399,15 +5497,16 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "black-guan",
     "group": "bird",
     "emoji": "🐦",
     "scientific": "Chamaepetes unicolor",
-    "status": "NT",
-    "checked": "2026-11-21",
+    "status": "LC",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Black Guan",
@@ -5451,7 +5550,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "golden-winged-warbler",
@@ -5459,7 +5559,7 @@ window.ANIMALS = [
     "emoji": "🐦",
     "scientific": "Vermivora chrysoptera",
     "status": "NT",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Golden-winged Warbler",
@@ -5503,7 +5603,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "cerulean-warbler",
@@ -5511,7 +5612,7 @@ window.ANIMALS = [
     "emoji": "🐦",
     "scientific": "Setophaga cerulea",
     "status": "NT",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Cerulean Warbler",
@@ -5555,15 +5656,16 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "olive-sided-flycatcher",
     "group": "bird",
     "emoji": "🐦",
     "scientific": "Contopus cooperi",
-    "status": "NT",
-    "checked": "2026-11-21",
+    "status": "LC",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Olive-sided Flycatcher",
@@ -5607,15 +5709,16 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "wood-thrush",
     "group": "bird",
     "emoji": "🐦",
     "scientific": "Hylocichla mustelina",
-    "status": "NT",
-    "checked": "2026-11-21",
+    "status": "LC",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Wood Thrush",
@@ -5659,15 +5762,16 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "mealy-parrot",
     "group": "bird",
     "emoji": "🦜",
     "scientific": "Amazona farinosa",
-    "status": "NT",
-    "checked": "2026-11-21",
+    "status": "LC",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Mealy Parrot",
@@ -5711,15 +5815,16 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "keel-billed-toucan",
     "group": "bird",
     "emoji": "🦜",
     "scientific": "Ramphastos sulfuratus",
-    "status": "LC",
-    "checked": "2026-11-21",
+    "status": "NT",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Keel-billed Toucan",
@@ -5763,7 +5868,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "fiery-billed-aracari",
@@ -5771,7 +5877,7 @@ window.ANIMALS = [
     "emoji": "🦜",
     "scientific": "Pteroglossus frantzii",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Fiery-billed Aracari",
@@ -5815,7 +5921,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "clay-colored-thrush",
@@ -5823,7 +5930,7 @@ window.ANIMALS = [
     "emoji": "🐦",
     "scientific": "Turdus grayi",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Clay-colored Thrush",
@@ -5867,7 +5974,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "turquoise-browed-motmot",
@@ -5875,7 +5983,7 @@ window.ANIMALS = [
     "emoji": "🐦",
     "scientific": "Eumomota superciliosa",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Turquoise-browed Motmot",
@@ -5919,7 +6027,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "montezuma-oropendola",
@@ -5927,7 +6036,7 @@ window.ANIMALS = [
     "emoji": "🐦",
     "scientific": "Psarocolius montezuma",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Montezuma Oropendola",
@@ -5971,7 +6080,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "king-vulture",
@@ -5979,7 +6089,7 @@ window.ANIMALS = [
     "emoji": "🦅",
     "scientific": "Sarcoramphus papa",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "King Vulture",
@@ -6023,7 +6133,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "jabiru",
@@ -6031,7 +6142,7 @@ window.ANIMALS = [
     "emoji": "🐦",
     "scientific": "Jabiru mycteria",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Jabiru",
@@ -6075,7 +6186,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "roseate-spoonbill",
@@ -6083,7 +6195,7 @@ window.ANIMALS = [
     "emoji": "🦩",
     "scientific": "Platalea ajaja",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Roseate Spoonbill",
@@ -6127,7 +6239,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "bare-throated-tiger-heron",
@@ -6135,7 +6248,7 @@ window.ANIMALS = [
     "emoji": "🐦",
     "scientific": "Tigrisoma mexicanum",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Bare-throated Tiger-Heron",
@@ -6179,7 +6292,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "snowcap",
@@ -6187,7 +6301,7 @@ window.ANIMALS = [
     "emoji": "🐦",
     "scientific": "Microchera albocoronata",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Snowcap",
@@ -6231,7 +6345,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "volcano-hummingbird",
@@ -6239,7 +6354,7 @@ window.ANIMALS = [
     "emoji": "🐦",
     "scientific": "Selasphorus flammula",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Volcano Hummingbird",
@@ -6283,7 +6398,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "long-tailed-manakin",
@@ -6291,7 +6407,7 @@ window.ANIMALS = [
     "emoji": "🐦",
     "scientific": "Chiroxiphia linearis",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Long-tailed Manakin",
@@ -6335,7 +6451,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "spectacled-owl",
@@ -6343,7 +6460,7 @@ window.ANIMALS = [
     "emoji": "🦉",
     "scientific": "Pulsatrix perspicillata",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Spectacled Owl",
@@ -6387,7 +6504,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "magnificent-frigatebird",
@@ -6395,7 +6513,7 @@ window.ANIMALS = [
     "emoji": "🐦",
     "scientific": "Fregata magnificens",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Magnificent Frigatebird",
@@ -6439,7 +6557,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "brown-pelican",
@@ -6447,7 +6566,7 @@ window.ANIMALS = [
     "emoji": "🐦",
     "scientific": "Pelecanus occidentalis",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Brown Pelican",
@@ -6491,7 +6610,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "sungrebe",
@@ -6499,7 +6619,7 @@ window.ANIMALS = [
     "emoji": "🦆",
     "scientific": "Heliornis fulica",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Sungrebe",
@@ -6543,7 +6663,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "crested-guan",
@@ -6595,7 +6716,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "orange-fronted-parakeet",
@@ -6647,7 +6769,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "ruddy-turnstone",
@@ -6699,7 +6822,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "least-sandpiper",
@@ -6751,7 +6875,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "black-bellied-plover",
@@ -6803,7 +6928,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "white-throated-shrike-tanager",
@@ -6855,7 +6981,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "eastern-meadowlark",
@@ -6907,7 +7034,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "greater-yellowlegs",
@@ -6959,7 +7087,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "reddish-egret",
@@ -7011,7 +7140,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "cabaniss-ground-sparrow",
@@ -7063,7 +7193,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "blue-and-gold-tanager",
@@ -7115,7 +7246,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "elegant-tern",
@@ -7167,7 +7299,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "lesser-yellowlegs",
@@ -7219,7 +7352,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "killdeer",
@@ -7271,7 +7405,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "streak-crowned-antvireo",
@@ -7323,7 +7458,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "short-billed-dowitcher",
@@ -7375,7 +7511,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "semipalmated-sandpiper",
@@ -7427,7 +7564,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "tawny-chested-flycatcher",
@@ -7479,7 +7617,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "marbled-godwit",
@@ -7531,7 +7670,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "nightingale-wren",
@@ -7583,7 +7723,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "stilt-sandpiper",
@@ -7635,7 +7776,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "black-swift",
@@ -7687,7 +7829,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "white-crowned-pigeon",
@@ -7739,7 +7882,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "slaty-breasted-tinamou",
@@ -7791,7 +7935,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "chuck-wills-widow",
@@ -7843,7 +7988,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "inca-tern",
@@ -7895,7 +8041,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "blackpoll-warbler",
@@ -7947,7 +8094,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "long-billed-dowitcher",
@@ -7999,7 +8147,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "heermanns-gull",
@@ -8051,7 +8200,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "black-eared-wood-quail",
@@ -8103,7 +8253,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "buff-breasted-sandpiper",
@@ -8155,14 +8306,15 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "ruddy-foliage-gleaner",
     "group": "bird",
     "emoji": "🐦",
     "scientific": "Clibanornis rubiginosus",
-    "status": "VU",
+    "status": "LC",
     "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
@@ -8207,7 +8359,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "sooty-shearwater",
@@ -8259,7 +8412,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "red-knot",
@@ -8311,7 +8465,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "chimney-swift",
@@ -8363,7 +8518,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "white-rumped-sandpiper",
@@ -8415,7 +8571,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "tawny-faced-quail",
@@ -8467,7 +8624,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "tahiti-petrel",
@@ -8519,7 +8677,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "gray-bellied-hawk",
@@ -8571,7 +8730,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "bobolink",
@@ -8623,7 +8783,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "hudsonian-godwit",
@@ -8675,7 +8836,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "spectacled-petrel",
@@ -8727,7 +8889,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "eastern-whip-poor-will",
@@ -8779,7 +8942,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "piping-plover",
@@ -8831,7 +8995,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "markhams-storm-petrel",
@@ -8883,7 +9048,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "leachs-storm-petrel",
@@ -8935,7 +9101,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "passerinis-tanager",
@@ -8987,7 +9154,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "great-kiskadee",
@@ -9039,7 +9207,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "great-tailed-grackle",
@@ -9091,7 +9260,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "black-vulture",
@@ -9143,7 +9313,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "rufous-tailed-hummingbird",
@@ -9195,7 +9366,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "blue-gray-tanager",
@@ -9247,7 +9419,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "lessons-motmot",
@@ -9299,7 +9472,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "tropical-kingbird",
@@ -9351,7 +9525,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "green-crowned-brilliant",
@@ -9403,7 +9578,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "lesser-violetear",
@@ -9507,7 +9683,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "little-blue-heron",
@@ -9559,7 +9736,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "green-heron",
@@ -9663,7 +9841,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "rufous-collared-sparrow",
@@ -9715,7 +9894,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "white-throated-magpie-jay",
@@ -9767,7 +9947,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "summer-tanager",
@@ -9819,7 +10000,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "common-black-hawk",
@@ -9871,7 +10053,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "northern-jacana",
@@ -9923,7 +10106,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "yellow-headed-caracara",
@@ -10027,7 +10211,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "palm-tanager",
@@ -10079,7 +10264,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "violet-sabrewing",
@@ -10131,7 +10317,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "spotted-sandpiper",
@@ -10183,7 +10370,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "hoffmanns-woodpecker",
@@ -10235,7 +10423,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "leatherback-turtle",
@@ -10243,7 +10432,7 @@ window.ANIMALS = [
     "emoji": "🐢",
     "scientific": "Dermochelys coriacea",
     "status": "VU",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Leatherback Sea Turtle",
@@ -10293,7 +10482,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "hawksbill-turtle",
@@ -10301,7 +10491,7 @@ window.ANIMALS = [
     "emoji": "🐢",
     "scientific": "Eretmochelys imbricata",
     "status": "CR",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Hawksbill Sea Turtle",
@@ -10345,15 +10535,16 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "green-sea-turtle",
     "group": "reptile",
     "emoji": "🐢",
     "scientific": "Chelonia mydas",
-    "status": "EN",
-    "checked": "2026-11-21",
+    "status": "LC",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Green Sea Turtle",
@@ -10399,7 +10590,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "olive-ridley",
@@ -10407,7 +10599,7 @@ window.ANIMALS = [
     "emoji": "🐢",
     "scientific": "Lepidochelys olivacea",
     "status": "VU",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Olive Ridley Sea Turtle",
@@ -10453,7 +10645,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "loggerhead-turtle",
@@ -10461,7 +10654,7 @@ window.ANIMALS = [
     "emoji": "🐢",
     "scientific": "Caretta caretta",
     "status": "VU",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Loggerhead Sea Turtle",
@@ -10507,7 +10700,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "american-crocodile",
@@ -10515,7 +10709,7 @@ window.ANIMALS = [
     "emoji": "🐊",
     "scientific": "Crocodylus acutus",
     "status": "VU",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "American Crocodile",
@@ -10559,15 +10753,16 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "five-keeled-spiny-tailed-iguana",
     "group": "reptile",
     "emoji": "🦎",
     "scientific": "Ctenosaura quinquecarinata",
-    "status": "EN",
-    "checked": "2026-11-21",
+    "status": "DD",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Five-keeled Spiny-tailed Iguana",
@@ -10610,7 +10805,8 @@ window.ANIMALS = [
       "page": "https://www.gbif.org/occurrence/1039482104",
       "source": "GBIF",
       "cardOk": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "narrow-bridged-mud-turtle",
@@ -10618,7 +10814,7 @@ window.ANIMALS = [
     "emoji": "🐢",
     "scientific": "Kinosternon angustipons",
     "status": "VU",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Narrow-bridged Mud Turtle",
@@ -10662,15 +10858,16 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "black-wood-turtle",
     "group": "reptile",
     "emoji": "🐢",
     "scientific": "Rhinoclemmys funerea",
-    "status": "NT",
-    "checked": "2026-11-21",
+    "status": "LC",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Black River Turtle",
@@ -10714,7 +10911,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "brown-wood-turtle",
@@ -10722,7 +10920,7 @@ window.ANIMALS = [
     "emoji": "🐢",
     "scientific": "Rhinoclemmys annulata",
     "status": "NT",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Brown Wood Turtle",
@@ -10766,7 +10964,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "black-headed-bushmaster",
@@ -10774,7 +10973,7 @@ window.ANIMALS = [
     "emoji": "🐍",
     "scientific": "Lachesis melanocephala",
     "status": "VU",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Black-headed Bushmaster",
@@ -10818,7 +11017,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "black-spiny-tailed-iguana",
@@ -10826,7 +11026,7 @@ window.ANIMALS = [
     "emoji": "🦎",
     "scientific": "Ctenosaura similis",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Black Spiny-tailed Iguana",
@@ -10870,7 +11070,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "green-iguana",
@@ -10878,7 +11079,7 @@ window.ANIMALS = [
     "emoji": "🦎",
     "scientific": "Iguana iguana",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Green Iguana",
@@ -10922,7 +11123,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "spectacled-caiman",
@@ -10930,7 +11132,7 @@ window.ANIMALS = [
     "emoji": "🐊",
     "scientific": "Caiman crocodilus",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Spectacled Caiman",
@@ -10974,7 +11176,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "eyelash-viper",
@@ -10982,7 +11185,7 @@ window.ANIMALS = [
     "emoji": "🐍",
     "scientific": "Bothriechis schlegelii",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Eyelash Viper",
@@ -11026,7 +11229,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "fer-de-lance",
@@ -11034,7 +11238,7 @@ window.ANIMALS = [
     "emoji": "🐍",
     "scientific": "Bothrops asper",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Fer-de-lance",
@@ -11078,15 +11282,16 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "central-american-bushmaster",
     "group": "reptile",
     "emoji": "🐍",
     "scientific": "Lachesis stenophrys",
-    "status": "LC",
-    "checked": "2026-11-21",
+    "status": "NT",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Central American Bushmaster",
@@ -11130,7 +11335,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "boa",
@@ -11138,7 +11344,7 @@ window.ANIMALS = [
     "emoji": "🐍",
     "scientific": "Boa constrictor",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Boa",
@@ -11182,7 +11388,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "green-basilisk",
@@ -11190,7 +11397,7 @@ window.ANIMALS = [
     "emoji": "🦎",
     "scientific": "Basiliscus plumifrons",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Green Basilisk",
@@ -11234,7 +11441,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "common-basilisk",
@@ -11242,7 +11450,7 @@ window.ANIMALS = [
     "emoji": "🦎",
     "scientific": "Basiliscus basiliscus",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Common Basilisk",
@@ -11286,7 +11494,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "striped-basilisk",
@@ -11294,7 +11503,7 @@ window.ANIMALS = [
     "emoji": "🦎",
     "scientific": "Basiliscus vittatus",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Striped Basilisk",
@@ -11338,7 +11547,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "central-american-coral-snake",
@@ -11346,7 +11556,7 @@ window.ANIMALS = [
     "emoji": "🐍",
     "scientific": "Micrurus nigrocinctus",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Central American Coral Snake",
@@ -11390,7 +11600,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "green-vine-snake",
@@ -11398,7 +11609,7 @@ window.ANIMALS = [
     "emoji": "🐍",
     "scientific": "Oxybelis fulgidus",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Green Vine Snake",
@@ -11442,7 +11653,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "brown-vine-snake",
@@ -11450,7 +11662,7 @@ window.ANIMALS = [
     "emoji": "🐍",
     "scientific": "Oxybelis aeneus",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Brown Vine Snake",
@@ -11494,7 +11706,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "central-american-rattlesnake",
@@ -11502,7 +11715,7 @@ window.ANIMALS = [
     "emoji": "🐍",
     "scientific": "Crotalus simus",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Central American Rattlesnake",
@@ -11546,7 +11759,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "yellow-bellied-sea-snake",
@@ -11554,7 +11768,7 @@ window.ANIMALS = [
     "emoji": "🐍",
     "scientific": "Hydrophis platurus",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Yellow-bellied Sea Snake",
@@ -11598,7 +11812,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "helmeted-iguana",
@@ -11606,7 +11821,7 @@ window.ANIMALS = [
     "emoji": "🦎",
     "scientific": "Corytophanes cristatus",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Helmeted Iguana",
@@ -11650,7 +11865,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "green-spiny-lizard",
@@ -11658,7 +11874,7 @@ window.ANIMALS = [
     "emoji": "🦎",
     "scientific": "Sceloporus malachiticus",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Green Spiny Lizard",
@@ -11702,7 +11918,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "turnip-tailed-gecko",
@@ -11710,7 +11927,7 @@ window.ANIMALS = [
     "emoji": "🦎",
     "scientific": "Thecadactylus rapicauda",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Turnip-tailed Gecko",
@@ -11754,7 +11971,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "yellow-headed-gecko",
@@ -11762,7 +11980,7 @@ window.ANIMALS = [
     "emoji": "🦎",
     "scientific": "Gonatodes albogularis",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Yellow-headed Gecko",
@@ -11806,7 +12024,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "hognosed-pitviper",
@@ -11814,7 +12033,7 @@ window.ANIMALS = [
     "emoji": "🐍",
     "scientific": "Porthidium nasutum",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Rainforest Hognosed Pitviper",
@@ -11858,7 +12077,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "side-striped-palm-pitviper",
@@ -11866,7 +12086,7 @@ window.ANIMALS = [
     "emoji": "🐍",
     "scientific": "Bothriechis lateralis",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Side-striped Palm-Pitviper",
@@ -11910,7 +12130,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "black-speckled-palm-pitviper",
@@ -11918,7 +12139,7 @@ window.ANIMALS = [
     "emoji": "🐍",
     "scientific": "Bothriechis nigroviridis",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Black-speckled Palm-Pitviper",
@@ -11962,7 +12183,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "parrot-snake",
@@ -11970,7 +12192,7 @@ window.ANIMALS = [
     "emoji": "🐍",
     "scientific": "Leptophis ahaetulla",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Parrot Snake",
@@ -12014,7 +12236,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "mussurana",
@@ -12022,7 +12245,7 @@ window.ANIMALS = [
     "emoji": "🐍",
     "scientific": "Clelia clelia",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Mussurana",
@@ -12066,7 +12289,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "tiger-rat-snake",
@@ -12074,7 +12298,7 @@ window.ANIMALS = [
     "emoji": "🐍",
     "scientific": "Spilotes pullatus",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Tiger Rat Snake",
@@ -12118,7 +12342,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "blunt-headed-tree-snake",
@@ -12126,7 +12351,7 @@ window.ANIMALS = [
     "emoji": "🐍",
     "scientific": "Imantodes cenchoa",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Blunt-headed Tree Snake",
@@ -12170,7 +12395,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "godmans-pitviper",
@@ -12178,7 +12404,7 @@ window.ANIMALS = [
     "emoji": "🐍",
     "scientific": "Cerrophidion godmani",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Godman's Montane Pitviper",
@@ -12222,7 +12448,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "jumping-pitviper",
@@ -12230,7 +12457,7 @@ window.ANIMALS = [
     "emoji": "🐍",
     "scientific": "Metlapilcoatlus mexicanus",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Jumping Pitviper",
@@ -12274,7 +12501,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "giant-green-anole",
@@ -12282,7 +12510,7 @@ window.ANIMALS = [
     "emoji": "🦎",
     "scientific": "Anolis biporcatus",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Giant Green Anole",
@@ -12326,7 +12554,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "water-anole",
@@ -12334,7 +12563,7 @@ window.ANIMALS = [
     "emoji": "🦎",
     "scientific": "Anolis aquaticus",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Water Anole",
@@ -12378,7 +12607,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "ground-anole",
@@ -12386,7 +12616,7 @@ window.ANIMALS = [
     "emoji": "🦎",
     "scientific": "Anolis humilis",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Ground Anole",
@@ -12430,7 +12660,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "four-lined-whiptail",
@@ -12438,7 +12669,7 @@ window.ANIMALS = [
     "emoji": "🦎",
     "scientific": "Holcosus quadrilineatus",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Four-lined Whiptail",
@@ -12482,7 +12713,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "central-american-whiptail",
@@ -12490,7 +12722,7 @@ window.ANIMALS = [
     "emoji": "🦎",
     "scientific": "Holcosus festivus",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Central American Whiptail",
@@ -12534,7 +12766,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "white-lipped-mud-turtle",
@@ -12594,7 +12827,7 @@ window.ANIMALS = [
     "emoji": "🐢",
     "scientific": "Kinosternon scorpioides",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Scorpion Mud Turtle",
@@ -12638,15 +12871,16 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "painted-wood-turtle",
     "group": "reptile",
     "emoji": "🐢",
     "scientific": "Rhinoclemmys pulcherrima",
-    "status": "LC",
-    "checked": "2026-11-21",
+    "status": "NT",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Painted Wood Turtle",
@@ -12690,7 +12924,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "cloudy-snail-eater",
@@ -12698,7 +12933,7 @@ window.ANIMALS = [
     "emoji": "🐍",
     "scientific": "Sibon nebulatus",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Cloudy Snail-eater",
@@ -12742,7 +12977,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "cat-eyed-snake",
@@ -12750,7 +12986,7 @@ window.ANIMALS = [
     "emoji": "🐍",
     "scientific": "Leptodeira septentrionalis",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Cat-eyed Snake",
@@ -12794,7 +13030,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "indigo-snake",
@@ -12802,7 +13039,7 @@ window.ANIMALS = [
     "emoji": "🐍",
     "scientific": "Drymarchon melanurus",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Central American Indigo Snake",
@@ -12846,7 +13083,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "south-american-snapping-turtle",
@@ -12898,7 +13136,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "taylors-snail-eater",
@@ -12950,7 +13189,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "talamanca-earth-snake",
@@ -13002,7 +13242,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "costa-rican-coffee-snake",
@@ -13054,7 +13295,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "lamars-snail-eater",
@@ -13097,7 +13339,8 @@ window.ANIMALS = [
       "es": "Sus colores imitan a las corales venenosas, lo que quizás aleja a los depredadores, pero es inofensiva."
     },
     "wiki": "Sibon_lamari",
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "monteverde-anole",
@@ -13140,7 +13383,8 @@ window.ANIMALS = [
       "es": "Los anolis machos muestran un abanico de colores en la garganta para 'hablar' con otras lagartijas."
     },
     "wiki": "Anolis_monteverde",
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "tenorio-anole",
@@ -13183,7 +13427,8 @@ window.ANIMALS = [
       "es": "Lleva el nombre del volcán que es su único hogar."
     },
     "wiki": "Anolis_tenorioensis",
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "slender-anole",
@@ -13235,7 +13480,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "golfo-dulce-anole",
@@ -13287,7 +13533,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "pug-nosed-anole",
@@ -13339,7 +13586,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "delicate-ameiva",
@@ -13391,7 +13639,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "bird-eating-snake",
@@ -13443,7 +13692,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "stream-anole",
@@ -13495,7 +13745,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "yellow-spotted-night-lizard",
@@ -13547,7 +13798,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "copper-anole",
@@ -13599,7 +13851,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "southern-rose-bellied-lizard",
@@ -13703,7 +13956,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "ghost-anole",
@@ -13755,7 +14009,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "annulated-tree-boa",
@@ -13807,7 +14062,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "red-coffee-snake",
@@ -13859,7 +14115,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "spotted-coffee-snake",
@@ -13911,7 +14168,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "brown-forest-skink",
@@ -13963,7 +14221,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "central-american-lyre-snake",
@@ -14015,7 +14274,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "mosquito-coral-snake",
@@ -14067,7 +14327,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "common-tree-boa",
@@ -14119,7 +14380,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "decorated-graceful-brown-snake",
@@ -14171,7 +14433,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "rainbow-ameiva",
@@ -14223,7 +14486,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "blackbelly-racerunner",
@@ -14275,7 +14539,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "salmon-bellied-racer",
@@ -14327,7 +14592,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "western-tree-snake",
@@ -14379,7 +14645,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "stejnegers-snail-sucker",
@@ -14431,7 +14698,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "allens-coral-snake",
@@ -14483,7 +14751,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "golden-toad",
@@ -14491,7 +14760,7 @@ window.ANIMALS = [
     "emoji": "🐸",
     "scientific": "Incilius periglenes",
     "status": "EX",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Golden Toad",
@@ -14535,7 +14804,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "variable-harlequin-toad",
@@ -14543,7 +14813,7 @@ window.ANIMALS = [
     "emoji": "🐸",
     "scientific": "Atelopus varius",
     "status": "CR",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Variable Harlequin Toad",
@@ -14587,15 +14857,16 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "chiriqui-harlequin-frog",
     "group": "amphibian",
     "emoji": "🐸",
     "scientific": "Atelopus chiriquiensis",
-    "status": "CR",
-    "checked": "2026-11-21",
+    "status": "EX",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Chiriquí Harlequin Frog",
@@ -14638,15 +14909,16 @@ window.ANIMALS = [
       "page": "https://commons.wikimedia.org/wiki/File:Atelopus_chiriquiensis,_once_a_common_harlequin_frog_and_subject_of_numerous_ecological_studies_at_Fortuna,_last_seen_in_1996._Likely_extinct_due_to_chytridiomycosis._(5414886416).jpg",
       "source": "Wikimedia Commons",
       "cardOk": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "pass-stubfoot-toad",
     "group": "amphibian",
     "emoji": "🐸",
     "scientific": "Atelopus senex",
-    "status": "CR",
-    "checked": "2026-11-21",
+    "status": "EX",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Pass Stubfoot Toad",
@@ -14682,7 +14954,8 @@ window.ANIMALS = [
     },
     "wiki": "Atelopus_senex",
     "photo": null,
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "pico-blanco-toad",
@@ -14690,7 +14963,7 @@ window.ANIMALS = [
     "emoji": "🐸",
     "scientific": "Incilius fastidiosus",
     "status": "CR",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Pico Blanco Toad",
@@ -14726,7 +14999,8 @@ window.ANIMALS = [
     },
     "wiki": "Incilius_fastidiosus",
     "photo": null,
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "holdridges-toad",
@@ -14734,7 +15008,7 @@ window.ANIMALS = [
     "emoji": "🐸",
     "scientific": "Incilius holdridgei",
     "status": "CR",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Holdridge's Toad",
@@ -14770,15 +15044,16 @@ window.ANIMALS = [
     },
     "wiki": "Incilius_holdridgei",
     "photo": null,
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "chompipe-toad",
     "group": "amphibian",
     "emoji": "🐸",
     "scientific": "Incilius chompipe",
-    "status": "VU",
-    "checked": "2026-11-21",
+    "status": "EN",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Chompipe Toad",
@@ -14822,7 +15097,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "escoces-robber-frog",
@@ -14830,7 +15106,7 @@ window.ANIMALS = [
     "emoji": "🐸",
     "scientific": "Craugastor escoces",
     "status": "CR",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Escoces Robber Frog",
@@ -14866,7 +15142,8 @@ window.ANIMALS = [
     },
     "wiki": "Craugastor_escoces",
     "photo": null,
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "fleischmanns-robber-frog",
@@ -14874,7 +15151,7 @@ window.ANIMALS = [
     "emoji": "🐸",
     "scientific": "Craugastor fleischmanni",
     "status": "CR",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Fleischmann's Robber Frog",
@@ -14910,7 +15187,8 @@ window.ANIMALS = [
     },
     "wiki": "Craugastor_fleischmanni",
     "photo": null,
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "stream-robber-frog",
@@ -14918,7 +15196,7 @@ window.ANIMALS = [
     "emoji": "🐸",
     "scientific": "Craugastor ranoides",
     "status": "CR",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Stream Robber Frog",
@@ -14961,15 +15239,16 @@ window.ANIMALS = [
       "page": "https://www.gbif.org/occurrence/1057236135",
       "source": "GBIF",
       "cardOk": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "south-pacific-streamfrog",
     "group": "amphibian",
     "emoji": "🐸",
     "scientific": "Craugastor taurus",
-    "status": "CR",
-    "checked": "2026-11-21",
+    "status": "EN",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "South Pacific Streamfrog",
@@ -15013,7 +15292,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "angel-robber-frog",
@@ -15021,7 +15301,7 @@ window.ANIMALS = [
     "emoji": "🐸",
     "scientific": "Craugastor angelicus",
     "status": "CR",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Angel Robber Frog",
@@ -15064,7 +15344,8 @@ window.ANIMALS = [
       "page": "https://www.inaturalist.org/photos/172085187",
       "source": "iNaturalist",
       "cardOk": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "andi-robber-frog",
@@ -15072,7 +15353,7 @@ window.ANIMALS = [
     "emoji": "🐸",
     "scientific": "Craugastor andi",
     "status": "CR",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Andi's Robber Frog",
@@ -15115,7 +15396,8 @@ window.ANIMALS = [
       "page": "https://www.gbif.org/occurrence/1057547244",
       "source": "GBIF",
       "cardOk": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "catalina-robber-frog",
@@ -15123,7 +15405,7 @@ window.ANIMALS = [
     "emoji": "🐸",
     "scientific": "Craugastor catalinae",
     "status": "CR",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Catalina's Robber Frog",
@@ -15159,15 +15441,16 @@ window.ANIMALS = [
     },
     "wiki": "Craugastor_catalinae",
     "photo": null,
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "broad-headed-rainfrog",
     "group": "amphibian",
     "emoji": "🐸",
     "scientific": "Craugastor gulosus",
-    "status": "EN",
-    "checked": "2026-11-21",
+    "status": "CR",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Broad-headed Rainfrog",
@@ -15203,15 +15486,16 @@ window.ANIMALS = [
     },
     "wiki": "Craugastor_gulosus",
     "photo": null,
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "chunky-robber-frog",
     "group": "amphibian",
     "emoji": "🐸",
     "scientific": "Craugastor obesus",
-    "status": "EN",
-    "checked": "2026-11-21",
+    "status": "CR",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Chunky Robber Frog",
@@ -15247,15 +15531,16 @@ window.ANIMALS = [
     },
     "wiki": "Craugastor_obesus",
     "photo": null,
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "mountain-stream-frog",
     "group": "amphibian",
     "emoji": "🐸",
     "scientific": "Craugastor rhyacobatrachus",
-    "status": "EN",
-    "checked": "2026-11-21",
+    "status": "CR",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Mountain Stream Frog",
@@ -15291,15 +15576,16 @@ window.ANIMALS = [
     },
     "wiki": "Craugastor_rhyacobatrachus",
     "photo": null,
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "similar-robber-frog",
     "group": "amphibian",
     "emoji": "🐸",
     "scientific": "Craugastor persimilis",
-    "status": "VU",
-    "checked": "2026-11-21",
+    "status": "LC",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Similar Robber Frog",
@@ -15342,7 +15628,8 @@ window.ANIMALS = [
       "page": "https://www.inaturalist.org/photos/151499297",
       "source": "iNaturalist",
       "cardOk": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "granular-poison-frog",
@@ -15350,7 +15637,7 @@ window.ANIMALS = [
     "emoji": "🐸",
     "scientific": "Oophaga granulifera",
     "status": "VU",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Granular Poison Frog",
@@ -15394,15 +15681,16 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "golfodulcean-poison-frog",
     "group": "amphibian",
     "emoji": "🐸",
     "scientific": "Phyllobates vittatus",
-    "status": "EN",
-    "checked": "2026-11-21",
+    "status": "VU",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Golfodulcean Poison Frog",
@@ -15446,15 +15734,16 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "horned-marsupial-frog",
     "group": "amphibian",
     "emoji": "🐸",
     "scientific": "Gastrotheca cornuta",
-    "status": "EN",
-    "checked": "2026-11-21",
+    "status": "CR",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Horned Marsupial Frog",
@@ -15498,15 +15787,16 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "golden-eyed-tree-frog",
     "group": "amphibian",
     "emoji": "🐸",
     "scientific": "Agalychnis annae",
-    "status": "EN",
-    "checked": "2026-11-21",
+    "status": "VU",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Golden-eyed Tree Frog",
@@ -15550,7 +15840,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "lemur-leaf-frog",
@@ -15558,7 +15849,7 @@ window.ANIMALS = [
     "emoji": "🐸",
     "scientific": "Agalychnis lemur",
     "status": "CR",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Lemur Leaf Frog",
@@ -15602,15 +15893,16 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "costa-rica-brook-frog",
     "group": "amphibian",
     "emoji": "🐸",
     "scientific": "Duellmanohyla uranochroa",
-    "status": "CR",
-    "checked": "2026-11-21",
+    "status": "VU",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Costa Rica Brook Frog",
@@ -15654,7 +15946,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "lowland-brook-frog",
@@ -15662,7 +15955,7 @@ window.ANIMALS = [
     "emoji": "🐸",
     "scientific": "Duellmanohyla lythrodes",
     "status": "EN",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Lowland Brook Frog",
@@ -15698,15 +15991,16 @@ window.ANIMALS = [
     },
     "wiki": "Duellmanohyla_lythrodes",
     "photo": null,
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "fringe-limbed-treefrog",
     "group": "amphibian",
     "emoji": "🐸",
     "scientific": "Ecnomiohyla fimbrimembra",
-    "status": "EN",
-    "checked": "2026-11-21",
+    "status": "VU",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Fringe-limbed Treefrog",
@@ -15742,15 +16036,16 @@ window.ANIMALS = [
     },
     "wiki": "Ecnomiohyla_fimbrimembra",
     "photo": null,
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "copes-brown-treefrog",
     "group": "amphibian",
     "emoji": "🐸",
     "scientific": "Ecnomiohyla miliaria",
-    "status": "VU",
-    "checked": "2026-11-21",
+    "status": "LC",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Cope's Brown Treefrog",
@@ -15793,15 +16088,16 @@ window.ANIMALS = [
       "page": "https://commons.wikimedia.org/wiki/File:Ecnomiohyla_miliaria_at_EVACC.jpg",
       "source": "Wikimedia Commons",
       "cardOk": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "torrent-treefrog",
     "group": "amphibian",
     "emoji": "🐸",
     "scientific": "Hyloscirtus colymba",
-    "status": "CR",
-    "checked": "2026-11-21",
+    "status": "EN",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Torrent Treefrog",
@@ -15844,7 +16140,8 @@ window.ANIMALS = [
       "page": "https://www.inaturalist.org/photos/67336",
       "source": "iNaturalist",
       "cardOk": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "tica-treefrog",
@@ -15852,7 +16149,7 @@ window.ANIMALS = [
     "emoji": "🐸",
     "scientific": "Isthmohyla tica",
     "status": "CR",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Tica Treefrog",
@@ -15888,15 +16185,16 @@ window.ANIMALS = [
     },
     "wiki": "Isthmohyla_tica",
     "photo": null,
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "rivulet-treefrog",
     "group": "amphibian",
     "emoji": "🐸",
     "scientific": "Isthmohyla rivularis",
-    "status": "CR",
-    "checked": "2026-11-21",
+    "status": "EN",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Rivulet Treefrog",
@@ -15940,7 +16238,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "calypso-treefrog",
@@ -15948,7 +16247,7 @@ window.ANIMALS = [
     "emoji": "🐸",
     "scientific": "Isthmohyla calypsa",
     "status": "CR",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Calypso Treefrog",
@@ -15984,7 +16283,8 @@ window.ANIMALS = [
     },
     "wiki": "Isthmohyla_calypsa",
     "photo": null,
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "narrow-lined-treefrog",
@@ -15992,7 +16292,7 @@ window.ANIMALS = [
     "emoji": "🐸",
     "scientific": "Isthmohyla angustilineata",
     "status": "CR",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Narrow-lined Treefrog",
@@ -16028,7 +16328,8 @@ window.ANIMALS = [
     },
     "wiki": "Isthmohyla_angustilineata",
     "photo": null,
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "isla-bonita-treefrog",
@@ -16036,7 +16337,7 @@ window.ANIMALS = [
     "emoji": "🐸",
     "scientific": "Isthmohyla debilis",
     "status": "CR",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Isla Bonita Treefrog",
@@ -16080,15 +16381,16 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "painted-foot-treefrog",
     "group": "amphibian",
     "emoji": "🐸",
     "scientific": "Isthmohyla pictipes",
-    "status": "EN",
-    "checked": "2026-11-21",
+    "status": "CR",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Painted-foot Treefrog",
@@ -16132,7 +16434,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "leglers-stream-frog",
@@ -16192,7 +16495,7 @@ window.ANIMALS = [
     "emoji": "🐸",
     "scientific": "Lithobates vibicarius",
     "status": "EN",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Green-eyed Frog",
@@ -16236,15 +16539,16 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "talamanca-salamander",
     "group": "amphibian",
     "emoji": "🦎",
     "scientific": "Bolitoglossa pesrubra",
-    "status": "VU",
-    "checked": "2026-11-21",
+    "status": "LC",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Talamanca Salamander",
@@ -16288,15 +16592,16 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "la-palma-salamander",
     "group": "amphibian",
     "emoji": "🦎",
     "scientific": "Bolitoglossa subpalmata",
-    "status": "EN",
-    "checked": "2026-11-21",
+    "status": "LC",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "La Palma Salamander",
@@ -16340,15 +16645,16 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "tica-salamander",
     "group": "amphibian",
     "emoji": "🦎",
     "scientific": "Bolitoglossa tica",
-    "status": "EN",
-    "checked": "2026-11-21",
+    "status": "DD",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Tica Salamander",
@@ -16392,7 +16698,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "compact-salamander",
@@ -16400,7 +16707,7 @@ window.ANIMALS = [
     "emoji": "🦎",
     "scientific": "Bolitoglossa compacta",
     "status": "EN",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Compact Salamander",
@@ -16444,7 +16751,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "marbled-salamander",
@@ -16452,7 +16760,7 @@ window.ANIMALS = [
     "emoji": "🦎",
     "scientific": "Bolitoglossa marmorea",
     "status": "EN",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Marbled Salamander",
@@ -16488,15 +16796,16 @@ window.ANIMALS = [
     },
     "wiki": "Bolitoglossa_marmorea",
     "photo": null,
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "blackish-salamander",
     "group": "amphibian",
     "emoji": "🦎",
     "scientific": "Bolitoglossa nigrescens",
-    "status": "EN",
-    "checked": "2026-11-21",
+    "status": "DD",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Blackish Salamander",
@@ -16532,15 +16841,16 @@ window.ANIMALS = [
     },
     "wiki": "Bolitoglossa_nigrescens",
     "photo": null,
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "shadow-salamander",
     "group": "amphibian",
     "emoji": "🦎",
     "scientific": "Bolitoglossa sombra",
-    "status": "VU",
-    "checked": "2026-11-21",
+    "status": "NT",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Shadow Salamander",
@@ -16576,15 +16886,16 @@ window.ANIMALS = [
     },
     "wiki": "Bolitoglossa_sombra",
     "photo": null,
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "giant-moss-salamander",
     "group": "amphibian",
     "emoji": "🦎",
     "scientific": "Nototriton major",
-    "status": "CR",
-    "checked": "2026-11-21",
+    "status": "EN",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Giant Moss Salamander",
@@ -16627,15 +16938,16 @@ window.ANIMALS = [
       "page": "https://www.gbif.org/occurrence/1319260168",
       "source": "GBIF",
       "cardOk": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "tapanti-moss-salamander",
     "group": "amphibian",
     "emoji": "🦎",
     "scientific": "Nototriton tapanti",
-    "status": "VU",
-    "checked": "2026-11-21",
+    "status": "LC",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Tapantí Moss Salamander",
@@ -16671,15 +16983,16 @@ window.ANIMALS = [
     },
     "wiki": "Nototriton_tapanti",
     "photo": null,
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "guanacaste-moss-salamander",
     "group": "amphibian",
     "emoji": "🦎",
     "scientific": "Nototriton guanacaste",
-    "status": "VU",
-    "checked": "2026-11-21",
+    "status": "LC",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Guanacaste Moss Salamander",
@@ -16715,15 +17028,16 @@ window.ANIMALS = [
     },
     "wiki": "Nototriton_guanacaste",
     "photo": null,
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "el-empalme-worm-salamander",
     "group": "amphibian",
     "emoji": "🦎",
     "scientific": "Oedipina paucidentata",
-    "status": "CR",
-    "checked": "2026-11-21",
+    "status": "DD",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "El Empalme Worm Salamander",
@@ -16759,7 +17073,8 @@ window.ANIMALS = [
     },
     "wiki": "Oedipina_paucidentata",
     "photo": null,
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "glass-frog",
@@ -16767,7 +17082,7 @@ window.ANIMALS = [
     "emoji": "🐸",
     "scientific": "Hyalinobatrachium fleischmanni",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Northern Glass Frog",
@@ -16811,7 +17126,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "red-eyed-tree-frog",
@@ -16819,7 +17135,7 @@ window.ANIMALS = [
     "emoji": "🐸",
     "scientific": "Agalychnis callidryas",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Red-eyed Tree Frog",
@@ -16863,7 +17179,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "strawberry-poison-frog",
@@ -16871,7 +17188,7 @@ window.ANIMALS = [
     "emoji": "🐸",
     "scientific": "Oophaga pumilio",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Strawberry Poison Frog",
@@ -16915,7 +17232,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "spiny-headed-tree-frog",
@@ -16967,7 +17285,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "central-american-water-frog",
@@ -17019,7 +17338,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "tapir-valley-tree-frog",
@@ -17071,7 +17391,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "robust-climbing-salamander",
@@ -17123,7 +17444,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "savages-worm-salamander",
@@ -17175,7 +17497,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "los-diamantes-worm-salamander",
@@ -17227,7 +17550,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "alvarados-salamander",
@@ -17278,7 +17602,8 @@ window.ANIMALS = [
       "page": "https://www.gbif.org/occurrence/1056117961",
       "source": "GBIF",
       "cardOk": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "montane-dirt-frog",
@@ -17330,7 +17655,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "cerro-utyum-toad",
@@ -17373,7 +17699,8 @@ window.ANIMALS = [
       "es": "Su nombre local, 'sapo ratón', le viene de lo pequeñito que es."
     },
     "wiki": "Incilius_epioticus",
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "dwarf-climbing-salamander",
@@ -17425,7 +17752,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "quarry-worm-salamander",
@@ -17468,7 +17796,8 @@ window.ANIMALS = [
       "es": "Su nombre en inglés viene de una cantera donde se encontró una de las primeras."
     },
     "wiki": "Oedipina_poelzi",
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "zeteks-tree-frog",
@@ -17520,7 +17849,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "cerro-pando-worm-salamander",
@@ -17563,7 +17893,8 @@ window.ANIMALS = [
       "es": "Su nombre científico 'grandis' significa grande, porque es más grande que sus primas salamandras lombriz."
     },
     "wiki": "Oedipina_grandis",
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "costa-rica-worm-salamander",
@@ -17615,7 +17946,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "rio-indio-salamander",
@@ -17658,7 +17990,8 @@ window.ANIMALS = [
       "es": "Todo su mundo conocido cabe en un rinconcito de bosque entre dos países."
     },
     "wiki": "Bolitoglossa_indio",
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "cordillera-talamanca-salamander",
@@ -17710,7 +18043,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "giant-toad",
@@ -17762,7 +18096,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "green-and-black-poison-frog",
@@ -17814,7 +18149,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "savages-thin-toed-frog",
@@ -17866,7 +18202,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "masked-tree-frog",
@@ -17918,7 +18255,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "warszewitschs-frog",
@@ -17970,7 +18308,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "fitzingers-rain-frog",
@@ -18022,7 +18361,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "leaf-litter-toad",
@@ -18074,7 +18414,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "hourglass-tree-frog",
@@ -18126,7 +18467,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "olive-snouted-tree-frog",
@@ -18178,7 +18520,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "rosenbergs-gladiator-frog",
@@ -18230,7 +18573,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "drab-tree-frog",
@@ -18282,7 +18626,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "emerald-glass-frog",
@@ -18334,7 +18679,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "pygmy-rain-frog",
@@ -18386,7 +18732,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "milk-frog",
@@ -18438,7 +18785,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "canal-zone-tree-frog",
@@ -18490,7 +18838,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "common-tink-frog",
@@ -18542,7 +18891,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "tungara-frog",
@@ -18594,7 +18944,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "mosquito-coast-tree-frog",
@@ -18646,7 +18997,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "atlantic-broad-headed-rain-frog",
@@ -18698,7 +19050,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "vaillants-frog",
@@ -18750,7 +19103,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "yellow-tree-frog",
@@ -18802,7 +19156,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "mexican-tree-frog",
@@ -18854,7 +19209,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "boulengers-snouted-tree-frog",
@@ -18906,7 +19262,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "stejnegers-rain-frog",
@@ -18958,7 +19315,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "wet-forest-toad",
@@ -19010,7 +19368,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "reventazon-shadowdamsel",
@@ -19018,7 +19377,7 @@ window.ANIMALS = [
     "emoji": "🧚",
     "scientific": "Palaemnema reventazoni",
     "status": "EN",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Reventazón Shadowdamsel",
@@ -19061,7 +19420,8 @@ window.ANIMALS = [
       "page": "https://www.gbif.org/occurrence/1319414033",
       "source": "GBIF",
       "cardOk": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "chiriquita-shadowdamsel",
@@ -19069,7 +19429,7 @@ window.ANIMALS = [
     "emoji": "🧚",
     "scientific": "Palaemnema chiriquita",
     "status": "EN",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Chiriquita Shadowdamsel",
@@ -19112,7 +19472,8 @@ window.ANIMALS = [
       "page": "https://www.inaturalist.org/photos/65431540",
       "source": "iNaturalist",
       "cardOk": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "black-backed-shadowdamsel",
@@ -19120,7 +19481,7 @@ window.ANIMALS = [
     "emoji": "🧚",
     "scientific": "Palaemnema melanota",
     "status": "EN",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Black-backed Shadowdamsel",
@@ -19163,7 +19524,8 @@ window.ANIMALS = [
       "page": "https://www.gbif.org/occurrence/5937809194",
       "source": "GBIF",
       "cardOk": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "cacao-shadowdamsel",
@@ -19171,7 +19533,7 @@ window.ANIMALS = [
     "emoji": "🧚",
     "scientific": "Palaemnema baltodanoi",
     "status": "EN",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Cacao Shadowdamsel",
@@ -19214,15 +19576,16 @@ window.ANIMALS = [
       "page": "https://www.gbif.org/occurrence/2350456509",
       "source": "GBIF",
       "cardOk": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "limon-knobtail",
     "group": "insect",
     "emoji": "🐉",
     "scientific": "Epigomphus houghtoni",
-    "status": "CR",
-    "checked": "2026-11-21",
+    "status": "EN",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Limón Knobtail",
@@ -19265,7 +19628,8 @@ window.ANIMALS = [
       "page": "https://www.gbif.org/occurrence/2350455736",
       "source": "GBIF",
       "cardOk": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "horned-knobtail",
@@ -19273,7 +19637,7 @@ window.ANIMALS = [
     "emoji": "🐉",
     "scientific": "Epigomphus corniculatus",
     "status": "EN",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Horned Knobtail",
@@ -19309,15 +19673,16 @@ window.ANIMALS = [
     },
     "wiki": "Epigomphus_corniculatus",
     "photo": null,
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "volcano-knobtail",
     "group": "insect",
     "emoji": "🐉",
     "scientific": "Epigomphus echeverrii",
-    "status": "EN",
-    "checked": "2026-11-21",
+    "status": "LC",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Volcano Knobtail",
@@ -19360,7 +19725,8 @@ window.ANIMALS = [
       "page": "https://www.gbif.org/occurrence/1321324235",
       "source": "GBIF",
       "cardOk": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "cartago-knobtail",
@@ -19368,7 +19734,7 @@ window.ANIMALS = [
     "emoji": "🐉",
     "scientific": "Epigomphus verticicornis",
     "status": "EN",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Cartago Knobtail",
@@ -19411,7 +19777,8 @@ window.ANIMALS = [
       "page": "https://www.gbif.org/occurrence/1319059739",
       "source": "GBIF",
       "cardOk": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "tico-knobtail",
@@ -19419,7 +19786,7 @@ window.ANIMALS = [
     "emoji": "🐉",
     "scientific": "Epigomphus subsimilis",
     "status": "EN",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Tico Knobtail",
@@ -19455,7 +19822,8 @@ window.ANIMALS = [
     },
     "wiki": "Epigomphus_subsimilis",
     "photo": null,
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "wagners-knobtail",
@@ -19463,7 +19831,7 @@ window.ANIMALS = [
     "emoji": "🐉",
     "scientific": "Epigomphus wagneri",
     "status": "CR",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Wagner's Knobtail",
@@ -19499,7 +19867,8 @@ window.ANIMALS = [
     },
     "wiki": "Epigomphus_wagneri",
     "photo": null,
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "helicopter-damselfly",
@@ -19507,7 +19876,7 @@ window.ANIMALS = [
     "emoji": "🧚",
     "scientific": "Megaloprepus caerulatus",
     "status": "LC",
-    "checked": "2026-11-21",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Giant Helicopter Damselfly",
@@ -19551,7 +19920,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "blue-morpho",
@@ -20338,8 +20708,8 @@ window.ANIMALS = [
     "group": "insect",
     "emoji": "🦋",
     "scientific": "Phoebis sennae",
-    "status": "NE",
-    "checked": "2026-11-21",
+    "status": "LC",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Cloudless Sulphur",
@@ -20383,7 +20753,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "blue-frosted-banner",
@@ -21587,7 +21958,7 @@ window.ANIMALS = [
     "emoji": "🦈",
     "scientific": "Sphyrna lewini",
     "status": "CR",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Scalloped Hammerhead Shark",
@@ -21631,7 +22002,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "great-hammerhead",
@@ -21639,7 +22011,7 @@ window.ANIMALS = [
     "emoji": "🦈",
     "scientific": "Sphyrna mokarran",
     "status": "CR",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Great Hammerhead Shark",
@@ -21683,7 +22055,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "oceanic-whitetip",
@@ -21691,7 +22064,7 @@ window.ANIMALS = [
     "emoji": "🦈",
     "scientific": "Carcharhinus longimanus",
     "status": "CR",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Oceanic Whitetip Shark",
@@ -21735,7 +22108,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "whale-shark",
@@ -21743,7 +22117,7 @@ window.ANIMALS = [
     "emoji": "🦈",
     "scientific": "Rhincodon typus",
     "status": "EN",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Whale Shark",
@@ -21787,7 +22161,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "pelagic-thresher",
@@ -21795,7 +22170,7 @@ window.ANIMALS = [
     "emoji": "🦈",
     "scientific": "Alopias pelagicus",
     "status": "EN",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Pelagic Thresher Shark",
@@ -21839,7 +22214,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "pacific-nurse-shark",
@@ -21847,7 +22223,7 @@ window.ANIMALS = [
     "emoji": "🦈",
     "scientific": "Ginglymostoma unami",
     "status": "EN",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Pacific Nurse Shark",
@@ -21891,7 +22267,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "bull-shark",
@@ -21899,7 +22276,7 @@ window.ANIMALS = [
     "emoji": "🦈",
     "scientific": "Carcharhinus leucas",
     "status": "VU",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Bull Shark",
@@ -21943,7 +22320,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "silky-shark",
@@ -21951,7 +22329,7 @@ window.ANIMALS = [
     "emoji": "🦈",
     "scientific": "Carcharhinus falciformis",
     "status": "VU",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Silky Shark",
@@ -21995,7 +22373,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "whitetip-reef-shark",
@@ -22003,7 +22382,7 @@ window.ANIMALS = [
     "emoji": "🦈",
     "scientific": "Triaenodon obesus",
     "status": "VU",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Whitetip Reef Shark",
@@ -22047,7 +22426,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "tiger-shark",
@@ -22055,7 +22435,7 @@ window.ANIMALS = [
     "emoji": "🦈",
     "scientific": "Galeocerdo cuvier",
     "status": "NT",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Tiger Shark",
@@ -22099,7 +22479,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "giant-manta-ray",
@@ -22107,7 +22488,7 @@ window.ANIMALS = [
     "emoji": "🛸",
     "scientific": "Mobula birostris",
     "status": "EN",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Giant Oceanic Manta Ray",
@@ -22151,7 +22532,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "spotted-eagle-ray",
@@ -22159,7 +22541,7 @@ window.ANIMALS = [
     "emoji": "🛸",
     "scientific": "Aetobatus narinari",
     "status": "EN",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Spotted Eagle Ray",
@@ -22203,7 +22585,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "munks-devil-ray",
@@ -22211,7 +22594,7 @@ window.ANIMALS = [
     "emoji": "🛸",
     "scientific": "Mobula munkiana",
     "status": "VU",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Munk's Devil Ray",
@@ -22255,7 +22638,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "pacific-chupare",
@@ -22263,7 +22647,7 @@ window.ANIMALS = [
     "emoji": "🛸",
     "scientific": "Styracura pacifica",
     "status": "VU",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Pacific Chupare Stingray",
@@ -22307,7 +22691,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "marble-ray",
@@ -22315,7 +22700,7 @@ window.ANIMALS = [
     "emoji": "🛸",
     "scientific": "Taeniurops meyeni",
     "status": "VU",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Marble Ray",
@@ -22359,7 +22744,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "southern-stingray",
@@ -22367,7 +22753,7 @@ window.ANIMALS = [
     "emoji": "🛸",
     "scientific": "Hypanus americanus",
     "status": "NT",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Southern Stingray",
@@ -22411,7 +22797,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "goliath-grouper",
@@ -22419,7 +22806,7 @@ window.ANIMALS = [
     "emoji": "🐟",
     "scientific": "Epinephelus itajara",
     "status": "VU",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Goliath Grouper",
@@ -22463,7 +22850,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "pacific-seahorse",
@@ -22471,7 +22859,7 @@ window.ANIMALS = [
     "emoji": "🐠",
     "scientific": "Hippocampus ingens",
     "status": "VU",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Pacific Seahorse",
@@ -22515,7 +22903,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "blue-marlin",
@@ -22523,7 +22912,7 @@ window.ANIMALS = [
     "emoji": "🐟",
     "scientific": "Makaira nigricans",
     "status": "VU",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Blue Marlin",
@@ -22567,7 +22956,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "cocos-barnacle-blenny",
@@ -22575,7 +22965,7 @@ window.ANIMALS = [
     "emoji": "🐟",
     "scientific": "Acanthemblemaria atrata",
     "status": "VU",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Cocos Island Barnacle Blenny",
@@ -22618,15 +23008,16 @@ window.ANIMALS = [
       "page": "https://commons.wikimedia.org/wiki/File:Acanthemblemaria_atrata.jpg",
       "source": "Wikimedia Commons",
       "cardOk": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "sailfish",
     "group": "sea",
     "emoji": "🐟",
     "scientific": "Istiophorus platypterus",
-    "status": "LC",
-    "checked": "2026-11-26",
+    "status": "VU",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Sailfish",
@@ -22670,7 +23061,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "yellowfin-tuna",
@@ -22678,7 +23070,7 @@ window.ANIMALS = [
     "emoji": "🐟",
     "scientific": "Thunnus albacares",
     "status": "LC",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Yellowfin Tuna",
@@ -22722,7 +23114,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "mahi-mahi",
@@ -22730,7 +23123,7 @@ window.ANIMALS = [
     "emoji": "🐟",
     "scientific": "Coryphaena hippurus",
     "status": "LC",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Mahi-Mahi",
@@ -22774,7 +23167,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "roosterfish",
@@ -22782,7 +23176,7 @@ window.ANIMALS = [
     "emoji": "🐟",
     "scientific": "Nematistius pectoralis",
     "status": "LC",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Roosterfish",
@@ -22826,7 +23220,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "king-angelfish",
@@ -22834,7 +23229,7 @@ window.ANIMALS = [
     "emoji": "🐠",
     "scientific": "Holacanthus passer",
     "status": "LC",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "King Angelfish",
@@ -22878,7 +23273,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "porcupine-pufferfish",
@@ -22886,7 +23282,7 @@ window.ANIMALS = [
     "emoji": "🐡",
     "scientific": "Diodon holocanthus",
     "status": "LC",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Porcupine Pufferfish",
@@ -22930,7 +23326,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "rainbow-parrotfish",
@@ -22938,7 +23335,7 @@ window.ANIMALS = [
     "emoji": "🐠",
     "scientific": "Scarus guacamaia",
     "status": "NT",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Rainbow Parrotfish",
@@ -22982,7 +23379,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "zebra-moray",
@@ -22990,7 +23388,7 @@ window.ANIMALS = [
     "emoji": "🐟",
     "scientific": "Gymnomuraena zebra",
     "status": "LC",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Zebra Moray Eel",
@@ -23034,7 +23432,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "moorish-idol",
@@ -23042,7 +23441,7 @@ window.ANIMALS = [
     "emoji": "🐠",
     "scientific": "Zanclus cornutus",
     "status": "LC",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Moorish Idol",
@@ -23086,7 +23485,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "scorpionfish",
@@ -23094,7 +23494,7 @@ window.ANIMALS = [
     "emoji": "🐟",
     "scientific": "Scorpaena plumieri",
     "status": "LC",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Spotted Scorpionfish",
@@ -23138,7 +23538,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "yellowhead-jawfish",
@@ -23146,7 +23547,7 @@ window.ANIMALS = [
     "emoji": "🐟",
     "scientific": "Opistognathus aurifrons",
     "status": "LC",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Yellowhead Jawfish",
@@ -23190,7 +23591,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "staghorn-coral",
@@ -23198,7 +23600,7 @@ window.ANIMALS = [
     "emoji": "🪸",
     "scientific": "Acropora cervicornis",
     "status": "CR",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Staghorn Coral",
@@ -23242,7 +23644,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "elkhorn-coral",
@@ -23250,7 +23653,7 @@ window.ANIMALS = [
     "emoji": "🪸",
     "scientific": "Acropora palmata",
     "status": "CR",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Elkhorn Coral",
@@ -23294,7 +23697,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "pillar-coral",
@@ -23302,7 +23706,7 @@ window.ANIMALS = [
     "emoji": "🪸",
     "scientific": "Dendrogyra cylindrus",
     "status": "CR",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Pillar Coral",
@@ -23346,7 +23750,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "boulder-star-coral",
@@ -23354,7 +23759,7 @@ window.ANIMALS = [
     "emoji": "🪸",
     "scientific": "Orbicella annularis",
     "status": "EN",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Boulder Star Coral",
@@ -23398,15 +23803,16 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "cauliflower-coral",
     "group": "sea",
     "emoji": "🪸",
     "scientific": "Pocillopora damicornis",
-    "status": "NT",
-    "checked": "2026-11-26",
+    "status": "EN",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Cauliflower Coral",
@@ -23450,7 +23856,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "grooved-brain-coral",
@@ -23458,7 +23865,7 @@ window.ANIMALS = [
     "emoji": "🧠",
     "scientific": "Diploria labyrinthiformis",
     "status": "CR",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Grooved Brain Coral",
@@ -23502,7 +23909,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "purple-sea-fan",
@@ -23613,8 +24021,8 @@ window.ANIMALS = [
     "group": "sea",
     "emoji": "🥒",
     "scientific": "Isostichopus fuscus",
-    "status": "EN",
-    "checked": "2026-11-26",
+    "status": "CR",
+    "checked": "2026-12-17",
     "needsCheck": false,
     "name": {
       "en": "Brown Sea Cucumber",
@@ -23658,7 +24066,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "caribbean-reef-octopus",
@@ -23666,7 +24075,7 @@ window.ANIMALS = [
     "emoji": "🐙",
     "scientific": "Octopus briareus",
     "status": "LC",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Caribbean Reef Octopus",
@@ -23710,15 +24119,16 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "pacific-striped-octopus",
     "group": "sea",
     "emoji": "🐙",
     "scientific": "Octopus chierchiae",
-    "status": "NE",
-    "checked": "2026-11-26",
+    "status": "DD",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Lesser Pacific Striped Octopus",
@@ -23761,7 +24171,8 @@ window.ANIMALS = [
       "page": "https://commons.wikimedia.org/wiki/File:Octopus_chierchiae.png",
       "source": "Wikimedia Commons",
       "cardOk": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "caribbean-reef-squid",
@@ -23769,7 +24180,7 @@ window.ANIMALS = [
     "emoji": "🦑",
     "scientific": "Sepioteuthis sepioidea",
     "status": "LC",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Caribbean Reef Squid",
@@ -23813,7 +24224,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "moon-jellyfish",
@@ -24081,7 +24493,7 @@ window.ANIMALS = [
     "emoji": "🦞",
     "scientific": "Panulirus argus",
     "status": "DD",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "needsCheck": true,
     "name": {
       "en": "Caribbean Spiny Lobster",
@@ -24125,7 +24537,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "sally-lightfoot-crab",
@@ -24229,7 +24642,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "blade-fire-coral",
@@ -24281,7 +24695,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "symmetrical-brain-coral",
@@ -24333,7 +24748,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "knobby-brain-coral",
@@ -24385,7 +24801,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "giant-pavona-coral",
@@ -24437,7 +24854,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "thin-leaf-lettuce-coral",
@@ -24489,7 +24907,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "mountainous-star-coral",
@@ -24541,7 +24960,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "boulder-brain-coral",
@@ -24593,7 +25013,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "chiriqui-pavona-coral",
@@ -24645,7 +25066,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "lettuce-coral",
@@ -24697,7 +25119,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "elliptical-star-coral",
@@ -24749,7 +25172,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "porkchop-coral",
@@ -24801,7 +25225,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "longtail-stingray",
@@ -24853,7 +25278,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "pacific-eagle-ray",
@@ -24905,7 +25331,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "caribbean-whiptail-stingray",
@@ -24957,7 +25384,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "golden-cownose-ray",
@@ -25009,7 +25437,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "nurse-shark",
@@ -25061,7 +25490,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "gorgona-guitarfish",
@@ -25113,7 +25543,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "silvertip-shark",
@@ -25165,7 +25596,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "longnose-stingray",
@@ -25217,7 +25649,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "ocellated-eagle-ray",
@@ -25269,7 +25702,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "blacktip-shark",
@@ -25321,7 +25755,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "giant-electric-ray",
@@ -25373,7 +25808,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "longsnout-butterfly-ray",
@@ -25425,7 +25861,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "bentfin-devil-ray",
@@ -25477,7 +25914,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "southern-banded-guitarfish",
@@ -25529,7 +25967,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "speckled-guitarfish",
@@ -25685,7 +26124,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "cimar-round-ray",
@@ -25728,7 +26168,8 @@ window.ANIMALS = [
       "es": "Su nombre honra al CIMAR, el centro de investigación marina de la Universidad de Costa Rica."
     },
     "wiki": "Urotrygon_cimar",
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "whitesnout-guitarfish",
@@ -25780,7 +26221,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "lace-brachy",
@@ -25832,7 +26274,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "cocos-wrasse",
@@ -25875,7 +26318,8 @@ window.ANIMALS = [
       "es": "¡Muchas señoritas empiezan su vida como hembras y luego pueden convertirse en machos!"
     },
     "wiki": "Halichoeres_discolor",
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "t-bar-cichlid",
@@ -25927,7 +26371,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "diquis-cichlid",
@@ -25979,7 +26424,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "red-striped-wrasse",
@@ -26031,7 +26477,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "terraba-brachy",
@@ -26083,7 +26530,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "holdridges-brachy",
@@ -26135,7 +26583,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "cocos-triplefin",
@@ -26186,7 +26635,8 @@ window.ANIMALS = [
       "page": "https://commons.wikimedia.org/wiki/File:Axoclinus_cocoensis.jpg",
       "source": "Wikimedia Commons",
       "cardOk": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "sailfin-grouper",
@@ -26238,7 +26688,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "golden-teddy",
@@ -26290,7 +26741,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "buroca-toothcarp",
@@ -26342,7 +26794,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "longjaw-tetra",
@@ -26385,7 +26838,8 @@ window.ANIMALS = [
       "es": "Las sardinitas nadan en grupos brillantes llamados cardúmenes, así a los depredadores les cuesta escoger solo una."
     },
     "wiki": "Astyanax_bransfordii",
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "candela",
@@ -26437,7 +26891,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "topaz-cichlid",
@@ -26488,7 +26943,8 @@ window.ANIMALS = [
       "page": "https://www.inaturalist.org/photos/11223227",
       "source": "iNaturalist",
       "cardOk": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "black-wrasse",
@@ -26540,7 +26996,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "tufted-blenny",
@@ -26592,7 +27049,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "atlantic-tarpon",
@@ -26644,7 +27102,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "cardinal-brachy",
@@ -26695,7 +27154,8 @@ window.ANIMALS = [
       "page": "https://www.gbif.org/occurrence/2248815128",
       "source": "GBIF",
       "cardOk": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "parismina-bishop",
@@ -26747,7 +27207,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "few-spotted-toothcarp",
@@ -26799,7 +27260,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "american-eel",
@@ -26851,7 +27313,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "lane-snapper",
@@ -26903,7 +27366,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "hubbs-silverside",
@@ -26955,7 +27419,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "bussings-cichlid",
@@ -27006,7 +27471,8 @@ window.ANIMALS = [
       "page": "https://www.gbif.org/occurrence/2248815571",
       "source": "GBIF",
       "cardOk": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "savage-tetra",
@@ -27049,7 +27515,8 @@ window.ANIMALS = [
       "es": "Las sardinitas nadan en grupos brillantes llamados cardúmenes, así a los depredadores les cuesta escoger solo una."
     },
     "wiki": "Hyphessobrycon_savagei",
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "lyons-cichlid",
@@ -27092,7 +27559,8 @@ window.ANIMALS = [
       "es": "Los papás cíclidos cuidan juntos sus huevos y crías, y persiguen a cualquier pez que se acerque demasiado."
     },
     "wiki": "Amphilophus_lyonsi",
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "rooster-hind",
@@ -27144,7 +27612,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "panama-convict-cichlid",
@@ -27187,7 +27656,8 @@ window.ANIMALS = [
       "es": "Los papás cíclidos cuidan juntos sus huevos y crías, y persiguen a cualquier pez que se acerque demasiado."
     },
     "wiki": "Amatitlania_kanna",
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "ilses-tetra",
@@ -27238,7 +27708,8 @@ window.ANIMALS = [
       "page": "https://www.gbif.org/occurrence/2248817416",
       "source": "GBIF",
       "cardOk": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "arenal-rivulus",
@@ -27281,7 +27752,8 @@ window.ANIMALS = [
       "es": "¡Los rívulos pueden culebrear por el suelo mojado de un charco a otro, y hasta saltar fuera del agua!"
     },
     "wiki": "Cynodonichthys",
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "pearl-cichlid",
@@ -27332,7 +27804,8 @@ window.ANIMALS = [
       "page": "https://www.gbif.org/occurrence/2248817087",
       "source": "GBIF",
       "cardOk": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "siegfrieds-rivulus",
@@ -27384,7 +27857,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "creek-tetra",
@@ -27436,7 +27910,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "striated-blenny",
@@ -27488,7 +27963,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "semaphore-tetra",
@@ -27539,7 +28015,8 @@ window.ANIMALS = [
       "page": "https://www.gbif.org/occurrence/2248816060",
       "source": "GBIF",
       "cardOk": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "nicaragua-gizzard-shad",
@@ -27591,7 +28068,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": false
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "red-dotted-rivulus",
@@ -27634,7 +28112,8 @@ window.ANIMALS = [
       "es": "¡Los rívulos pueden culebrear por el suelo mojado de un charco a otro, y hasta saltar fuera del agua!"
     },
     "wiki": "Cynodonichthys",
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "flame-rivulus",
@@ -27685,7 +28164,8 @@ window.ANIMALS = [
       "page": "https://www.gbif.org/occurrence/2248817252",
       "source": "GBIF",
       "cardOk": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "costa-rica-river-goby",
@@ -27728,7 +28208,8 @@ window.ANIMALS = [
       "es": "¡Sus crías bajan hasta el mar, y luego los pececitos vuelven a subir los ríos, hasta por cataratas!"
     },
     "wiki": "Sicydium",
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "four-spotted-merry-widow",
@@ -27779,7 +28260,8 @@ window.ANIMALS = [
       "page": "https://www.gbif.org/occurrence/2248815587",
       "source": "GBIF",
       "cardOk": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "terraba-tetra",
@@ -27830,7 +28312,8 @@ window.ANIMALS = [
       "page": "https://www.gbif.org/occurrence/1055748248",
       "source": "GBIF",
       "cardOk": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "santa-elena-toothcarp",
@@ -27873,7 +28356,8 @@ window.ANIMALS = [
       "es": "Las olominas son vivíparas: en vez de poner huevos, las mamás dan a luz pececitos que ya saben nadar."
     },
     "wiki": "Poeciliopsis",
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "sixaola-tetra",
@@ -27916,7 +28400,8 @@ window.ANIMALS = [
       "es": "Las sardinitas nadan en grupos brillantes llamados cardúmenes, así a los depredadores les cuesta escoger solo una."
     },
     "wiki": "Astyanax_anai",
-    "photoWanted": true
+    "photoWanted": true,
+    "statusVerified": true
   },
   {
     "id": "panamic-sergeant-major",
@@ -27968,7 +28453,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "guineafowl-puffer",
@@ -28020,7 +28506,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "acapulco-damselfish",
@@ -28072,7 +28559,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "cortez-rainbow-wrasse",
@@ -28124,7 +28612,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "giant-damselfish",
@@ -28176,7 +28665,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "mexican-hogfish",
@@ -28228,7 +28718,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "barberfish",
@@ -28280,7 +28771,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "yellowfin-surgeonfish",
@@ -28332,7 +28824,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "orangeside-triggerfish",
@@ -28384,7 +28877,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "white-spotted-puffer",
@@ -28436,7 +28930,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "starry-grouper",
@@ -28488,7 +28983,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "razor-surgeonfish",
@@ -28540,7 +29036,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "spotted-sharpnose-puffer",
@@ -28592,7 +29089,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "ember-parrotfish",
@@ -28644,7 +29142,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "machaca",
@@ -28696,7 +29195,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "dusky-sergeant",
@@ -28748,7 +29248,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "beaubrummel",
@@ -28800,7 +29301,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "pacific-graysby",
@@ -28852,7 +29354,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "southern-blenny",
@@ -28904,7 +29407,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "yellow-snapper",
@@ -28956,7 +29460,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "bluefin-trevally",
@@ -29008,7 +29513,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "giant-hawkfish",
@@ -29060,7 +29566,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "three-banded-butterflyfish",
@@ -29112,7 +29619,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "spotted-porcupinefish",
@@ -29164,7 +29672,8 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   },
   {
     "id": "panamic-frillfin",
@@ -29216,6 +29725,7 @@ window.ANIMALS = [
       "source": "iNaturalist",
       "cardOk": true,
       "inCostaRica": true
-    }
+    },
+    "statusVerified": true
   }
 ];
