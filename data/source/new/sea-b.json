@@ -1,0 +1,2209 @@
+[
+{
+"id": "lace-brachy",
+"emoji": "🐟",
+"scientific": "Brachyrhaphis rhabdophora",
+"status": "VU",
+"name": {
+"en": "Lace Brachy",
+"es": "Olomina rayada"
+},
+"summary": {
+"en": "A small, slim river fish with dark bars on its sides, found only in Costa Rica. It darts around in clear streams.",
+"es": "Un pez de río pequeño y delgado, con barras oscuras en los costados, que solo vive en Costa Rica. Se mueve rápido en quebradas claras."
+},
+"where": {
+"en": "Streams and small rivers of northwestern and central Costa Rica.",
+"es": "Quebradas y ríos pequeños del noroeste y el centro de Costa Rica."
+},
+"threats": {
+"en": "It lives in only a few rivers, so pollution, dams, mud from deforestation and invasive fish like tilapia are big dangers.",
+"es": "Vive en pocos ríos, así que la contaminación, las represas, el barro de la deforestación y peces invasores como la tilapia son grandes peligros."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Toothcarps are livebearers: instead of laying eggs, the mothers give birth to tiny baby fish that can swim right away.",
+"es": "Las olominas son vivíparas: en vez de poner huevos, las mamás dan a luz pececitos que ya saben nadar."
+},
+"wiki": "Brachyrhaphis_rhabdophora",
+"regions": [
+"north-pacific",
+"central-pacific",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+3,
+6
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "cocos-wrasse",
+"emoji": "🐠",
+"scientific": "Halichoeres discolor",
+"status": "VU",
+"name": {
+"en": "Cocos Wrasse",
+"es": "Señorita de Cocos"
+},
+"summary": {
+"en": "A colorful reef fish found only around Isla del Coco. It swims over rocks and corals looking for tiny animals to eat.",
+"es": "Un pez de arrecife colorido que solo vive alrededor de la Isla del Coco. Nada sobre rocas y corales buscando animalitos para comer."
+},
+"where": {
+"en": "Only the reefs of Isla del Coco.",
+"es": "Solo los arrecifes de la Isla del Coco."
+},
+"threats": {
+"en": "Living around just one island means warm El Niño years or reef damage there can hurt the whole species.",
+"es": "Vivir alrededor de una sola isla significa que los años calientes de El Niño o el daño al arrecife pueden afectar a toda la especie."
+},
+"help": {
+"en": [
+"Snorkel without touching fish or corals.",
+"Support marine protected areas like Isla del Coco.",
+"Never buy reef fish caught from the wild for aquariums."
+],
+"es": [
+"Bucea sin tocar peces ni corales.",
+"Apoya las áreas marinas protegidas como la Isla del Coco.",
+"Nunca compres peces de arrecife sacados de la naturaleza para acuarios."
+]
+},
+"funFact": {
+"en": "Many wrasses start life as females and can later change into males!",
+"es": "¡Muchas señoritas empiezan su vida como hembras y luego pueden convertirse en machos!"
+},
+"wiki": "Halichoeres_discolor",
+"regions": [
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+10,
+15
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "t-bar-cichlid",
+"emoji": "🐟",
+"scientific": "Amatitlania sajica",
+"status": "VU",
+"name": {
+"en": "T-bar Cichlid",
+"es": "Congo de barra en T"
+},
+"summary": {
+"en": "A small cichlid with a dark bar on its side shaped like a T. It lives only in rivers of southern Costa Rica.",
+"es": "Un cíclido pequeño con una barra oscura en el costado en forma de T. Solo vive en ríos del sur de Costa Rica."
+},
+"where": {
+"en": "Rivers and streams of the South Pacific slope.",
+"es": "Ríos y quebradas de la vertiente del Pacífico Sur."
+},
+"threats": {
+"en": "It lives in only a few rivers, so pollution, dams, mud from deforestation and invasive fish like tilapia are big dangers.",
+"es": "Vive en pocos ríos, así que la contaminación, las represas, el barro de la deforestación y peces invasores como la tilapia son grandes peligros."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Cichlid parents guard their eggs and babies together, chasing away any fish that gets too close.",
+"es": "Los papás cíclidos cuidan juntos sus huevos y crías, y persiguen a cualquier pez que se acerque demasiado."
+},
+"wiki": "Amatitlania_sajica",
+"regions": [
+"south-pacific",
+"central-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+7,
+12
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "diquis-cichlid",
+"emoji": "🐟",
+"scientific": "Cribroheros diquis",
+"status": "VU",
+"name": {
+"en": "Diquís Cichlid",
+"es": "Mojarra del Diquís"
+},
+"summary": {
+"en": "A cichlid named after the Diquís region (the Térraba River valley) in southern Costa Rica, where it lives.",
+"es": "Un cíclido nombrado por la región del Diquís (el valle del río Térraba) en el sur de Costa Rica, donde vive."
+},
+"where": {
+"en": "Rivers of the South Pacific, especially the Térraba basin.",
+"es": "Ríos del Pacífico Sur, sobre todo la cuenca del Térraba."
+},
+"threats": {
+"en": "It lives in only a few rivers, so pollution, dams, mud from deforestation and invasive fish like tilapia are big dangers.",
+"es": "Vive en pocos ríos, así que la contaminación, las represas, el barro de la deforestación y peces invasores como la tilapia son grandes peligros."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Cichlid parents guard their eggs and babies together, chasing away any fish that gets too close.",
+"es": "Los papás cíclidos cuidan juntos sus huevos y crías, y persiguen a cualquier pez que se acerque demasiado."
+},
+"wiki": "Cribroheros_diquis",
+"regions": [
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+10,
+20
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "red-striped-wrasse",
+"emoji": "🐠",
+"scientific": "Halichoeres salmofasciatus",
+"status": "VU",
+"name": {
+"en": "Red-striped Wrasse",
+"es": "Señorita rayada"
+},
+"summary": {
+"en": "A bright reef fish with salmon-red stripes, found only around Isla del Coco.",
+"es": "Un pez de arrecife brillante con rayas rojo salmón, que solo vive alrededor de la Isla del Coco."
+},
+"where": {
+"en": "Only the reefs of Isla del Coco.",
+"es": "Solo los arrecifes de la Isla del Coco."
+},
+"threats": {
+"en": "Its only home is one island's reefs, which warm El Niño years can damage.",
+"es": "Su único hogar son los arrecifes de una isla, que los años calientes de El Niño pueden dañar."
+},
+"help": {
+"en": [
+"Snorkel without touching fish or corals.",
+"Support marine protected areas like Isla del Coco.",
+"Never buy reef fish caught from the wild for aquariums."
+],
+"es": [
+"Bucea sin tocar peces ni corales.",
+"Apoya las áreas marinas protegidas como la Isla del Coco.",
+"Nunca compres peces de arrecife sacados de la naturaleza para acuarios."
+]
+},
+"funFact": {
+"en": "Wrasses sleep at night buried in the sand or tucked into cracks in the rocks.",
+"es": "Las señoritas duermen de noche enterradas en la arena o metidas en grietas de las rocas."
+},
+"wiki": "Halichoeres_salmofasciatus",
+"regions": [
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+10,
+15
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "terraba-brachy",
+"emoji": "🐟",
+"scientific": "Brachyrhaphis terrabensis",
+"status": "NT",
+"name": {
+"en": "Térraba Brachy",
+"es": "Olomina del Térraba"
+},
+"summary": {
+"en": "A small livebearer fish of the Térraba River area. Males have colorful fins they show off to females.",
+"es": "Un pez vivíparo pequeño de la zona del río Térraba. Los machos tienen aletas coloridas que presumen ante las hembras."
+},
+"where": {
+"en": "Streams of the South Pacific, around the Térraba River.",
+"es": "Quebradas del Pacífico Sur, alrededor del río Térraba."
+},
+"threats": {
+"en": "It lives in only a few rivers, so pollution, dams, mud from deforestation and invasive fish like tilapia are big dangers.",
+"es": "Vive en pocos ríos, así que la contaminación, las represas, el barro de la deforestación y peces invasores como la tilapia son grandes peligros."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Toothcarps are livebearers: instead of laying eggs, the mothers give birth to tiny baby fish that can swim right away.",
+"es": "Las olominas son vivíparas: en vez de poner huevos, las mamás dan a luz pececitos que ya saben nadar."
+},
+"wiki": "Brachyrhaphis_terrabensis",
+"regions": [
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+3,
+6
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "holdridges-brachy",
+"emoji": "🐟",
+"scientific": "Brachyrhaphis holdridgei",
+"status": "NT",
+"name": {
+"en": "Holdridge's Brachy",
+"es": "Olomina de Holdridge"
+},
+"summary": {
+"en": "A small livebearer fish named after Leslie Holdridge, a famous scientist who studied Costa Rica's forests.",
+"es": "Un pez vivíparo pequeño nombrado por Leslie Holdridge, un famoso científico que estudió los bosques de Costa Rica."
+},
+"where": {
+"en": "Streams in Costa Rica and nearby Panama.",
+"es": "Quebradas de Costa Rica y el Panamá cercano."
+},
+"threats": {
+"en": "It lives in only a few rivers, so pollution, dams, mud from deforestation and invasive fish like tilapia are big dangers.",
+"es": "Vive en pocos ríos, así que la contaminación, las represas, el barro de la deforestación y peces invasores como la tilapia son grandes peligros."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Toothcarps are livebearers: instead of laying eggs, the mothers give birth to tiny baby fish that can swim right away.",
+"es": "Las olominas son vivíparas: en vez de poner huevos, las mamás dan a luz pececitos que ya saben nadar."
+},
+"wiki": "Brachyrhaphis_holdridgei",
+"regions": [
+"central-pacific",
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+3,
+6
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "cocos-triplefin",
+"emoji": "🐠",
+"scientific": "Axoclinus cocoensis",
+"status": "VU",
+"name": {
+"en": "Cocos Triplefin",
+"es": "Tres aletas de Cocos"
+},
+"summary": {
+"en": "A tiny fish with three back fins that perches on rocks with its belly fins, found only at Isla del Coco.",
+"es": "Un pez diminuto con tres aletas en la espalda que se posa en las rocas usando sus aletas del vientre. Solo vive en la Isla del Coco."
+},
+"where": {
+"en": "Only the rocky shores and reefs of Isla del Coco.",
+"es": "Solo las costas rocosas y arrecifes de la Isla del Coco."
+},
+"threats": {
+"en": "Its tiny range makes it sensitive to warm El Niño years and reef damage.",
+"es": "Su área tan pequeña lo hace sensible a los años calientes de El Niño y al daño de los arrecifes."
+},
+"help": {
+"en": [
+"Snorkel without touching fish or corals.",
+"Support marine protected areas like Isla del Coco.",
+"Never buy reef fish caught from the wild for aquariums."
+],
+"es": [
+"Bucea sin tocar peces ni corales.",
+"Apoya las áreas marinas protegidas como la Isla del Coco.",
+"Nunca compres peces de arrecife sacados de la naturaleza para acuarios."
+]
+},
+"funFact": {
+"en": "Triplefins are named for their back fin, which is split into three separate parts.",
+"es": "Se llaman tres aletas porque su aleta de la espalda está dividida en tres partes separadas."
+},
+"wiki": "Axoclinus_cocoensis",
+"regions": [
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+3,
+5
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "sailfin-grouper",
+"emoji": "🐟",
+"scientific": "Mycteroperca olfax",
+"status": "EN",
+"name": {
+"en": "Sailfin Grouper",
+"es": "Bacalao de Galápagos"
+},
+"summary": {
+"en": "A big, strong grouper with a tall back fin. It hunts fish on rocky reefs of the open Pacific islands.",
+"es": "Un mero grande y fuerte con una aleta alta en la espalda. Caza peces en arrecifes rocosos de las islas del Pacífico."
+},
+"where": {
+"en": "Isla del Coco, and the Galápagos Islands.",
+"es": "La Isla del Coco y las islas Galápagos."
+},
+"threats": {
+"en": "It has been heavily fished, and big groupers take many years to grow.",
+"es": "Ha sido pescado intensamente, y los meros grandes tardan muchos años en crecer."
+},
+"help": {
+"en": [
+"Eat seafood from responsible fisheries, and only adult fish.",
+"Respect closed fishing seasons (vedas).",
+"Support marine protected areas."
+],
+"es": [
+"Consume mariscos de pesca responsable, y solo peces adultos.",
+"Respeta las vedas de pesca.",
+"Apoya las áreas marinas protegidas."
+]
+},
+"funFact": {
+"en": "Groupers can change from female to male as they get older and bigger.",
+"es": "Los meros pueden cambiar de hembra a macho cuando se hacen mayores y más grandes."
+},
+"wiki": "Sailfin_grouper",
+"regions": [
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+50,
+120
+]
+},
+"needsCheck": true
+},
+{
+"id": "golden-teddy",
+"emoji": "🐟",
+"scientific": "Xenophallus umbratilis",
+"status": "VU",
+"name": {
+"en": "Golden Teddy",
+"es": "Olomina dorada"
+},
+"summary": {
+"en": "A tiny golden livebearer fish that lives in shady forest streams.",
+"es": "Un pececito vivíparo dorado que vive en quebradas sombreadas del bosque."
+},
+"where": {
+"en": "Forest streams of the northern plains and Caribbean, near the Nicaragua border.",
+"es": "Quebradas de bosque de las llanuras del norte y el Caribe, cerca de la frontera con Nicaragua."
+},
+"threats": {
+"en": "It lives in only a few rivers, so pollution, dams, mud from deforestation and invasive fish like tilapia are big dangers.",
+"es": "Vive en pocos ríos, así que la contaminación, las represas, el barro de la deforestación y peces invasores como la tilapia son grandes peligros."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Toothcarps are livebearers: instead of laying eggs, the mothers give birth to tiny baby fish that can swim right away.",
+"es": "Las olominas son vivíparas: en vez de poner huevos, las mamás dan a luz pececitos que ya saben nadar."
+},
+"wiki": "Xenophallus_umbratilis",
+"regions": [
+"northern-plains",
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+2,
+4
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "buroca-toothcarp",
+"emoji": "🐟",
+"scientific": "Poeciliopsis retropinna",
+"status": "VU",
+"name": {
+"en": "Buroca Toothcarp",
+"es": "Olomina de Buroca"
+},
+"summary": {
+"en": "A small livebearer fish of rivers in southern Costa Rica and western Panama.",
+"es": "Un pez vivíparo pequeño de los ríos del sur de Costa Rica y el oeste de Panamá."
+},
+"where": {
+"en": "Rivers and streams of the South Pacific.",
+"es": "Ríos y quebradas del Pacífico Sur."
+},
+"threats": {
+"en": "It lives in only a few rivers, so pollution, dams, mud from deforestation and invasive fish like tilapia are big dangers.",
+"es": "Vive en pocos ríos, así que la contaminación, las represas, el barro de la deforestación y peces invasores como la tilapia son grandes peligros."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Toothcarps are livebearers: instead of laying eggs, the mothers give birth to tiny baby fish that can swim right away.",
+"es": "Las olominas son vivíparas: en vez de poner huevos, las mamás dan a luz pececitos que ya saben nadar."
+},
+"wiki": "Poeciliopsis_retropinna",
+"regions": [
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+4,
+8
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "longjaw-tetra",
+"emoji": "🐟",
+"scientific": "Astyanax bransfordii",
+"status": "NT",
+"name": {
+"en": "Longjaw Tetra",
+"es": "Sardina de quijada larga"
+},
+"summary": {
+"en": "A small, silvery river fish with a long jaw that hunts tiny animals in streams.",
+"es": "Un pez plateado y pequeño de río, con la quijada larga, que caza animalitos en las quebradas."
+},
+"where": {
+"en": "Rivers of the Caribbean side and northern plains.",
+"es": "Ríos del lado caribe y las llanuras del norte."
+},
+"threats": {
+"en": "It lives in only a few rivers, so pollution, dams, mud from deforestation and invasive fish like tilapia are big dangers.",
+"es": "Vive en pocos ríos, así que la contaminación, las represas, el barro de la deforestación y peces invasores como la tilapia son grandes peligros."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Tetras swim in shiny groups called schools, which makes it harder for predators to pick just one.",
+"es": "Las sardinitas nadan en grupos brillantes llamados cardúmenes, así a los depredadores les cuesta escoger solo una."
+},
+"wiki": "Astyanax_bransfordii",
+"regions": [
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+5,
+10
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "candela",
+"emoji": "🐟",
+"scientific": "Lebiasina boruca",
+"status": "VU",
+"name": {
+"en": "Candela",
+"es": "Candela"
+},
+"summary": {
+"en": "A slim river fish with a bright spot, found only in southern Costa Rica. Its name means 'candle'.",
+"es": "Un pez de río delgado con una mancha brillante, que solo vive en el sur de Costa Rica."
+},
+"where": {
+"en": "Streams of the Térraba and Boruca area, in the South Pacific.",
+"es": "Quebradas de la zona del Térraba y Boruca, en el Pacífico Sur."
+},
+"threats": {
+"en": "It lives in only a few rivers, so pollution, dams, mud from deforestation and invasive fish like tilapia are big dangers.",
+"es": "Vive en pocos ríos, así que la contaminación, las represas, el barro de la deforestación y peces invasores como la tilapia son grandes peligros."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Its scientific name honors the Boruca people, whose lands are where it lives.",
+"es": "Su nombre científico honra al pueblo boruca, en cuyas tierras vive."
+},
+"wiki": "Lebiasina_boruca",
+"regions": [
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+5,
+10
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "topaz-cichlid",
+"emoji": "🐟",
+"scientific": "Amatitlania myrnae",
+"status": "EN",
+"name": {
+"en": "Topaz Cichlid",
+"es": "Congo topacio"
+},
+"summary": {
+"en": "A small cichlid with golden, shiny scales like the topaz gem, found only in Costa Rica.",
+"es": "Un cíclido pequeño con escamas doradas y brillantes como la gema topacio, que solo vive en Costa Rica."
+},
+"where": {
+"en": "Streams of the Caribbean slope.",
+"es": "Quebradas de la vertiente caribe."
+},
+"threats": {
+"en": "It lives in only a few rivers, so pollution, dams, mud from deforestation and invasive fish like tilapia are big dangers.",
+"es": "Vive en pocos ríos, así que la contaminación, las represas, el barro de la deforestación y peces invasores como la tilapia son grandes peligros."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Cichlid parents guard their eggs and babies together, chasing away any fish that gets too close.",
+"es": "Los papás cíclidos cuidan juntos sus huevos y crías, y persiguen a cualquier pez que se acerque demasiado."
+},
+"wiki": "Amatitlania_myrnae",
+"regions": [
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+6,
+10
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "black-wrasse",
+"emoji": "🐠",
+"scientific": "Halichoeres adustus",
+"status": "VU",
+"name": {
+"en": "Black Wrasse",
+"es": "Señorita negra"
+},
+"summary": {
+"en": "A dark wrasse of the rocky shores of eastern Pacific islands, like Isla del Coco.",
+"es": "Una señorita oscura de las costas rocosas de islas del Pacífico oriental, como la Isla del Coco."
+},
+"where": {
+"en": "Shallow rocky reefs of Isla del Coco.",
+"es": "Arrecifes rocosos poco profundos de la Isla del Coco."
+},
+"threats": {
+"en": "It lives around only a few islands, so warm El Niño years and reef damage are dangers.",
+"es": "Vive alrededor de pocas islas, así que los años calientes de El Niño y el daño a los arrecifes son peligros."
+},
+"help": {
+"en": [
+"Snorkel without touching fish or corals.",
+"Support marine protected areas like Isla del Coco.",
+"Never buy reef fish caught from the wild for aquariums."
+],
+"es": [
+"Bucea sin tocar peces ni corales.",
+"Apoya las áreas marinas protegidas como la Isla del Coco.",
+"Nunca compres peces de arrecife sacados de la naturaleza para acuarios."
+]
+},
+"funFact": {
+"en": "Wrasses swim mostly with their front fins, flapping them like little wings.",
+"es": "Las señoritas nadan sobre todo con sus aletas delanteras, moviéndolas como alitas."
+},
+"wiki": "Black_wrasse",
+"regions": [
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+8,
+15
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "tufted-blenny",
+"emoji": "🐠",
+"scientific": "Mccoskerichthys sandae",
+"status": "NT",
+"name": {
+"en": "Tufted Blenny",
+"es": "Trambollo copetudo"
+},
+"summary": {
+"en": "A tiny, colorful fish with a feathery tuft on its head that lives inside empty worm tubes on rocks.",
+"es": "Un pez diminuto y colorido con un copete plumoso en la cabeza que vive dentro de tubos vacíos de gusanos en las rocas."
+},
+"where": {
+"en": "Rocky reefs of the Pacific coast.",
+"es": "Arrecifes rocosos de la costa pacífica."
+},
+"threats": {
+"en": "It lives in a small area of the eastern Pacific and depends on healthy reefs.",
+"es": "Vive en un área pequeña del Pacífico oriental y depende de arrecifes sanos."
+},
+"help": {
+"en": [
+"Snorkel without touching fish or corals.",
+"Support marine protected areas like Isla del Coco.",
+"Never buy reef fish caught from the wild for aquariums."
+],
+"es": [
+"Bucea sin tocar peces ni corales.",
+"Apoya las áreas marinas protegidas como la Isla del Coco.",
+"Nunca compres peces de arrecife sacados de la naturaleza para acuarios."
+]
+},
+"funFact": {
+"en": "It pokes just its head out of its little tube home to watch for food.",
+"es": "Solo saca la cabeza de su casita de tubo para buscar comida."
+},
+"wiki": "Mccoskerichthys",
+"regions": [
+"central-pacific",
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+4,
+7
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "atlantic-tarpon",
+"emoji": "🐟",
+"scientific": "Megalops atlanticus",
+"status": "VU",
+"name": {
+"en": "Atlantic Tarpon",
+"es": "Sábalo"
+},
+"summary": {
+"en": "A huge silver fish with big shiny scales that can leap high out of the water. It can gulp air from the surface!",
+"es": "¡Un pez plateado enorme con escamas grandes y brillantes que puede saltar alto fuera del agua. Puede tomar aire de la superficie!"
+},
+"where": {
+"en": "Rivers, lagoons and coasts of the Caribbean, like Barra del Colorado, Tortuguero and the Río San Juan.",
+"es": "Ríos, lagunas y costas del Caribe, como Barra del Colorado, Tortuguero y el río San Juan."
+},
+"threats": {
+"en": "Overfishing and the loss of mangroves and lagoons where young tarpon grow.",
+"es": "La sobrepesca y la pérdida de manglares y lagunas donde crecen los sábalos jóvenes."
+},
+"help": {
+"en": [
+"Eat seafood from responsible fisheries, and only adult fish.",
+"Respect closed fishing seasons (vedas).",
+"Support marine protected areas."
+],
+"es": [
+"Consume mariscos de pesca responsable, y solo peces adultos.",
+"Respeta las vedas de pesca.",
+"Apoya las áreas marinas protegidas."
+]
+},
+"funFact": {
+"en": "Tarpon can live more than 50 years and weigh more than an adult person.",
+"es": "Los sábalos pueden vivir más de 50 años y pesar más que una persona adulta."
+},
+"wiki": "Atlantic_tarpon",
+"regions": [
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+120,
+250
+],
+"wt": [
+30000,
+150000
+]
+}
+},
+{
+"id": "cardinal-brachy",
+"emoji": "🐟",
+"scientific": "Brachyrhaphis roseni",
+"status": "NT",
+"name": {
+"en": "Cardinal Brachy",
+"es": "Olomina cardenal"
+},
+"summary": {
+"en": "A small livebearer fish whose males have bright red-orange fins, like a cardinal bird.",
+"es": "Un pez vivíparo pequeño cuyos machos tienen aletas rojo anaranjado brillante, como un cardenal."
+},
+"where": {
+"en": "Streams of the South Pacific and western Panama.",
+"es": "Quebradas del Pacífico Sur y el oeste de Panamá."
+},
+"threats": {
+"en": "It lives in only a few rivers, so pollution, dams, mud from deforestation and invasive fish like tilapia are big dangers.",
+"es": "Vive en pocos ríos, así que la contaminación, las represas, el barro de la deforestación y peces invasores como la tilapia son grandes peligros."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Toothcarps are livebearers: instead of laying eggs, the mothers give birth to tiny baby fish that can swim right away.",
+"es": "Las olominas son vivíparas: en vez de poner huevos, las mamás dan a luz pececitos que ya saben nadar."
+},
+"wiki": "Brachyrhaphis_roseni",
+"regions": [
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+3,
+6
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "parismina-bishop",
+"emoji": "🐟",
+"scientific": "Hiatirhaphis parismina",
+"status": "VU",
+"name": {
+"en": "Parismina Bishop",
+"es": "Olomina del Parismina"
+},
+"summary": {
+"en": "A tiny livebearer fish named after the Parismina River on the Caribbean side.",
+"es": "Un pececito vivíparo nombrado por el río Parismina, en el lado caribe."
+},
+"where": {
+"en": "Streams of the Caribbean lowlands.",
+"es": "Quebradas de las tierras bajas del Caribe."
+},
+"threats": {
+"en": "It lives in only a few rivers, so pollution, dams, mud from deforestation and invasive fish like tilapia are big dangers.",
+"es": "Vive en pocos ríos, así que la contaminación, las represas, el barro de la deforestación y peces invasores como la tilapia son grandes peligros."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Toothcarps are livebearers: instead of laying eggs, the mothers give birth to tiny baby fish that can swim right away.",
+"es": "Las olominas son vivíparas: en vez de poner huevos, las mamás dan a luz pececitos que ya saben nadar."
+},
+"wiki": "Brachyrhaphis_parismina",
+"regions": [
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+2,
+4
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "few-spotted-toothcarp",
+"emoji": "🐟",
+"scientific": "Poeciliopsis paucimaculata",
+"status": "EN",
+"name": {
+"en": "Few-spotted Toothcarp",
+"es": "Olomina de pocas manchas"
+},
+"summary": {
+"en": "A small livebearer fish with only a few dark spots, found only in Costa Rica.",
+"es": "Un pez vivíparo pequeño con solo unas pocas manchas oscuras, que solo vive en Costa Rica."
+},
+"where": {
+"en": "A few streams of the Pacific slope.",
+"es": "Unas pocas quebradas de la vertiente pacífica."
+},
+"threats": {
+"en": "It lives in only a few rivers, so pollution, dams, mud from deforestation and invasive fish like tilapia are big dangers.",
+"es": "Vive en pocos ríos, así que la contaminación, las represas, el barro de la deforestación y peces invasores como la tilapia son grandes peligros."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Toothcarps are livebearers: instead of laying eggs, the mothers give birth to tiny baby fish that can swim right away.",
+"es": "Las olominas son vivíparas: en vez de poner huevos, las mamás dan a luz pececitos que ya saben nadar."
+},
+"wiki": "Poeciliopsis_paucimaculata",
+"regions": [
+"south-pacific",
+"central-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+3,
+6
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "american-eel",
+"emoji": "🐍",
+"scientific": "Anguilla rostrata",
+"status": "EN",
+"name": {
+"en": "American Eel",
+"es": "Anguila americana"
+},
+"summary": {
+"en": "A long, snake-like fish that grows up in rivers and then swims thousands of kilometers to the Sargasso Sea to lay its eggs.",
+"es": "Un pez largo, parecido a una serpiente, que crece en los ríos y luego nada miles de kilómetros hasta el mar de los Sargazos para poner sus huevos."
+},
+"where": {
+"en": "Rivers and lagoons of the Caribbean side.",
+"es": "Ríos y lagunas del lado caribe."
+},
+"threats": {
+"en": "Dams block its way up rivers, and overfishing of baby eels has made it endangered.",
+"es": "Las represas le bloquean el paso por los ríos, y la sobrepesca de anguilas bebés la ha puesto en peligro."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Every American eel in the world was born in the same part of the ocean: the Sargasso Sea.",
+"es": "Todas las anguilas americanas del mundo nacieron en la misma parte del océano: el mar de los Sargazos."
+},
+"wiki": "American_eel",
+"regions": [
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+50,
+120
+]
+}
+},
+{
+"id": "lane-snapper",
+"emoji": "🐟",
+"scientific": "Lutjanus synagris",
+"status": "NT",
+"name": {
+"en": "Lane Snapper",
+"es": "Pargo rubia"
+},
+"summary": {
+"en": "A pinkish snapper with yellow stripes along its sides and a dark spot near its tail.",
+"es": "Un pargo rosado con rayas amarillas en los costados y una mancha oscura cerca de la cola."
+},
+"where": {
+"en": "Reefs, seagrass and sandy bottoms of the Caribbean coast.",
+"es": "Arrecifes, pastos marinos y fondos de arena de la costa caribe."
+},
+"threats": {
+"en": "It's caught a lot, including young fish that haven't had babies yet.",
+"es": "Lo pescan mucho, incluidos peces jóvenes que todavía no han tenido crías."
+},
+"help": {
+"en": [
+"Eat seafood from responsible fisheries, and only adult fish.",
+"Respect closed fishing seasons (vedas).",
+"Support marine protected areas."
+],
+"es": [
+"Consume mariscos de pesca responsable, y solo peces adultos.",
+"Respeta las vedas de pesca.",
+"Apoya las áreas marinas protegidas."
+]
+},
+"funFact": {
+"en": "Young snappers grow up in seagrass and mangroves before moving to reefs.",
+"es": "Los pargos jóvenes crecen en pastos marinos y manglares antes de mudarse a los arrecifes."
+},
+"wiki": "Lane_snapper",
+"regions": [
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+20,
+40
+]
+}
+},
+{
+"id": "hubbs-silverside",
+"emoji": "🐟",
+"scientific": "Atherinella hubbsi",
+"status": "NT",
+"name": {
+"en": "Hubbs' Silverside",
+"es": "Plateadito centroamericano"
+},
+"summary": {
+"en": "A small, see-through fish with a shiny silver stripe on its side that swims in groups near the surface.",
+"es": "Un pez pequeño y transparente con una raya plateada brillante en el costado, que nada en grupos cerca de la superficie."
+},
+"where": {
+"en": "Rivers and lagoons of the Caribbean and northern plains.",
+"es": "Ríos y lagunas del Caribe y las llanuras del norte."
+},
+"threats": {
+"en": "It lives in only a few rivers, so pollution, dams, mud from deforestation and invasive fish like tilapia are big dangers.",
+"es": "Vive en pocos ríos, así que la contaminación, las represas, el barro de la deforestación y peces invasores como la tilapia son grandes peligros."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Silversides are food for many bigger fish and birds, so they're an important part of the river food web.",
+"es": "Los plateaditos son comida de muchos peces y aves más grandes, así que son una parte importante de la red alimenticia del río."
+},
+"wiki": "Atherinella",
+"regions": [
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+4,
+7
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "bussings-cichlid",
+"emoji": "🐟",
+"scientific": "Cribroheros bussingi",
+"status": "EN",
+"name": {
+"en": "Bussing's Cichlid",
+"es": "Mojarra de Bussing"
+},
+"summary": {
+"en": "A cichlid found only in Costa Rica, named after William Bussing, who studied Costa Rica's freshwater fish.",
+"es": "Un cíclido que solo vive en Costa Rica, nombrado por William Bussing, quien estudió los peces de agua dulce del país."
+},
+"where": {
+"en": "A few rivers of Costa Rica.",
+"es": "Unos pocos ríos de Costa Rica."
+},
+"threats": {
+"en": "It lives in only a few rivers, so pollution, dams, mud from deforestation and invasive fish like tilapia are big dangers.",
+"es": "Vive en pocos ríos, así que la contaminación, las represas, el barro de la deforestación y peces invasores como la tilapia son grandes peligros."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Cichlid parents guard their eggs and babies together, chasing away any fish that gets too close.",
+"es": "Los papás cíclidos cuidan juntos sus huevos y crías, y persiguen a cualquier pez que se acerque demasiado."
+},
+"wiki": "Cribroheros",
+"regions": [
+"caribbean",
+"talamanca"
+],
+"size": {
+"type": "total",
+"len": [
+10,
+20
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "savage-tetra",
+"emoji": "🐟",
+"scientific": "Hyphessobrycon savagei",
+"status": "VU",
+"name": {
+"en": "Savage's Tetra",
+"es": "Sardinita de Savage"
+},
+"summary": {
+"en": "A tiny tetra found only in southern Costa Rica, named after Jay Savage, an expert on Costa Rica's wildlife.",
+"es": "Una sardinita diminuta que solo vive en el sur de Costa Rica, nombrada por Jay Savage, experto en la fauna del país."
+},
+"where": {
+"en": "Streams of the South Pacific.",
+"es": "Quebradas del Pacífico Sur."
+},
+"threats": {
+"en": "It lives in only a few rivers, so pollution, dams, mud from deforestation and invasive fish like tilapia are big dangers.",
+"es": "Vive en pocos ríos, así que la contaminación, las represas, el barro de la deforestación y peces invasores como la tilapia son grandes peligros."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Tetras swim in shiny groups called schools, which makes it harder for predators to pick just one.",
+"es": "Las sardinitas nadan en grupos brillantes llamados cardúmenes, así a los depredadores les cuesta escoger solo una."
+},
+"wiki": "Hyphessobrycon_savagei",
+"regions": [
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+2,
+4
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "lyons-cichlid",
+"emoji": "🐟",
+"scientific": "Amphilophus lyonsi",
+"status": "EN",
+"name": {
+"en": "Lyons' Cichlid",
+"es": "Mojarra de Lyons"
+},
+"summary": {
+"en": "A cichlid of rivers in southern Costa Rica and western Panama. Adults can grow a bump on their forehead.",
+"es": "Un cíclido de los ríos del sur de Costa Rica y el oeste de Panamá. Los adultos pueden tener un chichón en la frente."
+},
+"where": {
+"en": "Rivers of the South Pacific.",
+"es": "Ríos del Pacífico Sur."
+},
+"threats": {
+"en": "It lives in only a few rivers, so pollution, dams, mud from deforestation and invasive fish like tilapia are big dangers.",
+"es": "Vive en pocos ríos, así que la contaminación, las represas, el barro de la deforestación y peces invasores como la tilapia son grandes peligros."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Cichlid parents guard their eggs and babies together, chasing away any fish that gets too close.",
+"es": "Los papás cíclidos cuidan juntos sus huevos y crías, y persiguen a cualquier pez que se acerque demasiado."
+},
+"wiki": "Amphilophus_lyonsi",
+"regions": [
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+10,
+20
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "rooster-hind",
+"emoji": "🐟",
+"scientific": "Hyporthodus acanthistius",
+"status": "VU",
+"name": {
+"en": "Rooster Hind",
+"es": "Baqueta"
+},
+"summary": {
+"en": "A reddish grouper with a big mouth that lives on rocky bottoms. It's prized by fishers.",
+"es": "Un mero rojizo con una boca grande que vive en fondos rocosos. Los pescadores lo buscan mucho."
+},
+"where": {
+"en": "Rocky bottoms along the Pacific coast.",
+"es": "Fondos rocosos de la costa pacífica."
+},
+"threats": {
+"en": "Heavy fishing, and it grows slowly.",
+"es": "La pesca intensa, y además crece despacio."
+},
+"help": {
+"en": [
+"Eat seafood from responsible fisheries, and only adult fish.",
+"Respect closed fishing seasons (vedas).",
+"Support marine protected areas."
+],
+"es": [
+"Consume mariscos de pesca responsable, y solo peces adultos.",
+"Respeta las vedas de pesca.",
+"Apoya las áreas marinas protegidas."
+]
+},
+"funFact": {
+"en": "Groupers like this can live for decades if they are not caught.",
+"es": "Los meros como este pueden vivir décadas si no los pescan."
+},
+"wiki": "Rooster_hind",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+50,
+100
+]
+},
+"needsCheck": true
+},
+{
+"id": "panama-convict-cichlid",
+"emoji": "🐟",
+"scientific": "Amatitlania kanna",
+"status": "EN",
+"name": {
+"en": "Panama Convict Cichlid",
+"es": "Congo de Panamá"
+},
+"summary": {
+"en": "A small striped cichlid with dark bars like an old-fashioned prison uniform.",
+"es": "Un cíclido pequeño y rayado, con barras oscuras como un viejo uniforme de prisionero."
+},
+"where": {
+"en": "Streams of the southern Caribbean, near the Panama border.",
+"es": "Quebradas del Caribe sur, cerca de la frontera con Panamá."
+},
+"threats": {
+"en": "It lives in only a few rivers, so pollution, dams, mud from deforestation and invasive fish like tilapia are big dangers.",
+"es": "Vive en pocos ríos, así que la contaminación, las represas, el barro de la deforestación y peces invasores como la tilapia son grandes peligros."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Cichlid parents guard their eggs and babies together, chasing away any fish that gets too close.",
+"es": "Los papás cíclidos cuidan juntos sus huevos y crías, y persiguen a cualquier pez que se acerque demasiado."
+},
+"wiki": "Amatitlania_kanna",
+"regions": [
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+6,
+10
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "ilses-tetra",
+"emoji": "🐟",
+"scientific": "Roeboides ilseae",
+"status": "VU",
+"name": {
+"en": "Ilse's Tetra",
+"es": "Sardina de Ilse"
+},
+"summary": {
+"en": "A see-through tetra found only in Costa Rica. It's known for nibbling scales off other fish!",
+"es": "¡Una sardina transparente que solo vive en Costa Rica. Es conocida por mordisquear escamas de otros peces!"
+},
+"where": {
+"en": "Rivers of the South Pacific.",
+"es": "Ríos del Pacífico Sur."
+},
+"threats": {
+"en": "It lives in only a few rivers, so pollution, dams, mud from deforestation and invasive fish like tilapia are big dangers.",
+"es": "Vive en pocos ríos, así que la contaminación, las represas, el barro de la deforestación y peces invasores como la tilapia son grandes peligros."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Some Roeboides tetras eat the scales of other fish, taking a quick bite and darting away.",
+"es": "Algunas sardinas Roeboides comen escamas de otros peces: dan un mordisco rápido y se van."
+},
+"wiki": "Roeboides",
+"regions": [
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+5,
+9
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "arenal-rivulus",
+"emoji": "🐟",
+"scientific": "Cynodonichthys fuscolineatus",
+"status": "EN",
+"name": {
+"en": "Arenal Rivulus",
+"es": "Rívulo del Arenal"
+},
+"summary": {
+"en": "A small killifish with dark lines that lives in shallow forest streams around Arenal, found only in Costa Rica.",
+"es": "Un killi pequeño con líneas oscuras que vive en quebradas poco profundas del bosque alrededor del Arenal. Solo existe en Costa Rica."
+},
+"where": {
+"en": "Streams in the Arenal area and the northern plains.",
+"es": "Quebradas de la zona del Arenal y las llanuras del norte."
+},
+"threats": {
+"en": "It lives in only a few rivers, so pollution, dams, mud from deforestation and invasive fish like tilapia are big dangers.",
+"es": "Vive en pocos ríos, así que la contaminación, las represas, el barro de la deforestación y peces invasores como la tilapia son grandes peligros."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Rivulus killifish can wriggle across wet ground from one puddle to another, and even jump out of the water!",
+"es": "¡Los rívulos pueden culebrear por el suelo mojado de un charco a otro, y hasta saltar fuera del agua!"
+},
+"wiki": "Cynodonichthys",
+"regions": [
+"northern-plains",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+4,
+7
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "pearl-cichlid",
+"emoji": "🐟",
+"scientific": "Cribroheros rhytisma",
+"status": "EN",
+"name": {
+"en": "Pearl Cichlid",
+"es": "Mojarra perla"
+},
+"summary": {
+"en": "A cichlid with shiny pale spots like little pearls. It lives in rivers of the Caribbean slope.",
+"es": "Un cíclido con manchitas claras y brillantes como perlas. Vive en ríos de la vertiente caribe."
+},
+"where": {
+"en": "Rivers of the southern Caribbean.",
+"es": "Ríos del Caribe sur."
+},
+"threats": {
+"en": "It lives in only a few rivers, so pollution, dams, mud from deforestation and invasive fish like tilapia are big dangers.",
+"es": "Vive en pocos ríos, así que la contaminación, las represas, el barro de la deforestación y peces invasores como la tilapia son grandes peligros."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Cichlid parents guard their eggs and babies together, chasing away any fish that gets too close.",
+"es": "Los papás cíclidos cuidan juntos sus huevos y crías, y persiguen a cualquier pez que se acerque demasiado."
+},
+"wiki": "Cribroheros",
+"regions": [
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+10,
+20
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "siegfrieds-rivulus",
+"emoji": "🐟",
+"scientific": "Cynodonichthys siegfriedi",
+"status": "EN",
+"name": {
+"en": "Siegfried's Rivulus",
+"es": "Rívulo de Siegfried"
+},
+"summary": {
+"en": "A small killifish found only in Costa Rica, living in tiny streams and puddles in the forest.",
+"es": "Un killi pequeño que solo vive en Costa Rica, en quebraditas y charcos del bosque."
+},
+"where": {
+"en": "Forest streams of Costa Rica.",
+"es": "Quebradas de bosque de Costa Rica."
+},
+"threats": {
+"en": "It lives in only a few rivers, so pollution, dams, mud from deforestation and invasive fish like tilapia are big dangers.",
+"es": "Vive en pocos ríos, así que la contaminación, las represas, el barro de la deforestación y peces invasores como la tilapia son grandes peligros."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Rivulus killifish can wriggle across wet ground from one puddle to another, and even jump out of the water!",
+"es": "¡Los rívulos pueden culebrear por el suelo mojado de un charco a otro, y hasta saltar fuera del agua!"
+},
+"wiki": "Cynodonichthys",
+"regions": [
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+3,
+6
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "creek-tetra",
+"emoji": "🐟",
+"scientific": "Eretmobrycon terrabensis",
+"status": "VU",
+"name": {
+"en": "Creek Tetra",
+"es": "Sardina del Térraba"
+},
+"summary": {
+"en": "A silvery tetra of the Térraba River area, found only in Costa Rica.",
+"es": "Una sardina plateada de la zona del río Térraba, que solo vive en Costa Rica."
+},
+"where": {
+"en": "Streams of the South Pacific.",
+"es": "Quebradas del Pacífico Sur."
+},
+"threats": {
+"en": "It lives in only a few rivers, so pollution, dams, mud from deforestation and invasive fish like tilapia are big dangers.",
+"es": "Vive en pocos ríos, así que la contaminación, las represas, el barro de la deforestación y peces invasores como la tilapia son grandes peligros."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Tetras swim in shiny groups called schools, which makes it harder for predators to pick just one.",
+"es": "Las sardinitas nadan en grupos brillantes llamados cardúmenes, así a los depredadores les cuesta escoger solo una."
+},
+"wiki": "Bryconamericus",
+"regions": [
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+5,
+9
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "striated-blenny",
+"emoji": "🐠",
+"scientific": "Hypsoblennius striatus",
+"status": "NT",
+"name": {
+"en": "Striated Blenny",
+"es": "Trambollo estriado"
+},
+"summary": {
+"en": "A small, big-eyed fish with stripes that hides in holes and cracks of rocky shores.",
+"es": "Un pez pequeño de ojos grandes con rayas, que se esconde en huecos y grietas de las costas rocosas."
+},
+"where": {
+"en": "Rocky shores of the Pacific coast.",
+"es": "Costas rocosas del Pacífico."
+},
+"threats": {
+"en": "It depends on healthy rocky reefs and clean coastal water.",
+"es": "Depende de arrecifes rocosos sanos y agua costera limpia."
+},
+"help": {
+"en": [
+"Snorkel without touching fish or corals.",
+"Support marine protected areas like Isla del Coco.",
+"Never buy reef fish caught from the wild for aquariums."
+],
+"es": [
+"Bucea sin tocar peces ni corales.",
+"Apoya las áreas marinas protegidas como la Isla del Coco.",
+"Nunca compres peces de arrecife sacados de la naturaleza para acuarios."
+]
+},
+"funFact": {
+"en": "Blennies can perch on rocks using their fins, watching the world with their big eyes.",
+"es": "Los trambollos se posan en las rocas usando sus aletas, mirando el mundo con sus ojos grandes."
+},
+"wiki": "Hypsoblennius_striatus",
+"regions": [
+"north-pacific",
+"central-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+5,
+8
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "semaphore-tetra",
+"emoji": "🐟",
+"scientific": "Pterobrycon myrnae",
+"status": "EN",
+"name": {
+"en": "Semaphore Tetra",
+"es": "Sardina semáforo"
+},
+"summary": {
+"en": "A small tetra found only in Costa Rica. Males have special scales that they flash like signal flags.",
+"es": "Una sardina pequeña que solo vive en Costa Rica. Los machos tienen escamas especiales que muestran como banderas de señales."
+},
+"where": {
+"en": "Streams of the South Pacific.",
+"es": "Quebradas del Pacífico Sur."
+},
+"threats": {
+"en": "It lives in only a few rivers, so pollution, dams, mud from deforestation and invasive fish like tilapia are big dangers.",
+"es": "Vive en pocos ríos, así que la contaminación, las represas, el barro de la deforestación y peces invasores como la tilapia son grandes peligros."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Its name comes from the 'semaphore', a way of sending messages with flags.",
+"es": "Su nombre viene del 'semáforo' de banderas, una forma de enviar mensajes con banderines."
+},
+"wiki": "Pterobrycon_myrnae",
+"regions": [
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+3,
+5
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "nicaragua-gizzard-shad",
+"emoji": "🐟",
+"scientific": "Dorosoma chavesi",
+"status": "NT",
+"name": {
+"en": "Nicaragua Gizzard Shad",
+"es": "Sardina de Nicaragua"
+},
+"summary": {
+"en": "A silvery, deep-bodied fish that filters tiny food from the water. It lives in big lakes and rivers.",
+"es": "Un pez plateado de cuerpo alto que filtra comida diminuta del agua. Vive en lagos y ríos grandes."
+},
+"where": {
+"en": "The Río San Juan area and northern plains, connected to Lake Nicaragua.",
+"es": "La zona del río San Juan y las llanuras del norte, conectadas al lago de Nicaragua."
+},
+"threats": {
+"en": "It lives in only a few rivers, so pollution, dams, mud from deforestation and invasive fish like tilapia are big dangers.",
+"es": "Vive en pocos ríos, así que la contaminación, las represas, el barro de la deforestación y peces invasores como la tilapia son grandes peligros."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Its stomach has a tough part called a gizzard, like a chicken's, to grind its food.",
+"es": "Su estómago tiene una parte dura llamada molleja, como la de las gallinas, para moler la comida."
+},
+"wiki": "Dorosoma_chavesi",
+"regions": [
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+15,
+25
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "red-dotted-rivulus",
+"emoji": "🐟",
+"scientific": "Cynodonichthys rubripunctatus",
+"status": "EN",
+"name": {
+"en": "Red-dotted Rivulus",
+"es": "Rívulo de puntos rojos"
+},
+"summary": {
+"en": "A small killifish covered in little red dots that lives in tiny forest streams.",
+"es": "Un killi pequeño cubierto de puntitos rojos que vive en quebraditas del bosque."
+},
+"where": {
+"en": "Forest streams of the Caribbean slope.",
+"es": "Quebradas de bosque de la vertiente caribe."
+},
+"threats": {
+"en": "It lives in only a few rivers, so pollution, dams, mud from deforestation and invasive fish like tilapia are big dangers.",
+"es": "Vive en pocos ríos, así que la contaminación, las represas, el barro de la deforestación y peces invasores como la tilapia son grandes peligros."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Rivulus killifish can wriggle across wet ground from one puddle to another, and even jump out of the water!",
+"es": "¡Los rívulos pueden culebrear por el suelo mojado de un charco a otro, y hasta saltar fuera del agua!"
+},
+"wiki": "Cynodonichthys",
+"regions": [
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+3,
+6
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "flame-rivulus",
+"emoji": "🐟",
+"scientific": "Cynodonichthys uroflammeus",
+"status": "EN",
+"name": {
+"en": "Flame Rivulus",
+"es": "Rívulo de cola de fuego"
+},
+"summary": {
+"en": "A small killifish found only in Costa Rica, with a fiery orange tail.",
+"es": "Un killi pequeño que solo vive en Costa Rica, con una cola anaranjada como fuego."
+},
+"where": {
+"en": "Forest streams of Costa Rica.",
+"es": "Quebradas de bosque de Costa Rica."
+},
+"threats": {
+"en": "It lives in only a few rivers, so pollution, dams, mud from deforestation and invasive fish like tilapia are big dangers.",
+"es": "Vive en pocos ríos, así que la contaminación, las represas, el barro de la deforestación y peces invasores como la tilapia son grandes peligros."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Rivulus killifish can wriggle across wet ground from one puddle to another, and even jump out of the water!",
+"es": "¡Los rívulos pueden culebrear por el suelo mojado de un charco a otro, y hasta saltar fuera del agua!"
+},
+"wiki": "Cynodonichthys",
+"regions": [
+"caribbean",
+"talamanca"
+],
+"size": {
+"type": "total",
+"len": [
+3,
+6
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "costa-rica-river-goby",
+"emoji": "🐟",
+"scientific": "Sicydium adelum",
+"status": "EN",
+"name": {
+"en": "Costa Rican Climbing Goby",
+"es": "Tití costarricense"
+},
+"summary": {
+"en": "A small goby found only in Costa Rica that climbs up rocky rivers using a suction cup on its belly.",
+"es": "Un gobio pequeño que solo vive en Costa Rica y sube por ríos rocosos usando una ventosa en su panza."
+},
+"where": {
+"en": "Rocky rivers of Costa Rica.",
+"es": "Ríos rocosos de Costa Rica."
+},
+"threats": {
+"en": "Dams and polluted rivers block its trip between the sea and the mountains.",
+"es": "Las represas y los ríos contaminados bloquean su viaje entre el mar y las montañas."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Its babies drift out to sea, then the young fish climb back up rivers, even up waterfalls!",
+"es": "¡Sus crías bajan hasta el mar, y luego los pececitos vuelven a subir los ríos, hasta por cataratas!"
+},
+"wiki": "Sicydium",
+"regions": [
+"caribbean",
+"talamanca"
+],
+"size": {
+"type": "total",
+"len": [
+4,
+8
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "four-spotted-merry-widow",
+"emoji": "🐟",
+"scientific": "Phallichthys quadripunctatus",
+"status": "EN",
+"name": {
+"en": "Four-spotted Merry Widow",
+"es": "Olomina de cuatro puntos"
+},
+"summary": {
+"en": "A tiny livebearer fish found only in Costa Rica, with four dark spots on its side.",
+"es": "Un pececito vivíparo que solo vive en Costa Rica, con cuatro puntos oscuros en el costado."
+},
+"where": {
+"en": "Streams of the southern Caribbean.",
+"es": "Quebradas del Caribe sur."
+},
+"threats": {
+"en": "It lives in only a few rivers, so pollution, dams, mud from deforestation and invasive fish like tilapia are big dangers.",
+"es": "Vive en pocos ríos, así que la contaminación, las represas, el barro de la deforestación y peces invasores como la tilapia son grandes peligros."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Toothcarps are livebearers: instead of laying eggs, the mothers give birth to tiny baby fish that can swim right away.",
+"es": "Las olominas son vivíparas: en vez de poner huevos, las mamás dan a luz pececitos que ya saben nadar."
+},
+"wiki": "Phallichthys",
+"regions": [
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+2,
+4
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "terraba-tetra",
+"emoji": "🐟",
+"scientific": "Pseudocheirodon terrabae",
+"status": "VU",
+"name": {
+"en": "Térraba Tetra",
+"es": "Sardinita del Térraba"
+},
+"summary": {
+"en": "A tiny tetra found only in the Térraba River area of southern Costa Rica.",
+"es": "Una sardinita diminuta que solo vive en la zona del río Térraba, en el sur de Costa Rica."
+},
+"where": {
+"en": "Streams of the Térraba basin, South Pacific.",
+"es": "Quebradas de la cuenca del Térraba, Pacífico Sur."
+},
+"threats": {
+"en": "It lives in only a few rivers, so pollution, dams, mud from deforestation and invasive fish like tilapia are big dangers.",
+"es": "Vive en pocos ríos, así que la contaminación, las represas, el barro de la deforestación y peces invasores como la tilapia son grandes peligros."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Tetras swim in shiny groups called schools, which makes it harder for predators to pick just one.",
+"es": "Las sardinitas nadan en grupos brillantes llamados cardúmenes, así a los depredadores les cuesta escoger solo una."
+},
+"wiki": "Pseudocheirodon",
+"regions": [
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+2,
+4
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "santa-elena-toothcarp",
+"emoji": "🐟",
+"scientific": "Poeciliopsis santaelena",
+"status": "VU",
+"name": {
+"en": "Santa Elena Toothcarp",
+"es": "Olomina de Santa Elena"
+},
+"summary": {
+"en": "A small livebearer fish found only in the Santa Elena Peninsula area of Guanacaste.",
+"es": "Un pez vivíparo pequeño que solo vive en la zona de la península de Santa Elena, en Guanacaste."
+},
+"where": {
+"en": "Streams of the Santa Elena Peninsula, in Guanacaste.",
+"es": "Quebradas de la península de Santa Elena, en Guanacaste."
+},
+"threats": {
+"en": "It lives in only a few rivers, so pollution, dams, mud from deforestation and invasive fish like tilapia are big dangers.",
+"es": "Vive en pocos ríos, así que la contaminación, las represas, el barro de la deforestación y peces invasores como la tilapia son grandes peligros."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Toothcarps are livebearers: instead of laying eggs, the mothers give birth to tiny baby fish that can swim right away.",
+"es": "Las olominas son vivíparas: en vez de poner huevos, las mamás dan a luz pececitos que ya saben nadar."
+},
+"wiki": "Poeciliopsis",
+"regions": [
+"north-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+3,
+6
+],
+"approx": true
+},
+"needsCheck": true
+},
+{
+"id": "sixaola-tetra",
+"emoji": "🐟",
+"scientific": "Astyanax anai",
+"status": "EN",
+"name": {
+"en": "Sixaola River Tetra",
+"es": "Sardina del Sixaola"
+},
+"summary": {
+"en": "A small silvery tetra found only in the Sixaola River area, on the border with Panama.",
+"es": "Una sardina plateada pequeña que solo vive en la zona del río Sixaola, en la frontera con Panamá."
+},
+"where": {
+"en": "The Sixaola River basin, in the southern Caribbean.",
+"es": "La cuenca del río Sixaola, en el Caribe sur."
+},
+"threats": {
+"en": "It lives in only a few rivers, so pollution, dams, mud from deforestation and invasive fish like tilapia are big dangers.",
+"es": "Vive en pocos ríos, así que la contaminación, las represas, el barro de la deforestación y peces invasores como la tilapia son grandes peligros."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean: never throw trash or chemicals in them.",
+"Protect the trees along riverbanks: their shade keeps the water cool.",
+"Never release aquarium fish into rivers."
+],
+"es": [
+"Mantén limpios los ríos y quebradas: nunca tires basura ni químicos en ellos.",
+"Protege los árboles de las orillas: su sombra mantiene fresca el agua.",
+"Nunca sueltes peces de acuario en los ríos."
+]
+},
+"funFact": {
+"en": "Tetras swim in shiny groups called schools, which makes it harder for predators to pick just one.",
+"es": "Las sardinitas nadan en grupos brillantes llamados cardúmenes, así a los depredadores les cuesta escoger solo una."
+},
+"wiki": "Astyanax_anai",
+"regions": [
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+5,
+9
+],
+"approx": true
+},
+"needsCheck": true
+}
+]

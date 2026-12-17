@@ -1,0 +1,578 @@
+{
+"lace-brachy": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+3,
+6
+],
+"approx": true
+}
+},
+"cocos-wrasse": {
+"regions": [
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+10,
+15
+],
+"approx": true
+}
+},
+"t-bar-cichlid": {
+"regions": [
+"south-pacific",
+"central-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+7,
+12
+],
+"approx": true
+}
+},
+"diquis-cichlid": {
+"regions": [
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+10,
+20
+],
+"approx": true
+}
+},
+"red-striped-wrasse": {
+"regions": [
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+10,
+15
+],
+"approx": true
+}
+},
+"terraba-brachy": {
+"regions": [
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+3,
+6
+],
+"approx": true
+}
+},
+"holdridges-brachy": {
+"regions": [
+"central-pacific",
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+3,
+6
+],
+"approx": true
+}
+},
+"cocos-triplefin": {
+"regions": [
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+3,
+5
+],
+"approx": true
+}
+},
+"sailfin-grouper": {
+"regions": [
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+50,
+120
+]
+}
+},
+"golden-teddy": {
+"regions": [
+"northern-plains",
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+2,
+4
+],
+"approx": true
+}
+},
+"buroca-toothcarp": {
+"regions": [
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+4,
+8
+],
+"approx": true
+}
+},
+"longjaw-tetra": {
+"regions": [
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+5,
+10
+],
+"approx": true
+}
+},
+"candela": {
+"regions": [
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+5,
+10
+],
+"approx": true
+}
+},
+"topaz-cichlid": {
+"regions": [
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+6,
+10
+],
+"approx": true
+}
+},
+"black-wrasse": {
+"regions": [
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+8,
+15
+],
+"approx": true
+}
+},
+"tufted-blenny": {
+"regions": [
+"central-pacific",
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+4,
+7
+],
+"approx": true
+}
+},
+"atlantic-tarpon": {
+"regions": [
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+120,
+250
+],
+"wt": [
+30000,
+150000
+]
+}
+},
+"cardinal-brachy": {
+"regions": [
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+3,
+6
+],
+"approx": true
+}
+},
+"parismina-bishop": {
+"regions": [
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+2,
+4
+],
+"approx": true
+}
+},
+"few-spotted-toothcarp": {
+"regions": [
+"south-pacific",
+"central-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+3,
+6
+],
+"approx": true
+}
+},
+"american-eel": {
+"regions": [
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+50,
+120
+]
+}
+},
+"lane-snapper": {
+"regions": [
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+20,
+40
+]
+}
+},
+"hubbs-silverside": {
+"regions": [
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+4,
+7
+],
+"approx": true
+}
+},
+"bussings-cichlid": {
+"regions": [
+"caribbean",
+"talamanca"
+],
+"size": {
+"type": "total",
+"len": [
+10,
+20
+],
+"approx": true
+}
+},
+"savage-tetra": {
+"regions": [
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+2,
+4
+],
+"approx": true
+}
+},
+"lyons-cichlid": {
+"regions": [
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+10,
+20
+],
+"approx": true
+}
+},
+"rooster-hind": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+50,
+100
+]
+}
+},
+"panama-convict-cichlid": {
+"regions": [
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+6,
+10
+],
+"approx": true
+}
+},
+"ilses-tetra": {
+"regions": [
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+5,
+9
+],
+"approx": true
+}
+},
+"arenal-rivulus": {
+"regions": [
+"northern-plains",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+4,
+7
+],
+"approx": true
+}
+},
+"pearl-cichlid": {
+"regions": [
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+10,
+20
+],
+"approx": true
+}
+},
+"siegfrieds-rivulus": {
+"regions": [
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+3,
+6
+],
+"approx": true
+}
+},
+"creek-tetra": {
+"regions": [
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+5,
+9
+],
+"approx": true
+}
+},
+"striated-blenny": {
+"regions": [
+"north-pacific",
+"central-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+5,
+8
+],
+"approx": true
+}
+},
+"semaphore-tetra": {
+"regions": [
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+3,
+5
+],
+"approx": true
+}
+},
+"nicaragua-gizzard-shad": {
+"regions": [
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+15,
+25
+],
+"approx": true
+}
+},
+"red-dotted-rivulus": {
+"regions": [
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+3,
+6
+],
+"approx": true
+}
+},
+"flame-rivulus": {
+"regions": [
+"caribbean",
+"talamanca"
+],
+"size": {
+"type": "total",
+"len": [
+3,
+6
+],
+"approx": true
+}
+},
+"costa-rica-river-goby": {
+"regions": [
+"caribbean",
+"talamanca"
+],
+"size": {
+"type": "total",
+"len": [
+4,
+8
+],
+"approx": true
+}
+},
+"four-spotted-merry-widow": {
+"regions": [
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+2,
+4
+],
+"approx": true
+}
+},
+"terraba-tetra": {
+"regions": [
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+2,
+4
+],
+"approx": true
+}
+},
+"santa-elena-toothcarp": {
+"regions": [
+"north-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+3,
+6
+],
+"approx": true
+}
+},
+"sixaola-tetra": {
+"regions": [
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+5,
+9
+],
+"approx": true
+}
+}
+}
