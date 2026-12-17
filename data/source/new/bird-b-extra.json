@@ -1,0 +1,491 @@
+{
+"passerinis-tanager": {
+"regions": [
+"caribbean",
+"northern-plains",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+15,
+17
+],
+"wt": [
+25,
+35
+]
+}
+},
+"great-kiskadee": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+22,
+25
+],
+"wt": [
+53,
+68
+]
+}
+},
+"great-tailed-grackle": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+33,
+46
+],
+"wt": [
+100,
+265
+]
+}
+},
+"black-vulture": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains",
+"central-mountains",
+"talamanca"
+],
+"size": {
+"type": "total",
+"len": [
+56,
+74
+],
+"wt": [
+1600,
+2750
+]
+}
+},
+"rufous-tailed-hummingbird": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+9,
+11
+],
+"wt": [
+4,
+6
+]
+}
+},
+"blue-gray-tanager": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+16,
+18
+],
+"wt": [
+30,
+40
+]
+}
+},
+"lessons-motmot": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"central-mountains",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+38,
+46
+],
+"wt": [
+110,
+150
+]
+}
+},
+"tropical-kingbird": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+18,
+24
+],
+"wt": [
+32,
+46
+]
+}
+},
+"green-crowned-brilliant": {
+"regions": [
+"central-mountains",
+"talamanca",
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+12,
+13
+],
+"wt": [
+8,
+10
+]
+}
+},
+"lesser-violetear": {
+"regions": [
+"central-mountains",
+"talamanca"
+],
+"size": {
+"type": "total",
+"len": [
+10,
+11
+],
+"wt": [
+5,
+6
+]
+}
+},
+"collared-aracari": {
+"regions": [
+"caribbean",
+"northern-plains",
+"north-pacific",
+"central-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+39,
+43
+],
+"wt": [
+190,
+275
+]
+}
+},
+"little-blue-heron": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+56,
+74
+],
+"wt": [
+300,
+400
+]
+}
+},
+"green-heron": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+40,
+48
+],
+"wt": [
+200,
+250
+]
+}
+},
+"red-legged-honeycreeper": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+11,
+13
+],
+"wt": [
+12,
+16
+]
+}
+},
+"rufous-collared-sparrow": {
+"regions": [
+"central-mountains",
+"talamanca"
+],
+"size": {
+"type": "total",
+"len": [
+13,
+15
+],
+"wt": [
+20,
+25
+]
+}
+},
+"white-throated-magpie-jay": {
+"regions": [
+"north-pacific",
+"central-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+43,
+56
+],
+"wt": [
+200,
+250
+]
+}
+},
+"summer-tanager": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+17,
+19
+],
+"wt": [
+25,
+40
+]
+}
+},
+"common-black-hawk": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+43,
+56
+],
+"wt": [
+630,
+1200
+]
+}
+},
+"northern-jacana": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+17,
+23
+],
+"wt": [
+85,
+160
+]
+}
+},
+"yellow-headed-caracara": {
+"regions": [
+"central-pacific",
+"south-pacific",
+"north-pacific",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+40,
+46
+],
+"wt": [
+280,
+360
+]
+}
+},
+"gray-headed-chachalaca": {
+"regions": [
+"caribbean",
+"northern-plains",
+"south-pacific",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+45,
+51
+],
+"wt": [
+450,
+550
+]
+}
+},
+"palm-tanager": {
+"regions": [
+"caribbean",
+"northern-plains",
+"south-pacific",
+"central-pacific",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+16,
+19
+],
+"wt": [
+30,
+40
+]
+}
+},
+"violet-sabrewing": {
+"regions": [
+"central-mountains",
+"talamanca",
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+13,
+15
+],
+"wt": [
+9,
+12
+]
+}
+},
+"spotted-sandpiper": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains",
+"central-mountains",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+18,
+20
+],
+"wt": [
+34,
+50
+]
+}
+},
+"hoffmanns-woodpecker": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+18,
+20
+],
+"wt": [
+56,
+78
+]
+}
+}
+}

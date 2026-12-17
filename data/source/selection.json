@@ -1,0 +1,3526 @@
+{
+ "rule": "Option C: all new EX–NT (2+ sightings, or endemic) + top 25 most-seen LC/DD/NE per group; no pets/introduced; no renamed duplicates",
+ "renamedOnSite": {
+  "Lontra annectens": "neotropical-otter",
+  "Cyclopes dorsalis": "silky-anteater",
+  "Bothriechis nigroadspersus": "eyelash-viper",
+  "Boa imperator": "boa",
+  "Leptodeira ornata": "cat-eyed-snake",
+  "Oxybelis koehleri": "brown-vine-snake",
+  "Leptophis occidentalis": "parrot-snake",
+  "Kinosternon albogulare": "scorpion-mud-turtle",
+  "Dasypus fenestratus": "nine-banded-armadillo"
+ },
+ "notWild": [
+  "Anser cygnoides",
+  "Aratinga solstitialis",
+  "Aythya ferina",
+  "Carcharhinus melanopterus",
+  "Coturnix japonica",
+  "Oreochromis mossambicus",
+  "Oryctolagus cuniculus",
+  "Saguinus geoffroyi",
+  "Speothos venaticus"
+ ],
+ "animals": [
+  {
+   "scientific": "Triprion spinosus",
+   "inat": 717480,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 294,
+   "nameHint": {
+    "en": "Coronated Tree Frog",
+    "es": "Rana de árbol coronada"
+   }
+  },
+  {
+   "scientific": "Lithobates macroglossa",
+   "inat": 65991,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 212,
+   "nameHint": {
+    "en": "Central American Water Frog",
+    "es": "Rana de la meseta guatemalteca"
+   }
+  },
+  {
+   "scientific": "Tlalocohyla celeste",
+   "inat": 1416121,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "threatened",
+   "iucn": "CR",
+   "sightings": 87,
+   "nameHint": {
+    "en": "Tapir Valley Tree Frog",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Bolitoglossa robusta",
+   "inat": 26912,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 84,
+   "nameHint": {
+    "en": "Robust Mushroomtongue Salamander",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Oedipina savagei",
+   "inat": 27374,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 42,
+   "nameHint": {
+    "en": "Savage's Worm Salamander",
+    "es": "salamandra lombriz de savage"
+   }
+  },
+  {
+   "scientific": "Oedipina carablanca",
+   "inat": 27358,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "threatened",
+   "iucn": "EN",
+   "sightings": 39,
+   "nameHint": {
+    "en": "Los Diamantes Worm Salamander",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Bolitoglossa alvaradoi",
+   "inat": 26993,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 8,
+   "nameHint": {
+    "en": "Moravia de Chirripo Mushroomtongue Salamander",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Craugastor aenigmaticus",
+   "inat": 923494,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 5,
+   "nameHint": {
+    "en": "Montane Dirt Frog",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Incilius epioticus",
+   "inat": 135106,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 4,
+   "nameHint": {
+    "en": "mouse toad",
+    "es": "sapo ratón"
+   }
+  },
+  {
+   "scientific": "Bolitoglossa minutula",
+   "inat": 26921,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "threatened",
+   "iucn": "EN",
+   "sightings": 3,
+   "nameHint": {
+    "en": "Dwarf Mushroomtongue Salamander",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Oedipina poelzi",
+   "inat": 27355,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "threatened",
+   "iucn": "EN",
+   "sightings": 3,
+   "nameHint": {
+    "en": "Quarry Worm Salamander",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Isthmohyla zeteki",
+   "inat": 65916,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 3,
+   "nameHint": {
+    "en": "Zetek's Tree Frog",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Oedipina grandis",
+   "inat": 27341,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "threatened",
+   "iucn": "EN",
+   "sightings": 2,
+   "nameHint": {
+    "en": "Cerro Pando Worm Salamander",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Oedipina cyclocauda",
+   "inat": 27346,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 2,
+   "nameHint": {
+    "en": "Costa Rica Worm Salamander",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Bolitoglossa indio",
+   "inat": 70484,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "threatened",
+   "iucn": "EN",
+   "sightings": 2,
+   "nameHint": {
+    "en": "Rio Indio Mushroomtongue Salamander",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Bolitoglossa sooyorum",
+   "inat": 26974,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "threatened",
+   "iucn": "EN",
+   "sightings": 1,
+   "nameHint": {
+    "en": "Big-footed Mushroomtongue Salamander",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Penelope purpurascens",
+   "inat": 2062,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 4704,
+   "nameHint": {
+    "en": "Köí",
+    "es": "Köí"
+   }
+  },
+  {
+   "scientific": "Eupsittula canicularis",
+   "inat": 367558,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 824,
+   "nameHint": {
+    "en": "Orange-fronted Parakeet",
+    "es": "Perico frente naranja"
+   }
+  },
+  {
+   "scientific": "Arenaria interpres",
+   "inat": 3938,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 593,
+   "nameHint": {
+    "en": "Ruddy Turnstone",
+    "es": "Vuelvepiedras Rojizo"
+   }
+  },
+  {
+   "scientific": "Calidris minutilla",
+   "inat": 3864,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 424,
+   "nameHint": {
+    "en": "Least Sandpiper",
+    "es": "Playero Diminuto"
+   }
+  },
+  {
+   "scientific": "Pluvialis squatarola",
+   "inat": 4892,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 292,
+   "nameHint": {
+    "en": "Black-bellied Plover",
+    "es": "Chorlo Gris"
+   }
+  },
+  {
+   "scientific": "Lanio leucothorax",
+   "inat": 10567,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 255,
+   "nameHint": {
+    "en": "White-throated Shrike-Tanager",
+    "es": "tangara gorgiblanca"
+   }
+  },
+  {
+   "scientific": "Sturnella magna",
+   "inat": 9528,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 231,
+   "nameHint": {
+    "en": "Eastern Meadowlark",
+    "es": "Pradero Tortillaconchile"
+   }
+  },
+  {
+   "scientific": "Tringa melanoleuca",
+   "inat": 3892,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 154,
+   "nameHint": {
+    "en": "Greater Yellowlegs",
+    "es": "Patamarilla mayor"
+   }
+  },
+  {
+   "scientific": "Egretta rufescens",
+   "inat": 4948,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 151,
+   "nameHint": {
+    "en": "Reddish Egret",
+    "es": "Garza Rojiza"
+   }
+  },
+  {
+   "scientific": "Melozone cabanisi",
+   "inat": 558590,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 134,
+   "nameHint": {
+    "en": "Cabanis's Ground-Sparrow",
+    "es": "Pinzón Cafetalero"
+   }
+  },
+  {
+   "scientific": "Bangsia arcaei",
+   "inat": 10387,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 114,
+   "nameHint": {
+    "en": "Blue-and-gold Tanager",
+    "es": "Tangara de Costillas Negras"
+   }
+  },
+  {
+   "scientific": "Thalasseus elegans",
+   "inat": 144542,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 113,
+   "nameHint": {
+    "en": "Elegant Tern",
+    "es": "Charrán elegante"
+   }
+  },
+  {
+   "scientific": "Tringa flavipes",
+   "inat": 3893,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 110,
+   "nameHint": {
+    "en": "Lesser Yellowlegs",
+    "es": "Patamarilla menor"
+   }
+  },
+  {
+   "scientific": "Charadrius vociferus",
+   "inat": 4793,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 81,
+   "nameHint": {
+    "en": "Killdeer",
+    "es": "Chorlo tildío"
+   }
+  },
+  {
+   "scientific": "Dysithamnus striaticeps",
+   "inat": 15916,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 68,
+   "nameHint": {
+    "en": "Streak-crowned Antvireo",
+    "es": "Batarito Pechirrayado"
+   }
+  },
+  {
+   "scientific": "Limnodromus griseus",
+   "inat": 3869,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 65,
+   "nameHint": {
+    "en": "Short-billed Dowitcher",
+    "es": "Costurero pico corto"
+   }
+  },
+  {
+   "scientific": "Calidris pusilla",
+   "inat": 3862,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 64,
+   "nameHint": {
+    "en": "Semipalmated Sandpiper",
+    "es": "Playero semipalmeado"
+   }
+  },
+  {
+   "scientific": "Aphanotriccus capitalis",
+   "inat": 17325,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 43,
+   "nameHint": {
+    "en": "Tawny-chested Flycatcher",
+    "es": "Mosquerito Pechileonado"
+   }
+  },
+  {
+   "scientific": "Limosa fedoa",
+   "inat": 3954,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 33,
+   "nameHint": {
+    "en": "Marbled Godwit",
+    "es": "Picopando canelo"
+   }
+  },
+  {
+   "scientific": "Microcerculus philomela",
+   "inat": 7636,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 32,
+   "nameHint": {
+    "en": "Nightingale Wren",
+    "es": "Saltapared Ruiseñor"
+   }
+  },
+  {
+   "scientific": "Calidris himantopus",
+   "inat": 3850,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 28,
+   "nameHint": {
+    "en": "Stilt Sandpiper",
+    "es": "Playero zancón"
+   }
+  },
+  {
+   "scientific": "Cypseloides niger",
+   "inat": 6667,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 28,
+   "nameHint": {
+    "en": "Black Swift",
+    "es": "Vencejo Negro"
+   }
+  },
+  {
+   "scientific": "Patagioenas leucocephala",
+   "inat": 3093,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 26,
+   "nameHint": {
+    "en": "White-crowned Pigeon",
+    "es": "Paloma corona blanca"
+   }
+  },
+  {
+   "scientific": "Crypturellus boucardi",
+   "inat": 20567,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 16,
+   "nameHint": {
+    "en": "Yerre",
+    "es": "Yerre"
+   }
+  },
+  {
+   "scientific": "Antrostomus carolinensis",
+   "inat": 199833,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 16,
+   "nameHint": {
+    "en": "Chuck-will's-widow",
+    "es": "Tapacaminos de Carolina"
+   }
+  },
+  {
+   "scientific": "Larosterna inca",
+   "inat": 4551,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 14,
+   "nameHint": {
+    "en": "Inca Tern",
+    "es": "Gaviotín monja"
+   }
+  },
+  {
+   "scientific": "Setophaga striata",
+   "inat": 145240,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 13,
+   "nameHint": {
+    "en": "Blackpoll Warbler",
+    "es": "Chipe Cabeza Negra"
+   }
+  },
+  {
+   "scientific": "Limnodromus scolopaceus",
+   "inat": 3873,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 12,
+   "nameHint": {
+    "en": "Long-billed Dowitcher",
+    "es": "Costurero pico largo"
+   }
+  },
+  {
+   "scientific": "Larus heermanni",
+   "inat": 4353,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 12,
+   "nameHint": {
+    "en": "Heermann's Gull",
+    "es": "Gaviota Plomiza"
+   }
+  },
+  {
+   "scientific": "Odontophorus melanotis",
+   "inat": 1372,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 9,
+   "nameHint": {
+    "en": "Black-eared Wood-Quail",
+    "es": "Corcovado Orejinegro"
+   }
+  },
+  {
+   "scientific": "Calidris subruficollis",
+   "inat": 339596,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 9,
+   "nameHint": {
+    "en": "Buff-breasted Sandpiper",
+    "es": "Playero Ocre"
+   }
+  },
+  {
+   "scientific": "Clibanornis rubiginosus",
+   "inat": 367618,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 9,
+   "nameHint": {
+    "en": "Ruddy Foliage-gleaner",
+    "es": "Musguero Castaño"
+   }
+  },
+  {
+   "scientific": "Ardenna grisea",
+   "inat": 502899,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 9,
+   "nameHint": {
+    "en": "Sooty Shearwater",
+    "es": "Pardela gris"
+   }
+  },
+  {
+   "scientific": "Calidris canutus",
+   "inat": 3845,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 8,
+   "nameHint": {
+    "en": "Red Knot",
+    "es": "Playero Rojo"
+   }
+  },
+  {
+   "scientific": "Chaetura pelagica",
+   "inat": 6571,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 8,
+   "nameHint": {
+    "en": "Chimney Swift",
+    "es": "Vencejo de Chimenea"
+   }
+  },
+  {
+   "scientific": "Calidris fuscicollis",
+   "inat": 3866,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 7,
+   "nameHint": {
+    "en": "White-rumped Sandpiper",
+    "es": "Playero rabadilla blanca"
+   }
+  },
+  {
+   "scientific": "Rhynchortyx cinctus",
+   "inat": 1386,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 6,
+   "nameHint": {
+    "en": "Tawny-faced Quail",
+    "es": "Colín Carirrufo"
+   }
+  },
+  {
+   "scientific": "Pseudobulweria rostrata",
+   "inat": 73303,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 6,
+   "nameHint": {
+    "en": "Tahiti Petrel",
+    "es": "Petrel de Isla Tahití"
+   }
+  },
+  {
+   "scientific": "Accipiter poliogaster",
+   "inat": 5146,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 5,
+   "nameHint": {
+    "en": "Gray-bellied Hawk",
+    "es": "Esparvero grande"
+   }
+  },
+  {
+   "scientific": "Dolichonyx oryzivorus",
+   "inat": 10487,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 5,
+   "nameHint": {
+    "en": "Bobolink",
+    "es": "Tordo arrocero"
+   }
+  },
+  {
+   "scientific": "Limosa haemastica",
+   "inat": 3950,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 4,
+   "nameHint": {
+    "en": "Hudsonian Godwit",
+    "es": "Picopando del Este"
+   }
+  },
+  {
+   "scientific": "Procellaria conspicillata",
+   "inat": 73281,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 4,
+   "nameHint": {
+    "en": "Spectacled Petrel",
+    "es": "Petrel de anteojos"
+   }
+  },
+  {
+   "scientific": "Antrostomus vociferus",
+   "inat": 199837,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 4,
+   "nameHint": {
+    "en": "Eastern Whip-poor-will",
+    "es": "Tapacaminos Cuerporruín Norteño"
+   }
+  },
+  {
+   "scientific": "Charadrius melodus",
+   "inat": 4798,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 3,
+   "nameHint": {
+    "en": "Piping Plover",
+    "es": "Chorlo chiflador"
+   }
+  },
+  {
+   "scientific": "Hydrobates markhami",
+   "inat": 1289612,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 2,
+   "nameHint": {
+    "en": "Markham's Storm-Petrel",
+    "es": "Golondrina de mar negra"
+   }
+  },
+  {
+   "scientific": "Hydrobates leucorhous",
+   "inat": 1289622,
+   "group": "bird",
+   "kind": "bird",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 2,
+   "nameHint": {
+    "en": "Leach's Storm-Petrel",
+    "es": "Paíño de Leach"
+   }
+  },
+  {
+   "scientific": "Siderastrea siderea",
+   "inat": 112557,
+   "group": "sea",
+   "kind": "coral",
+   "why": "threatened",
+   "iucn": "CR",
+   "sightings": 41,
+   "nameHint": {
+    "en": "Massive Starlet Coral",
+    "es": "Coral estrella masiva"
+   }
+  },
+  {
+   "scientific": "Millepora complanata",
+   "inat": 105880,
+   "group": "sea",
+   "kind": "coral",
+   "why": "threatened",
+   "iucn": "CR",
+   "sightings": 31,
+   "nameHint": {
+    "en": "Blade Fire Coral",
+    "es": "Coral hoja de fuego"
+   }
+  },
+  {
+   "scientific": "Pseudodiploria strigosa",
+   "inat": 504639,
+   "group": "sea",
+   "kind": "coral",
+   "why": "threatened",
+   "iucn": "CR",
+   "sightings": 26,
+   "nameHint": {
+    "en": "Symmetrical Brain Coral",
+    "es": "Coral cerebro"
+   }
+  },
+  {
+   "scientific": "Pseudodiploria clivosa",
+   "inat": 504640,
+   "group": "sea",
+   "kind": "coral",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 25,
+   "nameHint": {
+    "en": "Knobby brain coral",
+    "es": "Coral cerebro nudoso"
+   }
+  },
+  {
+   "scientific": "Pavona gigantea",
+   "inat": 108980,
+   "group": "sea",
+   "kind": "coral",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 14,
+   "nameHint": {
+    "en": null,
+    "es": "Coral Gigante"
+   }
+  },
+  {
+   "scientific": "Agaricia tenuifolia",
+   "inat": 93528,
+   "group": "sea",
+   "kind": "coral",
+   "why": "threatened",
+   "iucn": "CR",
+   "sightings": 11,
+   "nameHint": {
+    "en": "Thin Leaf Lettuce Coral",
+    "es": "Coral lechuga delgada"
+   }
+  },
+  {
+   "scientific": "Orbicella faveolata",
+   "inat": 503516,
+   "group": "sea",
+   "kind": "coral",
+   "why": "threatened",
+   "iucn": "EN",
+   "sightings": 6,
+   "nameHint": {
+    "en": "Mountainous Star Coral",
+    "es": "Coral estrella montaña"
+   }
+  },
+  {
+   "scientific": "Colpophyllia natans",
+   "inat": 98317,
+   "group": "sea",
+   "kind": "coral",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 5,
+   "nameHint": {
+    "en": "Boulder Brain Coral",
+    "es": "Coral cerebro de valles amplios"
+   }
+  },
+  {
+   "scientific": "Pavona chiriquiensis",
+   "inat": 108972,
+   "group": "sea",
+   "kind": "coral",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 4,
+   "nameHint": {
+    "en": null,
+    "es": null
+   }
+  },
+  {
+   "scientific": "Agaricia agaricites",
+   "inat": 93523,
+   "group": "sea",
+   "kind": "coral",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 3,
+   "nameHint": {
+    "en": "Lettuce Coral",
+    "es": "Coral lechuga"
+   }
+  },
+  {
+   "scientific": "Dichocoenia stokesii",
+   "inat": 99273,
+   "group": "sea",
+   "kind": "coral",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 2,
+   "nameHint": {
+    "en": "Elliptical Star Coral",
+    "es": "Coral piña"
+   }
+  },
+  {
+   "scientific": "Pavona duerdeni",
+   "inat": 108977,
+   "group": "sea",
+   "kind": "coral",
+   "why": "threatened",
+   "iucn": "EN",
+   "sightings": 2,
+   "nameHint": {
+    "en": "Porkchop Coral",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Brachyrhaphis rhabdophora",
+   "inat": 448013,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 85,
+   "nameHint": {
+    "en": "Needle Toothcarp",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Halichoeres discolor",
+   "inat": 102043,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 80,
+   "nameHint": {
+    "en": "Cocos Wrasse",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Amatitlania sajica",
+   "inat": 623712,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 47,
+   "nameHint": {
+    "en": "T-bar Cichlid",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Cribroheros diquis",
+   "inat": 569453,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 35,
+   "nameHint": {
+    "en": "Diquis Cichlid",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Halichoeres salmofasciatus",
+   "inat": 102079,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 29,
+   "nameHint": {
+    "en": "Red-striped Wrasse",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Brachyrhaphis terrabensis",
+   "inat": 528625,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 26,
+   "nameHint": {
+    "en": "Térraba Toothcarp",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Brachyrhaphis holdridgei",
+   "inat": 544946,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 26,
+   "nameHint": {
+    "en": "Holdridges Toothcarp",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Axoclinus cocoensis",
+   "inat": 95003,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 25,
+   "nameHint": {
+    "en": "Cocos Triplefin",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Mycteroperca olfax",
+   "inat": 106309,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "EN",
+   "sightings": 19,
+   "nameHint": {
+    "en": "Sailfin Grouper",
+    "es": "Cherna"
+   }
+  },
+  {
+   "scientific": "Xenophallus umbratilis",
+   "inat": 341943,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 18,
+   "nameHint": {
+    "en": "Golden Teddy",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Poeciliopsis retropinna",
+   "inat": 574939,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 16,
+   "nameHint": {
+    "en": "Buroca Toothcarp",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Astyanax bransfordii",
+   "inat": 871074,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 16,
+   "nameHint": {
+    "en": "Elongate Astyanax",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Lebiasina boruca",
+   "inat": 1315210,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 16,
+   "nameHint": {
+    "en": "Candela",
+    "es": "Candela"
+   }
+  },
+  {
+   "scientific": "Amatitlania myrnae",
+   "inat": 623710,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "EN",
+   "sightings": 13,
+   "nameHint": {
+    "en": "Topaz Cichlid",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Halichoeres adustus",
+   "inat": 102023,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 12,
+   "nameHint": {
+    "en": "Black Wrasse",
+    "es": "Señorita negra"
+   }
+  },
+  {
+   "scientific": "Mccoskerichthys sandae",
+   "inat": 105371,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 12,
+   "nameHint": {
+    "en": "Tufted Blenny",
+    "es": "blenny copetudo"
+   }
+  },
+  {
+   "scientific": "Megalops atlanticus",
+   "inat": 51402,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 10,
+   "nameHint": {
+    "en": "Atlantic Tarpon",
+    "es": "Sábalo"
+   }
+  },
+  {
+   "scientific": "Brachyrhaphis roseni",
+   "inat": 464028,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 10,
+   "nameHint": {
+    "en": "Cardinal Toothcarp",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Hiatirhaphis parismina",
+   "inat": 1316866,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 9,
+   "nameHint": {
+    "en": "Parasimina Bishop",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Poeciliopsis paucimaculata",
+   "inat": 619547,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "EN",
+   "sightings": 8,
+   "nameHint": {
+    "en": "Few-spotted Toothcarp",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Anguilla rostrata",
+   "inat": 49219,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "EN",
+   "sightings": 6,
+   "nameHint": {
+    "en": "American Eel",
+    "es": "Anguila americana"
+   }
+  },
+  {
+   "scientific": "Lutjanus synagris",
+   "inat": 131530,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 5,
+   "nameHint": {
+    "en": "Lane Snapper",
+    "es": "Rubia"
+   }
+  },
+  {
+   "scientific": "Atherinella hubbsi",
+   "inat": 341944,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 5,
+   "nameHint": {
+    "en": null,
+    "es": "Plateadito centroamericano"
+   }
+  },
+  {
+   "scientific": "Cribroheros bussingi",
+   "inat": 569450,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "EN",
+   "sightings": 5,
+   "nameHint": {
+    "en": "Bussing's Cichlid",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Hyphessobrycon savagei",
+   "inat": 610722,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 5,
+   "nameHint": {
+    "en": "Savage Tetra",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Amphilophus lyonsi",
+   "inat": 611187,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "EN",
+   "sightings": 5,
+   "nameHint": {
+    "en": "Lyon's Cichlid",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Hyporthodus acanthistius",
+   "inat": 103154,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 4,
+   "nameHint": {
+    "en": "Rooster Hind",
+    "es": "baqueta"
+   }
+  },
+  {
+   "scientific": "Amatitlania kanna",
+   "inat": 450422,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "EN",
+   "sightings": 4,
+   "nameHint": {
+    "en": "Panama Convict Cichlid",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Roeboides ilseae",
+   "inat": 611023,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 4,
+   "nameHint": {
+    "en": "Ilse's Tetra",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Cynodonichthys fuscolineatus",
+   "inat": 619991,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "EN",
+   "sightings": 4,
+   "nameHint": {
+    "en": "Arenal Rivulus",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Cribroheros rhytisma",
+   "inat": 569454,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "EN",
+   "sightings": 3,
+   "nameHint": {
+    "en": "Pearl Cichlid",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Cynodonichthys siegfriedi",
+   "inat": 620004,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "EN",
+   "sightings": 3,
+   "nameHint": {
+    "en": null,
+    "es": null
+   }
+  },
+  {
+   "scientific": "Eretmobrycon terrabensis",
+   "inat": 1316368,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 3,
+   "nameHint": {
+    "en": "Creek Tetra",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Hypsoblennius striatus",
+   "inat": 103218,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 2,
+   "nameHint": {
+    "en": null,
+    "es": null
+   }
+  },
+  {
+   "scientific": "Pterobrycon myrnae",
+   "inat": 611005,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "EN",
+   "sightings": 2,
+   "nameHint": {
+    "en": "Semaphore Tetra",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Dorosoma chavesi",
+   "inat": 611783,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 2,
+   "nameHint": {
+    "en": "Nicaragua Gizzard Shad",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Cynodonichthys rubripunctatus",
+   "inat": 620003,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "EN",
+   "sightings": 2,
+   "nameHint": {
+    "en": "Red-Dotted Rivulus",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Cynodonichthys uroflammeus",
+   "inat": 620007,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "EN",
+   "sightings": 2,
+   "nameHint": {
+    "en": "Flame Rivulus",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Sicydium adelum",
+   "inat": 450425,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "EN",
+   "sightings": 1,
+   "nameHint": {
+    "en": null,
+    "es": null
+   }
+  },
+  {
+   "scientific": "Phallichthys quadripunctatus",
+   "inat": 574988,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "EN",
+   "sightings": 1,
+   "nameHint": {
+    "en": "Four Spotted Merry Widow",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Pseudocheirodon terrabae",
+   "inat": 611002,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 1,
+   "nameHint": {
+    "en": "Térraba Tetra",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Poeciliopsis santaelena",
+   "inat": 619548,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 1,
+   "nameHint": {
+    "en": "Olomina de Santa Elena",
+    "es": "Olomina de Santa Elena"
+   }
+  },
+  {
+   "scientific": "Astyanax anai",
+   "inat": 1314285,
+   "group": "sea",
+   "kind": "fish",
+   "why": "threatened",
+   "iucn": "EN",
+   "sightings": 1,
+   "nameHint": {
+    "en": "Sixaola River Astyanax",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Arctocephalus galapagoensis",
+   "inat": 41747,
+   "group": "mammal",
+   "kind": "mammal",
+   "why": "threatened",
+   "iucn": "EN",
+   "sightings": 5,
+   "nameHint": {
+    "en": "Galápagos Fur Seal",
+    "es": "Lobo fino de las Galápagos"
+   }
+  },
+  {
+   "scientific": "Chelydra acutirostris",
+   "inat": 97346,
+   "group": "reptile",
+   "kind": "reptile",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 288,
+   "nameHint": {
+    "en": "South American Snapping Turtle",
+    "es": "tortuga lagarto de sudamérica"
+   }
+  },
+  {
+   "scientific": "Dipsas tenuissima",
+   "inat": 99390,
+   "group": "reptile",
+   "kind": "reptile",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 69,
+   "nameHint": {
+    "en": "Taylor's Snail-eater",
+    "es": "caracolera coral de taylor"
+   }
+  },
+  {
+   "scientific": "Geophis talamancae",
+   "inat": 30016,
+   "group": "reptile",
+   "kind": "reptile",
+   "why": "threatened",
+   "iucn": "EN",
+   "sightings": 27,
+   "nameHint": {
+    "en": "Black-tailed Worm Snake",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Ninia celata",
+   "inat": 29297,
+   "group": "reptile",
+   "kind": "reptile",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 11,
+   "nameHint": {
+    "en": "Costa Rican Coffee Snake",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Sibon lamari",
+   "inat": 112533,
+   "group": "reptile",
+   "kind": "reptile",
+   "why": "threatened",
+   "iucn": "EN",
+   "sightings": 8,
+   "nameHint": {
+    "en": "Red-eyed Snaileater",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Anolis monteverde",
+   "inat": 94167,
+   "group": "reptile",
+   "kind": "reptile",
+   "why": "threatened",
+   "iucn": "CR",
+   "sightings": 7,
+   "nameHint": {
+    "en": "Puntarenas Anole",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Anolis tenorioensis",
+   "inat": 145910,
+   "group": "reptile",
+   "kind": "reptile",
+   "why": "threatened",
+   "iucn": "CR",
+   "sightings": 1,
+   "nameHint": {
+    "en": null,
+    "es": null
+   }
+  },
+  {
+   "scientific": "Hypanus longus",
+   "inat": 623852,
+   "group": "sea",
+   "kind": "shark-ray",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 129,
+   "nameHint": {
+    "en": "Longtail Stingray",
+    "es": "raya látigo"
+   }
+  },
+  {
+   "scientific": "Aetobatus laticeps",
+   "inat": 1303461,
+   "group": "sea",
+   "kind": "shark-ray",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 120,
+   "nameHint": {
+    "en": "Pacific Eagle Ray",
+    "es": "Raya Águila Oriental"
+   }
+  },
+  {
+   "scientific": "Styracura schmardae",
+   "inat": 883882,
+   "group": "sea",
+   "kind": "shark-ray",
+   "why": "threatened",
+   "iucn": "EN",
+   "sightings": 43,
+   "nameHint": {
+    "en": "Caribbean Whiptail Stingray",
+    "es": "Levisa"
+   }
+  },
+  {
+   "scientific": "Rhinoptera steindachneri",
+   "inat": 56769,
+   "group": "sea",
+   "kind": "shark-ray",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 19,
+   "nameHint": {
+    "en": "Golden Cownose Ray",
+    "es": "Raya tecolote"
+   }
+  },
+  {
+   "scientific": "Ginglymostoma cirratum",
+   "inat": 49964,
+   "group": "sea",
+   "kind": "shark-ray",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 16,
+   "nameHint": {
+    "en": "Nurse Shark",
+    "es": "Tiburón gata"
+   }
+  },
+  {
+   "scientific": "Pseudobatos prahli",
+   "inat": 607509,
+   "group": "sea",
+   "kind": "shark-ray",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 13,
+   "nameHint": {
+    "en": "Gorgona Guitarfish",
+    "es": "Guitarra de Prahl"
+   }
+  },
+  {
+   "scientific": "Carcharhinus albimarginatus",
+   "inat": 52315,
+   "group": "sea",
+   "kind": "shark-ray",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 7,
+   "nameHint": {
+    "en": "Silvertip Shark",
+    "es": "tiburón puntas blancas"
+   }
+  },
+  {
+   "scientific": "Hypanus guttatus",
+   "inat": 623851,
+   "group": "sea",
+   "kind": "shark-ray",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 7,
+   "nameHint": {
+    "en": "Longnose Stingray",
+    "es": "Raya látigo del Golfo"
+   }
+  },
+  {
+   "scientific": "Aetobatus ocellatus",
+   "inat": 121738,
+   "group": "sea",
+   "kind": "shark-ray",
+   "why": "threatened",
+   "iucn": "EN",
+   "sightings": 6,
+   "nameHint": {
+    "en": "White-spotted Eagle Ray",
+    "es": "Raya águila ocelada"
+   }
+  },
+  {
+   "scientific": "Carcharhinus limbatus",
+   "inat": 55529,
+   "group": "sea",
+   "kind": "shark-ray",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 5,
+   "nameHint": {
+    "en": "Common Blacktip Shark",
+    "es": "Tiburón puntas negras"
+   }
+  },
+  {
+   "scientific": "Narcine entemedor",
+   "inat": 106606,
+   "group": "sea",
+   "kind": "shark-ray",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 5,
+   "nameHint": {
+    "en": "Giant Electric Ray",
+    "es": "raya eléctrica gigante"
+   }
+  },
+  {
+   "scientific": "Gymnura crebripunctata",
+   "inat": 188802,
+   "group": "sea",
+   "kind": "shark-ray",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 4,
+   "nameHint": {
+    "en": "Mazatlan Butterfly Ray",
+    "es": "raya mariposa picuda"
+   }
+  },
+  {
+   "scientific": "Mobula thurstoni",
+   "inat": 105927,
+   "group": "sea",
+   "kind": "shark-ray",
+   "why": "threatened",
+   "iucn": "CR",
+   "sightings": 3,
+   "nameHint": {
+    "en": "Bentfin Devil Ray",
+    "es": "manta doblada"
+   }
+  },
+  {
+   "scientific": "Zapteryx xyster",
+   "inat": 115235,
+   "group": "sea",
+   "kind": "shark-ray",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 3,
+   "nameHint": {
+    "en": "Southern Banded Guitarfish",
+    "es": "Guitarra bruja"
+   }
+  },
+  {
+   "scientific": "Pseudobatos glaucostigma",
+   "inat": 1303438,
+   "group": "sea",
+   "kind": "shark-ray",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 3,
+   "nameHint": {
+    "en": "Speckled Guitarfish",
+    "es": "guitarra punteada"
+   }
+  },
+  {
+   "scientific": "Urotrygon asterias",
+   "inat": 1578038,
+   "group": "sea",
+   "kind": "shark-ray",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 3,
+   "nameHint": {
+    "en": "Starry Round Ray",
+    "es": "Raya redonda estrellada"
+   }
+  },
+  {
+   "scientific": "Mobula tarapacana",
+   "inat": 105926,
+   "group": "sea",
+   "kind": "shark-ray",
+   "why": "threatened",
+   "iucn": "CR",
+   "sightings": 2,
+   "nameHint": {
+    "en": "Sicklefin Devil Ray",
+    "es": "manta cornuda"
+   }
+  },
+  {
+   "scientific": "Urotrygon cimar",
+   "inat": 568279,
+   "group": "sea",
+   "kind": "shark-ray",
+   "why": "threatened",
+   "iucn": "NT",
+   "sightings": 2,
+   "nameHint": {
+    "en": "Denticled Roundray",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Pseudobatos leucorhynchus",
+   "inat": 607506,
+   "group": "sea",
+   "kind": "shark-ray",
+   "why": "threatened",
+   "iucn": "VU",
+   "sightings": 2,
+   "nameHint": {
+    "en": "Whitesnout Guitarfish",
+    "es": "guitarra trompa blanca"
+   }
+  },
+  {
+   "scientific": "Procyon lotor",
+   "inat": 41663,
+   "group": "mammal",
+   "kind": "mammal",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 2970,
+   "nameHint": {
+    "en": "Common Raccoon",
+    "es": "Mapache"
+   }
+  },
+  {
+   "scientific": "Rhynchonycteris naso",
+   "inat": 41396,
+   "group": "mammal",
+   "kind": "mammal",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 1938,
+   "nameHint": {
+    "en": "Proboscis Bat",
+    "es": "Murciélago narigón"
+   }
+  },
+  {
+   "scientific": "Sciurus granatensis",
+   "inat": 46010,
+   "group": "mammal",
+   "kind": "mammal",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 1341,
+   "nameHint": {
+    "en": "Red-tailed Squirrel",
+    "es": "Ardilla de cola roja"
+   }
+  },
+  {
+   "scientific": "Didelphis marsupialis",
+   "inat": 42649,
+   "group": "mammal",
+   "kind": "mammal",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 717,
+   "nameHint": {
+    "en": "Zorro Pelón",
+    "es": "Zorro Pelón"
+   }
+  },
+  {
+   "scientific": "Caluromys derbianus",
+   "inat": 42550,
+   "group": "mammal",
+   "kind": "mammal",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 383,
+   "nameHint": {
+    "en": "Zorro de balsa",
+    "es": "Zorro de balsa"
+   }
+  },
+  {
+   "scientific": "Saccopteryx bilineata",
+   "inat": 41337,
+   "group": "mammal",
+   "kind": "mammal",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 317,
+   "nameHint": {
+    "en": "Greater Sac-winged Bat",
+    "es": "Murciélago rayado mayor"
+   }
+  },
+  {
+   "scientific": "Canis latrans",
+   "inat": 42051,
+   "group": "mammal",
+   "kind": "mammal",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 301,
+   "nameHint": {
+    "en": "Coyote",
+    "es": "Coyote"
+   }
+  },
+  {
+   "scientific": "Diclidurus albus",
+   "inat": 41365,
+   "group": "mammal",
+   "kind": "mammal",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 297,
+   "nameHint": {
+    "en": "Northern Ghost Bat",
+    "es": "Murciélago blanco norteño"
+   }
+  },
+  {
+   "scientific": "Urocyon cinereoargenteus",
+   "inat": 42076,
+   "group": "mammal",
+   "kind": "mammal",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 251,
+   "nameHint": {
+    "en": "Gray Fox",
+    "es": "Zorra gris"
+   }
+  },
+  {
+   "scientific": "Sylvilagus gabbi",
+   "inat": 1353296,
+   "group": "mammal",
+   "kind": "mammal",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 160,
+   "nameHint": {
+    "en": "Central American Tapeti",
+    "es": "Conejo tropical"
+   }
+  },
+  {
+   "scientific": "Conepatus semistriatus",
+   "inat": 925699,
+   "group": "mammal",
+   "kind": "mammal",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 148,
+   "nameHint": {
+    "en": "Striped Hog-nosed Skunk",
+    "es": "Zorrillo de espalda blanca sureño"
+   }
+  },
+  {
+   "scientific": "Uroderma convexum",
+   "inat": 872750,
+   "group": "mammal",
+   "kind": "mammal",
+   "why": "popular",
+   "iucn": "NE",
+   "sightings": 138,
+   "nameHint": {
+    "en": "Pacific Tent-making Bat",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Nyctomys sumichrasti",
+   "inat": 45756,
+   "group": "mammal",
+   "kind": "mammal",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 127,
+   "nameHint": {
+    "en": "Sumichrast's Vesper Rat",
+    "es": "Rata vespertina centroamericana"
+   }
+  },
+  {
+   "scientific": "Bassaricyon gabbii",
+   "inat": 569558,
+   "group": "mammal",
+   "kind": "mammal",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 127,
+   "nameHint": {
+    "en": "Northern Olingo",
+    "es": "Olingo"
+   }
+  },
+  {
+   "scientific": "Thyroptera tricolor",
+   "inat": 40635,
+   "group": "mammal",
+   "kind": "mammal",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 121,
+   "nameHint": {
+    "en": "Spix's Disk-winged Bat",
+    "es": "Murciélago pecho blanco de ventosas"
+   }
+  },
+  {
+   "scientific": "Microsciurus alfari",
+   "inat": 46099,
+   "group": "mammal",
+   "kind": "mammal",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 120,
+   "nameHint": {
+    "en": "Central American Dwarf Squirrel",
+    "es": "ardilla enana"
+   }
+  },
+  {
+   "scientific": "Sylvilagus hondurensis",
+   "inat": 1596250,
+   "group": "mammal",
+   "kind": "mammal",
+   "why": "popular",
+   "iucn": "NE",
+   "sightings": 119,
+   "nameHint": {
+    "en": "Honduran Cottontail",
+    "es": "conejo serrano hondureño"
+   }
+  },
+  {
+   "scientific": "Artibeus jamaicensis",
+   "inat": 41005,
+   "group": "mammal",
+   "kind": "mammal",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 113,
+   "nameHint": {
+    "en": "Jamaican Fruit-eating Bat",
+    "es": "Murciélago frutero"
+   }
+  },
+  {
+   "scientific": "Philander melanurus",
+   "inat": 1490344,
+   "group": "mammal",
+   "kind": "mammal",
+   "why": "popular",
+   "iucn": "NE",
+   "sightings": 113,
+   "nameHint": {
+    "en": "Dark Four-eyed Opossum",
+    "es": "Zarigüeya gris de cola oscura"
+   }
+  },
+  {
+   "scientific": "Artibeus lituratus",
+   "inat": 41006,
+   "group": "mammal",
+   "kind": "mammal",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 107,
+   "nameHint": {
+    "en": "Great Fruit-eating Bat",
+    "es": "Murciélago frugívoro gigante"
+   }
+  },
+  {
+   "scientific": "Desmodus rotundus",
+   "inat": 41168,
+   "group": "mammal",
+   "kind": "mammal",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 95,
+   "nameHint": {
+    "en": "Common Vampire Bat",
+    "es": "Murciélago vampiro"
+   }
+  },
+  {
+   "scientific": "Galictis vittata",
+   "inat": 41825,
+   "group": "mammal",
+   "kind": "mammal",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 76,
+   "nameHint": {
+    "en": "Greater Grison",
+    "es": "Grisón"
+   }
+  },
+  {
+   "scientific": "Mephitis macroura",
+   "inat": 41879,
+   "group": "mammal",
+   "kind": "mammal",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 70,
+   "nameHint": {
+    "en": "Hooded Skunk",
+    "es": "Zorrillo listado sureño"
+   }
+  },
+  {
+   "scientific": "Marmosa mexicana",
+   "inat": 42678,
+   "group": "mammal",
+   "kind": "mammal",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 70,
+   "nameHint": {
+    "en": "Zorricí",
+    "es": "Zorricí"
+   }
+  },
+  {
+   "scientific": "Centronycteris centralis",
+   "inat": 74161,
+   "group": "mammal",
+   "kind": "mammal",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 66,
+   "nameHint": {
+    "en": "Thomas's Shaggy Bat",
+    "es": "Murciélago greñudo de saco"
+   }
+  },
+  {
+   "scientific": "Ramphocelus passerinii",
+   "inat": 793475,
+   "group": "bird",
+   "kind": "bird",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 8623,
+   "nameHint": {
+    "en": "sargento",
+    "es": "sargento"
+   }
+  },
+  {
+   "scientific": "Pitangus sulphuratus",
+   "inat": 16956,
+   "group": "bird",
+   "kind": "bird",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 7439,
+   "nameHint": {
+    "en": "Cristo Fue",
+    "es": "Cristo Fue"
+   }
+  },
+  {
+   "scientific": "Quiscalus mexicanus",
+   "inat": 9607,
+   "group": "bird",
+   "kind": "bird",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 5993,
+   "nameHint": {
+    "en": "Great-tailed Grackle",
+    "es": "Zanate mexicano"
+   }
+  },
+  {
+   "scientific": "Coragyps atratus",
+   "inat": 4765,
+   "group": "bird",
+   "kind": "bird",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 5895,
+   "nameHint": {
+    "en": "Black Vulture",
+    "es": "Zopilote común"
+   }
+  },
+  {
+   "scientific": "Amazilia tzacatl",
+   "inat": 5676,
+   "group": "bird",
+   "kind": "bird",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 5846,
+   "nameHint": {
+    "en": "Amazilia Rabirrufa",
+    "es": "Amazilia Rabirrufa"
+   }
+  },
+  {
+   "scientific": "Thraupis episcopus",
+   "inat": 10295,
+   "group": "bird",
+   "kind": "bird",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 5836,
+   "nameHint": {
+    "en": "Viudita",
+    "es": "Viudita"
+   }
+  },
+  {
+   "scientific": "Momotus lessonii",
+   "inat": 509025,
+   "group": "bird",
+   "kind": "bird",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 5466,
+   "nameHint": {
+    "en": "Bobo",
+    "es": "Bobo"
+   }
+  },
+  {
+   "scientific": "Tyrannus melancholicus",
+   "inat": 16787,
+   "group": "bird",
+   "kind": "bird",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 5287,
+   "nameHint": {
+    "en": "Tropical Kingbird",
+    "es": "Tirano Pirirí"
+   }
+  },
+  {
+   "scientific": "Heliodoxa jacula",
+   "inat": 5914,
+   "group": "bird",
+   "kind": "bird",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 4670,
+   "nameHint": {
+    "en": "Green-crowned Brilliant",
+    "es": "Brillante Coroniverde"
+   }
+  },
+  {
+   "scientific": "Colibri cyanotus",
+   "inat": 508367,
+   "group": "bird",
+   "kind": "bird",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 3495,
+   "nameHint": {
+    "en": "Lesser Violetear",
+    "es": "Colibrí Chico"
+   },
+   "note": "renamed species; IUCN lists it as Least Concern"
+  },
+  {
+   "scientific": "Pteroglossus torquatus",
+   "inat": 18584,
+   "group": "bird",
+   "kind": "bird",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 3421,
+   "nameHint": {
+    "en": "Cusingo",
+    "es": "Cusingo"
+   }
+  },
+  {
+   "scientific": "Egretta caerulea",
+   "inat": 4937,
+   "group": "bird",
+   "kind": "bird",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 3392,
+   "nameHint": {
+    "en": "Little Blue Heron",
+    "es": "Garceta azul"
+   }
+  },
+  {
+   "scientific": "Butorides virescens",
+   "inat": 5020,
+   "group": "bird",
+   "kind": "bird",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 3342,
+   "nameHint": {
+    "en": "Green Heron",
+    "es": "Garcita Verde"
+   }
+  },
+  {
+   "scientific": "Cyanerpes cyaneus",
+   "inat": 10262,
+   "group": "bird",
+   "kind": "bird",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 3338,
+   "nameHint": {
+    "en": "Red-legged Honeycreeper",
+    "es": "Mielero Patas Rojas"
+   }
+  },
+  {
+   "scientific": "Zonotrichia capensis",
+   "inat": 9183,
+   "group": "bird",
+   "kind": "bird",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 3289,
+   "nameHint": {
+    "en": "Come Maíz",
+    "es": "Come Maíz"
+   }
+  },
+  {
+   "scientific": "Cyanocorax formosus",
+   "inat": 1584283,
+   "group": "bird",
+   "kind": "bird",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 3280,
+   "nameHint": {
+    "en": "Urraca",
+    "es": "Urraca"
+   }
+  },
+  {
+   "scientific": "Piranga rubra",
+   "inat": 9915,
+   "group": "bird",
+   "kind": "bird",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 3183,
+   "nameHint": {
+    "en": "Summer Tanager",
+    "es": "Piranga roja"
+   }
+  },
+  {
+   "scientific": "Buteogallus anthracinus",
+   "inat": 5233,
+   "group": "bird",
+   "kind": "bird",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 3150,
+   "nameHint": {
+    "en": "Gavilán cangrejero",
+    "es": "Gavilán cangrejero"
+   }
+  },
+  {
+   "scientific": "Jacana spinosa",
+   "inat": 4578,
+   "group": "bird",
+   "kind": "bird",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 3145,
+   "nameHint": {
+    "en": "Northern Jacana",
+    "es": "Jacana norteña"
+   }
+  },
+  {
+   "scientific": "Daptrius chimachima",
+   "inat": 1432779,
+   "group": "bird",
+   "kind": "bird",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 3123,
+   "nameHint": {
+    "en": "Yellow-headed Caracara",
+    "es": "Chimachimá"
+   },
+   "note": "renamed species; IUCN lists it as Least Concern"
+  },
+  {
+   "scientific": "Ortalis cinereiceps",
+   "inat": 2087,
+   "group": "bird",
+   "kind": "bird",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 3105,
+   "nameHint": {
+    "en": "Chachalaca Cabecigrís",
+    "es": "Chachalaca Cabecigrís"
+   }
+  },
+  {
+   "scientific": "Thraupis palmarum",
+   "inat": 10297,
+   "group": "bird",
+   "kind": "bird",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 3093,
+   "nameHint": {
+    "en": "Palm Tanager",
+    "es": "Tángara palmera"
+   }
+  },
+  {
+   "scientific": "Campylopterus hemileucurus",
+   "inat": 5987,
+   "group": "bird",
+   "kind": "bird",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 3083,
+   "nameHint": {
+    "en": "Ala de Sable Violáceo",
+    "es": "Ala de Sable Violáceo"
+   }
+  },
+  {
+   "scientific": "Actitis macularius",
+   "inat": 72458,
+   "group": "bird",
+   "kind": "bird",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 3068,
+   "nameHint": {
+    "en": "Pirrisa",
+    "es": "Pirrisa"
+   }
+  },
+  {
+   "scientific": "Melanerpes hoffmannii",
+   "inat": 18179,
+   "group": "bird",
+   "kind": "bird",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 3019,
+   "nameHint": {
+    "en": "Cosorró",
+    "es": "Cosorró"
+   }
+  },
+  {
+   "scientific": "Anolis limifrons",
+   "inat": 94163,
+   "group": "reptile",
+   "kind": "reptile",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 4979,
+   "nameHint": {
+    "en": "Border Anole",
+    "es": "abaniquillo centroamericano"
+   }
+  },
+  {
+   "scientific": "Anolis polylepis",
+   "inat": 116453,
+   "group": "reptile",
+   "kind": "reptile",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 2725,
+   "nameHint": {
+    "en": "Many-scaled Anole",
+    "es": "Anolis brincador"
+   }
+  },
+  {
+   "scientific": "Anolis capito",
+   "inat": 116402,
+   "group": "reptile",
+   "kind": "reptile",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 1243,
+   "nameHint": {
+    "en": "Pug-nosed Anole",
+    "es": "anolis jaspeado"
+   }
+  },
+  {
+   "scientific": "Holcosus leptophrys",
+   "inat": 318691,
+   "group": "reptile",
+   "kind": "reptile",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 1065,
+   "nameHint": {
+    "en": "Delicate Ameiva",
+    "es": "Ameiva Delicate"
+   }
+  },
+  {
+   "scientific": "Phrynonax poecilonotus",
+   "inat": 540088,
+   "group": "reptile",
+   "kind": "reptile",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 980,
+   "nameHint": {
+    "en": "Mica pajarera",
+    "es": "Mica pajarera"
+   }
+  },
+  {
+   "scientific": "Anolis oxylophus",
+   "inat": 94172,
+   "group": "reptile",
+   "kind": "reptile",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 898,
+   "nameHint": {
+    "en": "Stream Anole",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Lepidophyma flavimaculatum",
+   "inat": 39497,
+   "group": "reptile",
+   "kind": "reptile",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 811,
+   "nameHint": {
+    "en": "Yellow-spotted Night Lizard",
+    "es": "lagartija nocturna de puntos amarillos"
+   }
+  },
+  {
+   "scientific": "Anolis cupreus",
+   "inat": 36387,
+   "group": "reptile",
+   "kind": "reptile",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 761,
+   "nameHint": {
+    "en": "Copper Anole",
+    "es": "Abaniquillo Centroamericano de Bosque Seco"
+   }
+  },
+  {
+   "scientific": "Sceloporus olloporus",
+   "inat": 318047,
+   "group": "reptile",
+   "kind": "reptile",
+   "why": "popular",
+   "iucn": "NE",
+   "sightings": 745,
+   "nameHint": {
+    "en": "Southern Rose-bellied Lizard",
+    "es": "lagartija espinosa de panza rosa"
+   }
+  },
+  {
+   "scientific": "Leptodeira rhombifera",
+   "inat": 539880,
+   "group": "reptile",
+   "kind": "reptile",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 630,
+   "nameHint": {
+    "en": "Rhombic Cat-eyed Snake",
+    "es": "Culebra ojos de gato"
+   }
+  },
+  {
+   "scientific": "Anolis lemurinus",
+   "inat": 116430,
+   "group": "reptile",
+   "kind": "reptile",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 524,
+   "nameHint": {
+    "en": "Ghost Anole",
+    "es": "Anolis fantasma"
+   }
+  },
+  {
+   "scientific": "Corallus annulatus",
+   "inat": 32088,
+   "group": "reptile",
+   "kind": "reptile",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 504,
+   "nameHint": {
+    "en": "Ringed Tree Boa",
+    "es": "boa arborícola anillada"
+   }
+  },
+  {
+   "scientific": "Ninia sebae",
+   "inat": 29285,
+   "group": "reptile",
+   "kind": "reptile",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 491,
+   "nameHint": {
+    "en": "Red Coffee Snake",
+    "es": "Culebra de cafetal espalda roja"
+   }
+  },
+  {
+   "scientific": "Ninia maculata",
+   "inat": 29291,
+   "group": "reptile",
+   "kind": "reptile",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 486,
+   "nameHint": {
+    "en": "Spotted Coffee Snake",
+    "es": "culebra manchada de café"
+   }
+  },
+  {
+   "scientific": "Scincella cherriei",
+   "inat": 146423,
+   "group": "reptile",
+   "kind": "reptile",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 477,
+   "nameHint": {
+    "en": "Brown Forest Skink",
+    "es": "Eslizón pardo"
+   }
+  },
+  {
+   "scientific": "Trimorphodon quadruplex",
+   "inat": 28273,
+   "group": "reptile",
+   "kind": "reptile",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 410,
+   "nameHint": {
+    "en": "Central American Lyresnake",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Micrurus mosquitensis",
+   "inat": 30537,
+   "group": "reptile",
+   "kind": "reptile",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 390,
+   "nameHint": {
+    "en": "Coral Costarricense",
+    "es": "Coral Costarricense"
+   }
+  },
+  {
+   "scientific": "Corallus ruschenbergerii",
+   "inat": 32085,
+   "group": "reptile",
+   "kind": "reptile",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 379,
+   "nameHint": {
+    "en": "Dormilona",
+    "es": "Boa de Árbol Común"
+   }
+  },
+  {
+   "scientific": "Rhadinaea decorata",
+   "inat": 111617,
+   "group": "reptile",
+   "kind": "reptile",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 358,
+   "nameHint": {
+    "en": "Adorned Graceful Brown Snake",
+    "es": "culebra café adornada"
+   }
+  },
+  {
+   "scientific": "Holcosus undulatus",
+   "inat": 318696,
+   "group": "reptile",
+   "kind": "reptile",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 356,
+   "nameHint": {
+    "en": "Rainbow Ameiva",
+    "es": "Lagartija arcoiris"
+   }
+  },
+  {
+   "scientific": "Aspidoscelis deppii",
+   "inat": 318068,
+   "group": "reptile",
+   "kind": "reptile",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 355,
+   "nameHint": {
+    "en": "Chisbala rayada",
+    "es": "Chisbala rayada"
+   }
+  },
+  {
+   "scientific": "Mastigodryas melanolomus",
+   "inat": 29404,
+   "group": "reptile",
+   "kind": "reptile",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 347,
+   "nameHint": {
+    "en": "Salmon-bellied Racer",
+    "es": "Culebra lagartijera común"
+   }
+  },
+  {
+   "scientific": "Imantodes inornatus",
+   "inat": 29879,
+   "group": "reptile",
+   "kind": "reptile",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 344,
+   "nameHint": {
+    "en": "Yellow Blunt-headed Tree Snake",
+    "es": "Bejuquillo"
+   }
+  },
+  {
+   "scientific": "Sibon longifrenis",
+   "inat": 28703,
+   "group": "reptile",
+   "kind": "reptile",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 343,
+   "nameHint": {
+    "en": "Stejneger's Snail Sucker",
+    "es": "Culebra caracolera"
+   }
+  },
+  {
+   "scientific": "Micrurus alleni",
+   "inat": 30613,
+   "group": "reptile",
+   "kind": "reptile",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 343,
+   "nameHint": {
+    "en": "Allen's Coralsnake",
+    "es": "Coral Cabeza Flecha"
+   }
+  },
+  {
+   "scientific": "Rhinella horribilis",
+   "inat": 517119,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 7474,
+   "nameHint": {
+    "en": "Giant Toad",
+    "es": "Sapo gigante"
+   }
+  },
+  {
+   "scientific": "Dendrobates auratus",
+   "inat": 21121,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 6055,
+   "nameHint": {
+    "en": "Green-and-black Poison Dart Frog",
+    "es": "rana venenosa verdinegra"
+   }
+  },
+  {
+   "scientific": "Leptodactylus savagei",
+   "inat": 65962,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 4563,
+   "nameHint": {
+    "en": "Savage's Thin-toed Frog",
+    "es": "Rana de dedos delgados de Savage"
+   }
+  },
+  {
+   "scientific": "Smilisca phaeota",
+   "inat": 24272,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 4092,
+   "nameHint": {
+    "en": "Masked Tree Frog",
+    "es": "rana arborícola enmascarada"
+   }
+  },
+  {
+   "scientific": "Lithobates warszewitschii",
+   "inat": 66019,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 2857,
+   "nameHint": {
+    "en": "Brilliant Forest Frog",
+    "es": "rana brillante del bosque"
+   }
+  },
+  {
+   "scientific": "Craugastor fitzingeri",
+   "inat": 65238,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 2765,
+   "nameHint": {
+    "en": "Fitzinger's Robber Frog",
+    "es": "Ranita Común de Lluvia"
+   }
+  },
+  {
+   "scientific": "Rhaebo haematiticus",
+   "inat": 67078,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 2703,
+   "nameHint": {
+    "en": "Leaf Litter Toad",
+    "es": "sapo hojarasquero"
+   }
+  },
+  {
+   "scientific": "Dendropsophus ebraccatus",
+   "inat": 65349,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 2665,
+   "nameHint": {
+    "en": "Hourglass Treefrog",
+    "es": "Hourglass Treefrog"
+   }
+  },
+  {
+   "scientific": "Scinax elaeochroa",
+   "inat": 134631,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 1951,
+   "nameHint": {
+    "en": "Olive Snouted Tree Frog",
+    "es": "rana arborícola hocico oliva"
+   }
+  },
+  {
+   "scientific": "Boana rosenbergi",
+   "inat": 555150,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 1810,
+   "nameHint": {
+    "en": "Rosenberg's Gladiator Frog",
+    "es": "rana arbórea de gladiadora"
+   }
+  },
+  {
+   "scientific": "Smilisca sordida",
+   "inat": 24276,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 1296,
+   "nameHint": {
+    "en": "Drab Tree Frog",
+    "es": "rana arborícola parda"
+   }
+  },
+  {
+   "scientific": "Espadarana prosoblepon",
+   "inat": 134933,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 1169,
+   "nameHint": {
+    "en": "Emerald Glass Frog",
+    "es": "rana de vidrio esmeralda"
+   }
+  },
+  {
+   "scientific": "Pristimantis ridens",
+   "inat": 66844,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 1079,
+   "nameHint": {
+    "en": "Pygmy Rain Frog",
+    "es": "rana ladrona pigmea"
+   }
+  },
+  {
+   "scientific": "Trachycephalus macrotis",
+   "inat": 517297,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 1065,
+   "nameHint": {
+    "en": "Milk Frog",
+    "es": "Rana Gomosa Grande"
+   }
+  },
+  {
+   "scientific": "Boana rufitela",
+   "inat": 555152,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 1049,
+   "nameHint": {
+    "en": "Red-webbed Tree Frog",
+    "es": "Rana Arborícola de La Zona del Canal"
+   }
+  },
+  {
+   "scientific": "Diasporus diastema",
+   "inat": 65418,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 980,
+   "nameHint": {
+    "en": "Tink Frog",
+    "es": "rana de campanilla común"
+   }
+  },
+  {
+   "scientific": "Engystomops pustulosus",
+   "inat": 65448,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 875,
+   "nameHint": {
+    "en": "Túngara Frog",
+    "es": "Ranita túngara"
+   }
+  },
+  {
+   "scientific": "Smilisca manisorum",
+   "inat": 1068878,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 827,
+   "nameHint": {
+    "en": "Mosquito Coast Tree Frog",
+    "es": "Rana Arbórea Mexicana"
+   }
+  },
+  {
+   "scientific": "Craugastor megacephalus",
+   "inat": 65255,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 807,
+   "nameHint": {
+    "en": "Atlantic Broad-headed Litter Frog",
+    "es": "Ranita cabezona de hojarasca"
+   }
+  },
+  {
+   "scientific": "Lithobates vaillanti",
+   "inat": 66016,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 802,
+   "nameHint": {
+    "en": "Vaillant's Frog",
+    "es": "Rana de Vaillant"
+   }
+  },
+  {
+   "scientific": "Dendropsophus microcephalus",
+   "inat": 65373,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 748,
+   "nameHint": {
+    "en": "Yellow Treefrog",
+    "es": "Rana de árbol amarilla"
+   }
+  },
+  {
+   "scientific": "Smilisca baudinii",
+   "inat": 24277,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 736,
+   "nameHint": {
+    "en": "Mexican Treefrog",
+    "es": "Rana arborícola mexicana"
+   }
+  },
+  {
+   "scientific": "Scinax boulengeri",
+   "inat": 24310,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 724,
+   "nameHint": {
+    "en": "Boulenger's Snouted Tree Frog",
+    "es": "rana arboricola narizona de boulenger"
+   }
+  },
+  {
+   "scientific": "Craugastor stejnegerianus",
+   "inat": 65301,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 646,
+   "nameHint": {
+    "en": "Stejneger's Robber Frog",
+    "es": "rana ladrona de stejneger"
+   }
+  },
+  {
+   "scientific": "Incilius melanochlorus",
+   "inat": 65848,
+   "group": "amphibian",
+   "kind": "amphibian",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 622,
+   "nameHint": {
+    "en": "Sapo de bosque humedo",
+    "es": "Sapo de bosque humedo"
+   }
+  },
+  {
+   "scientific": "Abudefduf troschelii",
+   "inat": 92989,
+   "group": "sea",
+   "kind": "fish",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 549,
+   "nameHint": {
+    "en": "Panamic Sergeant Major",
+    "es": "Petaca banderita"
+   }
+  },
+  {
+   "scientific": "Arothron meleagris",
+   "inat": 83318,
+   "group": "sea",
+   "kind": "fish",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 548,
+   "nameHint": {
+    "en": "Guineafowl Puffer",
+    "es": "Botete aletas punteadas"
+   }
+  },
+  {
+   "scientific": "Stegastes acapulcoensis",
+   "inat": 113101,
+   "group": "sea",
+   "kind": "fish",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 505,
+   "nameHint": {
+    "en": "Acapulco Major",
+    "es": "Jaqueta acapulqueña"
+   }
+  },
+  {
+   "scientific": "Thalassoma lucasanum",
+   "inat": 49493,
+   "group": "sea",
+   "kind": "fish",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 503,
+   "nameHint": {
+    "en": "Cortez Rainbow Wrasse",
+    "es": "Arcoiris de Cortés"
+   }
+  },
+  {
+   "scientific": "Microspathodon dorsalis",
+   "inat": 105832,
+   "group": "sea",
+   "kind": "fish",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 360,
+   "nameHint": {
+    "en": "Giant Damselfish",
+    "es": "Jaqueta gigante"
+   }
+  },
+  {
+   "scientific": "Bodianus diplotaenia",
+   "inat": 57333,
+   "group": "sea",
+   "kind": "fish",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 287,
+   "nameHint": {
+    "en": "Mexican Hogfish",
+    "es": "vieja mexicana"
+   }
+  },
+  {
+   "scientific": "Johnrandallia nigrirostris",
+   "inat": 85124,
+   "group": "sea",
+   "kind": "fish",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 280,
+   "nameHint": {
+    "en": "Black-nosed Butterflyfish",
+    "es": "Mariposa barbero"
+   }
+  },
+  {
+   "scientific": "Acanthurus xanthopterus",
+   "inat": 132366,
+   "group": "sea",
+   "kind": "fish",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 265,
+   "nameHint": {
+    "en": "Yellowfin Surgeonfish",
+    "es": "Cirujano aleta amarilla"
+   }
+  },
+  {
+   "scientific": "Sufflamen verres",
+   "inat": 57295,
+   "group": "sea",
+   "kind": "fish",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 264,
+   "nameHint": {
+    "en": "Orangeside Triggerfish",
+    "es": "cochito naranja"
+   }
+  },
+  {
+   "scientific": "Arothron hispidus",
+   "inat": 144017,
+   "group": "sea",
+   "kind": "fish",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 261,
+   "nameHint": {
+    "en": "White-spotted Puffer",
+    "es": "Botete panza rayada"
+   }
+  },
+  {
+   "scientific": "Epinephelus labriformis",
+   "inat": 67529,
+   "group": "sea",
+   "kind": "fish",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 247,
+   "nameHint": {
+    "en": "Starry Grouper",
+    "es": "Cabrilla piedrera"
+   }
+  },
+  {
+   "scientific": "Prionurus laticlavius",
+   "inat": 56772,
+   "group": "sea",
+   "kind": "fish",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 242,
+   "nameHint": {
+    "en": "Razor Surgeonfish",
+    "es": "Cirujano barbero"
+   }
+  },
+  {
+   "scientific": "Canthigaster punctatissima",
+   "inat": 96714,
+   "group": "sea",
+   "kind": "fish",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 231,
+   "nameHint": {
+    "en": "Spotted Sharpnose Puffer",
+    "es": "Botete bonito"
+   }
+  },
+  {
+   "scientific": "Scarus rubroviolaceus",
+   "inat": 83297,
+   "group": "sea",
+   "kind": "fish",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 227,
+   "nameHint": {
+    "en": "Redlip Parrotfish",
+    "es": "loro bicolor"
+   }
+  },
+  {
+   "scientific": "Brycon costaricensis",
+   "inat": 609409,
+   "group": "sea",
+   "kind": "fish",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 222,
+   "nameHint": {
+    "en": "Machaca del Atlántico",
+    "es": "Machaca del Atlántico"
+   }
+  },
+  {
+   "scientific": "Abudefduf concolor",
+   "inat": 92987,
+   "group": "sea",
+   "kind": "fish",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 203,
+   "nameHint": {
+    "en": "Dusky Sergeant",
+    "es": "Petaca"
+   }
+  },
+  {
+   "scientific": "Stegastes flavilatus",
+   "inat": 113104,
+   "group": "sea",
+   "kind": "fish",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 193,
+   "nameHint": {
+    "en": "Beaubrummel",
+    "es": "jaqueta de dos colores"
+   }
+  },
+  {
+   "scientific": "Cephalopholis panamensis",
+   "inat": 97000,
+   "group": "sea",
+   "kind": "fish",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 190,
+   "nameHint": {
+    "en": "Pacific Graysby",
+    "es": "Cabrilla enjambre"
+   }
+  },
+  {
+   "scientific": "Malacoctenus sudensis",
+   "inat": 446181,
+   "group": "sea",
+   "kind": "fish",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 189,
+   "nameHint": {
+    "en": "Southern Blenny",
+    "es": null
+   }
+  },
+  {
+   "scientific": "Lutjanus argentiventris",
+   "inat": 47293,
+   "group": "sea",
+   "kind": "fish",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 182,
+   "nameHint": {
+    "en": "Yellow Snapper",
+    "es": "Pargo amarillo"
+   }
+  },
+  {
+   "scientific": "Caranx melampygus",
+   "inat": 123690,
+   "group": "sea",
+   "kind": "fish",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 181,
+   "nameHint": {
+    "en": "Bluefin Trevally",
+    "es": "jurel aleta azul"
+   }
+  },
+  {
+   "scientific": "Cirrhitus rivulatus",
+   "inat": 97880,
+   "group": "sea",
+   "kind": "fish",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 173,
+   "nameHint": {
+    "en": "Giant Hawkfish",
+    "es": "Mero chino"
+   }
+  },
+  {
+   "scientific": "Chaetodon humeralis",
+   "inat": 55534,
+   "group": "sea",
+   "kind": "fish",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 172,
+   "nameHint": {
+    "en": "Three-banded Butterflyfish",
+    "es": "mariposa muñeca"
+   }
+  },
+  {
+   "scientific": "Diodon hystrix",
+   "inat": 52313,
+   "group": "sea",
+   "kind": "fish",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 168,
+   "nameHint": {
+    "en": "Spotted Porcupinefish",
+    "es": "Pez erizo pecoso"
+   }
+  },
+  {
+   "scientific": "Bathygobius ramosus",
+   "inat": 95481,
+   "group": "sea",
+   "kind": "fish",
+   "why": "popular",
+   "iucn": "LC",
+   "sightings": 168,
+   "nameHint": {
+    "en": "Panamic Frillfin",
+    "es": "mapo panámico"
+   }
+  }
+ ]
+}

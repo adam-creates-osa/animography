@@ -1,0 +1,844 @@
+{
+"crested-guan": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains",
+"central-mountains",
+"talamanca"
+],
+"size": {
+"type": "total",
+"len": [
+72,
+91
+],
+"wt": [
+1600,
+2400
+]
+}
+},
+"orange-fronted-parakeet": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+23,
+24
+],
+"wt": [
+70,
+80
+]
+}
+},
+"ruddy-turnstone": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+21,
+26
+],
+"wt": [
+85,
+150
+]
+}
+},
+"least-sandpiper": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+13,
+15
+],
+"wt": [
+19,
+30
+]
+}
+},
+"black-bellied-plover": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+27,
+30
+],
+"wt": [
+190,
+280
+]
+}
+},
+"white-throated-shrike-tanager": {
+"regions": [
+"caribbean",
+"northern-plains",
+"talamanca"
+],
+"size": {
+"type": "total",
+"len": [
+18,
+20
+],
+"wt": [
+33,
+38
+]
+}
+},
+"eastern-meadowlark": {
+"regions": [
+"north-pacific",
+"central-mountains",
+"talamanca"
+],
+"size": {
+"type": "total",
+"len": [
+19,
+26
+],
+"wt": [
+76,
+150
+]
+}
+},
+"greater-yellowlegs": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+29,
+33
+],
+"wt": [
+110,
+235
+]
+}
+},
+"reddish-egret": {
+"regions": [
+"north-pacific",
+"central-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+68,
+82
+],
+"wt": [
+700,
+850
+]
+}
+},
+"cabaniss-ground-sparrow": {
+"regions": [
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+15,
+17
+],
+"wt": [
+30,
+40
+],
+"approx": true
+}
+},
+"blue-and-gold-tanager": {
+"regions": [
+"caribbean",
+"central-mountains",
+"talamanca"
+],
+"size": {
+"type": "total",
+"len": [
+15,
+16
+],
+"wt": [
+33,
+40
+],
+"approx": true
+}
+},
+"elegant-tern": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+39,
+43
+],
+"wt": [
+190,
+325
+]
+}
+},
+"lesser-yellowlegs": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+23,
+27
+],
+"wt": [
+67,
+94
+]
+}
+},
+"killdeer": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"central-mountains",
+"northern-plains",
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+20,
+28
+],
+"wt": [
+70,
+120
+]
+}
+},
+"streak-crowned-antvireo": {
+"regions": [
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+11,
+12
+],
+"wt": [
+16,
+20
+],
+"approx": true
+}
+},
+"short-billed-dowitcher": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+25,
+29
+],
+"wt": [
+65,
+154
+]
+}
+},
+"semipalmated-sandpiper": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+13,
+15
+],
+"wt": [
+20,
+40
+]
+}
+},
+"tawny-chested-flycatcher": {
+"regions": [
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+12,
+13
+],
+"wt": [
+10,
+12
+],
+"approx": true
+}
+},
+"marbled-godwit": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+40,
+50
+],
+"wt": [
+280,
+450
+]
+}
+},
+"nightingale-wren": {
+"regions": [
+"caribbean",
+"northern-plains",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+10,
+11
+],
+"wt": [
+14,
+18
+],
+"approx": true
+}
+},
+"stilt-sandpiper": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+18,
+23
+],
+"wt": [
+40,
+68
+]
+}
+},
+"black-swift": {
+"regions": [
+"central-mountains",
+"talamanca",
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+17,
+18
+],
+"wt": [
+40,
+50
+]
+}
+},
+"white-crowned-pigeon": {
+"regions": [
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+33,
+36
+],
+"wt": [
+220,
+315
+]
+}
+},
+"slaty-breasted-tinamou": {
+"regions": [
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+24,
+29
+],
+"wt": [
+450,
+550
+],
+"approx": true
+}
+},
+"chuck-wills-widow": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+27,
+32
+],
+"wt": [
+95,
+190
+]
+}
+},
+"inca-tern": {
+"regions": [
+"north-pacific",
+"central-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+39,
+42
+],
+"wt": [
+180,
+210
+]
+}
+},
+"blackpoll-warbler": {
+"regions": [
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+12,
+15
+],
+"wt": [
+10,
+21
+]
+}
+},
+"long-billed-dowitcher": {
+"regions": [
+"north-pacific",
+"northern-plains",
+"central-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+24,
+30
+],
+"wt": [
+90,
+130
+]
+}
+},
+"heermanns-gull": {
+"regions": [
+"north-pacific",
+"central-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+46,
+53
+],
+"wt": [
+370,
+640
+]
+}
+},
+"black-eared-wood-quail": {
+"regions": [
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+23,
+26
+],
+"wt": [
+290,
+330
+],
+"approx": true
+}
+},
+"buff-breasted-sandpiper": {
+"regions": [
+"north-pacific",
+"central-mountains",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+18,
+20
+],
+"wt": [
+46,
+90
+]
+}
+},
+"ruddy-foliage-gleaner": {
+"regions": [
+"central-mountains",
+"talamanca",
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+18,
+21
+],
+"wt": [
+35,
+45
+],
+"approx": true
+}
+},
+"sooty-shearwater": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+40,
+51
+],
+"wt": [
+650,
+980
+]
+}
+},
+"red-knot": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+23,
+26
+],
+"wt": [
+100,
+200
+]
+}
+},
+"chimney-swift": {
+"regions": [
+"caribbean",
+"northern-plains",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+12,
+15
+],
+"wt": [
+17,
+30
+]
+}
+},
+"white-rumped-sandpiper": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+15,
+18
+],
+"wt": [
+30,
+60
+]
+}
+},
+"tawny-faced-quail": {
+"regions": [
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+17,
+20
+],
+"wt": [
+125,
+150
+],
+"approx": true
+}
+},
+"tahiti-petrel": {
+"regions": [
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+38,
+40
+],
+"wt": [
+400,
+500
+],
+"approx": true
+}
+},
+"gray-bellied-hawk": {
+"regions": [
+"south-pacific",
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+38,
+51
+],
+"wt": [
+450,
+700
+],
+"approx": true
+}
+},
+"bobolink": {
+"regions": [
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+16,
+18
+],
+"wt": [
+29,
+56
+]
+}
+},
+"hudsonian-godwit": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+36,
+42
+],
+"wt": [
+195,
+360
+]
+}
+},
+"spectacled-petrel": {
+"regions": [
+"central-pacific",
+"south-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+50,
+58
+],
+"wt": [
+1000,
+1400
+],
+"approx": true
+}
+},
+"eastern-whip-poor-will": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+22,
+27
+],
+"wt": [
+40,
+65
+]
+}
+},
+"piping-plover": {
+"regions": [
+"north-pacific",
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+17,
+18
+],
+"wt": [
+43,
+63
+]
+}
+},
+"markhams-storm-petrel": {
+"regions": [
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+21,
+23
+],
+"wt": [
+45,
+60
+],
+"approx": true
+}
+},
+"leachs-storm-petrel": {
+"regions": [
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+18,
+21
+],
+"wt": [
+40,
+50
+]
+}
+}
+}

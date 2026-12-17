@@ -1,0 +1,1418 @@
+[
+{
+"id": "passerinis-tanager",
+"emoji": "🐦",
+"scientific": "Ramphocelus passerinii",
+"status": "LC",
+"name": {
+"en": "Passerini's Tanager",
+"es": "Sargento"
+},
+"summary": {
+"en": "The male is velvet black with a bright scarlet back and a silver-blue beak. The female is olive and orange.",
+"es": "El macho es negro aterciopelado con la espalda roja brillante y el pico azul plateado. La hembra es oliva y anaranjada."
+},
+"where": {
+"en": "Gardens, farms, forest edges and riverbanks of the Caribbean lowlands and northern plains, up into the foothills.",
+"es": "Jardines, fincas, bordes de bosque y orillas de ríos de las tierras bajas del Caribe y las llanuras del norte, hasta las faldas de montaña."
+},
+"threats": {
+"en": "It isn't in danger. It's one of the most common birds around homes on the Caribbean side.",
+"es": "No está en peligro. Es una de las aves más comunes alrededor de las casas en el Caribe."
+},
+"help": {
+"en": [
+"Plant native shrubs with berries.",
+"Keep cats indoors.",
+"Avoid pesticides in gardens."
+],
+"es": [
+"Siembra arbustos nativos con frutitos.",
+"Mantén a los gatos dentro.",
+"Evita los plaguicidas en el jardín."
+]
+},
+"funFact": {
+"en": "On the Pacific side lives a very similar bird, Cherrie's tanager. The females have different colors, so that's how you tell them apart.",
+"es": "En el Pacífico vive un ave muy parecida, el sargento de Cherrie. Las hembras tienen colores distintos, y así se diferencian."
+},
+"wiki": "Passerini's_tanager",
+"regions": [
+"caribbean",
+"northern-plains",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+15,
+17
+],
+"wt": [
+25,
+35
+]
+}
+},
+{
+"id": "great-kiskadee",
+"emoji": "🐦",
+"scientific": "Pitangus sulphuratus",
+"status": "LC",
+"name": {
+"en": "Great Kiskadee",
+"es": "Cristo fue"
+},
+"summary": {
+"en": "A loud bird with a bright yellow belly and a black-and-white striped head. It shouts 'Cris-to-fue!' all day long.",
+"es": "Un ave bulliciosa con la panza amarillo brillante y la cabeza con rayas blancas y negras. Grita '¡Cris-to-fue!' todo el día."
+},
+"where": {
+"en": "Everywhere in the lowlands and the Central Valley: towns, parks, farms and riversides.",
+"es": "En todas las tierras bajas y el Valle Central: pueblos, parques, fincas y orillas de ríos."
+},
+"threats": {
+"en": "It isn't in danger. It does very well near people.",
+"es": "No está en peligro. Le va muy bien cerca de la gente."
+},
+"help": {
+"en": [
+"Keep some trees in your yard for nesting.",
+"Never use sticky traps or poisons outdoors.",
+"Learn its call and teach it to friends."
+],
+"es": [
+"Conserva algunos árboles en tu patio para que aniden.",
+"Nunca uses trampas pegajosas ni venenos afuera.",
+"Aprende su canto y enséñaselo a tus amigos."
+]
+},
+"funFact": {
+"en": "It eats almost anything: insects, fruit, lizards, and it even dives into water to catch small fish like a kingfisher.",
+"es": "Come casi de todo: insectos, frutas, lagartijas, y hasta se lanza al agua a pescar pececitos como un martín pescador."
+},
+"wiki": "Great_kiskadee",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+22,
+25
+],
+"wt": [
+53,
+68
+]
+}
+},
+{
+"id": "great-tailed-grackle",
+"emoji": "🐦‍⬛",
+"scientific": "Quiscalus mexicanus",
+"status": "LC",
+"name": {
+"en": "Great-tailed Grackle",
+"es": "Zanate"
+},
+"summary": {
+"en": "A shiny black bird with yellow eyes and a long tail shaped like a boat's keel. Females are brown and smaller.",
+"es": "Un ave negra y brillante, de ojos amarillos y cola larga en forma de quilla de barco. Las hembras son cafés y más pequeñas."
+},
+"where": {
+"en": "Towns, parks and farms across the country, especially in the Central Valley and Guanacaste.",
+"es": "Pueblos, parques y fincas en todo el país, sobre todo en el Valle Central y Guanacaste."
+},
+"threats": {
+"en": "It isn't in danger at all. It has spread a lot as cities have grown.",
+"es": "No está en peligro para nada. Se ha extendido mucho conforme crecieron las ciudades."
+},
+"help": {
+"en": [
+"Don't leave food scraps or trash open.",
+"Watch its funny displays from a distance.",
+"Keep parks green with native trees."
+],
+"es": [
+"No dejes restos de comida ni basura destapada.",
+"Observa sus divertidas exhibiciones desde lejos.",
+"Mantén los parques verdes con árboles nativos."
+]
+},
+"funFact": {
+"en": "Males puff up, point their beaks to the sky and make squeaky, rattling sounds like a rusty gate to impress females.",
+"es": "Los machos se esponjan, apuntan el pico al cielo y hacen chillidos y matracas como un portón oxidado para impresionar a las hembras."
+},
+"wiki": "Great-tailed_grackle",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+33,
+46
+],
+"wt": [
+100,
+265
+]
+}
+},
+{
+"id": "black-vulture",
+"emoji": "🦅",
+"scientific": "Coragyps atratus",
+"status": "LC",
+"name": {
+"en": "Black Vulture",
+"es": "Zopilote negro"
+},
+"summary": {
+"en": "A big black bird with a bare gray head. It soars in groups looking for dead animals to eat, cleaning up nature.",
+"es": "Un ave grande y negra con la cabeza pelada y gris. Planea en grupos buscando animales muertos para comer, limpiando la naturaleza."
+},
+"where": {
+"en": "All over Costa Rica, from beaches to mountains, often around towns, farms and garbage dumps.",
+"es": "En todo Costa Rica, desde las playas hasta las montañas, a menudo cerca de pueblos, fincas y botaderos."
+},
+"threats": {
+"en": "It isn't in danger, but some die from poison put out for other animals.",
+"es": "No está en peligro, pero algunos mueren por venenos puestos para otros animales."
+},
+"help": {
+"en": [
+"Never use poison baits.",
+"Remember: vultures stop diseases from spreading by eating dead animals.",
+"Watch them soar on warm mornings."
+],
+"es": [
+"Nunca uses cebos envenenados.",
+"Recuerda: los zopilotes evitan que se propaguen enfermedades al comerse animales muertos.",
+"Obsérvalos planear en las mañanas calientes."
+]
+},
+"funFact": {
+"en": "Its stomach acid is so strong it can kill germs that would make other animals very sick.",
+"es": "El ácido de su estómago es tan fuerte que mata gérmenes que enfermarían mucho a otros animales."
+},
+"wiki": "Black_vulture",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains",
+"central-mountains",
+"talamanca"
+],
+"size": {
+"type": "total",
+"len": [
+56,
+74
+],
+"wt": [
+1600,
+2750
+]
+}
+},
+{
+"id": "rufous-tailed-hummingbird",
+"emoji": "🐦",
+"scientific": "Amazilia tzacatl",
+"status": "LC",
+"name": {
+"en": "Rufous-tailed Hummingbird",
+"es": "Colibrí colirrufo"
+},
+"summary": {
+"en": "A shiny green hummingbird with a reddish-brown tail and a red beak with a black tip. It's the hummingbird you'll see most often.",
+"es": "Un colibrí verde brillante con la cola café rojiza y el pico rojo con la punta negra. Es el colibrí que más vas a ver."
+},
+"where": {
+"en": "Gardens, parks, farms and forest edges almost everywhere below the high mountains.",
+"es": "Jardines, parques, fincas y bordes de bosque casi en todas partes por debajo de las montañas altas."
+},
+"threats": {
+"en": "It isn't in danger. Pesticides on flowers can hurt it.",
+"es": "No está en peligro. Los plaguicidas en las flores le pueden hacer daño."
+},
+"help": {
+"en": [
+"Plant native flowers like heliconias and porterweed.",
+"Avoid pesticides in your garden.",
+"If you use a feeder, clean it every few days."
+],
+"es": [
+"Siembra flores nativas como heliconias y rabo de gato.",
+"Evita los plaguicidas en tu jardín.",
+"Si usas un bebedero, límpialo cada pocos días."
+]
+},
+"funFact": {
+"en": "It's tiny but bossy: it chases other hummingbirds, and even big bees, away from 'its' flowers.",
+"es": "Es chiquito pero mandón: persigue a otros colibríes, y hasta a abejas grandes, para alejarlos de 'sus' flores."
+},
+"wiki": "Rufous-tailed_hummingbird",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+9,
+11
+],
+"wt": [
+4,
+6
+]
+}
+},
+{
+"id": "blue-gray-tanager",
+"emoji": "🐦",
+"scientific": "Thraupis episcopus",
+"status": "LC",
+"name": {
+"en": "Blue-gray Tanager",
+"es": "Viudita"
+},
+"summary": {
+"en": "A soft blue-gray bird with brighter blue wings. It loves bananas and papayas at bird feeders.",
+"es": "Un ave de color azul grisáceo suave con las alas de un azul más intenso. Le encantan los bananos y las papayas en los comederos."
+},
+"where": {
+"en": "Gardens, parks, farms and towns almost everywhere below the high mountains.",
+"es": "Jardines, parques, fincas y pueblos casi en todas partes por debajo de las montañas altas."
+},
+"threats": {
+"en": "It isn't in danger. It's one of the most common birds in Costa Rican gardens.",
+"es": "No está en peligro. Es una de las aves más comunes de los jardines de Costa Rica."
+},
+"help": {
+"en": [
+"Offer a little ripe fruit on a clean feeder.",
+"Plant native fruiting trees.",
+"Keep cats indoors."
+],
+"es": [
+"Ofrece un poco de fruta madura en un comedero limpio.",
+"Siembra árboles frutales nativos.",
+"Mantén a los gatos dentro."
+]
+},
+"funFact": {
+"en": "It often builds its nest in palms, banana plants and even on buildings, right next to people.",
+"es": "Suele hacer su nido en palmas, matas de banano y hasta en edificios, justo al lado de la gente."
+},
+"wiki": "Blue-grey_tanager",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+16,
+18
+],
+"wt": [
+30,
+40
+]
+}
+},
+{
+"id": "lessons-motmot",
+"emoji": "🐦",
+"scientific": "Momotus lessonii",
+"status": "LC",
+"name": {
+"en": "Lesson's Motmot",
+"es": "Bobo"
+},
+"summary": {
+"en": "A green bird with a turquoise crown and a long tail with two 'rackets' at the tip, which it swings like a clock pendulum.",
+"es": "Un ave verde con la corona turquesa y una cola larga con dos 'raquetas' en la punta, que mueve como el péndulo de un reloj."
+},
+"where": {
+"en": "Forests, coffee farms and shady gardens, especially in the Central Valley and the Pacific side.",
+"es": "Bosques, cafetales y jardines con sombra, sobre todo en el Valle Central y el lado pacífico."
+},
+"threats": {
+"en": "It isn't in danger, but it needs earth banks to dig its nest tunnels.",
+"es": "No está en peligro, pero necesita taludes de tierra para excavar sus túneles de nido."
+},
+"help": {
+"en": [
+"Leave dirt banks and ravines with plants.",
+"Keep shade trees in coffee farms.",
+"Keep cats indoors."
+],
+"es": [
+"Conserva los taludes y barrancos con plantas.",
+"Mantén árboles de sombra en los cafetales.",
+"Mantén a los gatos dentro."
+]
+},
+"funFact": {
+"en": "Its call is a soft 'hoot-hoot', and its Spanish name 'bobo' means silly, because it sits still and lets people come close.",
+"es": "Su canto es un suave 'hu-hu', y le dicen 'bobo' porque se queda quieto y deja que la gente se acerque."
+},
+"wiki": "Lesson's_motmot",
+"regions": [
+"north-pacific",
+"central-pacific",
+"central-mountains",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+38,
+46
+],
+"wt": [
+110,
+150
+]
+}
+},
+{
+"id": "tropical-kingbird",
+"emoji": "🐦",
+"scientific": "Tyrannus melancholicus",
+"status": "LC",
+"name": {
+"en": "Tropical Kingbird",
+"es": "Tirano tropical"
+},
+"summary": {
+"en": "A gray-headed bird with a yellow belly that sits on wires and flies out to snap up insects in the air.",
+"es": "Un ave de cabeza gris y panza amarilla que se posa en los cables y sale volando a atrapar insectos en el aire."
+},
+"where": {
+"en": "Open areas everywhere: towns, pastures, beaches and roadsides, all over the country.",
+"es": "Áreas abiertas en todas partes: pueblos, potreros, playas y orillas de caminos, en todo el país."
+},
+"threats": {
+"en": "It isn't in danger. It does well in open places made by people.",
+"es": "No está en peligro. Le va bien en lugares abiertos hechos por la gente."
+},
+"help": {
+"en": [
+"Avoid pesticides that kill flying insects.",
+"Keep some trees in pastures and towns.",
+"Watch it hunt from a power line."
+],
+"es": [
+"Evita los plaguicidas que matan insectos voladores.",
+"Conserva algunos árboles en potreros y pueblos.",
+"Obsérvalo cazar desde un cable eléctrico."
+]
+},
+"funFact": {
+"en": "It is brave: it will chase hawks and vultures that get too close to its nest.",
+"es": "Es valiente: persigue a gavilanes y zopilotes que se acercan demasiado a su nido."
+},
+"wiki": "Tropical_kingbird",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+18,
+24
+],
+"wt": [
+32,
+46
+]
+}
+},
+{
+"id": "green-crowned-brilliant",
+"emoji": "🐦",
+"scientific": "Heliodoxa jacula",
+"status": "LC",
+"name": {
+"en": "Green-crowned Brilliant",
+"es": "Brillante frentiverde"
+},
+"summary": {
+"en": "A large, sparkling green hummingbird. Males have a small violet spot on the throat that shines in the light.",
+"es": "Un colibrí grande y verde brillante. Los machos tienen una manchita violeta en la garganta que brilla con la luz."
+},
+"where": {
+"en": "Cloud and mountain forests, like Monteverde, the volcanoes of the Central Valley and the Talamanca foothills.",
+"es": "Bosques nubosos y de montaña, como Monteverde, los volcanes del Valle Central y las faldas de Talamanca."
+},
+"threats": {
+"en": "It isn't in danger, but it needs mountain forests with flowers.",
+"es": "No está en peligro, pero necesita bosques de montaña con flores."
+},
+"help": {
+"en": [
+"Protect cloud forests.",
+"Plant native mountain flowers.",
+"Support lodges that keep forest around their gardens."
+],
+"es": [
+"Protege los bosques nubosos.",
+"Siembra flores nativas de montaña.",
+"Apoya los albergues que conservan bosque alrededor de sus jardines."
+]
+},
+"funFact": {
+"en": "Unlike most hummingbirds, it often lands on a flower to drink instead of hovering.",
+"es": "A diferencia de la mayoría de los colibríes, a menudo se posa en la flor para beber en vez de quedarse en el aire."
+},
+"wiki": "Green-crowned_brilliant",
+"regions": [
+"central-mountains",
+"talamanca",
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+12,
+13
+],
+"wt": [
+8,
+10
+]
+}
+},
+{
+"id": "lesser-violetear",
+"emoji": "🐦",
+"scientific": "Colibri cyanotus",
+"status": "LC",
+"name": {
+"en": "Lesser Violetear",
+"es": "Colibrí orejivioláceo"
+},
+"summary": {
+"en": "A green hummingbird with a shiny violet patch by each ear. It sings a squeaky song over and over from a high branch.",
+"es": "Un colibrí verde con una mancha violeta brillante junto a cada oreja. Canta una canción chillona una y otra vez desde una rama alta."
+},
+"where": {
+"en": "Mountain gardens, pastures and forest edges, like Monteverde, Poás, Irazú and San Gerardo de Dota.",
+"es": "Jardines de montaña, potreros y bordes de bosque, como Monteverde, Poás, Irazú y San Gerardo de Dota."
+},
+"threats": {
+"en": "It isn't in danger. It's common in the mountains, as long as there are flowers.",
+"es": "No está en peligro. Es común en las montañas, siempre que haya flores."
+},
+"help": {
+"en": [
+"Plant native mountain flowers.",
+"Clean hummingbird feeders often.",
+"Protect forest edges in the highlands."
+],
+"es": [
+"Siembra flores nativas de montaña.",
+"Limpia a menudo los bebederos de colibríes.",
+"Protege los bordes de bosque en las tierras altas."
+]
+},
+"funFact": {
+"en": "Males sing for hours from the same perch, which can make them easy to find.",
+"es": "Los machos cantan durante horas desde la misma rama, lo que los hace fáciles de encontrar."
+},
+"wiki": "Lesser_violetear",
+"regions": [
+"central-mountains",
+"talamanca"
+],
+"size": {
+"type": "total",
+"len": [
+10,
+11
+],
+"wt": [
+5,
+6
+]
+}
+},
+{
+"id": "collared-aracari",
+"emoji": "🐦",
+"scientific": "Pteroglossus torquatus",
+"status": "LC",
+"name": {
+"en": "Collared Aracari",
+"es": "Cusingo"
+},
+"summary": {
+"en": "A small toucan with a yellow belly, a red band and a big striped beak. Groups hop through the treetops eating fruit.",
+"es": "Un tucán pequeño con la panza amarilla, una banda roja y un pico grande rayado. Los grupos brincan por las copas comiendo frutas."
+},
+"where": {
+"en": "Lowland forests and farms with tall trees on the Caribbean side and northern plains, and some parts of the Pacific.",
+"es": "Bosques de tierras bajas y fincas con árboles altos en el Caribe y las llanuras del norte, y algunas partes del Pacífico."
+},
+"threats": {
+"en": "It isn't in danger, but it needs big trees with holes for nesting.",
+"es": "No está en peligro, pero necesita árboles grandes con huecos para anidar."
+},
+"help": {
+"en": [
+"Keep big old trees on farms.",
+"Never buy wild birds as pets.",
+"Plant native fruit trees."
+],
+"es": [
+"Conserva los árboles grandes y viejos en las fincas.",
+"Nunca compres aves silvestres como mascotas.",
+"Siembra árboles frutales nativos."
+]
+},
+"funFact": {
+"en": "Up to six aracaris sleep together in one tree hole, folding their tails over their backs to fit!",
+"es": "¡Hasta seis cusingos duermen juntos en un hueco de árbol, doblando la cola sobre la espalda para caber!"
+},
+"wiki": "Collared_aracari",
+"regions": [
+"caribbean",
+"northern-plains",
+"north-pacific",
+"central-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+39,
+43
+],
+"wt": [
+190,
+275
+]
+},
+"needsCheck": true
+},
+{
+"id": "little-blue-heron",
+"emoji": "🦩",
+"scientific": "Egretta caerulea",
+"status": "LC",
+"name": {
+"en": "Little Blue Heron",
+"es": "Garceta azul"
+},
+"summary": {
+"en": "A slate-blue heron that walks slowly in shallow water to catch fish. Young ones are completely white!",
+"es": "Una garza azul pizarra que camina despacio por el agua bajita para pescar. ¡Las jóvenes son completamente blancas!"
+},
+"where": {
+"en": "Mangroves, rivers, rice fields and lagoons all along both coasts and the lowlands.",
+"es": "Manglares, ríos, arrozales y lagunas a lo largo de ambas costas y las tierras bajas."
+},
+"threats": {
+"en": "It isn't in danger, but it needs clean wetlands.",
+"es": "No está en peligro, pero necesita humedales limpios."
+},
+"help": {
+"en": [
+"Protect mangroves and wetlands.",
+"Never throw trash in rivers.",
+"Watch herons quietly from a distance."
+],
+"es": [
+"Protege los manglares y humedales.",
+"Nunca tires basura a los ríos.",
+"Observa las garzas en silencio y desde lejos."
+]
+},
+"funFact": {
+"en": "White young herons can feed among snowy egrets, and scientists think the disguise helps them catch more fish.",
+"es": "Las garzas jóvenes blancas pueden comer junto a las garcetas nivosas, y los científicos creen que ese disfraz les ayuda a pescar más."
+},
+"wiki": "Little_blue_heron",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+56,
+74
+],
+"wt": [
+300,
+400
+]
+}
+},
+{
+"id": "green-heron",
+"emoji": "🦩",
+"scientific": "Butorides virescens",
+"status": "LC",
+"name": {
+"en": "Green Heron",
+"es": "Garcilla verde"
+},
+"summary": {
+"en": "A small, hunched heron with a chestnut neck and greenish back. It waits very still at the water's edge, then strikes fast.",
+"es": "Una garza pequeña y encorvada, con el cuello castaño y la espalda verdosa. Espera muy quieta a la orilla del agua y luego ataca rapidísimo."
+},
+"where": {
+"en": "Rivers, ponds, mangroves and canals almost everywhere in the lowlands and the Central Valley.",
+"es": "Ríos, lagunas, manglares y canales casi en todas las tierras bajas y el Valle Central."
+},
+"threats": {
+"en": "It isn't in danger. Water pollution is the main problem.",
+"es": "No está en peligro. La contaminación del agua es el principal problema."
+},
+"help": {
+"en": [
+"Keep rivers and ponds clean.",
+"Don't throw fishing line in the water.",
+"Protect plants along riverbanks."
+],
+"es": [
+"Mantén limpios los ríos y las lagunas.",
+"No tires línea de pesca al agua.",
+"Protege las plantas a la orilla de los ríos."
+]
+},
+"funFact": {
+"en": "It's one of the few birds that uses tools: it drops bits of bread or insects on the water as bait to attract fish!",
+"es": "Es de las pocas aves que usan herramientas: ¡deja caer pedacitos de pan o insectos en el agua como carnada para atraer peces!"
+},
+"wiki": "Green_heron",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+40,
+48
+],
+"wt": [
+200,
+250
+]
+}
+},
+{
+"id": "red-legged-honeycreeper",
+"emoji": "🐦",
+"scientific": "Cyanerpes cyaneus",
+"status": "LC",
+"name": {
+"en": "Red-legged Honeycreeper",
+"es": "Mielero patirrojo"
+},
+"summary": {
+"en": "The male is bright blue and black with a turquoise cap and bright red legs. It drinks nectar and eats fruit.",
+"es": "El macho es azul brillante y negro, con un gorro turquesa y patas rojas brillantes. Toma néctar y come frutas."
+},
+"where": {
+"en": "Forest edges, gardens and farms in the lowlands and foothills of both coasts.",
+"es": "Bordes de bosque, jardines y fincas de las tierras bajas y faldas de montaña de ambas costas."
+},
+"threats": {
+"en": "It isn't in danger, but it's sometimes caught and sold as a cage bird.",
+"es": "No está en peligro, pero a veces lo atrapan y venden como ave de jaula."
+},
+"help": {
+"en": [
+"Never buy wild birds in cages.",
+"Plant flowering native trees.",
+"Offer fruit on a clean feeder."
+],
+"es": [
+"Nunca compres aves silvestres en jaulas.",
+"Siembra árboles nativos con flores.",
+"Ofrece fruta en un comedero limpio."
+]
+},
+"funFact": {
+"en": "After nesting, males lose their blue colors and turn greenish like females for a few months.",
+"es": "Después de anidar, los machos pierden su azul y se vuelven verdosos como las hembras por unos meses."
+},
+"wiki": "Red-legged_honeycreeper",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+11,
+13
+],
+"wt": [
+12,
+16
+]
+}
+},
+{
+"id": "rufous-collared-sparrow",
+"emoji": "🐦",
+"scientific": "Zonotrichia capensis",
+"status": "LC",
+"name": {
+"en": "Rufous-collared Sparrow",
+"es": "Comemaíz"
+},
+"summary": {
+"en": "A sparrow with a little crest, a striped head and a rusty collar. It sings a sweet whistle on rooftops and lawns.",
+"es": "Un pinzón con un copetito, la cabeza rayada y un collar rojizo. Canta un silbido dulce en techos y zacates."
+},
+"where": {
+"en": "Towns, gardens, farms and pastures in the Central Valley and the mountains.",
+"es": "Pueblos, jardines, fincas y potreros del Valle Central y las montañas."
+},
+"threats": {
+"en": "It isn't in danger. It's one of the most familiar birds in Costa Rican cities.",
+"es": "No está en peligro. Es una de las aves más conocidas en las ciudades de Costa Rica."
+},
+"help": {
+"en": [
+"Keep cats indoors.",
+"Leave some seed-bearing grass and plants.",
+"Avoid pesticides on lawns."
+],
+"es": [
+"Mantén a los gatos dentro.",
+"Deja algunos zacates y plantas con semillas.",
+"Evita los plaguicidas en el zacate."
+]
+},
+"funFact": {
+"en": "Its song is so common that many Ticos hear it every morning without knowing which bird it is.",
+"es": "Su canto es tan común que muchos ticos lo oyen cada mañana sin saber qué ave es."
+},
+"wiki": "Rufous-collared_sparrow",
+"regions": [
+"central-mountains",
+"talamanca"
+],
+"size": {
+"type": "total",
+"len": [
+13,
+15
+],
+"wt": [
+20,
+25
+]
+}
+},
+{
+"id": "white-throated-magpie-jay",
+"emoji": "🐦",
+"scientific": "Cyanocorax formosus",
+"status": "LC",
+"name": {
+"en": "White-throated Magpie-Jay",
+"es": "Urraca"
+},
+"summary": {
+"en": "A big, noisy blue-and-white jay with a long tail and a curly crest. Groups explore everything, including picnics!",
+"es": "Una urraca grande y bulliciosa, azul y blanca, con la cola larga y un copete rizado. ¡Los grupos exploran todo, hasta los picnics!"
+},
+"where": {
+"en": "Dry forest, farms and beach towns of Guanacaste and the North Pacific.",
+"es": "Bosque seco, fincas y pueblos de playa de Guanacaste y el Pacífico Norte."
+},
+"threats": {
+"en": "It isn't in danger. People feeding it human food can make it sick.",
+"es": "No está en peligro. Darle comida humana la puede enfermar."
+},
+"help": {
+"en": [
+"Don't feed magpie-jays snacks.",
+"Keep food covered at picnics.",
+"Protect trees in beach towns."
+],
+"es": [
+"No les des boquitas a las urracas.",
+"Mantén la comida tapada en los paseos.",
+"Protege los árboles de los pueblos de playa."
+]
+},
+"funFact": {
+"en": "Young magpie-jays from earlier years help their parents feed the new chicks.",
+"es": "Las urracas jóvenes de años anteriores ayudan a sus papás a alimentar a los nuevos pichones."
+},
+"wiki": "White-throated_magpie-jay",
+"regions": [
+"north-pacific",
+"central-pacific"
+],
+"size": {
+"type": "total",
+"len": [
+43,
+56
+],
+"wt": [
+200,
+250
+]
+}
+},
+{
+"id": "summer-tanager",
+"emoji": "🐦",
+"scientific": "Piranga rubra",
+"status": "LC",
+"name": {
+"en": "Summer Tanager",
+"es": "Cardenal veranero"
+},
+"summary": {
+"en": "The male is completely rosy red. It visits Costa Rica from North America for the winter and loves to eat wasps and bees.",
+"es": "El macho es completamente rojo rosado. Visita Costa Rica desde Norteamérica en invierno y le encanta comer avispas y abejas."
+},
+"where": {
+"en": "Gardens, parks, coffee farms and forests across the country, from about September to April.",
+"es": "Jardines, parques, cafetales y bosques en todo el país, más o menos de setiembre a abril."
+},
+"threats": {
+"en": "It isn't in danger, but migrant birds face many dangers on their long trips.",
+"es": "No está en peligro, pero las aves migratorias enfrentan muchos peligros en sus largos viajes."
+},
+"help": {
+"en": [
+"Keep trees in towns and gardens.",
+"Put stickers on big windows.",
+"Support shade-grown coffee."
+],
+"es": [
+"Conserva árboles en pueblos y jardines.",
+"Pon calcomanías en las ventanas grandes.",
+"Apoya el café de sombra."
+]
+},
+"funFact": {
+"en": "It catches wasps in the air and rubs them on a branch to remove the stinger before eating them.",
+"es": "Atrapa avispas en el aire y las frota en una rama para quitarles el aguijón antes de comérselas."
+},
+"wiki": "Summer_tanager",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+17,
+19
+],
+"wt": [
+25,
+40
+]
+}
+},
+{
+"id": "common-black-hawk",
+"emoji": "🦅",
+"scientific": "Buteogallus anthracinus",
+"status": "LC",
+"name": {
+"en": "Common Black Hawk",
+"es": "Gavilán cangrejero"
+},
+"summary": {
+"en": "A chunky black hawk with yellow legs and a white band on its tail. Its Spanish name means 'crab hawk', because it loves crabs.",
+"es": "Un gavilán negro y robusto, de patas amarillas y una banda blanca en la cola. Le dicen 'cangrejero' porque le encantan los cangrejos."
+},
+"where": {
+"en": "Mangroves, beaches and rivers on both coasts.",
+"es": "Manglares, playas y ríos de ambas costas."
+},
+"threats": {
+"en": "It isn't in danger, but it depends on healthy mangroves.",
+"es": "No está en peligro, pero depende de manglares sanos."
+},
+"help": {
+"en": [
+"Protect mangroves.",
+"Never shoot hawks: they keep nature in balance.",
+"Keep beaches clean."
+],
+"es": [
+"Protege los manglares.",
+"Nunca le dispares a los gavilanes: mantienen el equilibrio de la naturaleza.",
+"Mantén las playas limpias."
+]
+},
+"funFact": {
+"en": "It hunts by walking along beaches and mudflats like a chicken, grabbing crabs with its feet.",
+"es": "Caza caminando por playas y lodazales como una gallina, agarrando cangrejos con las patas."
+},
+"wiki": "Common_black_hawk",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+43,
+56
+],
+"wt": [
+630,
+1200
+]
+}
+},
+{
+"id": "northern-jacana",
+"emoji": "🐦",
+"scientific": "Jacana spinosa",
+"status": "LC",
+"name": {
+"en": "Northern Jacana",
+"es": "Gallito de agua"
+},
+"summary": {
+"en": "A chestnut bird with a yellow forehead and huge, long toes that let it walk on floating plants as if walking on water.",
+"es": "Un ave castaña con la frente amarilla y dedos larguísimos que le permiten caminar sobre plantas flotantes, como si caminara sobre el agua."
+},
+"where": {
+"en": "Marshes, ponds and rivers with floating plants in the lowlands, like Palo Verde, Caño Negro and Tortuguero.",
+"es": "Pantanos, lagunas y ríos con plantas flotantes en las tierras bajas, como Palo Verde, Caño Negro y Tortuguero."
+},
+"threats": {
+"en": "It isn't in danger, but it needs wetlands.",
+"es": "No está en peligro, pero necesita humedales."
+},
+"help": {
+"en": [
+"Protect wetlands and ponds.",
+"Never throw trash in lagoons.",
+"Watch them from boats quietly."
+],
+"es": [
+"Protege los humedales y lagunas.",
+"Nunca tires basura en las lagunas.",
+"Obsérvalos en silencio desde los botes."
+]
+},
+"funFact": {
+"en": "Jacana dads sit on the eggs and care for the chicks, and can even carry them under their wings!",
+"es": "¡Los papás gallito de agua empollan los huevos y cuidan a los pollitos, y hasta los cargan bajo las alas!"
+},
+"wiki": "Northern_jacana",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+17,
+23
+],
+"wt": [
+85,
+160
+]
+}
+},
+{
+"id": "yellow-headed-caracara",
+"emoji": "🦅",
+"scientific": "Daptrius chimachima",
+"status": "LC",
+"name": {
+"en": "Yellow-headed Caracara",
+"es": "Caracara cabecigualdo"
+},
+"summary": {
+"en": "A falcon with a creamy-yellow head and dark wings. It often rides on cows and picks ticks off them!",
+"es": "¡Un halcón con la cabeza amarillo crema y las alas oscuras. A menudo se monta en las vacas y les quita las garrapatas!"
+},
+"where": {
+"en": "Pastures, farms and roadsides, mostly on the Pacific side and in the south.",
+"es": "Potreros, fincas y orillas de caminos, sobre todo en el Pacífico y el sur."
+},
+"threats": {
+"en": "It isn't in danger. It's common and has been spreading as forests were turned into pastures.",
+"es": "No está en peligro. Es común y se ha extendido conforme los bosques se convirtieron en potreros."
+},
+"help": {
+"en": [
+"Never shoot birds of prey.",
+"Avoid poison baits on farms.",
+"Watch it help cattle by eating ticks."
+],
+"es": [
+"Nunca le dispares a las aves rapaces.",
+"Evita los cebos envenenados en las fincas.",
+"Observa cómo ayuda al ganado comiéndole garrapatas."
+]
+},
+"funFact": {
+"en": "It arrived in Costa Rica from Panama only in the 1970s and has spread across the country.",
+"es": "Llegó a Costa Rica desde Panamá apenas en los años setenta y se ha extendido por el país."
+},
+"wiki": "Yellow-headed_caracara",
+"regions": [
+"central-pacific",
+"south-pacific",
+"north-pacific",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+40,
+46
+],
+"wt": [
+280,
+360
+]
+},
+"needsCheck": true
+},
+{
+"id": "gray-headed-chachalaca",
+"emoji": "🐦",
+"scientific": "Ortalis cinereiceps",
+"status": "LC",
+"name": {
+"en": "Gray-headed Chachalaca",
+"es": "Chachalaca cabecigrís"
+},
+"summary": {
+"en": "A brown, chicken-like bird with a gray head and reddish wings. Groups make a loud racket in the treetops.",
+"es": "Un ave café, parecida a una gallina, con la cabeza gris y las alas rojizas. Los grupos hacen un escándalo en las copas de los árboles."
+},
+"where": {
+"en": "Forest edges, farms and gardens on the Caribbean side and the South Pacific.",
+"es": "Bordes de bosque, fincas y jardines en el Caribe y el Pacífico Sur."
+},
+"threats": {
+"en": "It isn't in danger, but it's hunted in some places.",
+"es": "No está en peligro, pero la cazan en algunos lugares."
+},
+"help": {
+"en": [
+"Never hunt chachalacas.",
+"Plant native fruit trees.",
+"Keep dogs from chasing birds."
+],
+"es": [
+"Nunca caces chachalacas.",
+"Siembra árboles frutales nativos.",
+"No dejes que los perros persigan aves."
+]
+},
+"funFact": {
+"en": "Its name sounds like its noisy call: 'cha-cha-LAC-a!'",
+"es": "Su nombre suena como su llamada bulliciosa: '¡cha-cha-LA-ca!'"
+},
+"wiki": "Grey-headed_chachalaca",
+"regions": [
+"caribbean",
+"northern-plains",
+"south-pacific",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+45,
+51
+],
+"wt": [
+450,
+550
+]
+}
+},
+{
+"id": "palm-tanager",
+"emoji": "🐦",
+"scientific": "Thraupis palmarum",
+"status": "LC",
+"name": {
+"en": "Palm Tanager",
+"es": "Tangara palmera"
+},
+"summary": {
+"en": "A dull olive tanager with black flight feathers. It hangs upside down in palm leaves looking for insects and fruit.",
+"es": "Una tangara verde oliva opaco, con las plumas de vuelo negras. Se cuelga de cabeza en las hojas de palma buscando insectos y frutas."
+},
+"where": {
+"en": "Gardens, towns and farms with palms in the lowlands and foothills, mostly on the Caribbean side and the South Pacific.",
+"es": "Jardines, pueblos y fincas con palmas en las tierras bajas y faldas de montaña, sobre todo en el Caribe y el Pacífico Sur."
+},
+"threats": {
+"en": "It isn't in danger. It loves places with palms near people.",
+"es": "No está en peligro. Le encantan los lugares con palmas cerca de la gente."
+},
+"help": {
+"en": [
+"Plant native palms.",
+"Offer fruit on a clean feeder.",
+"Keep cats indoors."
+],
+"es": [
+"Siembra palmas nativas.",
+"Ofrece fruta en un comedero limpio.",
+"Mantén a los gatos dentro."
+]
+},
+"funFact": {
+"en": "It often builds its nest right inside the crown of a palm tree.",
+"es": "A menudo hace su nido justo dentro de la copa de una palmera."
+},
+"wiki": "Palm_tanager",
+"regions": [
+"caribbean",
+"northern-plains",
+"south-pacific",
+"central-pacific",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+16,
+19
+],
+"wt": [
+30,
+40
+]
+}
+},
+{
+"id": "violet-sabrewing",
+"emoji": "🐦",
+"scientific": "Campylopterus hemileucurus",
+"status": "LC",
+"name": {
+"en": "Violet Sabrewing",
+"es": "Ala de sable violáceo"
+},
+"summary": {
+"en": "A huge hummingbird, deep violet with flashing white tail corners. It's the biggest hummingbird in Costa Rica.",
+"es": "Un colibrí enorme, violeta profundo con las esquinas de la cola blancas. Es el colibrí más grande de Costa Rica."
+},
+"where": {
+"en": "Mountain and cloud forests, like Monteverde and the slopes of the volcanoes, especially near heliconias and wild bananas.",
+"es": "Bosques de montaña y nubosos, como Monteverde y las laderas de los volcanes, sobre todo cerca de heliconias y platanillas."
+},
+"threats": {
+"en": "It isn't in danger, but it needs forest with lots of flowers.",
+"es": "No está en peligro, pero necesita bosque con muchas flores."
+},
+"help": {
+"en": [
+"Plant heliconias and other native flowers.",
+"Protect cloud forests.",
+"Clean hummingbird feeders often."
+],
+"es": [
+"Siembra heliconias y otras flores nativas.",
+"Protege los bosques nubosos.",
+"Limpia a menudo los bebederos de colibríes."
+]
+},
+"funFact": {
+"en": "Males have thick, bent wing feathers like little sabers, which gave them their name.",
+"es": "Los machos tienen plumas del ala gruesas y dobladas como pequeños sables, y de ahí viene su nombre."
+},
+"wiki": "Violet_sabrewing",
+"regions": [
+"central-mountains",
+"talamanca",
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+13,
+15
+],
+"wt": [
+9,
+12
+]
+}
+},
+{
+"id": "spotted-sandpiper",
+"emoji": "🐦",
+"scientific": "Actitis macularius",
+"status": "LC",
+"name": {
+"en": "Spotted Sandpiper",
+"es": "Alzacolita"
+},
+"summary": {
+"en": "A small shorebird that bobs its tail up and down all the time as it walks along rivers and beaches.",
+"es": "Un ave playera pequeña que sube y baja la cola todo el tiempo mientras camina por ríos y playas."
+},
+"where": {
+"en": "Rivers, beaches, lakes and even city streams all over the country, mostly from August to May.",
+"es": "Ríos, playas, lagos y hasta quebradas de la ciudad en todo el país, sobre todo de agosto a mayo."
+},
+"threats": {
+"en": "It isn't in danger. It's one of the most widespread migrant shorebirds.",
+"es": "No está en peligro. Es una de las aves playeras migratorias más repartidas."
+},
+"help": {
+"en": [
+"Keep rivers and streams clean.",
+"Give birds space on the shore.",
+"Learn which birds come from far away each year."
+],
+"es": [
+"Mantén limpios los ríos y las quebradas.",
+"Dales espacio a las aves en la orilla.",
+"Aprende qué aves vienen de lejos cada año."
+]
+},
+"funFact": {
+"en": "Its Spanish name 'alzacolita' means 'little tail-lifter', because of its constant bobbing.",
+"es": "Le dicen 'alzacolita' porque no deja de subir y bajar la cola."
+},
+"wiki": "Spotted_sandpiper",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains",
+"central-mountains",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+18,
+20
+],
+"wt": [
+34,
+50
+]
+}
+},
+{
+"id": "hoffmanns-woodpecker",
+"emoji": "🐦",
+"scientific": "Melanerpes hoffmannii",
+"status": "LC",
+"name": {
+"en": "Hoffmann's Woodpecker",
+"es": "Carpintero de Hoffmann"
+},
+"summary": {
+"en": "A woodpecker with a barred black-and-white back, a yellow nape, and a red cap on the males. You often hear it drumming on wood.",
+"es": "Un carpintero con la espalda barrada de blanco y negro, la nuca amarilla y un gorro rojo en los machos. A menudo se le oye tamboreando en la madera."
+},
+"where": {
+"en": "Gardens, parks, coffee farms and dry forest in the Central Valley and the North Pacific.",
+"es": "Jardines, parques, cafetales y bosque seco del Valle Central y el Pacífico Norte."
+},
+"threats": {
+"en": "It isn't in danger. It has even spread as forests turned into open areas.",
+"es": "No está en peligro. Incluso se ha extendido conforme los bosques se volvieron áreas abiertas."
+},
+"help": {
+"en": [
+"Leave dead trees standing when it's safe: woodpeckers nest in them.",
+"Plant native trees in towns.",
+"Keep cats indoors."
+],
+"es": [
+"Deja en pie los árboles muertos cuando sea seguro: los carpinteros anidan en ellos.",
+"Siembra árboles nativos en los pueblos.",
+"Mantén a los gatos dentro."
+]
+},
+"funFact": {
+"en": "It lives only from Honduras to Costa Rica, and it's one of the most common woodpeckers in San José.",
+"es": "Vive solo de Honduras a Costa Rica, y es uno de los carpinteros más comunes de San José."
+},
+"wiki": "Hoffmann's_woodpecker",
+"regions": [
+"north-pacific",
+"central-pacific",
+"central-mountains"
+],
+"size": {
+"type": "total",
+"len": [
+18,
+20
+],
+"wt": [
+56,
+78
+]
+}
+}
+]

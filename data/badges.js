@@ -31,17 +31,17 @@ window.BADGES = [
 
   // ---- Complete sets (each also gives the set reward) ----
   { id: "set-mammal", icon: "🐆", test: s => s.groupDone.mammal,
-    name: { en: "Mammal Master", es: "Maestro de Mamíferos" }, how: { en: "Collect all 50 mammal cards.", es: "Colecciona las 50 cartas de mamíferos." } },
+    name: { en: "Mammal Master", es: "Maestro de Mamíferos" }, how: { en: "Collect every mammal card.", es: "Colecciona todas las cartas de mamíferos." } },
   { id: "set-bird", icon: "🦜", test: s => s.groupDone.bird,
-    name: { en: "Bird Watcher", es: "Observador de Aves" }, how: { en: "Collect all 50 bird cards.", es: "Colecciona las 50 cartas de aves." } },
+    name: { en: "Bird Watcher", es: "Observador de Aves" }, how: { en: "Collect every bird card.", es: "Colecciona todas las cartas de aves." } },
   { id: "set-reptile", icon: "🐢", test: s => s.groupDone.reptile,
-    name: { en: "Reptile Ranger", es: "Guardián de Reptiles" }, how: { en: "Collect all 50 reptile cards.", es: "Colecciona las 50 cartas de reptiles." } },
+    name: { en: "Reptile Ranger", es: "Guardián de Reptiles" }, how: { en: "Collect every reptile card.", es: "Colecciona todas las cartas de reptiles." } },
   { id: "set-amphibian", icon: "🐸", test: s => s.groupDone.amphibian,
-    name: { en: "Frog Friend", es: "Amigo de las Ranas" }, how: { en: "Collect all 50 amphibian cards.", es: "Colecciona las 50 cartas de anfibios." } },
+    name: { en: "Frog Friend", es: "Amigo de las Ranas" }, how: { en: "Collect every amphibian card.", es: "Colecciona todas las cartas de anfibios." } },
   { id: "set-insect", icon: "🦋", test: s => s.groupDone.insect,
-    name: { en: "Bug Buddy", es: "Amigo de los Insectos" }, how: { en: "Collect all 50 insect cards.", es: "Colecciona las 50 cartas de insectos." } },
+    name: { en: "Bug Buddy", es: "Amigo de los Insectos" }, how: { en: "Collect every insect card.", es: "Colecciona todas las cartas de insectos." } },
   { id: "set-sea", icon: "🌊", test: s => s.groupDone.sea,
-    name: { en: "Ocean Explorer", es: "Explorador del Océano" }, how: { en: "Collect all 50 sea creature cards.", es: "Colecciona las 50 cartas de criaturas marinas." } },
+    name: { en: "Ocean Explorer", es: "Explorador del Océano" }, how: { en: "Collect every sea creature card.", es: "Colecciona todas las cartas de criaturas marinas." } },
   { id: "legendary", icon: "👑", test: s => s.allDone,
     name: { en: "Legendary Collector", es: "Coleccionista Legendario" }, how: { en: "Collect every single card.", es: "Colecciona todas las cartas." } },
 
