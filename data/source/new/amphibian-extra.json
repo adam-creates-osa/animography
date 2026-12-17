@@ -1,0 +1,606 @@
+{
+"spiny-headed-tree-frog": {
+"regions": [
+"caribbean",
+"northern-plains",
+"central-mountains",
+"talamanca"
+],
+"size": {
+"type": "svl",
+"len": [
+5,
+8
+],
+"approx": true
+}
+},
+"central-american-water-frog": {
+"regions": [
+"north-pacific",
+"central-mountains",
+"northern-plains"
+],
+"size": {
+"type": "svl",
+"len": [
+5,
+10
+],
+"approx": true
+}
+},
+"tapir-valley-tree-frog": {
+"regions": [
+"northern-plains",
+"north-pacific"
+],
+"size": {
+"type": "svl",
+"len": [
+2.5,
+3.5
+],
+"approx": true
+}
+},
+"robust-climbing-salamander": {
+"regions": [
+"central-mountains",
+"talamanca"
+],
+"size": {
+"type": "total",
+"len": [
+15,
+22
+],
+"approx": true
+}
+},
+"savages-worm-salamander": {
+"regions": [
+"south-pacific",
+"talamanca"
+],
+"size": {
+"type": "total",
+"len": [
+10,
+15
+],
+"approx": true
+}
+},
+"los-diamantes-worm-salamander": {
+"regions": [
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+10,
+13
+],
+"approx": true
+}
+},
+"alvarados-salamander": {
+"regions": [
+"talamanca",
+"caribbean"
+],
+"size": {
+"type": "total",
+"len": [
+8,
+12
+],
+"approx": true
+}
+},
+"montane-dirt-frog": {
+"regions": [
+"talamanca"
+],
+"size": {
+"type": "svl",
+"len": [
+2,
+4
+],
+"approx": true
+}
+},
+"cerro-utyum-toad": {
+"regions": [
+"talamanca"
+],
+"size": {
+"type": "svl",
+"len": [
+3,
+5
+],
+"approx": true
+}
+},
+"dwarf-climbing-salamander": {
+"regions": [
+"talamanca"
+],
+"size": {
+"type": "total",
+"len": [
+4,
+6
+],
+"approx": true
+}
+},
+"quarry-worm-salamander": {
+"regions": [
+"central-mountains",
+"talamanca"
+],
+"size": {
+"type": "total",
+"len": [
+10,
+15
+],
+"approx": true
+}
+},
+"zeteks-tree-frog": {
+"regions": [
+"central-mountains",
+"talamanca"
+],
+"size": {
+"type": "svl",
+"len": [
+2,
+3
+],
+"approx": true
+}
+},
+"cerro-pando-worm-salamander": {
+"regions": [
+"talamanca"
+],
+"size": {
+"type": "total",
+"len": [
+15,
+20
+],
+"approx": true
+}
+},
+"costa-rica-worm-salamander": {
+"regions": [
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+10,
+14
+],
+"approx": true
+}
+},
+"rio-indio-salamander": {
+"regions": [
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+6,
+9
+],
+"approx": true
+}
+},
+"cordillera-talamanca-salamander": {
+"regions": [
+"talamanca"
+],
+"size": {
+"type": "total",
+"len": [
+8,
+12
+],
+"approx": true
+}
+},
+"giant-toad": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains",
+"central-mountains"
+],
+"size": {
+"type": "svl",
+"len": [
+10,
+20
+],
+"wt": [
+400,
+1000
+]
+}
+},
+"green-and-black-poison-frog": {
+"regions": [
+"caribbean",
+"northern-plains",
+"south-pacific",
+"central-pacific"
+],
+"size": {
+"type": "svl",
+"len": [
+2.5,
+4
+]
+}
+},
+"savages-thin-toed-frog": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "svl",
+"len": [
+10,
+18
+]
+}
+},
+"masked-tree-frog": {
+"regions": [
+"caribbean",
+"northern-plains",
+"south-pacific",
+"central-pacific"
+],
+"size": {
+"type": "svl",
+"len": [
+4,
+7
+]
+}
+},
+"warszewitschs-frog": {
+"regions": [
+"caribbean",
+"northern-plains",
+"south-pacific",
+"central-pacific",
+"central-mountains",
+"talamanca"
+],
+"size": {
+"type": "svl",
+"len": [
+4,
+6.5
+]
+}
+},
+"fitzingers-rain-frog": {
+"regions": [
+"caribbean",
+"northern-plains",
+"south-pacific",
+"central-pacific",
+"north-pacific"
+],
+"size": {
+"type": "svl",
+"len": [
+2.5,
+5
+]
+}
+},
+"leaf-litter-toad": {
+"regions": [
+"caribbean",
+"northern-plains",
+"south-pacific",
+"talamanca"
+],
+"size": {
+"type": "svl",
+"len": [
+5,
+9
+]
+}
+},
+"hourglass-tree-frog": {
+"regions": [
+"caribbean",
+"northern-plains",
+"south-pacific",
+"central-pacific",
+"north-pacific"
+],
+"size": {
+"type": "svl",
+"len": [
+2.3,
+3.5
+]
+}
+},
+"olive-snouted-tree-frog": {
+"regions": [
+"caribbean",
+"northern-plains",
+"south-pacific"
+],
+"size": {
+"type": "svl",
+"len": [
+2.5,
+4
+]
+}
+},
+"rosenbergs-gladiator-frog": {
+"regions": [
+"south-pacific",
+"central-pacific"
+],
+"size": {
+"type": "svl",
+"len": [
+7,
+9
+]
+}
+},
+"drab-tree-frog": {
+"regions": [
+"caribbean",
+"northern-plains",
+"south-pacific",
+"central-pacific",
+"central-mountains",
+"talamanca"
+],
+"size": {
+"type": "svl",
+"len": [
+3,
+6
+]
+}
+},
+"emerald-glass-frog": {
+"regions": [
+"caribbean",
+"northern-plains",
+"south-pacific",
+"central-pacific",
+"central-mountains",
+"talamanca"
+],
+"size": {
+"type": "svl",
+"len": [
+2.2,
+3
+]
+}
+},
+"pygmy-rain-frog": {
+"regions": [
+"caribbean",
+"northern-plains",
+"south-pacific",
+"central-mountains",
+"talamanca"
+],
+"size": {
+"type": "svl",
+"len": [
+1.5,
+2.5
+]
+}
+},
+"milk-frog": {
+"regions": [
+"caribbean",
+"northern-plains",
+"south-pacific",
+"north-pacific"
+],
+"size": {
+"type": "svl",
+"len": [
+7,
+11
+]
+}
+},
+"canal-zone-tree-frog": {
+"regions": [
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "svl",
+"len": [
+4,
+6
+]
+}
+},
+"common-tink-frog": {
+"regions": [
+"caribbean",
+"northern-plains",
+"south-pacific",
+"central-pacific",
+"central-mountains",
+"talamanca"
+],
+"size": {
+"type": "svl",
+"len": [
+1.5,
+2.5
+]
+}
+},
+"tungara-frog": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"northern-plains"
+],
+"size": {
+"type": "svl",
+"len": [
+2.5,
+3.5
+]
+}
+},
+"mosquito-coast-tree-frog": {
+"regions": [
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "svl",
+"len": [
+4,
+7
+]
+}
+},
+"atlantic-broad-headed-rain-frog": {
+"regions": [
+"caribbean",
+"northern-plains",
+"talamanca"
+],
+"size": {
+"type": "svl",
+"len": [
+3,
+6
+]
+}
+},
+"vaillants-frog": {
+"regions": [
+"caribbean",
+"northern-plains",
+"south-pacific",
+"north-pacific"
+],
+"size": {
+"type": "svl",
+"len": [
+7,
+12
+]
+}
+},
+"yellow-tree-frog": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "svl",
+"len": [
+2,
+3
+]
+}
+},
+"mexican-tree-frog": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"central-mountains"
+],
+"size": {
+"type": "svl",
+"len": [
+5,
+9
+]
+}
+},
+"boulengers-snouted-tree-frog": {
+"regions": [
+"caribbean",
+"northern-plains",
+"south-pacific"
+],
+"size": {
+"type": "svl",
+"len": [
+3.5,
+5
+]
+}
+},
+"stejnegers-rain-frog": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific"
+],
+"size": {
+"type": "svl",
+"len": [
+1.5,
+3
+]
+}
+},
+"wet-forest-toad": {
+"regions": [
+"caribbean",
+"northern-plains",
+"central-mountains",
+"talamanca"
+],
+"size": {
+"type": "svl",
+"len": [
+5,
+9
+]
+}
+}
+}
