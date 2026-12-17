@@ -100,7 +100,7 @@ function renderHomeButtons() {
     return el("a", { href: b.href, class: "pic-btn" + (b.hope ? " pic-hope" : "") },
       img,
       el("span", { class: "pic-icon", "aria-hidden": "true" }, b.icon),
-      el("span", { class: "pic-text" }, el("strong", {}, t(b.text)), el("span", { class: "pic-desc" }, t(b.desc))));
+      el("span", { class: "pic-text" }, el("strong", {}, t(b.text)), el("span", { class: "pic-desc" }, fill(t(b.desc), { n: window.ANIMALS.length }))));
   });
 }
 // Photo credits for the button pictures (needed for the photo licenses)

@@ -1,9 +1,14 @@
 # Photo robot: finds a Public domain, CC0 or CC BY photo for each animal (iNaturalist, Wikimedia Commons, GBIF),
 # saves the photographer's name and license, and saves the changes to GitHub (Vercel then updates the site).
-# Run it from the Actions tab → "Find animal photos" → Run workflow. No secret key needed.
+# It runs by itself when data/animals.js changes (only animals without a photo), or from the Actions tab →
+# "Find animal photos" → Run workflow. No secret key needed.
 name: Find animal photos
 
 on:
+  # Runs by itself when the animal list changes (new animals get photos), and from the Actions tab any time.
+  push:
+    branches: [main]
+    paths: [data/animals.js]
   workflow_dispatch:
     inputs:
       mode:
@@ -33,7 +38,7 @@ jobs:
         with:
           node-version: 24
       - name: Look for photos
-        run: node scripts/find-photos.mjs ${{ inputs.mode == 'all' && '--all' || '' }}
+        run: node scripts/find-photos.mjs ${{ github.event_name == 'workflow_dispatch' && inputs.mode == 'all' && '--all' || '' }}
       - name: Save changes
         id: save
         run: |

@@ -312,7 +312,7 @@ const Mascot = (() => {
     const c = CFG.iq, m = d.mascot;
     const best = d.bestByLevel || {};
     const parts = {
-      read: m.read.length * c.perAnimalRead,
+      read: Math.min(m.read.length, c.maxAnimalsRead || Infinity) * c.perAnimalRead,
       perfect: Math.min(m.perfectTotal, c.maxPerfectRounds) * c.perPerfectRound,
       tcodes: m.codes.length * c.perTriviaCode,
       scodes: Math.min(m.redeemed.length, c.maxSecretCodes) * c.perSecretCode,

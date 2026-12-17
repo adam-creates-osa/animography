@@ -1,0 +1,375 @@
+{
+"panamic-sergeant-major": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+15,
+23
+]
+}
+},
+"guineafowl-puffer": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+25,
+50
+]
+}
+},
+"acapulco-damselfish": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+10,
+17
+]
+}
+},
+"cortez-rainbow-wrasse": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+8,
+15
+]
+}
+},
+"giant-damselfish": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+20,
+30
+]
+}
+},
+"mexican-hogfish": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+30,
+76
+]
+}
+},
+"barberfish": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+15,
+20
+]
+}
+},
+"yellowfin-surgeonfish": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+30,
+70
+]
+}
+},
+"orangeside-triggerfish": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+25,
+38
+]
+}
+},
+"white-spotted-puffer": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+30,
+50
+]
+}
+},
+"starry-grouper": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+25,
+50
+]
+}
+},
+"razor-surgeonfish": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+30,
+60
+]
+}
+},
+"spotted-sharpnose-puffer": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+6,
+9
+]
+}
+},
+"ember-parrotfish": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+40,
+70
+]
+}
+},
+"machaca": {
+"regions": [
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+25,
+50
+]
+}
+},
+"dusky-sergeant": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+12,
+20
+]
+}
+},
+"beaubrummel": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+8,
+12
+]
+}
+},
+"pacific-graysby": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+20,
+30
+]
+}
+},
+"southern-blenny": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+5,
+8
+]
+}
+},
+"yellow-snapper": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+30,
+70
+]
+}
+},
+"bluefin-trevally": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+50,
+100
+]
+}
+},
+"giant-hawkfish": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+30,
+52
+]
+}
+},
+"three-banded-butterflyfish": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+15,
+25
+]
+}
+},
+"spotted-porcupinefish": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+40,
+90
+]
+}
+},
+"panamic-frillfin": {
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+6,
+12
+]
+}
+}
+}

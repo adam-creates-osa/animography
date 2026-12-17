@@ -26,7 +26,8 @@ window.MASCOT = {
   iq: {
     base: 70,
     max: 200,
-    perAnimalRead: 0.3,                 // each animal page read (300 animals → up to +90)
+    perAnimalRead: 0.3,                 // each animal page read...
+    maxAnimalsRead: 300,                // ...counting up to 300 of them (+90)
     perPerfectRound: 3,                 // each perfect trivia round...
     maxPerfectRounds: 10,               // ...counting up to 10 of them (+30)
     perTriviaCode: 3,                   // each milestone code earned in trivia (+12 for all 4)
@@ -89,7 +90,7 @@ window.MASCOT = {
       nextMilestone: "Next code: {what}.",
       allMilestones: "You've earned every trivia code. Legend! 🌟",
       tips: {
-        home: ["Tap Animals to explore 300 animals of Costa Rica!", "Play trivia to earn ⭐ points, then open blind boxes to win cards!", "Use the EN | ES buttons at the top to switch languages.", "Read animal pages and I might surprise you with bonus points!"],
+        home: ["Tap Animals to explore more than 500 animals of Costa Rica!", "Play trivia to earn ⭐ points, then open blind boxes to win cards!", "Use the EN | ES buttons at the top to switch languages.", "Read animal pages and I might surprise you with bonus points!"],
         animals: ["Use the group buttons and the Red List colors to filter animals.", "Search works with English, Spanish or scientific names, even without accents!", "Every few new animals you read about, I give you a bonus. 🌿"],
         animal: ["Tap ♡ to save this animal to your favorites.", "Check \"How you can help\": small actions make a big difference!", "Tap a region button to see who else lives there.", "Take your time reading: I only count pages you really read. 📖"],
         geography: ["Tap a marker on the map to explore a region.", "Cocos Island is more than 500 km away, so it has its own box on the map!", "The Ocean is a region too: whales, dolphins and sea turtles live there."],
@@ -142,7 +143,7 @@ window.MASCOT = {
       nextMilestone: "Próximo código: {what}.",
       allMilestones: "Ganaste todos los códigos de trivia. ¡Eres una leyenda! 🌟",
       tips: {
-        home: ["Toca Animales para explorar 300 animales de Costa Rica.", "Juega trivia para ganar ⭐ puntos y abre cajas sorpresa para ganar cartas.", "Usa los botones EN | ES de arriba para cambiar de idioma.", "¡Lee páginas de animales y tal vez te sorprenda con puntos extra!"],
+        home: ["Toca Animales para explorar más de 500 animales de Costa Rica.", "Juega trivia para ganar ⭐ puntos y abre cajas sorpresa para ganar cartas.", "Usa los botones EN | ES de arriba para cambiar de idioma.", "¡Lee páginas de animales y tal vez te sorprenda con puntos extra!"],
         animals: ["Usa los botones de grupos y los colores de la Lista Roja para filtrar.", "La búsqueda funciona con nombres en español, inglés o científicos, ¡hasta sin tildes!", "Cada pocos animales nuevos que leas, te doy un premio. 🌿"],
         animal: ["Toca ♡ para guardar este animal en tus favoritos.", "Revisa \"Cómo puedes ayudar\": ¡las acciones pequeñas hacen una gran diferencia!", "Toca un botón de región para ver quién más vive ahí.", "Lee con calma: solo cuento las páginas que de verdad lees. 📖"],
         geography: ["Toca un marcador en el mapa para explorar una región.", "¡La Isla del Coco está a más de 500 km, por eso tiene su propio cuadro en el mapa!", "El océano también es una región: ahí viven ballenas, delfines y tortugas marinas."],

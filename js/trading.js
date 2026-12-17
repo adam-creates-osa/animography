@@ -42,7 +42,7 @@ function smallCard(key) {
 }
 
 // ----- Card picker (a list you can search) -----
-// mode "own": cards you own (to give).  mode "all": any of the 300 animals (to ask for).
+// mode "own": cards you own (to give).  mode "all": any animal on the site (to ask for).
 function openCardPicker(mode, onPick) {
   const dlg = document.getElementById("trade-picker");
   const L = currentLang;

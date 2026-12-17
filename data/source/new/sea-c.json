@@ -1,0 +1,1302 @@
+[
+{
+"id": "panamic-sergeant-major",
+"emoji": "🐠",
+"scientific": "Abudefduf troschelii",
+"status": "LC",
+"name": {
+"en": "Panamic Sergeant Major",
+"es": "Petaca banderita"
+},
+"summary": {
+"en": "A yellow-and-silver fish with five black stripes, like a sergeant's badge. Big groups swim around rocky reefs.",
+"es": "Un pez amarillo y plateado con cinco rayas negras, como las insignias de un sargento. Grupos grandes nadan alrededor de los arrecifes rocosos."
+},
+"where": {
+"en": "Rocky reefs of the Pacific coast, like Guanacaste, Isla del Caño and Isla del Coco.",
+"es": "Arrecifes rocosos de la costa pacífica, como Guanacaste, Isla del Caño y la Isla del Coco."
+},
+"threats": {
+"en": "It isn't in danger, but it depends on healthy reefs and clean water.",
+"es": "No está en peligro, pero depende de arrecifes sanos y agua limpia."
+},
+"help": {
+"en": [
+"Snorkel without touching fish or corals.",
+"Never feed fish: it changes how they behave.",
+"Use reef-safe sunscreen or a long-sleeve shirt."
+],
+"es": [
+"Bucea sin tocar peces ni corales.",
+"Nunca alimentes a los peces: cambia su comportamiento.",
+"Usa bloqueador amigable con los arrecifes o una camisa de manga larga."
+]
+},
+"funFact": {
+"en": "Males guard purple egg patches on the rocks and turn darker blue while they're on duty.",
+"es": "Los machos cuidan parches de huevos morados en las rocas y se ponen azul oscuro mientras están de guardia."
+},
+"wiki": "Abudefduf_troschelii",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+15,
+23
+]
+}
+},
+{
+"id": "guineafowl-puffer",
+"emoji": "🐡",
+"scientific": "Arothron meleagris",
+"status": "LC",
+"name": {
+"en": "Guineafowl Puffer",
+"es": "Botete de puntos blancos"
+},
+"summary": {
+"en": "A round pufferfish covered in white polka dots. Some are bright golden yellow! It can blow itself up like a balloon.",
+"es": "¡Un pez globo redondo cubierto de lunares blancos. Algunos son amarillo dorado brillante! Puede inflarse como un globo."
+},
+"where": {
+"en": "Rocky reefs of the Pacific coast, like Guanacaste, Isla del Caño and Isla del Coco.",
+"es": "Arrecifes rocosos de la costa pacífica, como Guanacaste, Isla del Caño y la Isla del Coco."
+},
+"threats": {
+"en": "It isn't in danger, but it depends on healthy reefs and clean water.",
+"es": "No está en peligro, pero depende de arrecifes sanos y agua limpia."
+},
+"help": {
+"en": [
+"Snorkel without touching fish or corals.",
+"Never feed fish: it changes how they behave.",
+"Use reef-safe sunscreen or a long-sleeve shirt."
+],
+"es": [
+"Bucea sin tocar peces ni corales.",
+"Nunca alimentes a los peces: cambia su comportamiento.",
+"Usa bloqueador amigable con los arrecifes o una camisa de manga larga."
+]
+},
+"funFact": {
+"en": "Its body contains a strong poison, so never eat pufferfish or touch one.",
+"es": "Su cuerpo tiene un veneno fuerte, así que nunca comas ni toques un pez globo."
+},
+"wiki": "Guineafowl_puffer",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+25,
+50
+]
+}
+},
+{
+"id": "acapulco-damselfish",
+"emoji": "🐠",
+"scientific": "Stegastes acapulcoensis",
+"status": "LC",
+"name": {
+"en": "Acapulco Damselfish",
+"es": "Jaqueta acapulqueña"
+},
+"summary": {
+"en": "A dark, feisty little fish that 'farms' patches of algae on rocks and chases away anything that comes close, even divers!",
+"es": "¡Un pez pequeño, oscuro y peleón que 'cultiva' parches de algas en las rocas y espanta a todo el que se acerca, hasta a los buzos!"
+},
+"where": {
+"en": "Rocky reefs of the Pacific coast, like Guanacaste, Isla del Caño and Isla del Coco.",
+"es": "Arrecifes rocosos de la costa pacífica, como Guanacaste, Isla del Caño y la Isla del Coco."
+},
+"threats": {
+"en": "It isn't in danger, but it depends on healthy reefs and clean water.",
+"es": "No está en peligro, pero depende de arrecifes sanos y agua limpia."
+},
+"help": {
+"en": [
+"Snorkel without touching fish or corals.",
+"Never feed fish: it changes how they behave.",
+"Use reef-safe sunscreen or a long-sleeve shirt."
+],
+"es": [
+"Bucea sin tocar peces ni corales.",
+"Nunca alimentes a los peces: cambia su comportamiento.",
+"Usa bloqueador amigable con los arrecifes o una camisa de manga larga."
+]
+},
+"funFact": {
+"en": "Its algae garden is so important to it that it will nip at fish much bigger than itself.",
+"es": "Su jardín de algas le importa tanto que muerde a peces mucho más grandes que él."
+},
+"wiki": "Stegastes_acapulcoensis",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+10,
+17
+]
+}
+},
+{
+"id": "cortez-rainbow-wrasse",
+"emoji": "🐠",
+"scientific": "Thalassoma lucasanum",
+"status": "LC",
+"name": {
+"en": "Cortez Rainbow Wrasse",
+"es": "Señorita arcoíris"
+},
+"summary": {
+"en": "A small fish with bright stripes of yellow, red and blue. Schools zip over the reef like a moving rainbow.",
+"es": "Un pez pequeño con rayas brillantes amarillas, rojas y azules. Los cardúmenes pasan sobre el arrecife como un arcoíris en movimiento."
+},
+"where": {
+"en": "Rocky reefs of the Pacific coast, like Guanacaste, Isla del Caño and Isla del Coco.",
+"es": "Arrecifes rocosos de la costa pacífica, como Guanacaste, Isla del Caño y la Isla del Coco."
+},
+"threats": {
+"en": "It isn't in danger, but it depends on healthy reefs and clean water.",
+"es": "No está en peligro, pero depende de arrecifes sanos y agua limpia."
+},
+"help": {
+"en": [
+"Snorkel without touching fish or corals.",
+"Never feed fish: it changes how they behave.",
+"Use reef-safe sunscreen or a long-sleeve shirt."
+],
+"es": [
+"Bucea sin tocar peces ni corales.",
+"Nunca alimentes a los peces: cambia su comportamiento.",
+"Usa bloqueador amigable con los arrecifes o una camisa de manga larga."
+]
+},
+"funFact": {
+"en": "Some of these wrasses clean other fish, picking off tiny parasites.",
+"es": "Algunas de estas señoritas limpian a otros peces, quitándoles parásitos diminutos."
+},
+"wiki": "Cortez_rainbow_wrasse",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+8,
+15
+]
+}
+},
+{
+"id": "giant-damselfish",
+"emoji": "🐠",
+"scientific": "Microspathodon dorsalis",
+"status": "LC",
+"name": {
+"en": "Giant Damselfish",
+"es": "Jaqueta gigante"
+},
+"summary": {
+"en": "A big, dark blue-gray damselfish with long fin tips. Adults guard their own territories on rocky reefs.",
+"es": "Una jaqueta grande, azul grisácea oscura, con puntas largas en las aletas. Los adultos cuidan su propio territorio en los arrecifes."
+},
+"where": {
+"en": "Rocky reefs of the Pacific coast, like Guanacaste, Isla del Caño and Isla del Coco.",
+"es": "Arrecifes rocosos de la costa pacífica, como Guanacaste, Isla del Caño y la Isla del Coco."
+},
+"threats": {
+"en": "It isn't in danger, but it depends on healthy reefs and clean water.",
+"es": "No está en peligro, pero depende de arrecifes sanos y agua limpia."
+},
+"help": {
+"en": [
+"Snorkel without touching fish or corals.",
+"Never feed fish: it changes how they behave.",
+"Use reef-safe sunscreen or a long-sleeve shirt."
+],
+"es": [
+"Bucea sin tocar peces ni corales.",
+"Nunca alimentes a los peces: cambia su comportamiento.",
+"Usa bloqueador amigable con los arrecifes o una camisa de manga larga."
+]
+},
+"funFact": {
+"en": "Young ones are dark blue with bright blue spots, looking completely different from adults.",
+"es": "Los jóvenes son azul oscuro con puntos azul brillante, y se ven totalmente distintos a los adultos."
+},
+"wiki": "Giant_damselfish",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+20,
+30
+]
+}
+},
+{
+"id": "mexican-hogfish",
+"emoji": "🐠",
+"scientific": "Bodianus diplotaenia",
+"status": "LC",
+"name": {
+"en": "Mexican Hogfish",
+"es": "Vieja mexicana"
+},
+"summary": {
+"en": "A colorful wrasse with a pointed snout. Big males grow a bump on their forehead and long streamers on their fins.",
+"es": "Una señorita colorida con el hocico puntiagudo. Los machos grandes tienen un chichón en la frente y largas puntas en las aletas."
+},
+"where": {
+"en": "Rocky reefs of the Pacific coast, like Guanacaste, Isla del Caño and Isla del Coco.",
+"es": "Arrecifes rocosos de la costa pacífica, como Guanacaste, Isla del Caño y la Isla del Coco."
+},
+"threats": {
+"en": "It isn't in danger, but it depends on healthy reefs and clean water.",
+"es": "No está en peligro, pero depende de arrecifes sanos y agua limpia."
+},
+"help": {
+"en": [
+"Snorkel without touching fish or corals.",
+"Never feed fish: it changes how they behave.",
+"Use reef-safe sunscreen or a long-sleeve shirt."
+],
+"es": [
+"Bucea sin tocar peces ni corales.",
+"Nunca alimentes a los peces: cambia su comportamiento.",
+"Usa bloqueador amigable con los arrecifes o una camisa de manga larga."
+]
+},
+"funFact": {
+"en": "Hogfish root around in the sand with their snouts, a bit like pigs, which gives them their name.",
+"es": "Las viejas escarban la arena con el hocico, un poco como los cerdos, y de ahí viene su nombre en inglés."
+},
+"wiki": "Mexican_hogfish",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+30,
+76
+]
+}
+},
+{
+"id": "barberfish",
+"emoji": "🐠",
+"scientific": "Johnrandallia nigrirostris",
+"status": "LC",
+"name": {
+"en": "Barberfish",
+"es": "Mariposa barbero"
+},
+"summary": {
+"en": "A yellow butterflyfish with a black nose and a black line along its back. It works as a 'barber', cleaning other fish.",
+"es": "Un pez mariposa amarillo con la nariz negra y una línea negra en la espalda. Trabaja como 'barbero', limpiando a otros peces."
+},
+"where": {
+"en": "Rocky reefs of the Pacific coast, like Guanacaste, Isla del Caño and Isla del Coco.",
+"es": "Arrecifes rocosos de la costa pacífica, como Guanacaste, Isla del Caño y la Isla del Coco."
+},
+"threats": {
+"en": "It isn't in danger, but it depends on healthy reefs and clean water.",
+"es": "No está en peligro, pero depende de arrecifes sanos y agua limpia."
+},
+"help": {
+"en": [
+"Snorkel without touching fish or corals.",
+"Never feed fish: it changes how they behave.",
+"Use reef-safe sunscreen or a long-sleeve shirt."
+],
+"es": [
+"Bucea sin tocar peces ni corales.",
+"Nunca alimentes a los peces: cambia su comportamiento.",
+"Usa bloqueador amigable con los arrecifes o una camisa de manga larga."
+]
+},
+"funFact": {
+"en": "Big fish, even sharks, line up at 'cleaning stations' and let barberfish pick parasites off them.",
+"es": "Peces grandes, hasta tiburones, hacen fila en 'estaciones de limpieza' y dejan que el barbero les quite parásitos."
+},
+"wiki": "Barberfish",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+15,
+20
+]
+}
+},
+{
+"id": "yellowfin-surgeonfish",
+"emoji": "🐠",
+"scientific": "Acanthurus xanthopterus",
+"status": "LC",
+"name": {
+"en": "Yellowfin Surgeonfish",
+"es": "Cirujano aleta amarilla"
+},
+"summary": {
+"en": "A purple-gray fish with yellow on its fins and a sharp 'scalpel' spine near its tail, which gave surgeonfish their name.",
+"es": "Un pez gris morado con amarillo en las aletas y una espina afilada como bisturí cerca de la cola, por eso se llaman cirujanos."
+},
+"where": {
+"en": "Rocky reefs of the Pacific coast, like Guanacaste, Isla del Caño and Isla del Coco.",
+"es": "Arrecifes rocosos de la costa pacífica, como Guanacaste, Isla del Caño y la Isla del Coco."
+},
+"threats": {
+"en": "It isn't in danger, but it depends on healthy reefs and clean water.",
+"es": "No está en peligro, pero depende de arrecifes sanos y agua limpia."
+},
+"help": {
+"en": [
+"Snorkel without touching fish or corals.",
+"Never feed fish: it changes how they behave.",
+"Use reef-safe sunscreen or a long-sleeve shirt."
+],
+"es": [
+"Bucea sin tocar peces ni corales.",
+"Nunca alimentes a los peces: cambia su comportamiento.",
+"Usa bloqueador amigable con los arrecifes o una camisa de manga larga."
+]
+},
+"funFact": {
+"en": "Never grab a surgeonfish: its tail spine can give a deep cut.",
+"es": "Nunca agarres un pez cirujano: la espina de su cola puede cortar profundo."
+},
+"wiki": "Yellowfin_surgeonfish",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+30,
+70
+]
+}
+},
+{
+"id": "orangeside-triggerfish",
+"emoji": "🐠",
+"scientific": "Sufflamen verres",
+"status": "LC",
+"name": {
+"en": "Orangeside Triggerfish",
+"es": "Cochito naranja"
+},
+"summary": {
+"en": "A triggerfish with an orange patch on its side. It can lock its back spine upright to wedge itself into cracks.",
+"es": "Un pez ballesta con una mancha anaranjada en el costado. Puede trabar la espina de su espalda para atorarse en las grietas."
+},
+"where": {
+"en": "Rocky reefs of the Pacific coast, like Guanacaste, Isla del Caño and Isla del Coco.",
+"es": "Arrecifes rocosos de la costa pacífica, como Guanacaste, Isla del Caño y la Isla del Coco."
+},
+"threats": {
+"en": "It isn't in danger, but it depends on healthy reefs and clean water.",
+"es": "No está en peligro, pero depende de arrecifes sanos y agua limpia."
+},
+"help": {
+"en": [
+"Snorkel without touching fish or corals.",
+"Never feed fish: it changes how they behave.",
+"Use reef-safe sunscreen or a long-sleeve shirt."
+],
+"es": [
+"Bucea sin tocar peces ni corales.",
+"Nunca alimentes a los peces: cambia su comportamiento.",
+"Usa bloqueador amigable con los arrecifes o una camisa de manga larga."
+]
+},
+"funFact": {
+"en": "Triggerfish blow jets of water at the sand to uncover hidden food.",
+"es": "Los peces ballesta soplan chorros de agua a la arena para descubrir comida escondida."
+},
+"wiki": "Sufflamen_verres",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+25,
+38
+]
+}
+},
+{
+"id": "white-spotted-puffer",
+"emoji": "🐡",
+"scientific": "Arothron hispidus",
+"status": "LC",
+"name": {
+"en": "White-spotted Puffer",
+"es": "Botete de manchas blancas"
+},
+"summary": {
+"en": "A big pufferfish with white spots on its back and stripes on its belly. It inflates when scared.",
+"es": "Un pez globo grande con manchas blancas en la espalda y rayas en la panza. Se infla cuando se asusta."
+},
+"where": {
+"en": "Rocky reefs of the Pacific coast, like Guanacaste, Isla del Caño and Isla del Coco.",
+"es": "Arrecifes rocosos de la costa pacífica, como Guanacaste, Isla del Caño y la Isla del Coco."
+},
+"threats": {
+"en": "It isn't in danger, but it depends on healthy reefs and clean water.",
+"es": "No está en peligro, pero depende de arrecifes sanos y agua limpia."
+},
+"help": {
+"en": [
+"Snorkel without touching fish or corals.",
+"Never feed fish: it changes how they behave.",
+"Use reef-safe sunscreen or a long-sleeve shirt."
+],
+"es": [
+"Bucea sin tocar peces ni corales.",
+"Nunca alimentes a los peces: cambia su comportamiento.",
+"Usa bloqueador amigable con los arrecifes o una camisa de manga larga."
+]
+},
+"funFact": {
+"en": "Pufferfish have beak-like teeth strong enough to crunch crabs and sea urchins.",
+"es": "Los peces globo tienen dientes como pico, tan fuertes que trituran cangrejos y erizos."
+},
+"wiki": "White-spotted_puffer",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+30,
+50
+]
+}
+},
+{
+"id": "starry-grouper",
+"emoji": "🐟",
+"scientific": "Epinephelus labriformis",
+"status": "LC",
+"name": {
+"en": "Starry Grouper",
+"es": "Cabrilla piedrera"
+},
+"summary": {
+"en": "A reddish-brown grouper sprinkled with white spots like stars. It waits among rocks to ambush small fish.",
+"es": "Un mero café rojizo salpicado de manchas blancas como estrellas. Espera entre las rocas para emboscar peces pequeños."
+},
+"where": {
+"en": "Rocky reefs of the Pacific coast, like Guanacaste, Isla del Caño and Isla del Coco.",
+"es": "Arrecifes rocosos de la costa pacífica, como Guanacaste, Isla del Caño y la Isla del Coco."
+},
+"threats": {
+"en": "It isn't in danger, but it depends on healthy reefs and clean water.",
+"es": "No está en peligro, pero depende de arrecifes sanos y agua limpia."
+},
+"help": {
+"en": [
+"Eat seafood from responsible fisheries, and only adult fish.",
+"Respect closed fishing seasons (vedas).",
+"Support marine protected areas."
+],
+"es": [
+"Consume mariscos de pesca responsable, y solo peces adultos.",
+"Respeta las vedas de pesca.",
+"Apoya las áreas marinas protegidas."
+]
+},
+"funFact": {
+"en": "It can change its colors quickly to blend in with the rocks.",
+"es": "Puede cambiar sus colores rápido para camuflarse con las rocas."
+},
+"wiki": "Starry_grouper",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+25,
+50
+]
+}
+},
+{
+"id": "razor-surgeonfish",
+"emoji": "🐠",
+"scientific": "Prionurus laticlavius",
+"status": "LC",
+"name": {
+"en": "Razor Surgeonfish",
+"es": "Cirujano barbero"
+},
+"summary": {
+"en": "A gray fish with a bright yellow tail and black spots near the tail where its sharp spines are.",
+"es": "Un pez gris con la cola amarillo brillante y manchas negras cerca de la cola, donde tiene sus espinas afiladas."
+},
+"where": {
+"en": "Rocky reefs of the Pacific coast, like Guanacaste, Isla del Caño and Isla del Coco.",
+"es": "Arrecifes rocosos de la costa pacífica, como Guanacaste, Isla del Caño y la Isla del Coco."
+},
+"threats": {
+"en": "It isn't in danger, but it depends on healthy reefs and clean water.",
+"es": "No está en peligro, pero depende de arrecifes sanos y agua limpia."
+},
+"help": {
+"en": [
+"Snorkel without touching fish or corals.",
+"Never feed fish: it changes how they behave.",
+"Use reef-safe sunscreen or a long-sleeve shirt."
+],
+"es": [
+"Bucea sin tocar peces ni corales.",
+"Nunca alimentes a los peces: cambia su comportamiento.",
+"Usa bloqueador amigable con los arrecifes o una camisa de manga larga."
+]
+},
+"funFact": {
+"en": "Big schools graze on algae together, helping keep the reef clean.",
+"es": "Cardúmenes grandes comen algas juntos, ayudando a mantener limpio el arrecife."
+},
+"wiki": "Prionurus_laticlavius",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+30,
+60
+]
+}
+},
+{
+"id": "spotted-sharpnose-puffer",
+"emoji": "🐡",
+"scientific": "Canthigaster punctatissima",
+"status": "LC",
+"name": {
+"en": "Spotted Sharpnose Puffer",
+"es": "Botete bonito"
+},
+"summary": {
+"en": "A small, cute puffer with a pointy nose, covered in tiny white dots.",
+"es": "Un pez globo pequeño y bonito, de nariz puntiaguda, cubierto de puntitos blancos."
+},
+"where": {
+"en": "Rocky reefs of the Pacific coast, like Guanacaste, Isla del Caño and Isla del Coco.",
+"es": "Arrecifes rocosos de la costa pacífica, como Guanacaste, Isla del Caño y la Isla del Coco."
+},
+"threats": {
+"en": "It isn't in danger, but it depends on healthy reefs and clean water.",
+"es": "No está en peligro, pero depende de arrecifes sanos y agua limpia."
+},
+"help": {
+"en": [
+"Snorkel without touching fish or corals.",
+"Never feed fish: it changes how they behave.",
+"Use reef-safe sunscreen or a long-sleeve shirt."
+],
+"es": [
+"Bucea sin tocar peces ni corales.",
+"Nunca alimentes a los peces: cambia su comportamiento.",
+"Usa bloqueador amigable con los arrecifes o una camisa de manga larga."
+]
+},
+"funFact": {
+"en": "It's tiny but toxic, so most predators learn to leave it alone.",
+"es": "Es chiquito pero tóxico, así que la mayoría de los depredadores aprenden a dejarlo en paz."
+},
+"wiki": "Canthigaster_punctatissima",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+6,
+9
+]
+}
+},
+{
+"id": "ember-parrotfish",
+"emoji": "🐠",
+"scientific": "Scarus rubroviolaceus",
+"status": "LC",
+"name": {
+"en": "Ember Parrotfish",
+"es": "Pez loro bicolor"
+},
+"summary": {
+"en": "A big parrotfish with a beak-like mouth. Males are green and blue, females reddish. It scrapes algae off rocks and corals.",
+"es": "Un pez loro grande con la boca como pico. Los machos son verdes y azules, las hembras rojizas. Raspa algas de rocas y corales."
+},
+"where": {
+"en": "Rocky reefs of the Pacific coast, like Guanacaste, Isla del Caño and Isla del Coco.",
+"es": "Arrecifes rocosos de la costa pacífica, como Guanacaste, Isla del Caño y la Isla del Coco."
+},
+"threats": {
+"en": "It isn't in danger, but it depends on healthy reefs and clean water.",
+"es": "No está en peligro, pero depende de arrecifes sanos y agua limpia."
+},
+"help": {
+"en": [
+"Snorkel without touching fish or corals.",
+"Never feed fish: it changes how they behave.",
+"Use reef-safe sunscreen or a long-sleeve shirt."
+],
+"es": [
+"Bucea sin tocar peces ni corales.",
+"Nunca alimentes a los peces: cambia su comportamiento.",
+"Usa bloqueador amigable con los arrecifes o una camisa de manga larga."
+]
+},
+"funFact": {
+"en": "Parrotfish poop out fine sand made from the coral rock they nibble, helping make white sandy beaches!",
+"es": "¡Los peces loro hacen popó de arena fina hecha del coral que mordisquean, y ayudan a formar playas de arena blanca!"
+},
+"wiki": "Ember_parrotfish",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+40,
+70
+]
+}
+},
+{
+"id": "machaca",
+"emoji": "🐟",
+"scientific": "Brycon costaricensis",
+"status": "LC",
+"name": {
+"en": "Machaca",
+"es": "Machaca"
+},
+"summary": {
+"en": "A strong silvery river fish that leaps for fruit and seeds falling from trees into the water.",
+"es": "Un pez plateado y fuerte de río que salta por frutas y semillas que caen de los árboles al agua."
+},
+"where": {
+"en": "Rivers of the Caribbean side, like Tortuguero, Sarapiquí and the Reventazón.",
+"es": "Ríos del lado caribe, como Tortuguero, Sarapiquí y el Reventazón."
+},
+"threats": {
+"en": "It isn't in danger, but dams and polluted rivers hurt it.",
+"es": "No está en peligro, pero las represas y los ríos contaminados la afectan."
+},
+"help": {
+"en": [
+"Keep rivers clean.",
+"Protect trees along rivers: they drop the fruit machacas eat.",
+"Fish only with permits and return small fish."
+],
+"es": [
+"Mantén los ríos limpios.",
+"Protege los árboles de las orillas: dejan caer la fruta que comen las machacas.",
+"Pesca solo con permiso y devuelve los peces pequeños."
+]
+},
+"funFact": {
+"en": "By eating fruits and pooping out seeds downstream, machacas help plant riverside forests.",
+"es": "Al comer frutas y hacer popó de las semillas río abajo, las machacas ayudan a sembrar los bosques de las orillas."
+},
+"wiki": "Brycon",
+"regions": [
+"caribbean",
+"northern-plains"
+],
+"size": {
+"type": "total",
+"len": [
+25,
+50
+]
+}
+},
+{
+"id": "dusky-sergeant",
+"emoji": "🐠",
+"scientific": "Abudefduf concolor",
+"status": "LC",
+"name": {
+"en": "Dusky Sergeant",
+"es": "Petaca oscura"
+},
+"summary": {
+"en": "A dark brown damselfish that lives in shallow, wave-splashed rocky areas.",
+"es": "Una jaqueta café oscuro que vive en zonas rocosas poco profundas golpeadas por las olas."
+},
+"where": {
+"en": "Rocky shores and tide pools of the Pacific coast.",
+"es": "Costas rocosas y pozas de marea de la costa pacífica."
+},
+"threats": {
+"en": "It isn't in danger, but it depends on healthy reefs and clean water.",
+"es": "No está en peligro, pero depende de arrecifes sanos y agua limpia."
+},
+"help": {
+"en": [
+"Snorkel without touching fish or corals.",
+"Never feed fish: it changes how they behave.",
+"Use reef-safe sunscreen or a long-sleeve shirt."
+],
+"es": [
+"Bucea sin tocar peces ni corales.",
+"Nunca alimentes a los peces: cambia su comportamiento.",
+"Usa bloqueador amigable con los arrecifes o una camisa de manga larga."
+]
+},
+"funFact": {
+"en": "Kids can often spot it in tide pools at low tide, without even getting wet.",
+"es": "Los niños a menudo pueden verla en las pozas de marea con la marea baja, sin mojarse."
+},
+"wiki": "Dusky_sergeant",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+12,
+20
+]
+}
+},
+{
+"id": "beaubrummel",
+"emoji": "🐠",
+"scientific": "Stegastes flavilatus",
+"status": "LC",
+"name": {
+"en": "Beaubrummel",
+"es": "Jaqueta de dos colores"
+},
+"summary": {
+"en": "A small damselfish with a blue-gray front and a yellow back end, like it's wearing two outfits.",
+"es": "Una jaqueta pequeña con la parte de adelante azul grisácea y la de atrás amarilla, como si tuviera dos trajes."
+},
+"where": {
+"en": "Rocky reefs of the Pacific coast, like Guanacaste, Isla del Caño and Isla del Coco.",
+"es": "Arrecifes rocosos de la costa pacífica, como Guanacaste, Isla del Caño y la Isla del Coco."
+},
+"threats": {
+"en": "It isn't in danger, but it depends on healthy reefs and clean water.",
+"es": "No está en peligro, pero depende de arrecifes sanos y agua limpia."
+},
+"help": {
+"en": [
+"Snorkel without touching fish or corals.",
+"Never feed fish: it changes how they behave.",
+"Use reef-safe sunscreen or a long-sleeve shirt."
+],
+"es": [
+"Bucea sin tocar peces ni corales.",
+"Nunca alimentes a los peces: cambia su comportamiento.",
+"Usa bloqueador amigable con los arrecifes o una camisa de manga larga."
+]
+},
+"funFact": {
+"en": "'Beau Brummell' was a famous fashionable man, and this fish got his name for its stylish colors.",
+"es": "'Beau Brummell' fue un hombre famoso por su elegancia, y este pez recibió su nombre por sus colores tan llamativos."
+},
+"wiki": "Stegastes_flavilatus",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+8,
+12
+]
+}
+},
+{
+"id": "pacific-graysby",
+"emoji": "🐟",
+"scientific": "Cephalopholis panamensis",
+"status": "LC",
+"name": {
+"en": "Pacific Graysby",
+"es": "Cabrilla enjambre"
+},
+"summary": {
+"en": "A small reddish-brown grouper with dark bars and blue spots on its face. It hides in caves and cracks.",
+"es": "Un mero pequeño café rojizo con barras oscuras y puntos azules en la cara. Se esconde en cuevas y grietas."
+},
+"where": {
+"en": "Rocky reefs of the Pacific coast, like Guanacaste, Isla del Caño and Isla del Coco.",
+"es": "Arrecifes rocosos de la costa pacífica, como Guanacaste, Isla del Caño y la Isla del Coco."
+},
+"threats": {
+"en": "It isn't in danger, but it depends on healthy reefs and clean water.",
+"es": "No está en peligro, pero depende de arrecifes sanos y agua limpia."
+},
+"help": {
+"en": [
+"Eat seafood from responsible fisheries, and only adult fish.",
+"Respect closed fishing seasons (vedas).",
+"Support marine protected areas."
+],
+"es": [
+"Consume mariscos de pesca responsable, y solo peces adultos.",
+"Respeta las vedas de pesca.",
+"Apoya las áreas marinas protegidas."
+]
+},
+"funFact": {
+"en": "It's one of the most common groupers on Pacific reefs, often seen peeking out of holes.",
+"es": "Es uno de los meros más comunes en los arrecifes del Pacífico, a menudo asomándose de los huecos."
+},
+"wiki": "Cephalopholis_panamensis",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+20,
+30
+]
+}
+},
+{
+"id": "southern-blenny",
+"emoji": "🐠",
+"scientific": "Malacoctenus sudensis",
+"status": "LC",
+"name": {
+"en": "Southern Blenny",
+"es": "Trambollo sureño"
+},
+"summary": {
+"en": "A small, spotted blenny that sits on rocks and coral using its fins like little legs.",
+"es": "Un trambollo pequeño y manchado que se sienta en rocas y corales usando sus aletas como patitas."
+},
+"where": {
+"en": "Rocky reefs of the Pacific coast, like Guanacaste, Isla del Caño and Isla del Coco.",
+"es": "Arrecifes rocosos de la costa pacífica, como Guanacaste, Isla del Caño y la Isla del Coco."
+},
+"threats": {
+"en": "It isn't in danger, but it depends on healthy reefs and clean water.",
+"es": "No está en peligro, pero depende de arrecifes sanos y agua limpia."
+},
+"help": {
+"en": [
+"Snorkel without touching fish or corals.",
+"Never feed fish: it changes how they behave.",
+"Use reef-safe sunscreen or a long-sleeve shirt."
+],
+"es": [
+"Bucea sin tocar peces ni corales.",
+"Nunca alimentes a los peces: cambia su comportamiento.",
+"Usa bloqueador amigable con los arrecifes o una camisa de manga larga."
+]
+},
+"funFact": {
+"en": "Blennies have no scales on their skin, which feels a bit slippery.",
+"es": "Los trambollos no tienen escamas en la piel, que se siente un poco resbalosa."
+},
+"wiki": "Malacoctenus",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+5,
+8
+]
+},
+"needsCheck": true
+},
+{
+"id": "yellow-snapper",
+"emoji": "🐟",
+"scientific": "Lutjanus argentiventris",
+"status": "LC",
+"name": {
+"en": "Yellow Snapper",
+"es": "Pargo amarillo"
+},
+"summary": {
+"en": "A snapper that is pinkish in front and bright yellow at the back. It hangs around rocky reefs in groups.",
+"es": "Un pargo rosado adelante y amarillo brillante atrás. Anda en grupos alrededor de los arrecifes rocosos."
+},
+"where": {
+"en": "Rocky reefs of the Pacific coast, like Guanacaste, Isla del Caño and Isla del Coco.",
+"es": "Arrecifes rocosos de la costa pacífica, como Guanacaste, Isla del Caño y la Isla del Coco."
+},
+"threats": {
+"en": "It isn't in danger, but it depends on healthy reefs and clean water.",
+"es": "No está en peligro, pero depende de arrecifes sanos y agua limpia."
+},
+"help": {
+"en": [
+"Eat seafood from responsible fisheries, and only adult fish.",
+"Respect closed fishing seasons (vedas).",
+"Support marine protected areas."
+],
+"es": [
+"Consume mariscos de pesca responsable, y solo peces adultos.",
+"Respeta las vedas de pesca.",
+"Apoya las áreas marinas protegidas."
+]
+},
+"funFact": {
+"en": "Young yellow snappers can live in mangroves and even swim up into rivers.",
+"es": "Los pargos amarillos jóvenes pueden vivir en manglares y hasta subir por los ríos."
+},
+"wiki": "Lutjanus_argentiventris",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+30,
+70
+]
+}
+},
+{
+"id": "bluefin-trevally",
+"emoji": "🐟",
+"scientific": "Caranx melampygus",
+"status": "LC",
+"name": {
+"en": "Bluefin Trevally",
+"es": "Jurel aleta azul"
+},
+"summary": {
+"en": "A fast, silvery hunter with electric-blue fins. Groups race around reefs chasing small fish.",
+"es": "Un cazador rápido y plateado con aletas azul eléctrico. Los grupos corren por los arrecifes persiguiendo peces pequeños."
+},
+"where": {
+"en": "Rocky reefs of the Pacific coast, like Guanacaste, Isla del Caño and Isla del Coco.",
+"es": "Arrecifes rocosos de la costa pacífica, como Guanacaste, Isla del Caño y la Isla del Coco."
+},
+"threats": {
+"en": "It isn't in danger, but it depends on healthy reefs and clean water.",
+"es": "No está en peligro, pero depende de arrecifes sanos y agua limpia."
+},
+"help": {
+"en": [
+"Eat seafood from responsible fisheries, and only adult fish.",
+"Respect closed fishing seasons (vedas).",
+"Support marine protected areas."
+],
+"es": [
+"Consume mariscos de pesca responsable, y solo peces adultos.",
+"Respeta las vedas de pesca.",
+"Apoya las áreas marinas protegidas."
+]
+},
+"funFact": {
+"en": "Trevallies sometimes follow other hunters, like eels, to grab fish they scare out.",
+"es": "Los jureles a veces siguen a otros cazadores, como las morenas, para atrapar los peces que espantan."
+},
+"wiki": "Bluefin_trevally",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+50,
+100
+]
+}
+},
+{
+"id": "giant-hawkfish",
+"emoji": "🐟",
+"scientific": "Cirrhitus rivulatus",
+"status": "LC",
+"name": {
+"en": "Giant Hawkfish",
+"es": "Chino mero"
+},
+"summary": {
+"en": "A big, mottled fish that perches on rocks like a hawk on a branch, then pounces on passing prey.",
+"es": "Un pez grande y moteado que se posa en las rocas como un gavilán en una rama, y luego se lanza sobre sus presas."
+},
+"where": {
+"en": "Rocky reefs of the Pacific coast, like Guanacaste, Isla del Caño and Isla del Coco.",
+"es": "Arrecifes rocosos de la costa pacífica, como Guanacaste, Isla del Caño y la Isla del Coco."
+},
+"threats": {
+"en": "It isn't in danger, but it depends on healthy reefs and clean water.",
+"es": "No está en peligro, pero depende de arrecifes sanos y agua limpia."
+},
+"help": {
+"en": [
+"Snorkel without touching fish or corals.",
+"Never feed fish: it changes how they behave.",
+"Use reef-safe sunscreen or a long-sleeve shirt."
+],
+"es": [
+"Bucea sin tocar peces ni corales.",
+"Nunca alimentes a los peces: cambia su comportamiento.",
+"Usa bloqueador amigable con los arrecifes o una camisa de manga larga."
+]
+},
+"funFact": {
+"en": "Hawkfish have no swim bladder, so they rest on the bottom instead of floating.",
+"es": "Los peces halcón no tienen vejiga natatoria, así que descansan en el fondo en vez de flotar."
+},
+"wiki": "Giant_hawkfish",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+30,
+52
+]
+}
+},
+{
+"id": "three-banded-butterflyfish",
+"emoji": "🐠",
+"scientific": "Chaetodon humeralis",
+"status": "LC",
+"name": {
+"en": "Three-banded Butterflyfish",
+"es": "Mariposa muñeca"
+},
+"summary": {
+"en": "A white butterflyfish with three dark bands, often swimming in pairs over rocky reefs.",
+"es": "Un pez mariposa blanco con tres bandas oscuras, que a menudo nada en parejas sobre los arrecifes."
+},
+"where": {
+"en": "Rocky reefs of the Pacific coast, like Guanacaste, Isla del Caño and Isla del Coco.",
+"es": "Arrecifes rocosos de la costa pacífica, como Guanacaste, Isla del Caño y la Isla del Coco."
+},
+"threats": {
+"en": "It isn't in danger, but it depends on healthy reefs and clean water.",
+"es": "No está en peligro, pero depende de arrecifes sanos y agua limpia."
+},
+"help": {
+"en": [
+"Snorkel without touching fish or corals.",
+"Never feed fish: it changes how they behave.",
+"Use reef-safe sunscreen or a long-sleeve shirt."
+],
+"es": [
+"Bucea sin tocar peces ni corales.",
+"Nunca alimentes a los peces: cambia su comportamiento.",
+"Usa bloqueador amigable con los arrecifes o una camisa de manga larga."
+]
+},
+"funFact": {
+"en": "Butterflyfish pairs often stay together for a long time.",
+"es": "Las parejas de peces mariposa suelen quedarse juntas mucho tiempo."
+},
+"wiki": "Three-banded_butterflyfish",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+15,
+25
+]
+}
+},
+{
+"id": "spotted-porcupinefish",
+"emoji": "🐡",
+"scientific": "Diodon hystrix",
+"status": "LC",
+"name": {
+"en": "Spotted Porcupinefish",
+"es": "Pez erizo pecoso"
+},
+"summary": {
+"en": "A big pufferfish covered in spines. When it puffs up, it becomes a spiky ball that no predator wants to swallow!",
+"es": "¡Un pez globo grande cubierto de espinas. Cuando se infla, se vuelve una bola de púas que ningún depredador quiere tragarse!"
+},
+"where": {
+"en": "Rocky reefs of the Pacific coast, like Guanacaste, Isla del Caño and Isla del Coco.",
+"es": "Arrecifes rocosos de la costa pacífica, como Guanacaste, Isla del Caño y la Isla del Coco."
+},
+"threats": {
+"en": "It isn't in danger, but it depends on healthy reefs and clean water.",
+"es": "No está en peligro, pero depende de arrecifes sanos y agua limpia."
+},
+"help": {
+"en": [
+"Snorkel without touching fish or corals.",
+"Never feed fish: it changes how they behave.",
+"Use reef-safe sunscreen or a long-sleeve shirt."
+],
+"es": [
+"Bucea sin tocar peces ni corales.",
+"Nunca alimentes a los peces: cambia su comportamiento.",
+"Usa bloqueador amigable con los arrecifes o una camisa de manga larga."
+]
+},
+"funFact": {
+"en": "Its spines usually lie flat, and only stand up when it inflates.",
+"es": "Sus espinas normalmente están acostadas, y solo se paran cuando se infla."
+},
+"wiki": "Spot-fin_porcupinefish",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+40,
+90
+]
+}
+},
+{
+"id": "panamic-frillfin",
+"emoji": "🐟",
+"scientific": "Bathygobius ramosus",
+"status": "LC",
+"name": {
+"en": "Panamic Frillfin",
+"es": "Mapo panámico"
+},
+"summary": {
+"en": "A small spotted goby that lives in tide pools and can hop from pool to pool when the tide goes out.",
+"es": "Un gobio pequeño y manchado que vive en las pozas de marea y puede saltar de poza en poza cuando baja la marea."
+},
+"where": {
+"en": "Tide pools and rocky shores of the Pacific coast.",
+"es": "Pozas de marea y costas rocosas de la costa pacífica."
+},
+"threats": {
+"en": "It isn't in danger, but it depends on healthy reefs and clean water.",
+"es": "No está en peligro, pero depende de arrecifes sanos y agua limpia."
+},
+"help": {
+"en": [
+"Snorkel without touching fish or corals.",
+"Never feed fish: it changes how they behave.",
+"Use reef-safe sunscreen or a long-sleeve shirt."
+],
+"es": [
+"Bucea sin tocar peces ni corales.",
+"Nunca alimentes a los peces: cambia su comportamiento.",
+"Usa bloqueador amigable con los arrecifes o una camisa de manga larga."
+]
+},
+"funFact": {
+"en": "Frillfin gobies can remember the shape of their tide pool area to find the way between pools.",
+"es": "Los gobios pueden recordar la forma de su zona de pozas para encontrar el camino entre una y otra."
+},
+"wiki": "Bathygobius",
+"regions": [
+"north-pacific",
+"central-pacific",
+"south-pacific",
+"cocos"
+],
+"size": {
+"type": "total",
+"len": [
+6,
+12
+]
+},
+"needsCheck": true
+}
+]
