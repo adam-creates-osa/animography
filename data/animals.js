@@ -1,5 +1,5 @@
 // Animography animal list — FIRST DRAFTS for you to check and fix.
-// Everything between the [ and ] is plain JSON, so the weekly IUCN updater can edit "status" safely.
+// Everything between the [ and ] is plain JSON, so the monthly IUCN updater can edit "status" safely.
 // Fields:
 //   status      IUCN code: EX extinct, CR critically endangered, EN endangered, VU vulnerable, NT near threatened, LC least concern
 //   checked     date the status was last checked

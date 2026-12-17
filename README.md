@@ -20,7 +20,7 @@ Double-click **`index.html`**. That's it, nothing to install. (Photos and the ro
 | `css/styles.css` | Colors and layout. Main color is `--seafoam` at the top | ✅ Carefully |
 | `js/*.js` | The code that makes it all work | ⚠️ Ask Claude first |
 | `scripts/update-status.mjs` | Asks the IUCN Red List for each animal's status | ⚠️ Ask Claude first |
-| `.github/workflows/` | Robots that publish the site and update statuses every Monday | ⚠️ Ask Claude first |
+| `.github/workflows/` | Robots that publish the site and update statuses on the 1st of each month | ⚠️ Ask Claude first |
 
 **Photos:** only **Public domain, CC0 or CC BY** photos are used. Each animal's `"photo"` in `data/animals.js` saves the photographer, license and a link.
 CC BY photos show the photographer's name on the animal page **and on the card** (the license requires credit).
@@ -59,9 +59,9 @@ Every time you push a change, the site updates by itself.
 
 ---
 
-## 4. Automatic IUCN status updates (every Monday)
+## 4. Automatic IUCN status updates (1st of every month)
 
-The website never contains the secret key. A GitHub robot uses it once a week, saves any new statuses into `data/animals.js`, and re-publishes the site.
+The website never contains the secret key. A GitHub robot uses it once a month (on the 1st, to keep our use of the IUCN API light), saves any new statuses into `data/animals.js`, and re-publishes the site.
 
 ### Step A: Get a free IUCN token
 1. Go to **api.iucnredlist.org** and create an account.

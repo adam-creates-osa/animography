@@ -1,4 +1,4 @@
-// Animography: weekly IUCN Red List status updater.
+// Animography: monthly IUCN Red List status updater (runs on the 1st of each month).
 // Runs on GitHub (see .github/workflows/update-status.yml), NOT in the visitor's browser,
 // so the secret token is never part of the website.
 //
