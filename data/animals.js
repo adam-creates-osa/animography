@@ -2627,7 +2627,17 @@ window.ANIMALS = [
       "en": "Fur seals have tiny ear flaps, unlike true seals, and can walk on land by turning their back flippers forward.",
       "es": "Los lobos finos tienen orejitas pequeñas, a diferencia de las focas verdaderas, y pueden caminar en tierra girando sus aletas traseras hacia adelante."
     },
-    "wiki": "Galápagos_fur_seal"
+    "wiki": "Galápagos_fur_seal",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/223683046/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/223683046/large.jpeg",
+      "author": "Arthur de Jesús Chavarría Pérez",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/223683046",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "common-raccoon",
@@ -2669,7 +2679,17 @@ window.ANIMALS = [
       "en": "Raccoons often dip their food in water. Scientists think wet paws help them feel the food better.",
       "es": "Los mapaches a menudo mojan la comida en agua. Los científicos creen que las patas mojadas les ayudan a sentirla mejor."
     },
-    "wiki": "Raccoon"
+    "wiki": "Raccoon",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/542290634/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/542290634/large.jpg",
+      "author": "mike_cove",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/542290634",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "proboscis-bat",
@@ -2711,7 +2731,17 @@ window.ANIMALS = [
       "en": "Their fur is gray and mottled like lichen, so a line of them on a tree looks like part of the bark.",
       "es": "Su pelaje es gris y manchado como líquenes, así que una fila de ellos en un tronco parece parte de la corteza."
     },
-    "wiki": "Proboscis_bat"
+    "wiki": "Proboscis_bat",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/688640748/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/688640748/large.jpg",
+      "author": "Ann McKenzie",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/688640748",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "red-tailed-squirrel",
@@ -2753,7 +2783,17 @@ window.ANIMALS = [
       "en": "Squirrels bury seeds and forget some of them, which helps plant new trees in the forest.",
       "es": "Las ardillas entierran semillas y olvidan algunas, lo que ayuda a sembrar árboles nuevos en el bosque."
     },
-    "wiki": "Red-tailed_squirrel"
+    "wiki": "Red-tailed_squirrel",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615810924/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/615810924/large.jpg",
+      "author": "Daniel Ghyselinck",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/615810924",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "common-opossum",
@@ -2795,7 +2835,17 @@ window.ANIMALS = [
       "en": "Opossums are the only marsupials in Costa Rica, and they have 50 teeth, more than any other land mammal here.",
       "es": "Los zorros pelones y sus parientes son los únicos marsupiales de Costa Rica, y tienen 50 dientes, más que cualquier otro mamífero terrestre de aquí."
     },
-    "wiki": "Common_opossum"
+    "wiki": "Common_opossum",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114254264/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/114254264/large.jpeg",
+      "author": "Dan Riley",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/114254264",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "derbys-woolly-opossum",
@@ -2837,7 +2887,17 @@ window.ANIMALS = [
       "en": "Its Spanish name comes from the balsa tree: it visits balsa flowers at night to drink their nectar, helping pollinate them.",
       "es": "Su nombre viene del árbol de balsa: visita sus flores de noche para tomar néctar y así ayuda a polinizarlas."
     },
-    "wiki": "Derby's_woolly_opossum"
+    "wiki": "Derby's_woolly_opossum",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/95588517/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/95588517/large.jpeg",
+      "author": "Fábio Olmos",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/95588517",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "greater-sac-winged-bat",
@@ -2879,7 +2939,17 @@ window.ANIMALS = [
       "en": "Baby sac-winged bats practice 'babbling' like human babies, mixing sounds as they learn to sing like adults.",
       "es": "Las crías de este murciélago practican 'balbuceos' como los bebés humanos, mezclando sonidos mientras aprenden a cantar como adultos."
     },
-    "wiki": "Greater_sac-winged_bat"
+    "wiki": "Greater_sac-winged_bat",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/535100687/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/535100687/large.jpg",
+      "author": "Steph Brulot-Sawchyn",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/535100687",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "coyote",
@@ -2921,7 +2991,17 @@ window.ANIMALS = [
       "en": "Coyotes arrived in Costa Rica only in the last century. Now they live in almost every part of the country.",
       "es": "Los coyotes llegaron a Costa Rica apenas el siglo pasado. Ahora viven en casi todo el país."
     },
-    "wiki": "Coyote"
+    "wiki": "Coyote",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/239957703/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/239957703/large.jpg",
+      "author": "Sam Eberhard",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/239957703",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "northern-ghost-bat",
@@ -2963,7 +3043,17 @@ window.ANIMALS = [
       "en": "It is one of the very few white bats in the world. Another one, the Honduran white bat, also lives in Costa Rica!",
       "es": "Es uno de los poquísimos murciélagos blancos del mundo. ¡Otro, el murciélago blanco hondureño, también vive en Costa Rica!"
     },
-    "wiki": "Northern_ghost_bat"
+    "wiki": "Northern_ghost_bat",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2137784/medium.JPG",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/2137784/large.JPG",
+      "author": "Paul Prior",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/2137784",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "gray-fox",
@@ -3005,7 +3095,17 @@ window.ANIMALS = [
       "en": "Gray foxes climb using their sharp, curved claws and can jump from branch to branch.",
       "es": "Las zorras grises trepan usando sus garras curvas y afiladas, y pueden saltar de rama en rama."
     },
-    "wiki": "Gray_fox"
+    "wiki": "Gray_fox",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342784591/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/342784591/large.jpg",
+      "author": "Richard Littauer",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/342784591",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "central-american-tapeti",
@@ -3047,7 +3147,17 @@ window.ANIMALS = [
       "en": "Until 2017 scientists thought it was the same species as a South American rabbit. DNA showed it is its own species.",
       "es": "Hasta 2017 los científicos creían que era la misma especie que un conejo sudamericano. El ADN mostró que es una especie propia."
     },
-    "wiki": "Central_American_tapeti"
+    "wiki": "Central_American_tapeti",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/502935482/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/502935482/large.jpeg",
+      "author": "Dylan Camacho Guzman",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/502935482",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "striped-hog-nosed-skunk",
@@ -3089,7 +3199,17 @@ window.ANIMALS = [
       "en": "Before spraying, a skunk stamps its feet and raises its tail as a last warning.",
       "es": "Antes de rociar, el zorrillo patea el suelo y levanta la cola como último aviso."
     },
-    "wiki": "Striped_hog-nosed_skunk"
+    "wiki": "Striped_hog-nosed_skunk",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764374504/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/764374504/large.jpg",
+      "author": "Eyder Fonseca Sanchez",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/764374504",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "pacific-tent-making-bat",
@@ -3131,7 +3251,17 @@ window.ANIMALS = [
       "en": "Fruit bats like this one spread seeds of hundreds of plants, helping forests grow back.",
       "es": "Los murciélagos fruteros como este riegan semillas de cientos de plantas y ayudan a que los bosques vuelvan a crecer."
     },
-    "wiki": "Uroderma_convexum"
+    "wiki": "Uroderma_convexum",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/635241900/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/635241900/large.jpg",
+      "author": "Karen Szafrajda",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/635241900",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "sumichrasts-vesper-rat",
@@ -3173,7 +3303,17 @@ window.ANIMALS = [
       "en": "'Vesper' means evening: these rats wake up at sunset, just like their name says.",
       "es": "'Vespertina' significa de la tarde: estas ratas despiertan al atardecer, como dice su nombre."
     },
-    "wiki": "Sumichrast's_vesper_rat"
+    "wiki": "Sumichrast's_vesper_rat",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/95815598/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/95815598/large.jpg",
+      "author": "dhfischer",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/95815598",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "northern-olingo",
@@ -3215,7 +3355,17 @@ window.ANIMALS = [
       "en": "People often confuse olingos with kinkajous. The olingo has a bushy tail that can't grab branches.",
       "es": "La gente a menudo confunde al olingo con la martilla. El olingo tiene la cola esponjada y no puede agarrarse con ella."
     },
-    "wiki": "Northern_olingo"
+    "wiki": "Northern_olingo",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/511700410/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/511700410/large.jpg",
+      "author": "Emily Turteltaub Nelson",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/511700410",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "spixs-disk-winged-bat",
@@ -3257,7 +3407,17 @@ window.ANIMALS = [
       "en": "Rolled leaves open up in a day or two, so these bats move to a new 'bedroom' almost every day.",
       "es": "Las hojas enrolladas se abren en uno o dos días, así que estos murciélagos se mudan a un nuevo 'cuarto' casi a diario."
     },
-    "wiki": "Spix's_disk-winged_bat"
+    "wiki": "Spix's_disk-winged_bat",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595496056/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/595496056/large.jpg",
+      "author": "David A. Rodríguez Arias",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/595496056",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "central-american-dwarf-squirrel",
@@ -3299,7 +3459,17 @@ window.ANIMALS = [
       "en": "It's only about the size of a mouse plus its tail, and it moves in quick jerky hops like a wind-up toy.",
       "es": "Es más o menos del tamaño de un ratón más su cola, y se mueve a saltitos rápidos como un juguete de cuerda."
     },
-    "wiki": "Central_American_dwarf_squirrel"
+    "wiki": "Central_American_dwarf_squirrel",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/81399027/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/81399027/large.jpg",
+      "author": "Eduardo Chacón Madrigal",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/81399027",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "honduran-cottontail",
@@ -3341,7 +3511,17 @@ window.ANIMALS = [
       "en": "'Cottontail' comes from its round white tail, which looks like a cotton ball.",
       "es": "En inglés se llama 'cola de algodón' por su colita blanca y redonda, que parece una bola de algodón."
     },
-    "wiki": "Sylvilagus_hondurensis"
+    "wiki": "Sylvilagus_hondurensis",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19305362/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/19305362/large.jpg",
+      "author": "Andrew J. Crawford",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/19305362",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "jamaican-fruit-bat",
@@ -3383,7 +3563,17 @@ window.ANIMALS = [
       "en": "A fruit bat carries a fig to a safe tree to eat it, dropping seeds that can grow into new trees far away.",
       "es": "Un murciélago frutero lleva un higo a un árbol seguro para comérselo, y deja caer semillas que pueden crecer lejos."
     },
-    "wiki": "Jamaican_fruit_bat"
+    "wiki": "Jamaican_fruit_bat",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/260057864/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/260057864/large.jpg",
+      "author": "Annette Herz",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/260057864",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "dark-four-eyed-opossum",
@@ -3425,7 +3615,17 @@ window.ANIMALS = [
       "en": "The fake 'eyes' may make it look awake and alert even when it's looking away.",
       "es": "Los 'ojos' falsos pueden hacerlo ver despierto y alerta aunque esté mirando hacia otro lado."
     },
-    "wiki": "Dark_four-eyed_opossum"
+    "wiki": "Dark_four-eyed_opossum",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/96004280/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/96004280/large.jpg",
+      "author": "dhfischer",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/96004280",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "great-fruit-eating-bat",
@@ -3467,7 +3667,17 @@ window.ANIMALS = [
       "en": "Some of these bats roost under big leaves or in palms right in city parks, and most people never notice.",
       "es": "Algunos de estos murciélagos duermen bajo hojas grandes o en palmas de parques en plena ciudad, y casi nadie lo nota."
     },
-    "wiki": "Great_fruit-eating_bat"
+    "wiki": "Great_fruit-eating_bat",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/260137400/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/260137400/large.jpg",
+      "author": "Lucas Schrader",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/260137400",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "common-vampire-bat",
@@ -3509,7 +3719,17 @@ window.ANIMALS = [
       "en": "Vampire bats share food: a well-fed bat will give some to a hungry friend in its colony.",
       "es": "Los murciélagos vampiros comparten comida: uno bien alimentado le da un poco a un amigo hambriento de su colonia."
     },
-    "wiki": "Common_vampire_bat"
+    "wiki": "Common_vampire_bat",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606668506/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/606668506/large.jpg",
+      "author": "Tommy Andriollo",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/606668506",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "greater-grison",
@@ -3551,7 +3771,17 @@ window.ANIMALS = [
       "en": "Grisons often travel in pairs or family groups, running one after another like a little train.",
       "es": "Los grisones suelen andar en parejas o en familia, corriendo uno detrás del otro como un trencito."
     },
-    "wiki": "Greater_grison"
+    "wiki": "Greater_grison",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/596218961/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/596218961/large.jpg",
+      "author": "Eyder Fonseca Sanchez",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/596218961",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "hooded-skunk",
@@ -3593,7 +3823,17 @@ window.ANIMALS = [
       "en": "Its scientific name Mephitis means 'bad smell' in Latin.",
       "es": "Su nombre científico Mephitis significa 'mal olor' en latín."
     },
-    "wiki": "Hooded_skunk"
+    "wiki": "Hooded_skunk",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484056456/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/484056456/large.jpeg",
+      "author": "Buckelkopfcichlide",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/484056456",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "mexican-mouse-opossum",
@@ -3635,7 +3875,17 @@ window.ANIMALS = [
       "en": "Unlike the bigger opossums, mouse opossum moms don't have a full pouch: the babies just hang on to her belly.",
       "es": "A diferencia de los zorros grandes, la mamá zorricí no tiene una bolsa completa: las crías se agarran de su panza."
     },
-    "wiki": "Mexican_mouse_opossum"
+    "wiki": "Mexican_mouse_opossum",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32069921/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/32069921/large.jpg",
+      "author": "Scott Loarie",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/32069921",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "thomass-shaggy-bat",
@@ -3677,7 +3927,17 @@ window.ANIMALS = [
       "en": "It starts hunting before it's fully dark, so lucky hikers sometimes see it fluttering at sunset.",
       "es": "Empieza a cazar antes de que oscurezca del todo, así que los caminantes con suerte a veces lo ven revoloteando al atardecer."
     },
-    "wiki": "Thomas's_shaggy_bat"
+    "wiki": "Thomas's_shaggy_bat",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/288645335/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/288645335/large.jpg",
+      "author": "Rajan Rao",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/288645335",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "great-green-macaw",
@@ -6325,7 +6585,17 @@ window.ANIMALS = [
       "en": "Before dawn, males make a loud drumming sound with their wings as they fly between trees.",
       "es": "Antes del amanecer, los machos hacen un sonido fuerte de tambor con las alas al volar entre los árboles."
     },
-    "wiki": "Crested_guan"
+    "wiki": "Crested_guan",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/394306106/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/394306106/large.jpeg",
+      "author": "Cricket Raspet",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/394306106",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "orange-fronted-parakeet",
@@ -6367,7 +6637,17 @@ window.ANIMALS = [
       "en": "It often digs its nest inside a termite nest in a tree. The termites just seal off their part!",
       "es": "A menudo excava su nido dentro de un comején en un árbol. ¡Las termitas simplemente sellan su parte!"
     },
-    "wiki": "Orange-fronted_parakeet"
+    "wiki": "Orange-fronted_parakeet",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/168039670/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/168039670/large.jpg",
+      "author": "avocat",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/168039670",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "ruddy-turnstone",
@@ -6409,7 +6689,17 @@ window.ANIMALS = [
       "en": "Its name says it all: it 'turns stones' looking for little crabs and worms hiding underneath.",
       "es": "Su nombre lo dice todo: 'vuelve piedras' buscando cangrejitos y gusanos escondidos debajo."
     },
-    "wiki": "Ruddy_turnstone"
+    "wiki": "Ruddy_turnstone",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/561178524/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/561178524/large.jpg",
+      "author": "Adam Jackson",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/561178524",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "least-sandpiper",
@@ -6451,7 +6741,17 @@ window.ANIMALS = [
       "en": "It weighs about as much as two tablespoons of water, yet it flies between the Arctic and Costa Rica every year.",
       "es": "Pesa más o menos lo que dos cucharadas de agua, y aun así vuela entre el Ártico y Costa Rica cada año."
     },
-    "wiki": "Least_sandpiper"
+    "wiki": "Least_sandpiper",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358323936/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/358323936/large.jpeg",
+      "author": "Dan MacNeal",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/358323936",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "black-bellied-plover",
@@ -6493,7 +6793,17 @@ window.ANIMALS = [
       "en": "Its sad three-note whistle, 'pee-oo-ee', is one of the classic sounds of beaches in the dry season.",
       "es": "Su silbido triste de tres notas, 'pi-u-i', es uno de los sonidos clásicos de las playas en la época seca."
     },
-    "wiki": "Grey_plover"
+    "wiki": "Grey_plover",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347243853/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/347243853/large.jpg",
+      "author": "Kat B",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/347243853",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "white-throated-shrike-tanager",
@@ -6535,7 +6845,17 @@ window.ANIMALS = [
       "en": "Its hooked beak helps it grab big insects that other birds in the flock scare out of the leaves.",
       "es": "Su pico ganchudo le ayuda a atrapar insectos grandes que otras aves de la bandada espantan de entre las hojas."
     },
-    "wiki": "White-throated_shrike-tanager"
+    "wiki": "White-throated_shrike-tanager",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350273221/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/350273221/large.jpg",
+      "author": "Ryan F. Mandelbaum",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/350273221",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "eastern-meadowlark",
@@ -6577,7 +6897,17 @@ window.ANIMALS = [
       "en": "It isn't really a lark: it's a cousin of orioles and grackles.",
       "es": "No es una alondra de verdad: es primo de los bolseros y los zanates."
     },
-    "wiki": "Eastern_meadowlark"
+    "wiki": "Eastern_meadowlark",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/738298750/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/738298750/large.jpg",
+      "author": "Vargas Alisson",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/738298750",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "greater-yellowlegs",
@@ -6619,7 +6949,17 @@ window.ANIMALS = [
       "en": "When scared, it shouts a loud 'tew-tew-tew' that warns every other bird on the beach.",
       "es": "Cuando se asusta, grita un fuerte 'tiu-tiu-tiu' que avisa a todas las demás aves de la playa."
     },
-    "wiki": "Greater_yellowlegs"
+    "wiki": "Greater_yellowlegs",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/308811383/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/308811383/large.jpg",
+      "author": "Roger A. Morales-Flores",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/308811383",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "reddish-egret",
@@ -6661,7 +7001,17 @@ window.ANIMALS = [
       "en": "Some reddish egrets are all white! Scientists call this the 'white form'.",
       "es": "¡Algunas garcetas rojizas son completamente blancas! Los científicos le llaman la 'forma blanca'."
     },
-    "wiki": "Reddish_egret"
+    "wiki": "Reddish_egret",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619888655/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/619888655/large.jpg",
+      "author": "Jacek Pietruszewski",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/619888655",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "cabaniss-ground-sparrow",
@@ -6703,7 +7053,17 @@ window.ANIMALS = [
       "en": "Its Spanish name means 'coffee-farm finch', because that's where people see it most.",
       "es": "Se llama 'cafetalero' porque es en los cafetales donde más se ve."
     },
-    "wiki": "Cabanis's_ground_sparrow"
+    "wiki": "Cabanis's_ground_sparrow",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/547287147/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/547287147/large.jpg",
+      "author": "Ryan F. Mandelbaum",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/547287147",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "blue-and-gold-tanager",
@@ -6745,7 +7105,17 @@ window.ANIMALS = [
       "en": "It is found only in Costa Rica and Panama, nowhere else on Earth.",
       "es": "Solo se encuentra en Costa Rica y Panamá, en ningún otro lugar del mundo."
     },
-    "wiki": "Blue-and-gold_tanager"
+    "wiki": "Blue-and-gold_tanager",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/634705333/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/634705333/large.jpg",
+      "author": "er-birds",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/634705333",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "elegant-tern",
@@ -6787,7 +7157,17 @@ window.ANIMALS = [
       "en": "Up to 9 out of 10 elegant terns in the world nest on Isla Rasa, an island smaller than a big farm.",
       "es": "Hasta 9 de cada 10 pagazas elegantes del mundo anidan en Isla Rasa, una isla más pequeña que una finca grande."
     },
-    "wiki": "Elegant_tern"
+    "wiki": "Elegant_tern",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343620604/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/343620604/large.jpeg",
+      "author": "Laurel Meredyk",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/343620604",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "lesser-yellowlegs",
@@ -6829,7 +7209,17 @@ window.ANIMALS = [
       "en": "Some lesser yellowlegs fly over the open ocean for days without stopping during migration.",
       "es": "Algunos patiamarillos menores vuelan sobre el mar abierto durante días sin parar en su migración."
     },
-    "wiki": "Lesser_yellowlegs"
+    "wiki": "Lesser_yellowlegs",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314428251/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/314428251/large.jpeg",
+      "author": "Roger A. Morales-Flores",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/314428251",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "killdeer",
@@ -6871,7 +7261,17 @@ window.ANIMALS = [
       "en": "To protect its nest, it pretends to have a broken wing and leads danger away. Then it flies off perfectly fine!",
       "es": "Para proteger su nido, finge tener un ala rota y aleja el peligro. ¡Luego se va volando perfectamente!"
     },
-    "wiki": "Killdeer"
+    "wiki": "Killdeer",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/450402334/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/450402334/large.jpeg",
+      "author": "Dylan Camacho Guzman",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/450402334",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "streak-crowned-antvireo",
@@ -6913,7 +7313,17 @@ window.ANIMALS = [
       "en": "It lives only from Honduras to Costa Rica, so our forests are a big part of its whole world.",
       "es": "Vive solo de Honduras a Costa Rica, así que nuestros bosques son gran parte de todo su mundo."
     },
-    "wiki": "Streak-crowned_antvireo"
+    "wiki": "Streak-crowned_antvireo",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/171252753/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/171252753/large.jpg",
+      "author": "avocat",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/171252753",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "short-billed-dowitcher",
@@ -6955,7 +7365,17 @@ window.ANIMALS = [
       "en": "Its Spanish name 'costurero' means 'sewer', because its beak goes up and down like a sewing needle.",
       "es": "Se llama 'costurero' porque su pico sube y baja como una aguja de coser."
     },
-    "wiki": "Short-billed_dowitcher"
+    "wiki": "Short-billed_dowitcher",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/184203424/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/184203424/large.jpeg",
+      "author": "Roger A. Morales-Flores",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/184203424",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "semipalmated-sandpiper",
@@ -6997,7 +7417,17 @@ window.ANIMALS = [
       "en": "'Semipalmated' means 'half-webbed': the small webs help it walk on soft mud without sinking.",
       "es": "'Semipalmeado' significa 'medio palmeado': las membranitas le ayudan a caminar en el lodo sin hundirse."
     },
-    "wiki": "Semipalmated_sandpiper"
+    "wiki": "Semipalmated_sandpiper",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353431966/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/353431966/large.jpeg",
+      "author": "Don Wellmann",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/353431966",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "tawny-chested-flycatcher",
@@ -7039,7 +7469,17 @@ window.ANIMALS = [
       "en": "Almost its whole world is in northern Costa Rica and southern Nicaragua.",
       "es": "Casi todo su mundo está en el norte de Costa Rica y el sur de Nicaragua."
     },
-    "wiki": "Tawny-chested_flycatcher"
+    "wiki": "Tawny-chested_flycatcher",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114208138/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/114208138/large.jpeg",
+      "author": "Dan Riley",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/114208138",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "marbled-godwit",
@@ -7081,7 +7521,17 @@ window.ANIMALS = [
       "en": "Its beak can be as long as a pencil, perfect for reaching worms deep in the mud.",
       "es": "Su pico puede ser tan largo como un lápiz, perfecto para alcanzar gusanos en lo profundo del lodo."
     },
-    "wiki": "Marbled_godwit"
+    "wiki": "Marbled_godwit",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169064448/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/169064448/large.jpg",
+      "author": "avocat",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/169064448",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "nightingale-wren",
@@ -7123,7 +7573,17 @@ window.ANIMALS = [
       "en": "Each note of its song is a different pitch, like someone slowly testing piano keys in the forest.",
       "es": "Cada nota de su canto tiene un tono distinto, como alguien probando teclas de piano despacio en el bosque."
     },
-    "wiki": "Northern_nightingale-wren"
+    "wiki": "Northern_nightingale-wren",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/356035150/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/356035150/large.jpeg",
+      "author": "Dan MacNeal",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/356035150",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "stilt-sandpiper",
@@ -7165,7 +7625,17 @@ window.ANIMALS = [
       "en": "It feeds with its head underwater, poking the mud fast, like it's snorkeling!",
       "es": "¡Come con la cabeza bajo el agua, picoteando el lodo rápido, como si estuviera buceando!"
     },
-    "wiki": "Stilt_sandpiper"
+    "wiki": "Stilt_sandpiper",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/168938525/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/168938525/large.jpg",
+      "author": "avocat",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/168938525",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "black-swift",
@@ -7207,7 +7677,17 @@ window.ANIMALS = [
       "en": "It lays just one egg a year, often in a spot where waterfall spray keeps the nest wet and cool.",
       "es": "Pone un solo huevo al año, a menudo en un sitio donde la brisa de la catarata mantiene el nido húmedo y fresco."
     },
-    "wiki": "American_black_swift"
+    "wiki": "American_black_swift",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/544774037/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/544774037/large.jpg",
+      "author": "davidbroadland",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/544774037",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "white-crowned-pigeon",
@@ -7249,7 +7729,17 @@ window.ANIMALS = [
       "en": "It eats poisonwood fruits that would make people sick, and spreads their seeds around the islands.",
       "es": "Come frutos de un árbol venenoso que enfermarían a las personas, y riega sus semillas por las islas."
     },
-    "wiki": "White-crowned_pigeon"
+    "wiki": "White-crowned_pigeon",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618276220/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/618276220/large.jpg",
+      "author": "Andre Knocklein",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/618276220",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "slaty-breasted-tinamou",
@@ -7291,7 +7781,17 @@ window.ANIMALS = [
       "en": "In tinamous, the dad sits on the eggs and raises the chicks by himself.",
       "es": "En los tinamúes, el papá empolla los huevos y cría a los pollitos él solo."
     },
-    "wiki": "Slaty-breasted_tinamou"
+    "wiki": "Slaty-breasted_tinamou",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/176516122/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/176516122/large.jpg",
+      "author": "Trevor Van Loon",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/176516122",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "chuck-wills-widow",
@@ -7333,7 +7833,17 @@ window.ANIMALS = [
       "en": "Its name is how its call sounds: 'chuck-will's-WI-dow!'",
       "es": "Su nombre en inglés imita su canto: '¡chak-wils-UI-dou!'"
     },
-    "wiki": "Chuck-will's-widow"
+    "wiki": "Chuck-will's-widow",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597726112/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/597726112/large.jpg",
+      "author": "Malo Ramírez",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/597726112",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "inca-tern",
@@ -7375,7 +7885,17 @@ window.ANIMALS = [
       "en": "Both males and females have the fancy white mustache, and a longer mustache may mean a healthier bird.",
       "es": "Machos y hembras tienen el elegante bigote blanco, y un bigote más largo puede indicar un ave más sana."
     },
-    "wiki": "Inca_tern"
+    "wiki": "Inca_tern",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/711769564/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/711769564/large.jpg",
+      "author": "Federico Muñoz",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/711769564",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "blackpoll-warbler",
@@ -7417,7 +7937,17 @@ window.ANIMALS = [
       "en": "It can fly about three days without stopping over the Atlantic Ocean, from North America to South America.",
       "es": "Puede volar unos tres días sin parar sobre el océano Atlántico, de Norteamérica a Sudamérica."
     },
-    "wiki": "Blackpoll_warbler"
+    "wiki": "Blackpoll_warbler",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/196401534/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/196401534/large.jpeg",
+      "author": "Chrissy McClarren and Andy Reago",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/196401534",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "long-billed-dowitcher",
@@ -7459,7 +7989,17 @@ window.ANIMALS = [
       "en": "The two dowitchers look almost the same. Birders often tell them apart only by their calls.",
       "es": "Los dos costureros se ven casi iguales. Los pajareros a menudo solo los distinguen por sus llamadas."
     },
-    "wiki": "Long-billed_dowitcher"
+    "wiki": "Long-billed_dowitcher",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342899450/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/342899450/large.jpg",
+      "author": "Richard Littauer",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/342899450",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "heermanns-gull",
@@ -7501,7 +8041,17 @@ window.ANIMALS = [
       "en": "It sometimes steals fish right out of the beaks of pelicans!",
       "es": "¡A veces les roba los peces del pico a los pelícanos!"
     },
-    "wiki": "Heermann's_gull"
+    "wiki": "Heermann's_gull",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/654950919/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/654950919/large.jpg",
+      "author": "Russ Namitz",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/654950919",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "black-eared-wood-quail",
@@ -7543,7 +8093,17 @@ window.ANIMALS = [
       "en": "In its duet, one bird starts the song and another finishes it so perfectly that it sounds like one bird.",
       "es": "En su dueto, un ave empieza el canto y otra lo termina tan perfectamente que parece una sola."
     },
-    "wiki": "Black-eared_wood_quail"
+    "wiki": "Black-eared_wood_quail",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33157647/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/33157647/large.jpeg",
+      "author": "Mikael Bauer",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/33157647",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "buff-breasted-sandpiper",
@@ -7585,7 +8145,17 @@ window.ANIMALS = [
       "en": "Males show off by raising one wing to flash its white underside, like waving hello.",
       "es": "Los machos presumen levantando un ala para mostrar su parte blanca de abajo, como saludando."
     },
-    "wiki": "Buff-breasted_sandpiper"
+    "wiki": "Buff-breasted_sandpiper",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181233037/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/181233037/large.jpeg",
+      "author": "Jacob Crawford",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/181233037",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "ruddy-foliage-gleaner",
@@ -7627,7 +8197,17 @@ window.ANIMALS = [
       "en": "It's heard much more than seen: listen for a sharp nasal call from deep in the tangles.",
       "es": "Se oye mucho más de lo que se ve: escucha una llamada nasal aguda desde lo profundo del enredo."
     },
-    "wiki": "Ruddy_foliage-gleaner"
+    "wiki": "Ruddy_foliage-gleaner",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314912693/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/314912693/large.jpg",
+      "author": "Ryan F. Mandelbaum",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/314912693",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "sooty-shearwater",
@@ -7669,7 +8249,17 @@ window.ANIMALS = [
       "en": "Some fly about 64,000 km in a year, one of the longest migrations of any animal.",
       "es": "Algunas vuelan unos 64 000 km en un año, una de las migraciones más largas de cualquier animal."
     },
-    "wiki": "Sooty_shearwater"
+    "wiki": "Sooty_shearwater",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/453525443/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/453525443/large.jpeg",
+      "author": "Ingvild Riska",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/453525443",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "red-knot",
@@ -7711,7 +8301,17 @@ window.ANIMALS = [
       "en": "Some red knots fly about 15,000 km each way between the Arctic and the tip of South America.",
       "es": "Algunos playeros rojizos vuelan unos 15 000 km de ida entre el Ártico y la punta de Sudamérica."
     },
-    "wiki": "Red_knot"
+    "wiki": "Red_knot",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/308808503/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/308808503/large.jpg",
+      "author": "Roger A. Morales-Flores",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/308808503",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "chimney-swift",
@@ -7753,7 +8353,17 @@ window.ANIMALS = [
       "en": "It can't perch like other birds: it clings to walls with its tiny feet and stiff tail feathers.",
       "es": "No puede posarse como otras aves: se agarra de las paredes con sus patitas y las plumas tiesas de la cola."
     },
-    "wiki": "Chimney_swift"
+    "wiki": "Chimney_swift",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1591710/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/1591710/large.jpg",
+      "author": "Nigel Voaden",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/1591710",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "white-rumped-sandpiper",
@@ -7795,7 +8405,17 @@ window.ANIMALS = [
       "en": "Its wings stick out past its tail when it stands, a clue birders use to identify it.",
       "es": "Sus alas sobresalen más allá de la cola cuando está parado, una pista que usan los pajareros para identificarlo."
     },
-    "wiki": "White-rumped_sandpiper"
+    "wiki": "White-rumped_sandpiper",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/116651525/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/116651525/large.jpg",
+      "author": "Luciano Massa",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/116651525",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "tawny-faced-quail",
@@ -7837,7 +8457,17 @@ window.ANIMALS = [
       "en": "It's the only species in its group of birds: it has no close relatives anywhere.",
       "es": "Es la única especie de su grupo de aves: no tiene parientes cercanos en ningún lugar."
     },
-    "wiki": "Tawny-faced_quail"
+    "wiki": "Tawny-faced_quail",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523259879/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/523259879/large.jpg",
+      "author": "Marcia Morris",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/523259879",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "tahiti-petrel",
@@ -7879,7 +8509,17 @@ window.ANIMALS = [
       "en": "Petrels have tube-shaped nostrils that help them smell food from far away over the sea.",
       "es": "Los petreles tienen las narices en forma de tubo, que les ayudan a oler comida desde lejos en el mar."
     },
-    "wiki": "Tahiti_petrel"
+    "wiki": "Tahiti_petrel",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/241764892/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/241764892/large.jpeg",
+      "author": "steve b",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/241764892",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "gray-bellied-hawk",
@@ -7921,7 +8561,17 @@ window.ANIMALS = [
       "en": "Its young look completely different from adults, with a pattern like the much bigger ornate hawk-eagle.",
       "es": "Sus jóvenes se ven totalmente distintos a los adultos, con un patrón parecido al del águila crestada, mucho más grande."
     },
-    "wiki": "Grey-bellied_hawk"
+    "wiki": "Grey-bellied_hawk",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/515314497/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/515314497/large.jpg",
+      "author": "Jan Ebr &amp; Ivana Ebrová",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/515314497",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "bobolink",
@@ -7963,7 +8613,17 @@ window.ANIMALS = [
       "en": "It flies about 20,000 km round trip each year between North America and Argentina.",
       "es": "Vuela unos 20 000 km de ida y vuelta cada año entre Norteamérica y Argentina."
     },
-    "wiki": "Bobolink"
+    "wiki": "Bobolink",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/445805732/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/445805732/large.jpg",
+      "author": "Julien Renoult",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/445805732",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "hudsonian-godwit",
@@ -8005,7 +8665,17 @@ window.ANIMALS = [
       "en": "Some fly more than 10,000 km without stopping to rest or eat.",
       "es": "Algunos vuelan más de 10 000 km sin parar a descansar ni comer."
     },
-    "wiki": "Hudsonian_godwit"
+    "wiki": "Hudsonian_godwit",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/307249578/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/307249578/large.jpeg",
+      "author": "William Harland",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/307249578",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "spectacled-petrel",
@@ -8047,7 +8717,17 @@ window.ANIMALS = [
       "en": "Its whole population nests on Inaccessible Island, a tiny island with a perfect name for a hidden bird home.",
       "es": "Toda su población anida en la isla Inaccesible, un nombre perfecto para un hogar escondido de aves."
     },
-    "wiki": "Spectacled_petrel"
+    "wiki": "Spectacled_petrel",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1636757/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/1636757/large.jpg",
+      "author": "Nicolas Olejnik",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/1636757",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "eastern-whip-poor-will",
@@ -8089,7 +8769,17 @@ window.ANIMALS = [
       "en": "Its name copies its song: 'whip-poor-WILL', which it can repeat hundreds of times without stopping.",
       "es": "Su nombre en inglés imita su canto: 'güip-pur-UIL', que puede repetir cientos de veces sin parar."
     },
-    "wiki": "Eastern_whip-poor-will"
+    "wiki": "Eastern_whip-poor-will",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/127863654/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/127863654/large.jpeg",
+      "author": "Reuven Martin",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/127863654",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "piping-plover",
@@ -8131,7 +8821,17 @@ window.ANIMALS = [
       "en": "Its name comes from its soft, piping whistle, which sounds a bit like a flute.",
       "es": "Su nombre viene de su silbido suave, que suena un poco como una flauta."
     },
-    "wiki": "Piping_plover"
+    "wiki": "Piping_plover",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/627397751/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/627397751/large.jpg",
+      "author": "GobyHunter",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/627397751",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "markhams-storm-petrel",
@@ -8173,7 +8873,17 @@ window.ANIMALS = [
       "en": "It nests in cracks in salt crusts in one of the driest deserts on Earth, then flies to sea to eat.",
       "es": "Anida en grietas de costras de sal en uno de los desiertos más secos del planeta, y luego vuela al mar a comer."
     },
-    "wiki": "Markham's_storm_petrel"
+    "wiki": "Markham's_storm_petrel",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/84081408/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/84081408/large.jpg",
+      "author": "Jorge Herreros de Lartundo",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/84081408",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "leachs-storm-petrel",
@@ -8215,7 +8925,17 @@ window.ANIMALS = [
       "en": "It visits its burrow only at night, and it finds it in the dark by smell.",
       "es": "Visita su madriguera solo de noche, y la encuentra en la oscuridad por el olfato."
     },
-    "wiki": "Leach's_storm_petrel"
+    "wiki": "Leach's_storm_petrel",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/571600865/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/571600865/large.jpg",
+      "author": "Tomás Tamagno",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/571600865",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "passerinis-tanager",
@@ -8257,7 +8977,17 @@ window.ANIMALS = [
       "en": "On the Pacific side lives a very similar bird, Cherrie's tanager. The females have different colors, so that's how you tell them apart.",
       "es": "En el Pacífico vive un ave muy parecida, el sargento de Cherrie. Las hembras tienen colores distintos, y así se diferencian."
     },
-    "wiki": "Passerini's_tanager"
+    "wiki": "Passerini's_tanager",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599038677/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/599038677/large.jpg",
+      "author": "Blake Ross",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/599038677",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "great-kiskadee",
@@ -8299,7 +9029,17 @@ window.ANIMALS = [
       "en": "It eats almost anything: insects, fruit, lizards, and it even dives into water to catch small fish like a kingfisher.",
       "es": "Come casi de todo: insectos, frutas, lagartijas, y hasta se lanza al agua a pescar pececitos como un martín pescador."
     },
-    "wiki": "Great_kiskadee"
+    "wiki": "Great_kiskadee",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/561178521/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/561178521/large.jpg",
+      "author": "Adam Jackson",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/561178521",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "great-tailed-grackle",
@@ -8341,7 +9081,17 @@ window.ANIMALS = [
       "en": "Males puff up, point their beaks to the sky and make squeaky, rattling sounds like a rusty gate to impress females.",
       "es": "Los machos se esponjan, apuntan el pico al cielo y hacen chillidos y matracas como un portón oxidado para impresionar a las hembras."
     },
-    "wiki": "Great-tailed_grackle"
+    "wiki": "Great-tailed_grackle",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/266613911/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/266613911/large.jpg",
+      "author": "Martin Genner",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/266613911",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "black-vulture",
@@ -8383,7 +9133,17 @@ window.ANIMALS = [
       "en": "Its stomach acid is so strong it can kill germs that would make other animals very sick.",
       "es": "El ácido de su estómago es tan fuerte que mata gérmenes que enfermarían mucho a otros animales."
     },
-    "wiki": "Black_vulture"
+    "wiki": "Black_vulture",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110193885/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/110193885/large.jpg",
+      "author": "Jean-Paul Boerekamps",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/110193885",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "rufous-tailed-hummingbird",
@@ -8425,7 +9185,17 @@ window.ANIMALS = [
       "en": "It's tiny but bossy: it chases other hummingbirds, and even big bees, away from 'its' flowers.",
       "es": "Es chiquito pero mandón: persigue a otros colibríes, y hasta a abejas grandes, para alejarlos de 'sus' flores."
     },
-    "wiki": "Rufous-tailed_hummingbird"
+    "wiki": "Rufous-tailed_hummingbird",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/525834232/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/525834232/large.jpg",
+      "author": "Steph Brulot-Sawchyn",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/525834232",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "blue-gray-tanager",
@@ -8467,7 +9237,17 @@ window.ANIMALS = [
       "en": "It often builds its nest in palms, banana plants and even on buildings, right next to people.",
       "es": "Suele hacer su nido en palmas, matas de banano y hasta en edificios, justo al lado de la gente."
     },
-    "wiki": "Blue-grey_tanager"
+    "wiki": "Blue-grey_tanager",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261597326/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/261597326/large.jpeg",
+      "author": "Darren Obbard",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/261597326",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "lessons-motmot",
@@ -8509,7 +9289,17 @@ window.ANIMALS = [
       "en": "Its call is a soft 'hoot-hoot', and its Spanish name 'bobo' means silly, because it sits still and lets people come close.",
       "es": "Su canto es un suave 'hu-hu', y le dicen 'bobo' porque se queda quieto y deja que la gente se acerque."
     },
-    "wiki": "Lesson's_motmot"
+    "wiki": "Lesson's_motmot",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352082091/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/352082091/large.jpg",
+      "author": "Andrew McKinlay",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/352082091",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "tropical-kingbird",
@@ -8551,7 +9341,17 @@ window.ANIMALS = [
       "en": "It is brave: it will chase hawks and vultures that get too close to its nest.",
       "es": "Es valiente: persigue a gavilanes y zopilotes que se acercan demasiado a su nido."
     },
-    "wiki": "Tropical_kingbird"
+    "wiki": "Tropical_kingbird",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598993803/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/598993803/large.jpg",
+      "author": "Blake Ross",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/598993803",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "green-crowned-brilliant",
@@ -8593,7 +9393,17 @@ window.ANIMALS = [
       "en": "Unlike most hummingbirds, it often lands on a flower to drink instead of hovering.",
       "es": "A diferencia de la mayoría de los colibríes, a menudo se posa en la flor para beber en vez de quedarse en el aire."
     },
-    "wiki": "Green-crowned_brilliant"
+    "wiki": "Green-crowned_brilliant",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/187498795/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/187498795/large.jpeg",
+      "author": "Laurel Meredyk",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/187498795",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "lesser-violetear",
@@ -8635,7 +9445,17 @@ window.ANIMALS = [
       "en": "Males sing for hours from the same perch, which can make them easy to find.",
       "es": "Los machos cantan durante horas desde la misma rama, lo que los hace fáciles de encontrar."
     },
-    "wiki": "Lesser_violetear"
+    "wiki": "Lesser_violetear",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2383409/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/2383409/large.jpg",
+      "author": "Annika Lindqvist",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/2383409",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "collared-aracari",
@@ -8677,7 +9497,17 @@ window.ANIMALS = [
       "en": "Up to six aracaris sleep together in one tree hole, folding their tails over their backs to fit!",
       "es": "¡Hasta seis cusingos duermen juntos en un hueco de árbol, doblando la cola sobre la espalda para caber!"
     },
-    "wiki": "Collared_aracari"
+    "wiki": "Collared_aracari",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110613379/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/110613379/large.jpg",
+      "author": "Morten Ross",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/110613379",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "little-blue-heron",
@@ -8719,7 +9549,17 @@ window.ANIMALS = [
       "en": "White young herons can feed among snowy egrets, and scientists think the disguise helps them catch more fish.",
       "es": "Las garzas jóvenes blancas pueden comer junto a las garcetas nivosas, y los científicos creen que ese disfraz les ayuda a pescar más."
     },
-    "wiki": "Little_blue_heron"
+    "wiki": "Little_blue_heron",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205500413/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/205500413/large.jpeg",
+      "author": "Laurel Meredyk",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/205500413",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "green-heron",
@@ -8761,7 +9601,17 @@ window.ANIMALS = [
       "en": "It's one of the few birds that uses tools: it drops bits of bread or insects on the water as bait to attract fish!",
       "es": "Es de las pocas aves que usan herramientas: ¡deja caer pedacitos de pan o insectos en el agua como carnada para atraer peces!"
     },
-    "wiki": "Green_heron"
+    "wiki": "Green_heron",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/383756887/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/383756887/large.jpeg",
+      "author": "alicia penney",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/383756887",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "red-legged-honeycreeper",
@@ -8803,7 +9653,17 @@ window.ANIMALS = [
       "en": "After nesting, males lose their blue colors and turn greenish like females for a few months.",
       "es": "Después de anidar, los machos pierden su azul y se vuelven verdosos como las hembras por unos meses."
     },
-    "wiki": "Red-legged_honeycreeper"
+    "wiki": "Red-legged_honeycreeper",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599036129/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/599036129/large.jpg",
+      "author": "Blake Ross",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/599036129",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "rufous-collared-sparrow",
@@ -8845,7 +9705,17 @@ window.ANIMALS = [
       "en": "Its song is so common that many Ticos hear it every morning without knowing which bird it is.",
       "es": "Su canto es tan común que muchos ticos lo oyen cada mañana sin saber qué ave es."
     },
-    "wiki": "Rufous-collared_sparrow"
+    "wiki": "Rufous-collared_sparrow",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/501150957/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/501150957/large.jpg",
+      "author": "Irene",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/501150957",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "white-throated-magpie-jay",
@@ -8887,7 +9757,17 @@ window.ANIMALS = [
       "en": "Young magpie-jays from earlier years help their parents feed the new chicks.",
       "es": "Las urracas jóvenes de años anteriores ayudan a sus papás a alimentar a los nuevos pichones."
     },
-    "wiki": "White-throated_magpie-jay"
+    "wiki": "White-throated_magpie-jay",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9331829/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/9331829/large.jpg",
+      "author": "Dan Fitzgerald (Fitz)",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/9331829",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "summer-tanager",
@@ -8929,7 +9809,17 @@ window.ANIMALS = [
       "en": "It catches wasps in the air and rubs them on a branch to remove the stinger before eating them.",
       "es": "Atrapa avispas en el aire y las frota en una rama para quitarles el aguijón antes de comérselas."
     },
-    "wiki": "Summer_tanager"
+    "wiki": "Summer_tanager",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/445693617/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/445693617/large.jpg",
+      "author": "John Matthew Erickson",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/445693617",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "common-black-hawk",
@@ -8971,7 +9861,17 @@ window.ANIMALS = [
       "en": "It hunts by walking along beaches and mudflats like a chicken, grabbing crabs with its feet.",
       "es": "Caza caminando por playas y lodazales como una gallina, agarrando cangrejos con las patas."
     },
-    "wiki": "Common_black_hawk"
+    "wiki": "Common_black_hawk",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41346183/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/41346183/large.jpeg",
+      "author": "amantedarmanin",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/41346183",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "northern-jacana",
@@ -9013,7 +9913,17 @@ window.ANIMALS = [
       "en": "Jacana dads sit on the eggs and care for the chicks, and can even carry them under their wings!",
       "es": "¡Los papás gallito de agua empollan los huevos y cuidan a los pollitos, y hasta los cargan bajo las alas!"
     },
-    "wiki": "Northern_jacana"
+    "wiki": "Northern_jacana",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/396139910/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/396139910/large.jpeg",
+      "author": "Sergio Garrido Villa",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/396139910",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "yellow-headed-caracara",
@@ -9055,7 +9965,17 @@ window.ANIMALS = [
       "en": "It arrived in Costa Rica from Panama only in the 1970s and has spread across the country.",
       "es": "Llegó a Costa Rica desde Panamá apenas en los años setenta y se ha extendido por el país."
     },
-    "wiki": "Yellow-headed_caracara"
+    "wiki": "Yellow-headed_caracara",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166975759/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/166975759/large.jpeg",
+      "author": "fede2cr",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/166975759",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "gray-headed-chachalaca",
@@ -9097,7 +10017,17 @@ window.ANIMALS = [
       "en": "Its name sounds like its noisy call: 'cha-cha-LAC-a!'",
       "es": "Su nombre suena como su llamada bulliciosa: '¡cha-cha-LA-ca!'"
     },
-    "wiki": "Grey-headed_chachalaca"
+    "wiki": "Grey-headed_chachalaca",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104377498/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/104377498/large.jpeg",
+      "author": "Tristan Jobin",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/104377498",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "palm-tanager",
@@ -9139,7 +10069,17 @@ window.ANIMALS = [
       "en": "It often builds its nest right inside the crown of a palm tree.",
       "es": "A menudo hace su nido justo dentro de la copa de una palmera."
     },
-    "wiki": "Palm_tanager"
+    "wiki": "Palm_tanager",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63606154/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/63606154/large.jpeg",
+      "author": "Rob Foster",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/63606154",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "violet-sabrewing",
@@ -9181,7 +10121,17 @@ window.ANIMALS = [
       "en": "Males have thick, bent wing feathers like little sabers, which gave them their name.",
       "es": "Los machos tienen plumas del ala gruesas y dobladas como pequeños sables, y de ahí viene su nombre."
     },
-    "wiki": "Violet_sabrewing"
+    "wiki": "Violet_sabrewing",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/392933802/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/392933802/large.jpeg",
+      "author": "Dean Hester",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/392933802",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "spotted-sandpiper",
@@ -9223,7 +10173,17 @@ window.ANIMALS = [
       "en": "Its Spanish name 'alzacolita' means 'little tail-lifter', because of its constant bobbing.",
       "es": "Le dicen 'alzacolita' porque no deja de subir y bajar la cola."
     },
-    "wiki": "Spotted_sandpiper"
+    "wiki": "Spotted_sandpiper",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358941584/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/358941584/large.jpeg",
+      "author": "Liam Steele",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/358941584",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "hoffmanns-woodpecker",
@@ -9265,7 +10225,17 @@ window.ANIMALS = [
       "en": "It lives only from Honduras to Costa Rica, and it's one of the most common woodpeckers in San José.",
       "es": "Vive solo de Honduras a Costa Rica, y es uno de los carpinteros más comunes de San José."
     },
-    "wiki": "Hoffmann's_woodpecker"
+    "wiki": "Hoffmann's_woodpecker",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/549013002/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/549013002/large.jpg",
+      "author": "Ryan F. Mandelbaum",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/549013002",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "leatherback-turtle",
@@ -11918,7 +12888,17 @@ window.ANIMALS = [
       "en": "It can't hide its head fully in its shell, so it defends itself by snapping instead.",
       "es": "No puede esconder bien la cabeza en el caparazón, así que se defiende tirando mordiscos."
     },
-    "wiki": "South_American_snapping_turtle"
+    "wiki": "South_American_snapping_turtle",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13548791/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/13548791/large.jpeg",
+      "author": "Dan Riley",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/13548791",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "taylors-snail-eater",
@@ -11960,7 +12940,17 @@ window.ANIMALS = [
       "en": "Its jaw is shaped to pull snails right out of their shells.",
       "es": "Su mandíbula tiene la forma justa para sacar a los caracoles de su concha."
     },
-    "wiki": "Dipsas_tenuissima"
+    "wiki": "Dipsas_tenuissima",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98419658/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/98419658/large.jpeg",
+      "author": "Cole Wolf",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/98419658",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "talamanca-earth-snake",
@@ -12002,7 +12992,17 @@ window.ANIMALS = [
       "en": "'Geophis' means 'earth snake': it spends almost all its life burrowing.",
       "es": "'Geophis' significa 'serpiente de tierra': pasa casi toda su vida excavando."
     },
-    "wiki": "Geophis_talamancae"
+    "wiki": "Geophis_talamancae",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112554082/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/112554082/large.jpeg",
+      "author": "Kai Squires",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/112554082",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "costa-rican-coffee-snake",
@@ -12044,7 +13044,17 @@ window.ANIMALS = [
       "en": "Its scientific name 'celata' means 'hidden', because it was found only recently.",
       "es": "Su nombre científico 'celata' significa 'escondida', porque fue descubierta hace poco."
     },
-    "wiki": "Ninia_celata"
+    "wiki": "Ninia_celata",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/25806531/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/25806531/large.jpg",
+      "author": "John G. Phillips",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/25806531",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "lamars-snail-eater",
@@ -12086,7 +13096,8 @@ window.ANIMALS = [
       "en": "Its colors copy the venomous coral snakes, which may keep predators away, but it is harmless.",
       "es": "Sus colores imitan a las corales venenosas, lo que quizás aleja a los depredadores, pero es inofensiva."
     },
-    "wiki": "Sibon_lamari"
+    "wiki": "Sibon_lamari",
+    "photoWanted": true
   },
   {
     "id": "monteverde-anole",
@@ -12128,7 +13139,8 @@ window.ANIMALS = [
       "en": "Male anoles flash a colorful throat fan, called a dewlap, to talk to other lizards.",
       "es": "Los anolis machos muestran un abanico de colores en la garganta para 'hablar' con otras lagartijas."
     },
-    "wiki": "Anolis_monteverde"
+    "wiki": "Anolis_monteverde",
+    "photoWanted": true
   },
   {
     "id": "tenorio-anole",
@@ -12170,7 +13182,8 @@ window.ANIMALS = [
       "en": "It's named after the volcano that is its only home.",
       "es": "Lleva el nombre del volcán que es su único hogar."
     },
-    "wiki": "Anolis_tenorioensis"
+    "wiki": "Anolis_tenorioensis",
+    "photoWanted": true
   },
   {
     "id": "slender-anole",
@@ -12212,7 +13225,17 @@ window.ANIMALS = [
       "en": "Its throat fan is small and white with a yellow spot, perfect for signaling in the shade.",
       "es": "Su abanico de la garganta es pequeño y blanco con una mancha amarilla, perfecto para hacer señas en la sombra."
     },
-    "wiki": "Anolis_limifrons"
+    "wiki": "Anolis_limifrons",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254983528/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/254983528/large.jpeg",
+      "author": "Rob Foster",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/254983528",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "golfo-dulce-anole",
@@ -12254,7 +13277,17 @@ window.ANIMALS = [
       "en": "It lives almost nowhere else in the world besides the Golfo Dulce area of Costa Rica and western Panama.",
       "es": "Casi no vive en ningún otro lugar del mundo fuera de la zona del golfo Dulce y el oeste de Panamá."
     },
-    "wiki": "Anolis_polylepis"
+    "wiki": "Anolis_polylepis",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29125/medium.JPG",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/29125/large.JPG",
+      "author": "Matt Muir",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/29125",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "pug-nosed-anole",
@@ -12296,7 +13329,17 @@ window.ANIMALS = [
       "en": "If you get too close, it often hides by sliding around to the other side of the tree trunk.",
       "es": "Si te acercas demasiado, a menudo se esconde dando la vuelta al otro lado del tronco."
     },
-    "wiki": "Anolis_capito"
+    "wiki": "Anolis_capito",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26039571/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/26039571/large.jpg",
+      "author": "Ken-ichi Ueda",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/26039571",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "delicate-ameiva",
@@ -12338,7 +13381,17 @@ window.ANIMALS = [
       "en": "Ameivas must warm up in the sun before they can run fast, so they're most active on sunny mornings.",
       "es": "Las ameivas tienen que calentarse al sol antes de poder correr rápido, así que se mueven más en mañanas soleadas."
     },
-    "wiki": "Holcosus_leptophrys"
+    "wiki": "Holcosus_leptophrys",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111160515/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/111160515/large.jpg",
+      "author": "lallen",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/111160515",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "bird-eating-snake",
@@ -12380,7 +13433,17 @@ window.ANIMALS = [
       "en": "Young ones look very different from adults: they're often banded, and change color as they grow.",
       "es": "Las jóvenes se ven muy distintas a las adultas: suelen tener bandas y cambian de color al crecer."
     },
-    "wiki": "Phrynonax_poecilonotus"
+    "wiki": "Phrynonax_poecilonotus",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/420105464/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/420105464/large.jpeg",
+      "author": "Anthony Mora Aguilar",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/420105464",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "stream-anole",
@@ -12422,7 +13485,17 @@ window.ANIMALS = [
       "en": "It can stay underwater for a while, breathing from a little air bubble it makes over its nose.",
       "es": "Puede quedarse bajo el agua un rato, respirando de una burbujita de aire que se forma sobre su nariz."
     },
-    "wiki": "Anolis_oxylophus"
+    "wiki": "Anolis_oxylophus",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253191190/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/253191190/large.jpeg",
+      "author": "Paul Prior",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/253191190",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "yellow-spotted-night-lizard",
@@ -12464,7 +13537,17 @@ window.ANIMALS = [
       "en": "In some places, all of them are females that have babies without males!",
       "es": "¡En algunos lugares, todas son hembras que tienen crías sin machos!"
     },
-    "wiki": "Yellow-spotted_tropical_night_lizard"
+    "wiki": "Yellow-spotted_tropical_night_lizard",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/263310355/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/263310355/large.jpg",
+      "author": "Scott Loarie",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/263310355",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "copper-anole",
@@ -12506,7 +13589,17 @@ window.ANIMALS = [
       "en": "In the dry season it gets darker and less active, saving energy until the rains return.",
       "es": "En la época seca se pone más oscuro y menos activo, ahorrando energía hasta que vuelvan las lluvias."
     },
-    "wiki": "Anolis_cupreus"
+    "wiki": "Anolis_cupreus",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/87338012/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/87338012/large.jpg",
+      "author": "Nathan Cole",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/87338012",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "southern-rose-bellied-lizard",
@@ -12548,7 +13641,17 @@ window.ANIMALS = [
       "en": "Males do push-ups to show off to females and warn other males!",
       "es": "¡Los machos hacen 'lagartijas' (flexiones) para presumir a las hembras y advertir a otros machos!"
     },
-    "wiki": "Sceloporus_olloporus"
+    "wiki": "Sceloporus_olloporus",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63185299/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/63185299/large.jpg",
+      "author": "Scott Loarie",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/63185299",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "rhombic-cat-eyed-snake",
@@ -12590,7 +13693,17 @@ window.ANIMALS = [
       "en": "It has a mild venom for frogs, but it's not dangerous to people.",
       "es": "Tiene un veneno suave para las ranas, pero no es peligrosa para las personas."
     },
-    "wiki": "Leptodeira_rhombifera"
+    "wiki": "Leptodeira_rhombifera",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458258504/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/458258504/large.jpg",
+      "author": "Chloe Evans",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/458258504",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "ghost-anole",
@@ -12632,7 +13745,17 @@ window.ANIMALS = [
       "en": "At night anoles sleep on the tips of leaves, so any shaking warns them a predator is coming.",
       "es": "De noche los anolis duermen en la punta de las hojas, así cualquier movimiento les avisa que viene un depredador."
     },
-    "wiki": "Anolis_lemurinus"
+    "wiki": "Anolis_lemurinus",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/263318132/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/263318132/large.jpg",
+      "author": "Scott Loarie",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/263318132",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "annulated-tree-boa",
@@ -12674,7 +13797,17 @@ window.ANIMALS = [
       "en": "It sleeps coiled on branches during the day and hangs down to catch bats and birds at night.",
       "es": "Duerme enrollada en las ramas de día y se cuelga para atrapar murciélagos y aves de noche."
     },
-    "wiki": "Corallus_annulatus"
+    "wiki": "Corallus_annulatus",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/265580545/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/265580545/large.jpeg",
+      "author": "Alex Shepard",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/265580545",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "red-coffee-snake",
@@ -12716,7 +13849,17 @@ window.ANIMALS = [
       "en": "It helps gardeners by eating slugs that munch on plants.",
       "es": "Ayuda a los jardineros comiéndose las babosas que se comen las plantas."
     },
-    "wiki": "Ninia_sebae"
+    "wiki": "Ninia_sebae",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/262913145/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/262913145/large.jpg",
+      "author": "Yaron Budowski",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/262913145",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "spotted-coffee-snake",
@@ -12758,7 +13901,17 @@ window.ANIMALS = [
       "en": "Its Spanish name 'cafetalera' comes from how often coffee pickers find it.",
       "es": "Le dicen 'cafetalera' porque los recolectores de café la encuentran muy seguido."
     },
-    "wiki": "Ninia_maculata"
+    "wiki": "Ninia_maculata",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/733166418/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/733166418/large.jpg",
+      "author": "Tom Field",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/733166418",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "brown-forest-skink",
@@ -12800,7 +13953,17 @@ window.ANIMALS = [
       "en": "Its scales are so smooth and shiny that it looks polished.",
       "es": "Sus escamas son tan lisas y brillantes que parece pulida."
     },
-    "wiki": "Scincella_cherriei"
+    "wiki": "Scincella_cherriei",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179291794/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/179291794/large.jpg",
+      "author": "greatest_auk",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/179291794",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "central-american-lyre-snake",
@@ -12842,7 +14005,17 @@ window.ANIMALS = [
       "en": "It has small fangs at the back of its mouth with mild venom for lizards; it's not considered dangerous to people.",
       "es": "Tiene colmillos pequeños al fondo de la boca con un veneno suave para lagartijas; no se considera peligrosa para las personas."
     },
-    "wiki": "Trimorphodon_quadruplex"
+    "wiki": "Trimorphodon_quadruplex",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175219883/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/175219883/large.jpg",
+      "author": "desertnaturalist",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/175219883",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "mosquito-coral-snake",
@@ -12884,7 +14057,17 @@ window.ANIMALS = [
       "en": "Coral snakes spend most of their time hidden under leaves and logs, hunting other snakes.",
       "es": "Las corales pasan casi todo el tiempo escondidas bajo hojas y troncos, cazando otras serpientes."
     },
-    "wiki": "Micrurus_mosquitensis"
+    "wiki": "Micrurus_mosquitensis",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600621913/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/600621913/large.jpg",
+      "author": "Robin White",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/600621913",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "common-tree-boa",
@@ -12926,7 +14109,17 @@ window.ANIMALS = [
       "en": "Boas don't use venom: they hold prey tightly with their coils.",
       "es": "Las boas no usan veneno: sujetan a sus presas apretándolas con sus anillos."
     },
-    "wiki": "Corallus_ruschenbergerii"
+    "wiki": "Corallus_ruschenbergerii",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255423631/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/255423631/large.jpeg",
+      "author": "Bud Lensing",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/255423631",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "decorated-graceful-brown-snake",
@@ -12968,7 +14161,17 @@ window.ANIMALS = [
       "en": "It's so quick and smooth that it seems to vanish into the leaves.",
       "es": "Es tan rápida y lisa que parece desaparecer entre las hojas."
     },
-    "wiki": "Rhadinaea_decorata"
+    "wiki": "Rhadinaea_decorata",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601495868/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/601495868/large.jpg",
+      "author": "David A. Rodríguez Arias",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/601495868",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "rainbow-ameiva",
@@ -13010,7 +14213,17 @@ window.ANIMALS = [
       "en": "It digs in the leaf litter with its front feet like a little dog looking for bugs.",
       "es": "Escarba en la hojarasca con las patas delanteras como un perrito buscando bichos."
     },
-    "wiki": "Holcosus_undulatus"
+    "wiki": "Holcosus_undulatus",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/412903637/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/412903637/large.jpeg",
+      "author": "tomas_kay",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/412903637",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "blackbelly-racerunner",
@@ -13052,7 +14265,17 @@ window.ANIMALS = [
       "en": "It loves heat: it's most active at midday, when most other lizards hide in the shade.",
       "es": "Le encanta el calor: anda más activa al mediodía, cuando la mayoría de las lagartijas se esconden en la sombra."
     },
-    "wiki": "Aspidoscelis_deppii"
+    "wiki": "Aspidoscelis_deppii",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358587553/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/358587553/large.jpeg",
+      "author": "Dan MacNeal",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/358587553",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "salmon-bellied-racer",
@@ -13094,7 +14317,17 @@ window.ANIMALS = [
       "en": "Its Spanish name 'lagartijera' means 'lizard-catcher'.",
       "es": "Le dicen 'lagartijera' porque es cazadora de lagartijas."
     },
-    "wiki": "Mastigodryas_melanolomus"
+    "wiki": "Mastigodryas_melanolomus",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/243409502/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/243409502/large.jpeg",
+      "author": "Daniel Benák",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/243409502",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "western-tree-snake",
@@ -13136,7 +14369,17 @@ window.ANIMALS = [
       "en": "It can stretch out half its body into the air without falling, like a stiff rope.",
       "es": "Puede estirar la mitad de su cuerpo en el aire sin caerse, como una cuerda tiesa."
     },
-    "wiki": "Imantodes_inornatus"
+    "wiki": "Imantodes_inornatus",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/263517137/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/263517137/large.jpg",
+      "author": "Carrie Seltzer",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/263517137",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "stejnegers-snail-sucker",
@@ -13178,7 +14421,17 @@ window.ANIMALS = [
       "en": "Its greenish blotches make it look like a mossy branch.",
       "es": "Sus manchas verdosas la hacen parecer una rama con musgo."
     },
-    "wiki": "Sibon_longifrenis"
+    "wiki": "Sibon_longifrenis",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/24383676/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/24383676/large.jpg",
+      "author": "John G. Phillips",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/24383676",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "allens-coral-snake",
@@ -13220,7 +14473,17 @@ window.ANIMALS = [
       "en": "It sometimes eats swamp eels and other long, slippery animals.",
       "es": "A veces come anguilas de pantano y otros animales largos y resbalosos."
     },
-    "wiki": "Micrurus_alleni"
+    "wiki": "Micrurus_alleni",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/483294500/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/483294500/large.jpg",
+      "author": "Greg Gurley",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/483294500",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "golden-toad",
@@ -15694,7 +16957,17 @@ window.ANIMALS = [
       "en": "It plugs the entrance of its hiding hole with its bony head, like a door!",
       "es": "¡Tapa la entrada de su escondite con su cabeza huesuda, como si fuera una puerta!"
     },
-    "wiki": "Triprion_spinosus"
+    "wiki": "Triprion_spinosus",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/95689374/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/95689374/large.jpg",
+      "author": "dhfischer",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/95689374",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "central-american-water-frog",
@@ -15736,7 +17009,17 @@ window.ANIMALS = [
       "en": "A leopard frog can jump more than 10 times its own body length in one leap.",
       "es": "Una rana leopardo puede saltar más de 10 veces el largo de su cuerpo de un solo brinco."
     },
-    "wiki": "Lithobates_macroglossa"
+    "wiki": "Lithobates_macroglossa",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/403483461/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/403483461/large.jpg",
+      "author": "Matthew Lumsden",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/403483461",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "tapir-valley-tree-frog",
@@ -15778,7 +17061,17 @@ window.ANIMALS = [
       "en": "Its scientific name 'celeste' means sky-blue in Spanish, for the color on its legs.",
       "es": "Su nombre científico 'celeste' viene del color de sus patas."
     },
-    "wiki": "Tlalocohyla_celeste"
+    "wiki": "Tlalocohyla_celeste",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/426951758/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/426951758/large.jpg",
+      "author": "Michelle Monge-Velazquez",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/426951758",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "robust-climbing-salamander",
@@ -15820,7 +17113,17 @@ window.ANIMALS = [
       "en": "Like many salamanders here, it has no lungs: it breathes through its moist skin.",
       "es": "Como muchas salamandras de aquí, no tiene pulmones: respira a través de su piel húmeda."
     },
-    "wiki": "Bolitoglossa_robusta"
+    "wiki": "Bolitoglossa_robusta",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/528467604/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/528467604/large.jpg",
+      "author": "Steph Brulot-Sawchyn",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/528467604",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "savages-worm-salamander",
@@ -15862,7 +17165,17 @@ window.ANIMALS = [
       "en": "Worm salamanders can drop the tip of their tail to escape a predator, and grow it back.",
       "es": "Las salamandras lombriz pueden soltar la punta de la cola para escapar de un depredador, y les vuelve a crecer."
     },
-    "wiki": "Oedipina_savagei"
+    "wiki": "Oedipina_savagei",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767510560/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/767510560/large.jpg",
+      "author": "River Ahlquist",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/767510560",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "los-diamantes-worm-salamander",
@@ -15904,7 +17217,17 @@ window.ANIMALS = [
       "en": "'Carablanca' means 'white face' in Spanish, which is how scientists named it.",
       "es": "Los científicos la llamaron 'carablanca' por el color de su cara."
     },
-    "wiki": "Oedipina_carablanca"
+    "wiki": "Oedipina_carablanca",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351386794/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/351386794/large.jpg",
+      "author": "Wouter Beukema",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/351386794",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "alvarados-salamander",
@@ -15946,7 +17269,16 @@ window.ANIMALS = [
       "en": "It spends most of its life in bromeliads and moss up in the trees, so it's very hard to find.",
       "es": "Pasa casi toda su vida en bromelias y musgo en los árboles, así que es muy difícil de encontrar."
     },
-    "wiki": "Bolitoglossa_alvaradoi"
+    "wiki": "Bolitoglossa_alvaradoi",
+    "photo": {
+      "url": "https://data.nhm.ac.uk/media/c583754c-8b23-4f33-835d-2f0e178724f4",
+      "large": "https://data.nhm.ac.uk/media/c583754c-8b23-4f33-835d-2f0e178724f4",
+      "author": "Patrick Campbell",
+      "license": "CC BY",
+      "page": "https://www.gbif.org/occurrence/1056117961",
+      "source": "GBIF",
+      "cardOk": true
+    }
   },
   {
     "id": "montane-dirt-frog",
@@ -15988,7 +17320,17 @@ window.ANIMALS = [
       "en": "Its scientific name 'aenigmaticus' means mysterious, because scientists knew so little about it.",
       "es": "Su nombre científico 'aenigmaticus' significa misteriosa, porque los científicos sabían muy poco de ella."
     },
-    "wiki": "Craugastor_aenigmaticus"
+    "wiki": "Craugastor_aenigmaticus",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/230281695/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/230281695/large.jpg",
+      "author": "Diego Gómez Hoyos",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/230281695",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "cerro-utyum-toad",
@@ -16030,7 +17372,8 @@ window.ANIMALS = [
       "en": "Its local name, 'sapo ratón', means 'mouse toad'.",
       "es": "Su nombre local, 'sapo ratón', le viene de lo pequeñito que es."
     },
-    "wiki": "Incilius_epioticus"
+    "wiki": "Incilius_epioticus",
+    "photoWanted": true
   },
   {
     "id": "dwarf-climbing-salamander",
@@ -16072,7 +17415,17 @@ window.ANIMALS = [
       "en": "It's so small it could curl up on a coin.",
       "es": "Es tan pequeña que podría enrollarse sobre una moneda."
     },
-    "wiki": "Bolitoglossa_minutula"
+    "wiki": "Bolitoglossa_minutula",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/311179784/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/311179784/large.jpg",
+      "author": "Roger A. Morales-Flores",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/311179784",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "quarry-worm-salamander",
@@ -16114,7 +17467,8 @@ window.ANIMALS = [
       "en": "Its English name comes from a quarry where one of the first ones was found.",
       "es": "Su nombre en inglés viene de una cantera donde se encontró una de las primeras."
     },
-    "wiki": "Oedipina_poelzi"
+    "wiki": "Oedipina_poelzi",
+    "photoWanted": true
   },
   {
     "id": "zeteks-tree-frog",
@@ -16156,7 +17510,17 @@ window.ANIMALS = [
       "en": "Its tadpoles grow up in tiny 'swimming pools' inside bromeliad leaves.",
       "es": "Sus renacuajos crecen en pequeñas 'piscinas' dentro de las hojas de las bromelias."
     },
-    "wiki": "Isthmohyla_zeteki"
+    "wiki": "Isthmohyla_zeteki",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/616686909/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/616686909/large.jpg",
+      "author": "Emmanuel Rodríguez Rojas",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/616686909",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "cerro-pando-worm-salamander",
@@ -16198,7 +17562,8 @@ window.ANIMALS = [
       "en": "Its scientific name 'grandis' means big, because it's bigger than its worm salamander cousins.",
       "es": "Su nombre científico 'grandis' significa grande, porque es más grande que sus primas salamandras lombriz."
     },
-    "wiki": "Oedipina_grandis"
+    "wiki": "Oedipina_grandis",
+    "photoWanted": true
   },
   {
     "id": "costa-rica-worm-salamander",
@@ -16240,7 +17605,17 @@ window.ANIMALS = [
       "en": "'Cyclocauda' means 'round tail': its tail is long and round like a worm's body.",
       "es": "'Cyclocauda' significa 'cola redonda': su cola es larga y redonda como el cuerpo de una lombriz."
     },
-    "wiki": "Oedipina_cyclocauda"
+    "wiki": "Oedipina_cyclocauda",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109711602/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/109711602/large.jpeg",
+      "author": "Eric van den Berghe",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/109711602",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "rio-indio-salamander",
@@ -16282,7 +17657,8 @@ window.ANIMALS = [
       "en": "Its whole known world fits in a small corner of forest across two countries.",
       "es": "Todo su mundo conocido cabe en un rinconcito de bosque entre dos países."
     },
-    "wiki": "Bolitoglossa_indio"
+    "wiki": "Bolitoglossa_indio",
+    "photoWanted": true
   },
   {
     "id": "cordillera-talamanca-salamander",
@@ -16324,7 +17700,17 @@ window.ANIMALS = [
       "en": "Its wide feet work like snowshoes, helping it hold on to wet moss and logs.",
       "es": "Sus patas anchas funcionan como raquetas de nieve y le ayudan a agarrarse del musgo y los troncos mojados."
     },
-    "wiki": "Bolitoglossa_sooyorum"
+    "wiki": "Bolitoglossa_sooyorum",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351398018/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/351398018/large.jpg",
+      "author": "Wouter Beukema",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/351398018",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "giant-toad",
@@ -16366,7 +17752,17 @@ window.ANIMALS = [
       "en": "It's the cane toad's Central American cousin: the same kind of toad that became a pest when people took it to Australia.",
       "es": "Es el primo centroamericano del sapo de caña, el sapo que se volvió plaga cuando lo llevaron a Australia."
     },
-    "wiki": "Rhinella_horribilis"
+    "wiki": "Rhinella_horribilis",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608305300/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/608305300/large.jpg",
+      "author": "Oliver Power",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/608305300",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "green-and-black-poison-frog",
@@ -16408,7 +17804,17 @@ window.ANIMALS = [
       "en": "The dad carries the tadpoles on his back to little pools of water in tree holes.",
       "es": "El papá carga los renacuajos en la espalda hasta pocitas de agua en huecos de árboles."
     },
-    "wiki": "Green_and_black_poison_dart_frog"
+    "wiki": "Green_and_black_poison_dart_frog",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614761791/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/614761791/large.jpg",
+      "author": "Matt Felperin",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/614761791",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "savages-thin-toed-frog",
@@ -16450,7 +17856,17 @@ window.ANIMALS = [
       "en": "The mom guards a nest of foam full of eggs and tadpoles, and fights off snakes that come too close.",
       "es": "La mamá cuida un nido de espuma lleno de huevos y renacuajos, y pelea contra las serpientes que se acercan."
     },
-    "wiki": "Leptodactylus_savagei"
+    "wiki": "Leptodactylus_savagei",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363306128/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/363306128/large.jpg",
+      "author": "Martin Genner",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/363306128",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "masked-tree-frog",
@@ -16492,7 +17908,17 @@ window.ANIMALS = [
       "en": "After a heavy rain, males gather and call together in a noisy frog chorus.",
       "es": "Después de un aguacero, los machos se juntan y cantan en un bullicioso coro de ranas."
     },
-    "wiki": "Smilisca_phaeota"
+    "wiki": "Smilisca_phaeota",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608198992/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/608198992/large.jpg",
+      "author": "Rachel Lee Harper",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/608198992",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "warszewitschs-frog",
@@ -16534,7 +17960,17 @@ window.ANIMALS = [
       "en": "The sudden flash of yellow when it jumps may startle a predator for just long enough to escape.",
       "es": "El destello amarillo repentino al saltar puede asustar a un depredador justo lo suficiente para escapar."
     },
-    "wiki": "Lithobates_warszewitschii"
+    "wiki": "Lithobates_warszewitschii",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/500180093/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/500180093/large.jpeg",
+      "author": "Peter Uetz",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/500180093",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "fitzingers-rain-frog",
@@ -16576,7 +18012,17 @@ window.ANIMALS = [
       "en": "Many have a thin pale line down the middle of their back, like a racing stripe.",
       "es": "Muchas tienen una línea clara y fina por el medio de la espalda, como una raya de carrera."
     },
-    "wiki": "Craugastor_fitzingeri"
+    "wiki": "Craugastor_fitzingeri",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172087909/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/172087909/large.jpg",
+      "author": "Tom Kennedy",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/172087909",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "leaf-litter-toad",
@@ -16618,7 +18064,17 @@ window.ANIMALS = [
       "en": "Its camouflage is so good that people usually notice it only when the 'leaf' hops away.",
       "es": "Su camuflaje es tan bueno que la gente solo lo nota cuando la 'hoja' sale brincando."
     },
-    "wiki": "Rhaebo_haematiticus"
+    "wiki": "Rhaebo_haematiticus",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/559639164/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/559639164/large.jpg",
+      "author": "Curtis Eckerman",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/559639164",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "hourglass-tree-frog",
@@ -16660,7 +18116,17 @@ window.ANIMALS = [
       "en": "It can switch where it lays eggs: on leaves when it's wet enough, or in the water when it's dry.",
       "es": "Puede cambiar dónde pone sus huevos: en hojas cuando hay suficiente humedad, o en el agua cuando está seco."
     },
-    "wiki": "Hourglass_treefrog"
+    "wiki": "Hourglass_treefrog",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12233759/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/12233759/large.jpeg",
+      "author": "Jason Hill",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/12233759",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "olive-snouted-tree-frog",
@@ -16702,7 +18168,17 @@ window.ANIMALS = [
       "en": "It can change from yellowish by night to greenish-brown by day.",
       "es": "Puede cambiar de amarillenta de noche a café verdoso de día."
     },
-    "wiki": "Scinax_elaeochroa"
+    "wiki": "Scinax_elaeochroa",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606299582/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/606299582/large.jpg",
+      "author": "Rachel Lee Harper",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/606299582",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "rosenbergs-gladiator-frog",
@@ -16744,7 +18220,17 @@ window.ANIMALS = [
       "en": "Males have a sharp spine on each thumb that they use like a sword when fighting, which is why they're called gladiators.",
       "es": "Los machos tienen una espina en cada pulgar que usan como espada cuando pelean; por eso les dicen gladiadores."
     },
-    "wiki": "Rosenberg's_treefrog"
+    "wiki": "Rosenberg's_treefrog",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32222841/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/32222841/large.jpg",
+      "author": "Don Loarie",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/32222841",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "drab-tree-frog",
@@ -16786,7 +18272,17 @@ window.ANIMALS = [
       "en": "Its name 'sordida' means dull, but the blue spots hidden on its sides are a nice surprise.",
       "es": "Su nombre 'sordida' significa apagada, pero las manchas azules escondidas en sus costados son una linda sorpresa."
     },
-    "wiki": "Smilisca_sordida"
+    "wiki": "Smilisca_sordida",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468162131/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/468162131/large.jpg",
+      "author": "Chris D Thomas",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/468162131",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "emerald-glass-frog",
@@ -16828,7 +18324,17 @@ window.ANIMALS = [
       "en": "Males wrestle upside-down on leaves to defend their spot, and have a little spine on each arm.",
       "es": "Los machos luchan de cabeza en las hojas para defender su lugar, y tienen una espinita en cada brazo."
     },
-    "wiki": "Espadarana_prosoblepon"
+    "wiki": "Espadarana_prosoblepon",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/171893315/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/171893315/large.jpg",
+      "author": "desertnaturalist",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/171893315",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "pygmy-rain-frog",
@@ -16870,7 +18376,17 @@ window.ANIMALS = [
       "en": "Its eggs hatch into froglets so small they could sit on a grain of rice.",
       "es": "Sus huevos se convierten en ranitas tan pequeñas que cabrían sobre un grano de arroz."
     },
-    "wiki": "Pristimantis_ridens"
+    "wiki": "Pristimantis_ridens",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/76203543/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/76203543/large.jpeg",
+      "author": "maddysk",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/76203543",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "milk-frog",
@@ -16912,7 +18428,17 @@ window.ANIMALS = [
       "en": "The sticky milk can glue a predator's mouth shut for a moment, giving the frog time to escape.",
       "es": "La leche pegajosa puede pegar la boca de un depredador por un momento, dándole tiempo a la rana para escapar."
     },
-    "wiki": "Trachycephalus_macrotis"
+    "wiki": "Trachycephalus_macrotis",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602164785/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/602164785/large.jpg",
+      "author": "Christine Laney",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/602164785",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "canal-zone-tree-frog",
@@ -16954,7 +18480,17 @@ window.ANIMALS = [
       "en": "Its English name 'Canal Zone' comes from the Panama Canal, where it was first studied.",
       "es": "Su otro nombre en inglés, 'Canal Zone', viene del Canal de Panamá, donde se estudió por primera vez."
     },
-    "wiki": "Boana_rufitela"
+    "wiki": "Boana_rufitela",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180928530/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/180928530/large.jpg",
+      "author": "greatest_auk",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/180928530",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "common-tink-frog",
@@ -16996,7 +18532,17 @@ window.ANIMALS = [
       "en": "It's the tiny bell-like sound of the forest night that many visitors think is a bird or an insect.",
       "es": "Es el sonidito de campana de la noche en el bosque que muchos visitantes creen que es un ave o un insecto."
     },
-    "wiki": "Diasporus_diastema"
+    "wiki": "Diasporus_diastema",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114212328/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/114212328/large.jpeg",
+      "author": "Dan Riley",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/114212328",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "tungara-frog",
@@ -17038,7 +18584,17 @@ window.ANIMALS = [
       "en": "Adding 'chucks' to its call attracts more females, but also frog-eating bats that listen for it!",
       "es": "Agregar 'chucs' a su canto atrae a más hembras, pero también a los murciélagos que comen ranas y lo escuchan."
     },
-    "wiki": "Túngara_frog"
+    "wiki": "Túngara_frog",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/483067476/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/483067476/large.jpeg",
+      "author": "Magdalena Ginko",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/483067476",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "mosquito-coast-tree-frog",
@@ -17080,7 +18636,17 @@ window.ANIMALS = [
       "en": "Scientists separated it from its look-alike cousin, the Mexican tree frog, only in recent years.",
       "es": "Los científicos la separaron de su prima parecida, la rana arborícola mexicana, apenas en los últimos años."
     },
-    "wiki": "Smilisca_manisorum"
+    "wiki": "Smilisca_manisorum",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/365123827/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/365123827/large.jpg",
+      "author": "Viktor",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/365123827",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "atlantic-broad-headed-rain-frog",
@@ -17122,7 +18688,17 @@ window.ANIMALS = [
       "en": "Like other rain frogs, it skips the tadpole stage: tiny frogs hatch right out of the eggs.",
       "es": "Como otras ranas de lluvia, se salta la etapa de renacuajo: ranitas salen directo de los huevos."
     },
-    "wiki": "Craugastor_megacephalus"
+    "wiki": "Craugastor_megacephalus",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/652659396/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/652659396/large.jpg",
+      "author": "Cody Hinchliff",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/652659396",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "vaillants-frog",
@@ -17164,7 +18740,17 @@ window.ANIMALS = [
       "en": "It's big enough to eat small fish, other frogs and even baby birds that fall in the water.",
       "es": "Es tan grande que come peces pequeños, otras ranas y hasta pichones que caen al agua."
     },
-    "wiki": "Vaillant's_frog"
+    "wiki": "Vaillant's_frog",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/654042299/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/654042299/large.jpg",
+      "author": "Cody Hinchliff",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/654042299",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "yellow-tree-frog",
@@ -17206,7 +18792,17 @@ window.ANIMALS = [
       "en": "By day it's yellowish-tan, and at night it turns bright yellow.",
       "es": "De día es café amarillento, y de noche se vuelve amarillo brillante."
     },
-    "wiki": "Dendropsophus_microcephalus"
+    "wiki": "Dendropsophus_microcephalus",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/403481182/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/403481182/large.jpg",
+      "author": "Matthew Lumsden",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/403481182",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "mexican-tree-frog",
@@ -17248,7 +18844,17 @@ window.ANIMALS = [
       "en": "In the dry season it hides in tree holes and covers itself in slime to keep from drying out.",
       "es": "En la época seca se esconde en huecos de árboles y se cubre de baba para no secarse."
     },
-    "wiki": "Smilisca_baudinii"
+    "wiki": "Smilisca_baudinii",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18759141/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/18759141/large.jpg",
+      "author": "Andrew J. Crawford",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/18759141",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "boulengers-snouted-tree-frog",
@@ -17290,7 +18896,17 @@ window.ANIMALS = [
       "en": "Its call sounds like a quick snore: 'snrrk, snrrk'.",
       "es": "Su canto suena como un ronquido rápido: 'snrrk, snrrk'."
     },
-    "wiki": "Scinax_boulengeri"
+    "wiki": "Scinax_boulengeri",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444124764/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/444124764/large.jpeg",
+      "author": "J Straka",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/444124764",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "stejnegers-rain-frog",
@@ -17332,7 +18948,17 @@ window.ANIMALS = [
       "en": "It lays its eggs on land, and the froglets hatch already shaped like tiny frogs.",
       "es": "Pone sus huevos en tierra, y las crías nacen ya con forma de ranitas."
     },
-    "wiki": "Craugastor_stejnegerianus"
+    "wiki": "Craugastor_stejnegerianus",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31956019/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/31956019/large.jpg",
+      "author": "Scott Loarie",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/31956019",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "wet-forest-toad",
@@ -17374,7 +19000,17 @@ window.ANIMALS = [
       "en": "It lives only in Costa Rica and nearby areas of Nicaragua and Panama.",
       "es": "Vive solo en Costa Rica y zonas cercanas de Nicaragua y Panamá."
     },
-    "wiki": "Incilius_melanochlorus"
+    "wiki": "Incilius_melanochlorus",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/96003084/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/96003084/large.jpg",
+      "author": "dhfischer",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/96003084",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "reventazon-shadowdamsel",
@@ -22583,7 +24219,17 @@ window.ANIMALS = [
       "en": "Corals are animals, not plants or rocks! Each colony is made of thousands of tiny animals living together.",
       "es": "¡Los corales son animales, no plantas ni rocas! Cada colonia está formada por miles de animalitos que viven juntos."
     },
-    "wiki": "Siderastrea_siderea"
+    "wiki": "Siderastrea_siderea",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/373538082/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/373538082/large.jpeg",
+      "author": "Alex Doyle",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/373538082",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "blade-fire-coral",
@@ -22625,7 +24271,17 @@ window.ANIMALS = [
       "en": "It isn't a true coral: it's a hydrozoan, more closely related to jellyfish and Portuguese man o' war.",
       "es": "No es un coral verdadero: es un hidrozoo, más emparentado con las medusas y la fragata portuguesa."
     },
-    "wiki": "Millepora_complanata"
+    "wiki": "Millepora_complanata",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/391411658/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/391411658/large.jpg",
+      "author": "Roger A. Morales-Flores",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/391411658",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "symmetrical-brain-coral",
@@ -22667,7 +24323,17 @@ window.ANIMALS = [
       "en": "A brain coral as big as a car can be hundreds of years old.",
       "es": "Un coral cerebro del tamaño de un carro puede tener cientos de años."
     },
-    "wiki": "Pseudodiploria_strigosa"
+    "wiki": "Pseudodiploria_strigosa",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/289119083/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/289119083/large.jpg",
+      "author": "Robin White",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/289119083",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "knobby-brain-coral",
@@ -22709,7 +24375,17 @@ window.ANIMALS = [
       "en": "At night, corals stretch out tiny tentacles to catch plankton drifting by.",
       "es": "De noche, los corales sacan tentaculitos para atrapar el plancton que pasa flotando."
     },
-    "wiki": "Pseudodiploria_clivosa"
+    "wiki": "Pseudodiploria_clivosa",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172198872/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/172198872/large.jpg",
+      "author": "Luke Padon",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/172198872",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "giant-pavona-coral",
@@ -22751,7 +24427,17 @@ window.ANIMALS = [
       "en": "Pacific corals in Costa Rica live in some of the most changeable waters on Earth, so they're tough survivors.",
       "es": "Los corales del Pacífico de Costa Rica viven en unas de las aguas más cambiantes del planeta, así que son sobrevivientes muy fuertes."
     },
-    "wiki": "Pavona_gigantea"
+    "wiki": "Pavona_gigantea",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245340857/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/245340857/large.jpeg",
+      "author": "Alberto Alcalá",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/245340857",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "thin-leaf-lettuce-coral",
@@ -22793,7 +24479,17 @@ window.ANIMALS = [
       "en": "Its thin plates break easily, so one careless kick can destroy years of growth.",
       "es": "Sus placas delgadas se quiebran fácil, así que una patada descuidada puede destruir años de crecimiento."
     },
-    "wiki": "Agaricia_tenuifolia"
+    "wiki": "Agaricia_tenuifolia",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109712072/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/109712072/large.jpg",
+      "author": "Olly Morgan",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/109712072",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "mountainous-star-coral",
@@ -22835,7 +24531,17 @@ window.ANIMALS = [
       "en": "Some colonies are as big as a small house and many centuries old.",
       "es": "Algunas colonias son tan grandes como una casita y tienen muchos siglos de edad."
     },
-    "wiki": "Orbicella_faveolata"
+    "wiki": "Orbicella_faveolata",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345233517/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/345233517/large.jpg",
+      "author": "Pauline Walsh Jacobson",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/345233517",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "boulder-brain-coral",
@@ -22877,7 +24583,17 @@ window.ANIMALS = [
       "en": "It can grow more than 2 meters across, one of the biggest brain corals in the world.",
       "es": "Puede medir más de 2 metros de ancho: uno de los corales cerebro más grandes del mundo."
     },
-    "wiki": "Colpophyllia_natans"
+    "wiki": "Colpophyllia_natans",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30207541/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/30207541/large.jpeg",
+      "author": "Sara Lovotti",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/30207541",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "chiriqui-pavona-coral",
@@ -22919,7 +24635,17 @@ window.ANIMALS = [
       "en": "It lives only in the eastern Pacific, from Mexico to Colombia.",
       "es": "Vive solo en el Pacífico oriental, de México a Colombia."
     },
-    "wiki": "Pavona_chiriquiensis"
+    "wiki": "Pavona_chiriquiensis",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/91621425/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/91621425/large.jpg",
+      "author": "Ryan McMinds",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/91621425",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "lettuce-coral",
@@ -22961,7 +24687,17 @@ window.ANIMALS = [
       "en": "It's one of the most common corals in the Caribbean, but even common corals are now in trouble.",
       "es": "Es uno de los corales más comunes del Caribe, pero hasta los corales comunes están ahora en problemas."
     },
-    "wiki": "Agaricia_agaricites"
+    "wiki": "Agaricia_agaricites",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247661758/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/247661758/large.jpg",
+      "author": "Pauline Walsh Jacobson",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/247661758",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "elliptical-star-coral",
@@ -23003,7 +24739,17 @@ window.ANIMALS = [
       "en": "Its Spanish name 'coral piña' means 'pineapple coral', because of its bumpy pattern.",
       "es": "También le dicen 'coral piña' por su patrón lleno de bultitos."
     },
-    "wiki": "Dichocoenia"
+    "wiki": "Dichocoenia",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/394406601/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/394406601/large.jpeg",
+      "author": "Fish and Dive",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/394406601",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "porkchop-coral",
@@ -23045,7 +24791,17 @@ window.ANIMALS = [
       "en": "Its funny English name really does come from its shape!",
       "es": "¡Su nombre en inglés, 'chuleta de cerdo', de verdad viene de su forma!"
     },
-    "wiki": "Pavona_duerdeni"
+    "wiki": "Pavona_duerdeni",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361238758/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/361238758/large.jpeg",
+      "author": "Debra Baker",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/361238758",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "longtail-stingray",
@@ -23087,7 +24843,17 @@ window.ANIMALS = [
       "en": "Stingrays don't attack: they only use their tail spine if someone steps on them.",
       "es": "Las rayas no atacan: solo usan la espina de su cola si alguien las pisa."
     },
-    "wiki": "Longtail_stingray"
+    "wiki": "Longtail_stingray",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457219060/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/457219060/large.jpeg",
+      "author": "Fabrício Mil Homens Riella",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/457219060",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "pacific-eagle-ray",
@@ -23129,7 +24895,17 @@ window.ANIMALS = [
       "en": "Eagle rays sometimes leap high out of the water, landing with a big splash!",
       "es": "¡Las rayas águila a veces saltan alto fuera del agua y caen con un gran chapuzón!"
     },
-    "wiki": "Aetobatus_laticeps"
+    "wiki": "Aetobatus_laticeps",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/490576649/medium.png",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/490576649/large.png",
+      "author": "Robbie",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/490576649",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "caribbean-whiptail-stingray",
@@ -23171,7 +24947,17 @@ window.ANIMALS = [
       "en": "Unlike most stingrays, it doesn't have a fin at the end of its tail.",
       "es": "A diferencia de la mayoría de las rayas, no tiene aleta en la punta de la cola."
     },
-    "wiki": "Styracura_schmardae"
+    "wiki": "Styracura_schmardae",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27674444/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/27674444/large.jpeg",
+      "author": "Dan Riley",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/27674444",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "golden-cownose-ray",
@@ -23213,7 +24999,17 @@ window.ANIMALS = [
       "en": "It crushes clams and snails with flat teeth that work like a nutcracker.",
       "es": "Tritura almejas y caracoles con dientes planos que funcionan como un cascanueces."
     },
-    "wiki": "Golden_cownose_ray"
+    "wiki": "Golden_cownose_ray",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615087163/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/615087163/large.jpg",
+      "author": "Oliver Power",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/615087163",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "nurse-shark",
@@ -23255,7 +25051,17 @@ window.ANIMALS = [
       "en": "Unlike many sharks, it can pump water over its gills, so it can rest without swimming.",
       "es": "A diferencia de muchos tiburones, puede bombear agua por sus branquias, así que puede descansar sin nadar."
     },
-    "wiki": "Nurse_shark"
+    "wiki": "Nurse_shark",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179498581/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/179498581/large.jpg",
+      "author": "Pauline Walsh Jacobson",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/179498581",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "gorgona-guitarfish",
@@ -23297,7 +25103,17 @@ window.ANIMALS = [
       "en": "Guitarfish are rays, even though their tail and fins look like a shark's.",
       "es": "Las guitarras son rayas, aunque su cola y aletas parezcan de tiburón."
     },
-    "wiki": "Pseudobatos_prahli"
+    "wiki": "Pseudobatos_prahli",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449744760/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/449744760/large.jpeg",
+      "author": "Chris Spain",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/449744760",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "silvertip-shark",
@@ -23339,7 +25155,17 @@ window.ANIMALS = [
       "en": "Divers at Isla del Coco can sometimes see silvertips close up near the island's reefs.",
       "es": "Los buzos en la Isla del Coco a veces pueden ver tiburones puntas plateadas de cerca en los arrecifes."
     },
-    "wiki": "Silvertip_shark"
+    "wiki": "Silvertip_shark",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446225730/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/446225730/large.jpeg",
+      "author": "rjtizard",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/446225730",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "longnose-stingray",
@@ -23381,7 +25207,17 @@ window.ANIMALS = [
       "en": "It can live in salty seawater and in the less salty water of river mouths.",
       "es": "Puede vivir en agua de mar salada y en el agua menos salada de las desembocaduras."
     },
-    "wiki": "Longnose_stingray"
+    "wiki": "Longnose_stingray",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758806769/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/758806769/large.jpg",
+      "author": "Marcello Mastroianni Albuquerque Araújo",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/758806769",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "ocellated-eagle-ray",
@@ -23423,7 +25259,17 @@ window.ANIMALS = [
       "en": "Its white spots often have dark rings, like little eyes, which is what 'ocellated' means.",
       "es": "Sus manchas blancas a menudo tienen anillos oscuros, como ojitos: eso significa 'ocelada'."
     },
-    "wiki": "Ocellated_eagle_ray"
+    "wiki": "Ocellated_eagle_ray",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237046382/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/237046382/large.jpg",
+      "author": "B Jaeger-Stanley",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/237046382",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "blacktip-shark",
@@ -23465,7 +25311,17 @@ window.ANIMALS = [
       "en": "Young blacktips grow up in shallow bays called nurseries, safe from bigger sharks.",
       "es": "Los tiburoncitos crecen en bahías poco profundas llamadas criaderos, a salvo de tiburones más grandes."
     },
-    "wiki": "Blacktip_shark"
+    "wiki": "Blacktip_shark",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/182590636/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/182590636/large.jpg",
+      "author": "Kyle Van Houtan",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/182590636",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "giant-electric-ray",
@@ -23507,7 +25363,17 @@ window.ANIMALS = [
       "en": "It has special muscles that work like batteries to make electricity.",
       "es": "Tiene músculos especiales que funcionan como baterías para producir electricidad."
     },
-    "wiki": "Giant_electric_ray"
+    "wiki": "Giant_electric_ray",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/127504665/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/127504665/large.jpeg",
+      "author": "Alberto Alcalá",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/127504665",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "longsnout-butterfly-ray",
@@ -23549,7 +25415,17 @@ window.ANIMALS = [
       "en": "Its body is much wider than it is long, just like butterfly wings.",
       "es": "Su cuerpo es mucho más ancho que largo, igual que las alas de una mariposa."
     },
-    "wiki": "Gymnura_crebripunctata"
+    "wiki": "Gymnura_crebripunctata",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261150224/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/261150224/large.jpeg",
+      "author": "Alberto Alcalá",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/261150224",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "bentfin-devil-ray",
@@ -23591,7 +25467,17 @@ window.ANIMALS = [
       "en": "Devil rays have two 'horns' on their heads that unroll to help guide food into their mouths.",
       "es": "Las mantas tienen dos 'cuernos' en la cabeza que se desenrollan para guiar la comida a su boca."
     },
-    "wiki": "Bentfin_devil_ray"
+    "wiki": "Bentfin_devil_ray",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/478354770/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/478354770/large.jpeg",
+      "author": "steve b",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/478354770",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "southern-banded-guitarfish",
@@ -23633,7 +25519,17 @@ window.ANIMALS = [
       "en": "Its Spanish name 'guitarra bruja' means 'witch guitar'.",
       "es": "Le dicen 'guitarra bruja' por sus marcas oscuras."
     },
-    "wiki": "Zapteryx_xyster"
+    "wiki": "Zapteryx_xyster",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/374643532/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/374643532/large.jpeg",
+      "author": "Alberto Alcalá",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/374643532",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "speckled-guitarfish",
@@ -23675,7 +25571,17 @@ window.ANIMALS = [
       "en": "Guitarfish babies grow inside their mother and are born ready to swim.",
       "es": "Las crías de guitarra crecen dentro de su mamá y nacen listas para nadar."
     },
-    "wiki": "Pseudobatos_glaucostigma"
+    "wiki": "Pseudobatos_glaucostigma",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/115839549/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/115839549/large.jpeg",
+      "author": "Alberto Alcalá",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/115839549",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "starry-round-ray",
@@ -23717,7 +25623,17 @@ window.ANIMALS = [
       "en": "Round rays have a short tail with a spine, so be careful when wading.",
       "es": "Las rayas redondas tienen la cola corta con una espina, así que ten cuidado al caminar en el agua."
     },
-    "wiki": "Urotrygon_asterias"
+    "wiki": "Urotrygon_asterias",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/311108328/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/311108328/large.jpeg",
+      "author": "Ben Jobson",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/311108328",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "sicklefin-devil-ray",
@@ -23759,7 +25675,17 @@ window.ANIMALS = [
       "en": "It can dive more than 1,000 meters deep into the cold, dark ocean.",
       "es": "Puede bucear a más de 1000 metros de profundidad en el océano frío y oscuro."
     },
-    "wiki": "Chilean_devil_ray"
+    "wiki": "Chilean_devil_ray",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759117246/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/759117246/large.jpg",
+      "author": "tunicatedreamz",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/759117246",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "cimar-round-ray",
@@ -23801,7 +25727,8 @@ window.ANIMALS = [
       "en": "Its name honors CIMAR, the University of Costa Rica's marine research center.",
       "es": "Su nombre honra al CIMAR, el centro de investigación marina de la Universidad de Costa Rica."
     },
-    "wiki": "Urotrygon_cimar"
+    "wiki": "Urotrygon_cimar",
+    "photoWanted": true
   },
   {
     "id": "whitesnout-guitarfish",
@@ -23843,7 +25770,17 @@ window.ANIMALS = [
       "en": "Guitarfish bury themselves in sand with only their eyes showing.",
       "es": "Las guitarras se entierran en la arena dejando solo los ojos afuera."
     },
-    "wiki": "Pseudobatos_leucorhynchus"
+    "wiki": "Pseudobatos_leucorhynchus",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58620909/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/58620909/large.jpeg",
+      "author": "Yoshihiro Tokue",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/58620909",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "lace-brachy",
@@ -23885,7 +25822,17 @@ window.ANIMALS = [
       "en": "Toothcarps are livebearers: instead of laying eggs, the mothers give birth to tiny baby fish that can swim right away.",
       "es": "Las olominas son vivíparas: en vez de poner huevos, las mamás dan a luz pececitos que ya saben nadar."
     },
-    "wiki": "Brachyrhaphis_rhabdophora"
+    "wiki": "Brachyrhaphis_rhabdophora",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/399301768/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/399301768/large.jpg",
+      "author": "Nick Tobler (Cowturtle)",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/399301768",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "cocos-wrasse",
@@ -23927,7 +25874,8 @@ window.ANIMALS = [
       "en": "Many wrasses start life as females and can later change into males!",
       "es": "¡Muchas señoritas empiezan su vida como hembras y luego pueden convertirse en machos!"
     },
-    "wiki": "Halichoeres_discolor"
+    "wiki": "Halichoeres_discolor",
+    "photoWanted": true
   },
   {
     "id": "t-bar-cichlid",
@@ -23969,7 +25917,17 @@ window.ANIMALS = [
       "en": "Cichlid parents guard their eggs and babies together, chasing away any fish that gets too close.",
       "es": "Los papás cíclidos cuidan juntos sus huevos y crías, y persiguen a cualquier pez que se acerque demasiado."
     },
-    "wiki": "Amatitlania_sajica"
+    "wiki": "Amatitlania_sajica",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/357143044/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/357143044/large.jpeg",
+      "author": "Buckelkopfcichlide",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/357143044",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "diquis-cichlid",
@@ -24011,7 +25969,17 @@ window.ANIMALS = [
       "en": "Cichlid parents guard their eggs and babies together, chasing away any fish that gets too close.",
       "es": "Los papás cíclidos cuidan juntos sus huevos y crías, y persiguen a cualquier pez que se acerque demasiado."
     },
-    "wiki": "Cribroheros_diquis"
+    "wiki": "Cribroheros_diquis",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358122551/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/358122551/large.jpeg",
+      "author": "Dan MacNeal",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/358122551",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "red-striped-wrasse",
@@ -24053,7 +26021,17 @@ window.ANIMALS = [
       "en": "Wrasses sleep at night buried in the sand or tucked into cracks in the rocks.",
       "es": "Las señoritas duermen de noche enterradas en la arena o metidas en grietas de las rocas."
     },
-    "wiki": "Halichoeres_salmofasciatus"
+    "wiki": "Halichoeres_salmofasciatus",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258258096/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/258258096/large.jpeg",
+      "author": "Billy Bensted-Smith",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/258258096",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "terraba-brachy",
@@ -24095,7 +26073,17 @@ window.ANIMALS = [
       "en": "Toothcarps are livebearers: instead of laying eggs, the mothers give birth to tiny baby fish that can swim right away.",
       "es": "Las olominas son vivíparas: en vez de poner huevos, las mamás dan a luz pececitos que ya saben nadar."
     },
-    "wiki": "Brachyrhaphis_terrabensis"
+    "wiki": "Brachyrhaphis_terrabensis",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/360522956/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/360522956/large.jpeg",
+      "author": "Konshau Duman",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/360522956",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "holdridges-brachy",
@@ -24137,7 +26125,17 @@ window.ANIMALS = [
       "en": "Toothcarps are livebearers: instead of laying eggs, the mothers give birth to tiny baby fish that can swim right away.",
       "es": "Las olominas son vivíparas: en vez de poner huevos, las mamás dan a luz pececitos que ya saben nadar."
     },
-    "wiki": "Brachyrhaphis_holdridgei"
+    "wiki": "Brachyrhaphis_holdridgei",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457920403/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/457920403/large.jpg",
+      "author": "James-LaFontaine",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/457920403",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "cocos-triplefin",
@@ -24179,7 +26177,16 @@ window.ANIMALS = [
       "en": "Triplefins are named for their back fin, which is split into three separate parts.",
       "es": "Se llaman tres aletas porque su aleta de la espalda está dividida en tres partes separadas."
     },
-    "wiki": "Axoclinus_cocoensis"
+    "wiki": "Axoclinus_cocoensis",
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Axoclinus_cocoensis.jpg?width=500",
+      "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Axoclinus_cocoensis.jpg?width=1024",
+      "author": "Adam Cherson",
+      "license": "CC BY",
+      "page": "https://commons.wikimedia.org/wiki/File:Axoclinus_cocoensis.jpg",
+      "source": "Wikimedia Commons",
+      "cardOk": true
+    }
   },
   {
     "id": "sailfin-grouper",
@@ -24221,7 +26228,17 @@ window.ANIMALS = [
       "en": "Groupers can change from female to male as they get older and bigger.",
       "es": "Los meros pueden cambiar de hembra a macho cuando se hacen mayores y más grandes."
     },
-    "wiki": "Sailfin_grouper"
+    "wiki": "Sailfin_grouper",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/525261456/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/525261456/large.jpg",
+      "author": "Melissa Meadows",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/525261456",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "golden-teddy",
@@ -24263,7 +26280,17 @@ window.ANIMALS = [
       "en": "Toothcarps are livebearers: instead of laying eggs, the mothers give birth to tiny baby fish that can swim right away.",
       "es": "Las olominas son vivíparas: en vez de poner huevos, las mamás dan a luz pececitos que ya saben nadar."
     },
-    "wiki": "Xenophallus_umbratilis"
+    "wiki": "Xenophallus_umbratilis",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474890770/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/474890770/large.jpeg",
+      "author": "Tom Kennedy",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/474890770",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "buroca-toothcarp",
@@ -24305,7 +26332,17 @@ window.ANIMALS = [
       "en": "Toothcarps are livebearers: instead of laying eggs, the mothers give birth to tiny baby fish that can swim right away.",
       "es": "Las olominas son vivíparas: en vez de poner huevos, las mamás dan a luz pececitos que ya saben nadar."
     },
-    "wiki": "Poeciliopsis_retropinna"
+    "wiki": "Poeciliopsis_retropinna",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458217305/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/458217305/large.jpeg",
+      "author": "Lukas Zangl",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/458217305",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "longjaw-tetra",
@@ -24347,7 +26384,8 @@ window.ANIMALS = [
       "en": "Tetras swim in shiny groups called schools, which makes it harder for predators to pick just one.",
       "es": "Las sardinitas nadan en grupos brillantes llamados cardúmenes, así a los depredadores les cuesta escoger solo una."
     },
-    "wiki": "Astyanax_bransfordii"
+    "wiki": "Astyanax_bransfordii",
+    "photoWanted": true
   },
   {
     "id": "candela",
@@ -24389,7 +26427,17 @@ window.ANIMALS = [
       "en": "Its scientific name honors the Boruca people, whose lands are where it lives.",
       "es": "Su nombre científico honra al pueblo boruca, en cuyas tierras vive."
     },
-    "wiki": "Lebiasina_boruca"
+    "wiki": "Lebiasina_boruca",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/398241645/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/398241645/large.jpg",
+      "author": "Nick Tobler (Cowturtle)",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/398241645",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "topaz-cichlid",
@@ -24431,7 +26479,16 @@ window.ANIMALS = [
       "en": "Cichlid parents guard their eggs and babies together, chasing away any fish that gets too close.",
       "es": "Los papás cíclidos cuidan juntos sus huevos y crías, y persiguen a cualquier pez que se acerque demasiado."
     },
-    "wiki": "Amatitlania_myrnae"
+    "wiki": "Amatitlania_myrnae",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11223227/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/11223227/large.jpg",
+      "author": "Parra, M.",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/11223227",
+      "source": "iNaturalist",
+      "cardOk": true
+    }
   },
   {
     "id": "black-wrasse",
@@ -24473,7 +26530,17 @@ window.ANIMALS = [
       "en": "Wrasses swim mostly with their front fins, flapping them like little wings.",
       "es": "Las señoritas nadan sobre todo con sus aletas delanteras, moviéndolas como alitas."
     },
-    "wiki": "Black_wrasse"
+    "wiki": "Black_wrasse",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464793993/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/464793993/large.jpeg",
+      "author": "Alberto Alcalá",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/464793993",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "tufted-blenny",
@@ -24515,7 +26582,17 @@ window.ANIMALS = [
       "en": "It pokes just its head out of its little tube home to watch for food.",
       "es": "Solo saca la cabeza de su casita de tubo para buscar comida."
     },
-    "wiki": "Mccoskerichthys"
+    "wiki": "Mccoskerichthys",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613179423/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/613179423/large.jpg",
+      "author": "Uma Mezzanotte",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/613179423",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "atlantic-tarpon",
@@ -24557,7 +26634,17 @@ window.ANIMALS = [
       "en": "Tarpon can live more than 50 years and weigh more than an adult person.",
       "es": "Los sábalos pueden vivir más de 50 años y pesar más que una persona adulta."
     },
-    "wiki": "Atlantic_tarpon"
+    "wiki": "Atlantic_tarpon",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/627707560/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/627707560/large.jpg",
+      "author": "Reizo Knapp",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/627707560",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "cardinal-brachy",
@@ -24599,7 +26686,16 @@ window.ANIMALS = [
       "en": "Toothcarps are livebearers: instead of laying eggs, the mothers give birth to tiny baby fish that can swim right away.",
       "es": "Las olominas son vivíparas: en vez de poner huevos, las mamás dan a luz pececitos que ya saben nadar."
     },
-    "wiki": "Brachyrhaphis_roseni"
+    "wiki": "Brachyrhaphis_roseni",
+    "photo": {
+      "url": "https://caos.boldsystems.org/api/objects/caos-cloud.linode-us-east.20_167.f5d8a2ce-8690-478e-bce0-459296116159.jpg?subunit=1024.jpg",
+      "large": "https://caos.boldsystems.org/api/objects/caos-cloud.linode-us-east.20_167.f5d8a2ce-8690-478e-bce0-459296116159.jpg?subunit=1024.jpg",
+      "author": "Daniel W. Fromm",
+      "license": "CC BY",
+      "page": "https://www.gbif.org/occurrence/2248815128",
+      "source": "GBIF",
+      "cardOk": true
+    }
   },
   {
     "id": "parismina-bishop",
@@ -24641,7 +26737,17 @@ window.ANIMALS = [
       "en": "Toothcarps are livebearers: instead of laying eggs, the mothers give birth to tiny baby fish that can swim right away.",
       "es": "Las olominas son vivíparas: en vez de poner huevos, las mamás dan a luz pececitos que ya saben nadar."
     },
-    "wiki": "Brachyrhaphis_parismina"
+    "wiki": "Brachyrhaphis_parismina",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/479966385/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/479966385/large.jpeg",
+      "author": "geosesarma",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/479966385",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "few-spotted-toothcarp",
@@ -24683,7 +26789,17 @@ window.ANIMALS = [
       "en": "Toothcarps are livebearers: instead of laying eggs, the mothers give birth to tiny baby fish that can swim right away.",
       "es": "Las olominas son vivíparas: en vez de poner huevos, las mamás dan a luz pececitos que ya saben nadar."
     },
-    "wiki": "Poeciliopsis_paucimaculata"
+    "wiki": "Poeciliopsis_paucimaculata",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458217305/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/458217305/large.jpeg",
+      "author": "Lukas Zangl",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/458217305",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "american-eel",
@@ -24725,7 +26841,17 @@ window.ANIMALS = [
       "en": "Every American eel in the world was born in the same part of the ocean: the Sargasso Sea.",
       "es": "Todas las anguilas americanas del mundo nacieron en la misma parte del océano: el mar de los Sargazos."
     },
-    "wiki": "American_eel"
+    "wiki": "American_eel",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444926171/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/444926171/large.jpeg",
+      "author": "jeffcherry",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/444926171",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "lane-snapper",
@@ -24767,7 +26893,17 @@ window.ANIMALS = [
       "en": "Young snappers grow up in seagrass and mangroves before moving to reefs.",
       "es": "Los pargos jóvenes crecen en pastos marinos y manglares antes de mudarse a los arrecifes."
     },
-    "wiki": "Lane_snapper"
+    "wiki": "Lane_snapper",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458906765/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/458906765/large.jpeg",
+      "author": "Quinn",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/458906765",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "hubbs-silverside",
@@ -24809,7 +26945,17 @@ window.ANIMALS = [
       "en": "Silversides are food for many bigger fish and birds, so they're an important part of the river food web.",
       "es": "Los plateaditos son comida de muchos peces y aves más grandes, así que son una parte importante de la red alimenticia del río."
     },
-    "wiki": "Atherinella"
+    "wiki": "Atherinella",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/479342687/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/479342687/large.jpeg",
+      "author": "geosesarma",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/479342687",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "bussings-cichlid",
@@ -24851,7 +26997,16 @@ window.ANIMALS = [
       "en": "Cichlid parents guard their eggs and babies together, chasing away any fish that gets too close.",
       "es": "Los papás cíclidos cuidan juntos sus huevos y crías, y persiguen a cualquier pez que se acerque demasiado."
     },
-    "wiki": "Cribroheros"
+    "wiki": "Cribroheros",
+    "photo": {
+      "url": "https://caos.boldsystems.org/api/objects/caos-cloud.linode-us-ord-1.23_185.8276842d-3714-4838-87d5-2cdebdc17dcc.jpg?subunit=1024.jpg",
+      "large": "https://caos.boldsystems.org/api/objects/caos-cloud.linode-us-ord-1.23_185.8276842d-3714-4838-87d5-2cdebdc17dcc.jpg?subunit=1024.jpg",
+      "author": "Eldredge Bermingham",
+      "license": "CC BY",
+      "page": "https://www.gbif.org/occurrence/2248815571",
+      "source": "GBIF",
+      "cardOk": true
+    }
   },
   {
     "id": "savage-tetra",
@@ -24893,7 +27048,8 @@ window.ANIMALS = [
       "en": "Tetras swim in shiny groups called schools, which makes it harder for predators to pick just one.",
       "es": "Las sardinitas nadan en grupos brillantes llamados cardúmenes, así a los depredadores les cuesta escoger solo una."
     },
-    "wiki": "Hyphessobrycon_savagei"
+    "wiki": "Hyphessobrycon_savagei",
+    "photoWanted": true
   },
   {
     "id": "lyons-cichlid",
@@ -24935,7 +27091,8 @@ window.ANIMALS = [
       "en": "Cichlid parents guard their eggs and babies together, chasing away any fish that gets too close.",
       "es": "Los papás cíclidos cuidan juntos sus huevos y crías, y persiguen a cualquier pez que se acerque demasiado."
     },
-    "wiki": "Amphilophus_lyonsi"
+    "wiki": "Amphilophus_lyonsi",
+    "photoWanted": true
   },
   {
     "id": "rooster-hind",
@@ -24977,7 +27134,17 @@ window.ANIMALS = [
       "en": "Groupers like this can live for decades if they are not caught.",
       "es": "Los meros como este pueden vivir décadas si no los pescan."
     },
-    "wiki": "Rooster_hind"
+    "wiki": "Rooster_hind",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611278283/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/611278283/large.jpg",
+      "author": "Kai Murphy",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/611278283",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "panama-convict-cichlid",
@@ -25019,7 +27186,8 @@ window.ANIMALS = [
       "en": "Cichlid parents guard their eggs and babies together, chasing away any fish that gets too close.",
       "es": "Los papás cíclidos cuidan juntos sus huevos y crías, y persiguen a cualquier pez que se acerque demasiado."
     },
-    "wiki": "Amatitlania_kanna"
+    "wiki": "Amatitlania_kanna",
+    "photoWanted": true
   },
   {
     "id": "ilses-tetra",
@@ -25061,7 +27229,16 @@ window.ANIMALS = [
       "en": "Some Roeboides tetras eat the scales of other fish, taking a quick bite and darting away.",
       "es": "Algunas sardinas Roeboides comen escamas de otros peces: dan un mordisco rápido y se van."
     },
-    "wiki": "Roeboides"
+    "wiki": "Roeboides",
+    "photo": {
+      "url": "https://caos.boldsystems.org/api/objects/caos-cloud.linode-us-east.11_204.0cb6c2bf-28fa-410c-b403-346f82da5d7d.jpg?subunit=1024.jpg",
+      "large": "https://caos.boldsystems.org/api/objects/caos-cloud.linode-us-east.11_204.0cb6c2bf-28fa-410c-b403-346f82da5d7d.jpg?subunit=1024.jpg",
+      "author": "Eldredge Bermingham",
+      "license": "CC BY",
+      "page": "https://www.gbif.org/occurrence/2248817416",
+      "source": "GBIF",
+      "cardOk": true
+    }
   },
   {
     "id": "arenal-rivulus",
@@ -25103,7 +27280,8 @@ window.ANIMALS = [
       "en": "Rivulus killifish can wriggle across wet ground from one puddle to another, and even jump out of the water!",
       "es": "¡Los rívulos pueden culebrear por el suelo mojado de un charco a otro, y hasta saltar fuera del agua!"
     },
-    "wiki": "Cynodonichthys"
+    "wiki": "Cynodonichthys",
+    "photoWanted": true
   },
   {
     "id": "pearl-cichlid",
@@ -25145,7 +27323,16 @@ window.ANIMALS = [
       "en": "Cichlid parents guard their eggs and babies together, chasing away any fish that gets too close.",
       "es": "Los papás cíclidos cuidan juntos sus huevos y crías, y persiguen a cualquier pez que se acerque demasiado."
     },
-    "wiki": "Cribroheros"
+    "wiki": "Cribroheros",
+    "photo": {
+      "url": "https://caos.boldsystems.org/api/objects/caos-cloud.linode-us-east.10_212.ee086446-c46b-4fb1-9dc1-7dcd833b2065.jpg?subunit=1024.jpg",
+      "large": "https://caos.boldsystems.org/api/objects/caos-cloud.linode-us-east.10_212.ee086446-c46b-4fb1-9dc1-7dcd833b2065.jpg?subunit=1024.jpg",
+      "author": "Eldredge Bermingham",
+      "license": "CC BY",
+      "page": "https://www.gbif.org/occurrence/2248817087",
+      "source": "GBIF",
+      "cardOk": true
+    }
   },
   {
     "id": "siegfrieds-rivulus",
@@ -25187,7 +27374,17 @@ window.ANIMALS = [
       "en": "Rivulus killifish can wriggle across wet ground from one puddle to another, and even jump out of the water!",
       "es": "¡Los rívulos pueden culebrear por el suelo mojado de un charco a otro, y hasta saltar fuera del agua!"
     },
-    "wiki": "Cynodonichthys"
+    "wiki": "Cynodonichthys",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258798597/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/258798597/large.jpeg",
+      "author": "Julius P",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/258798597",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "creek-tetra",
@@ -25229,7 +27426,17 @@ window.ANIMALS = [
       "en": "Tetras swim in shiny groups called schools, which makes it harder for predators to pick just one.",
       "es": "Las sardinitas nadan en grupos brillantes llamados cardúmenes, así a los depredadores les cuesta escoger solo una."
     },
-    "wiki": "Bryconamericus"
+    "wiki": "Bryconamericus",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/638386630/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/638386630/large.jpg",
+      "author": "Anthony Mora Aguilar",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/638386630",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "striated-blenny",
@@ -25271,7 +27478,17 @@ window.ANIMALS = [
       "en": "Blennies can perch on rocks using their fins, watching the world with their big eyes.",
       "es": "Los trambollos se posan en las rocas usando sus aletas, mirando el mundo con sus ojos grandes."
     },
-    "wiki": "Hypsoblennius_striatus"
+    "wiki": "Hypsoblennius_striatus",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/708535541/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/708535541/large.jpg",
+      "author": "Kai Murphy",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/708535541",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "semaphore-tetra",
@@ -25313,7 +27530,16 @@ window.ANIMALS = [
       "en": "Its name comes from the 'semaphore', a way of sending messages with flags.",
       "es": "Su nombre viene del 'semáforo' de banderas, una forma de enviar mensajes con banderines."
     },
-    "wiki": "Pterobrycon_myrnae"
+    "wiki": "Pterobrycon_myrnae",
+    "photo": {
+      "url": "https://caos.boldsystems.org/api/objects/caos-cloud.linode-us-east.10_239.d8ada05f-9168-4808-b1eb-da786cfa84c0.jpg?subunit=1024.jpg",
+      "large": "https://caos.boldsystems.org/api/objects/caos-cloud.linode-us-east.10_239.d8ada05f-9168-4808-b1eb-da786cfa84c0.jpg?subunit=1024.jpg",
+      "author": "Eldredge Bermingham",
+      "license": "CC BY",
+      "page": "https://www.gbif.org/occurrence/2248816060",
+      "source": "GBIF",
+      "cardOk": true
+    }
   },
   {
     "id": "nicaragua-gizzard-shad",
@@ -25355,7 +27581,17 @@ window.ANIMALS = [
       "en": "Its stomach has a tough part called a gizzard, like a chicken's, to grind its food.",
       "es": "Su estómago tiene una parte dura llamada molleja, como la de las gallinas, para moler la comida."
     },
-    "wiki": "Dorosoma_chavesi"
+    "wiki": "Dorosoma_chavesi",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/626896767/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/626896767/large.jpg",
+      "author": "Ramón García",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/626896767",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": false
+    }
   },
   {
     "id": "red-dotted-rivulus",
@@ -25397,7 +27633,8 @@ window.ANIMALS = [
       "en": "Rivulus killifish can wriggle across wet ground from one puddle to another, and even jump out of the water!",
       "es": "¡Los rívulos pueden culebrear por el suelo mojado de un charco a otro, y hasta saltar fuera del agua!"
     },
-    "wiki": "Cynodonichthys"
+    "wiki": "Cynodonichthys",
+    "photoWanted": true
   },
   {
     "id": "flame-rivulus",
@@ -25439,7 +27676,16 @@ window.ANIMALS = [
       "en": "Rivulus killifish can wriggle across wet ground from one puddle to another, and even jump out of the water!",
       "es": "¡Los rívulos pueden culebrear por el suelo mojado de un charco a otro, y hasta saltar fuera del agua!"
     },
-    "wiki": "Cynodonichthys"
+    "wiki": "Cynodonichthys",
+    "photo": {
+      "url": "https://caos.boldsystems.org/api/objects/caos-cloud.linode-us-east.19_282.90ec84d3-a577-4705-84a5-134bbaca62c8.jpg?subunit=1024.jpg",
+      "large": "https://caos.boldsystems.org/api/objects/caos-cloud.linode-us-east.19_282.90ec84d3-a577-4705-84a5-134bbaca62c8.jpg?subunit=1024.jpg",
+      "author": "Daniel From",
+      "license": "CC BY",
+      "page": "https://www.gbif.org/occurrence/2248817252",
+      "source": "GBIF",
+      "cardOk": true
+    }
   },
   {
     "id": "costa-rica-river-goby",
@@ -25481,7 +27727,8 @@ window.ANIMALS = [
       "en": "Its babies drift out to sea, then the young fish climb back up rivers, even up waterfalls!",
       "es": "¡Sus crías bajan hasta el mar, y luego los pececitos vuelven a subir los ríos, hasta por cataratas!"
     },
-    "wiki": "Sicydium"
+    "wiki": "Sicydium",
+    "photoWanted": true
   },
   {
     "id": "four-spotted-merry-widow",
@@ -25523,7 +27770,16 @@ window.ANIMALS = [
       "en": "Toothcarps are livebearers: instead of laying eggs, the mothers give birth to tiny baby fish that can swim right away.",
       "es": "Las olominas son vivíparas: en vez de poner huevos, las mamás dan a luz pececitos que ya saben nadar."
     },
-    "wiki": "Phallichthys"
+    "wiki": "Phallichthys",
+    "photo": {
+      "url": "https://caos.boldsystems.org/api/objects/caos-cloud.linode-us-east.17_272.b86a1237-7a81-4a88-884c-cdc28367604b.jpg?subunit=1024.jpg",
+      "large": "https://caos.boldsystems.org/api/objects/caos-cloud.linode-us-east.17_272.b86a1237-7a81-4a88-884c-cdc28367604b.jpg?subunit=1024.jpg",
+      "author": "Daniel W. Fromm",
+      "license": "CC BY",
+      "page": "https://www.gbif.org/occurrence/2248815587",
+      "source": "GBIF",
+      "cardOk": true
+    }
   },
   {
     "id": "terraba-tetra",
@@ -25565,7 +27821,16 @@ window.ANIMALS = [
       "en": "Tetras swim in shiny groups called schools, which makes it harder for predators to pick just one.",
       "es": "Las sardinitas nadan en grupos brillantes llamados cardúmenes, así a los depredadores les cuesta escoger solo una."
     },
-    "wiki": "Pseudocheirodon"
+    "wiki": "Pseudocheirodon",
+    "photo": {
+      "url": "https://data.nhm.ac.uk/media/426c2e57-28c6-4bdc-a43f-7ea0649d6b25",
+      "large": "https://data.nhm.ac.uk/media/426c2e57-28c6-4bdc-a43f-7ea0649d6b25",
+      "author": "The Trustees of the Natural History Museum, London",
+      "license": "CC BY",
+      "page": "https://www.gbif.org/occurrence/1055748248",
+      "source": "GBIF",
+      "cardOk": true
+    }
   },
   {
     "id": "santa-elena-toothcarp",
@@ -25607,7 +27872,8 @@ window.ANIMALS = [
       "en": "Toothcarps are livebearers: instead of laying eggs, the mothers give birth to tiny baby fish that can swim right away.",
       "es": "Las olominas son vivíparas: en vez de poner huevos, las mamás dan a luz pececitos que ya saben nadar."
     },
-    "wiki": "Poeciliopsis"
+    "wiki": "Poeciliopsis",
+    "photoWanted": true
   },
   {
     "id": "sixaola-tetra",
@@ -25649,7 +27915,8 @@ window.ANIMALS = [
       "en": "Tetras swim in shiny groups called schools, which makes it harder for predators to pick just one.",
       "es": "Las sardinitas nadan en grupos brillantes llamados cardúmenes, así a los depredadores les cuesta escoger solo una."
     },
-    "wiki": "Astyanax_anai"
+    "wiki": "Astyanax_anai",
+    "photoWanted": true
   },
   {
     "id": "panamic-sergeant-major",
@@ -25691,7 +27958,17 @@ window.ANIMALS = [
       "en": "Males guard purple egg patches on the rocks and turn darker blue while they're on duty.",
       "es": "Los machos cuidan parches de huevos morados en las rocas y se ponen azul oscuro mientras están de guardia."
     },
-    "wiki": "Abudefduf_troschelii"
+    "wiki": "Abudefduf_troschelii",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/269783361/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/269783361/large.jpg",
+      "author": "Wendy McCrady",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/269783361",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "guineafowl-puffer",
@@ -25733,7 +28010,17 @@ window.ANIMALS = [
       "en": "Its body contains a strong poison, so never eat pufferfish or touch one.",
       "es": "Su cuerpo tiene un veneno fuerte, así que nunca comas ni toques un pez globo."
     },
-    "wiki": "Guineafowl_puffer"
+    "wiki": "Guineafowl_puffer",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/162370505/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/162370505/large.jpeg",
+      "author": "Jake Rehage",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/162370505",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "acapulco-damselfish",
@@ -25775,7 +28062,17 @@ window.ANIMALS = [
       "en": "Its algae garden is so important to it that it will nip at fish much bigger than itself.",
       "es": "Su jardín de algas le importa tanto que muerde a peces mucho más grandes que él."
     },
-    "wiki": "Stegastes_acapulcoensis"
+    "wiki": "Stegastes_acapulcoensis",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111697040/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/111697040/large.jpeg",
+      "author": "Zac Peterson",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/111697040",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "cortez-rainbow-wrasse",
@@ -25817,7 +28114,17 @@ window.ANIMALS = [
       "en": "Some of these wrasses clean other fish, picking off tiny parasites.",
       "es": "Algunas de estas señoritas limpian a otros peces, quitándoles parásitos diminutos."
     },
-    "wiki": "Cortez_rainbow_wrasse"
+    "wiki": "Cortez_rainbow_wrasse",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111695518/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/111695518/large.jpeg",
+      "author": "Zac Peterson",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/111695518",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "giant-damselfish",
@@ -25859,7 +28166,17 @@ window.ANIMALS = [
       "en": "Young ones are dark blue with bright blue spots, looking completely different from adults.",
       "es": "Los jóvenes son azul oscuro con puntos azul brillante, y se ven totalmente distintos a los adultos."
     },
-    "wiki": "Giant_damselfish"
+    "wiki": "Giant_damselfish",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/730607648/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/730607648/large.jpg",
+      "author": "Federico Muñoz",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/730607648",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "mexican-hogfish",
@@ -25901,7 +28218,17 @@ window.ANIMALS = [
       "en": "Hogfish root around in the sand with their snouts, a bit like pigs, which gives them their name.",
       "es": "Las viejas escarban la arena con el hocico, un poco como los cerdos, y de ahí viene su nombre en inglés."
     },
-    "wiki": "Mexican_hogfish"
+    "wiki": "Mexican_hogfish",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/340018792/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/340018792/large.jpg",
+      "author": "Don Loarie",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/340018792",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "barberfish",
@@ -25943,7 +28270,17 @@ window.ANIMALS = [
       "en": "Big fish, even sharks, line up at 'cleaning stations' and let barberfish pick parasites off them.",
       "es": "Peces grandes, hasta tiburones, hacen fila en 'estaciones de limpieza' y dejan que el barbero les quite parásitos."
     },
-    "wiki": "Barberfish"
+    "wiki": "Barberfish",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338069056/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/338069056/large.jpg",
+      "author": "Don Loarie",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/338069056",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "yellowfin-surgeonfish",
@@ -25985,7 +28322,17 @@ window.ANIMALS = [
       "en": "Never grab a surgeonfish: its tail spine can give a deep cut.",
       "es": "Nunca agarres un pez cirujano: la espina de su cola puede cortar profundo."
     },
-    "wiki": "Yellowfin_surgeonfish"
+    "wiki": "Yellowfin_surgeonfish",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/466004910/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/466004910/large.jpeg",
+      "author": "Rob Foster",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/466004910",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "orangeside-triggerfish",
@@ -26027,7 +28374,17 @@ window.ANIMALS = [
       "en": "Triggerfish blow jets of water at the sand to uncover hidden food.",
       "es": "Los peces ballesta soplan chorros de agua a la arena para descubrir comida escondida."
     },
-    "wiki": "Sufflamen_verres"
+    "wiki": "Sufflamen_verres",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624155262/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/624155262/large.jpg",
+      "author": "Jacek Pietruszewski",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/624155262",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "white-spotted-puffer",
@@ -26069,7 +28426,17 @@ window.ANIMALS = [
       "en": "Pufferfish have beak-like teeth strong enough to crunch crabs and sea urchins.",
       "es": "Los peces globo tienen dientes como pico, tan fuertes que trituran cangrejos y erizos."
     },
-    "wiki": "White-spotted_puffer"
+    "wiki": "White-spotted_puffer",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59926013/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/59926013/large.jpg",
+      "author": "Emily Franzen",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/59926013",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "starry-grouper",
@@ -26111,7 +28478,17 @@ window.ANIMALS = [
       "en": "It can change its colors quickly to blend in with the rocks.",
       "es": "Puede cambiar sus colores rápido para camuflarse con las rocas."
     },
-    "wiki": "Starry_grouper"
+    "wiki": "Starry_grouper",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/466005130/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/466005130/large.jpeg",
+      "author": "Rob Foster",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/466005130",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "razor-surgeonfish",
@@ -26153,7 +28530,17 @@ window.ANIMALS = [
       "en": "Big schools graze on algae together, helping keep the reef clean.",
       "es": "Cardúmenes grandes comen algas juntos, ayudando a mantener limpio el arrecife."
     },
-    "wiki": "Prionurus_laticlavius"
+    "wiki": "Prionurus_laticlavius",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624155122/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/624155122/large.jpg",
+      "author": "Jacek Pietruszewski",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/624155122",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "spotted-sharpnose-puffer",
@@ -26195,7 +28582,17 @@ window.ANIMALS = [
       "en": "It's tiny but toxic, so most predators learn to leave it alone.",
       "es": "Es chiquito pero tóxico, así que la mayoría de los depredadores aprenden a dejarlo en paz."
     },
-    "wiki": "Canthigaster_punctatissima"
+    "wiki": "Canthigaster_punctatissima",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/393865850/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/393865850/large.jpeg",
+      "author": "Sergio Garrido Villa",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/393865850",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "ember-parrotfish",
@@ -26237,7 +28634,17 @@ window.ANIMALS = [
       "en": "Parrotfish poop out fine sand made from the coral rock they nibble, helping make white sandy beaches!",
       "es": "¡Los peces loro hacen popó de arena fina hecha del coral que mordisquean, y ayudan a formar playas de arena blanca!"
     },
-    "wiki": "Ember_parrotfish"
+    "wiki": "Ember_parrotfish",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/730302434/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/730302434/large.jpg",
+      "author": "Federico Muñoz",
+      "license": "CC0",
+      "page": "https://www.inaturalist.org/photos/730302434",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "machaca",
@@ -26279,7 +28686,17 @@ window.ANIMALS = [
       "en": "By eating fruits and pooping out seeds downstream, machacas help plant riverside forests.",
       "es": "Al comer frutas y hacer popó de las semillas río abajo, las machacas ayudan a sembrar los bosques de las orillas."
     },
-    "wiki": "Brycon"
+    "wiki": "Brycon",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/479107280/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/479107280/large.jpeg",
+      "author": "geosesarma",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/479107280",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "dusky-sergeant",
@@ -26321,7 +28738,17 @@ window.ANIMALS = [
       "en": "Kids can often spot it in tide pools at low tide, without even getting wet.",
       "es": "Los niños a menudo pueden verla en las pozas de marea con la marea baja, sin mojarse."
     },
-    "wiki": "Dusky_sergeant"
+    "wiki": "Dusky_sergeant",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350285100/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/350285100/large.jpg",
+      "author": "Ken-ichi Ueda",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/350285100",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "beaubrummel",
@@ -26363,7 +28790,17 @@ window.ANIMALS = [
       "en": "'Beau Brummell' was a famous fashionable man, and this fish got his name for its stylish colors.",
       "es": "'Beau Brummell' fue un hombre famoso por su elegancia, y este pez recibió su nombre por sus colores tan llamativos."
     },
-    "wiki": "Stegastes_flavilatus"
+    "wiki": "Stegastes_flavilatus",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/621436312/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/621436312/large.jpg",
+      "author": "Jacek Pietruszewski",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/621436312",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "pacific-graysby",
@@ -26405,7 +28842,17 @@ window.ANIMALS = [
       "en": "It's one of the most common groupers on Pacific reefs, often seen peeking out of holes.",
       "es": "Es uno de los meros más comunes en los arrecifes del Pacífico, a menudo asomándose de los huecos."
     },
-    "wiki": "Cephalopholis_panamensis"
+    "wiki": "Cephalopholis_panamensis",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/404786266/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/404786266/large.jpg",
+      "author": "Dan MacNeal",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/404786266",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "southern-blenny",
@@ -26447,7 +28894,17 @@ window.ANIMALS = [
       "en": "Blennies have no scales on their skin, which feels a bit slippery.",
       "es": "Los trambollos no tienen escamas en la piel, que se siente un poco resbalosa."
     },
-    "wiki": "Malacoctenus"
+    "wiki": "Malacoctenus",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458196527/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/458196527/large.jpg",
+      "author": "James-LaFontaine",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/458196527",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "yellow-snapper",
@@ -26489,7 +28946,17 @@ window.ANIMALS = [
       "en": "Young yellow snappers can live in mangroves and even swim up into rivers.",
       "es": "Los pargos amarillos jóvenes pueden vivir en manglares y hasta subir por los ríos."
     },
-    "wiki": "Lutjanus_argentiventris"
+    "wiki": "Lutjanus_argentiventris",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/706193556/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/706193556/large.jpg",
+      "author": "Kai Murphy",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/706193556",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "bluefin-trevally",
@@ -26531,7 +28998,17 @@ window.ANIMALS = [
       "en": "Trevallies sometimes follow other hunters, like eels, to grab fish they scare out.",
       "es": "Los jureles a veces siguen a otros cazadores, como las morenas, para atrapar los peces que espantan."
     },
-    "wiki": "Bluefin_trevally"
+    "wiki": "Bluefin_trevally",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/187037182/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/187037182/large.jpg",
+      "author": "anasacuta",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/187037182",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "giant-hawkfish",
@@ -26573,7 +29050,17 @@ window.ANIMALS = [
       "en": "Hawkfish have no swim bladder, so they rest on the bottom instead of floating.",
       "es": "Los peces halcón no tienen vejiga natatoria, así que descansan en el fondo en vez de flotar."
     },
-    "wiki": "Giant_hawkfish"
+    "wiki": "Giant_hawkfish",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111690881/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/111690881/large.jpeg",
+      "author": "Zac Peterson",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/111690881",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "three-banded-butterflyfish",
@@ -26615,7 +29102,17 @@ window.ANIMALS = [
       "en": "Butterflyfish pairs often stay together for a long time.",
       "es": "Las parejas de peces mariposa suelen quedarse juntas mucho tiempo."
     },
-    "wiki": "Three-banded_butterflyfish"
+    "wiki": "Three-banded_butterflyfish",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624154969/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/624154969/large.jpg",
+      "author": "Jacek Pietruszewski",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/624154969",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "spotted-porcupinefish",
@@ -26657,7 +29154,17 @@ window.ANIMALS = [
       "en": "Its spines usually lie flat, and only stand up when it inflates.",
       "es": "Sus espinas normalmente están acostadas, y solo se paran cuando se infla."
     },
-    "wiki": "Spot-fin_porcupinefish"
+    "wiki": "Spot-fin_porcupinefish",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/715031367/medium.jpg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/715031367/large.jpg",
+      "author": "Uma Mezzanotte",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/715031367",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   },
   {
     "id": "panamic-frillfin",
@@ -26699,6 +29206,16 @@ window.ANIMALS = [
       "en": "Frillfin gobies can remember the shape of their tide pool area to find the way between pools.",
       "es": "Los gobios pueden recordar la forma de su zona de pozas para encontrar el camino entre una y otra."
     },
-    "wiki": "Bathygobius"
+    "wiki": "Bathygobius",
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/130360959/medium.jpeg",
+      "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/130360959/large.jpeg",
+      "author": "John Abrams",
+      "license": "CC BY",
+      "page": "https://www.inaturalist.org/photos/130360959",
+      "source": "iNaturalist",
+      "cardOk": true,
+      "inCostaRica": true
+    }
   }
 ];
